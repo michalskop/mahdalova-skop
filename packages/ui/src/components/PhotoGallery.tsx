@@ -41,6 +41,8 @@ interface PhotoGalleryProps {
   previewCount?: number;
   /** Galerie grafik / map (```fotogalerie 6 mapy): popisek jen „Klikněte pro zvětšení“. */
   grafika?: boolean;
+  /** UI language of the gallery labels (default Czech; 'en' for datatimes.org). */
+  lang?: 'cs' | 'en';
 }
 
 const CameraIcon = () => (
@@ -66,7 +68,8 @@ const CaptionIcon = () => (
   </svg>
 );
 
-export function PhotoGallery({ images, previewCount, grafika = false }: PhotoGalleryProps) {
+export function PhotoGallery({ images, previewCount, grafika = false, lang = 'cs' }: PhotoGalleryProps) {
+  const t = LABELS[lang];
   const theme = useMantineTheme();
   const { colorScheme } = useMantineColorScheme();
   const [expanded, setExpanded] = useState(false);
@@ -124,7 +127,7 @@ export function PhotoGallery({ images, previewCount, grafika = false }: PhotoGal
                 type="button"
                 className={styles.thumb}
                 onClick={() => openAt(i)}
-                aria-label={`Otevřít fotogalerii, fotka ${i + 1} z ${images.length}`}
+                aria-label={t.open(i + 1, images.length)}
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img className={styles.thumbImg} src={img.src} alt={img.alt || img.caption || ''} loading="lazy" />
@@ -150,7 +153,7 @@ export function PhotoGallery({ images, previewCount, grafika = false }: PhotoGal
           }}
         >
           {!grafika && <CameraIcon />}
-          <span>{grafika ? 'Klikněte pro zvětšení' : <>Galerie · {images.length} {plural(images.length)} — klikněte pro zvětšení</>}</span>
+          <span>{grafika ? t.zoom : t.gallery(images.length)}</span>
         </div>
       </div>
     );
@@ -182,7 +185,7 @@ export function PhotoGallery({ images, previewCount, grafika = false }: PhotoGal
                       type="button"
                       className={styles.captionClose}
                       onClick={() => toggleCaption(i)}
-                      aria-label="Skrýt popisek"
+                      aria-label={t.hideCaption}
                     >
                       ×
                     </button>
@@ -196,10 +199,10 @@ export function PhotoGallery({ images, previewCount, grafika = false }: PhotoGal
                     type="button"
                     className={styles.captionReopen}
                     onClick={() => toggleCaption(i)}
-                    aria-label="Zobrazit popisek"
+                    aria-label={t.showCaption}
                   >
                     <CaptionIcon />
-                    Popisek
+                    {t.caption}
                   </button>
                 )}
               </div>
@@ -210,12 +213,33 @@ export function PhotoGallery({ images, previewCount, grafika = false }: PhotoGal
       <div className={styles.collapseBar}>
         <button type="button" className={styles.collapseBtn} onClick={collapse}>
           <CollapseIcon />
-          Sbalit galerii
+          {t.collapse}
         </button>
       </div>
     </div>
   );
 }
+
+const LABELS = {
+  cs: {
+    open: (i: number, n: number) => `Otevřít fotogalerii, fotka ${i} z ${n}`,
+    zoom: 'Klikněte pro zvětšení',
+    gallery: (n: number) => `Galerie · ${n} ${plural(n)} — klikněte pro zvětšení`,
+    hideCaption: 'Skrýt popisek',
+    showCaption: 'Zobrazit popisek',
+    caption: 'Popisek',
+    collapse: 'Sbalit galerii',
+  },
+  en: {
+    open: (i: number, n: number) => `Open gallery, photo ${i} of ${n}`,
+    zoom: 'Click to enlarge',
+    gallery: (n: number) => `Gallery · ${n} ${n === 1 ? 'photo' : 'photos'} — click to enlarge`,
+    hideCaption: 'Hide caption',
+    showCaption: 'Show caption',
+    caption: 'Caption',
+    collapse: 'Collapse gallery',
+  },
+};
 
 function plural(n: number): string {
   if (n === 1) return 'fotka';

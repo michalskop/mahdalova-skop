@@ -1,0 +1,28 @@
+# DataTimes
+
+> Independent data journalism from Central Europe: real-time election predictions, European comparisons and fact-checks. By Kateřina Mahdalová and Michal Škop. English edition of DataTimes (Czech edition: https://www.datatimes.cz).
+
+## About
+
+- Web: https://www.datatimes.org
+- Authors: Kateřina Mahdalová, Michal Škop
+- Focus: data journalism, election analysis and predictions, European comparisons, fact-checking
+- [About DataTimes](https://www.datatimes.org/about)
+- [Elections around the world](https://www.datatimes.org/tag/elections)
+
+## Articles
+
+- [Population does not measure genocide. Why the chart claiming there is no genocide in Gaza does not hold up](https://www.datatimes.org/article/explainer-2026-10-30-population-does-not-measure-genocide)
+- [Without the Arab parties, neither Netanyahu nor Eisenkot has a majority in Israel's parliament](https://www.datatimes.org/article/elections-israel-2026-10-28-arab-parties-hold-the-key)
+- [Israel election: Netanyahu will not win a majority, prediction shows](https://www.datatimes.org/article/elections-israel-2026-10-27-netanyahu-without-majority-prediction)
+- [Why Lula won: three million more people voted in the runoff](https://www.datatimes.org/article/elections-brazil-2026-10-26-why-lula-won)
+- [We stand by public service media](https://www.datatimes.org/article/comment-2026-10-24-we-stand-by-public-service-media)
+- [Czechs blame victims of violence twice as often as the rest of Europe](https://www.datatimes.org/article/analysis-2026-10-21-victim-blaming-in-europe)
+- [In Slovakia, 40 per cent blame Russia for the war, in Poland 85. The Kremlin does best in the EU where people are least resilient to disinformation](https://www.datatimes.org/article/analysis-2026-09-28-russian-propaganda-in-the-eu)
+- [Romania at the epicentre of hybrid war. Just like Czechia](https://www.datatimes.org/article/elections-romania-2024-12-20-epicentre-of-hybrid-war)
+- [Romania: a crisis of democracy in the presidential election](https://www.datatimes.org/article/elections-romania-2024-12-08-democracy-in-crisis)
+
+## Authors
+
+- [Kateřina Mahdalová](https://www.datatimes.org/author/katerina-mahdalova)
+- [Michal Škop](https://www.datatimes.org/author/michal-skop)
