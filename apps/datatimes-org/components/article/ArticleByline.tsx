@@ -64,7 +64,6 @@ interface ArticleBylineProps {
 
 export default function ArticleByline({ author, date, shareUrl, shareTitle, translator, audio = false }: ArticleBylineProps) {
   const authors = splitAuthors(author);
-  const translators = splitAuthors(translator);
   return (
     <>
       <div className={styles.byline}>
@@ -89,16 +88,9 @@ export default function ArticleByline({ author, date, shareUrl, shareTitle, tran
               ))}
             </div>
             <div className={styles.date}>{formatDate(date)}</div>
-            {translators.length > 0 && (
-              <div className={styles.date}>
-                Translated by{' '}
-                {translators.map((name, i) => (
-                  <span key={name}>
-                    <Link href={`/author/${normalizeAuthor(name)}`} style={{ color: 'inherit' }}>{name}</Link>
-                    {i < translators.length - 1 ? ', ' : ''}
-                  </span>
-                ))}
-              </div>
+            {translator && (
+              // English edition: translator is a plain note (e.g. "Translated from Czech with AI assistance"), not an author link
+              <div className={styles.date}>{translator}</div>
             )}
           </div>
         </div>
