@@ -1,6 +1,7 @@
 'use client';
 
 import DlazdiceSpecialu from '@/components/specialy/jaciJsme/DlazdiceSpecialu';
+import ProfilyKarta from '@/components/specialy/profily/ProfilyKarta';
 import { Box, Group, Stack, Title, Paper } from '@mantine/core';
 import { useState, useRef, useEffect, useLayoutEffect, useCallback } from 'react';
 import { Arrow } from '@repo/ui/components/Arrow';
@@ -88,6 +89,8 @@ const KlimaIcon = () => (
 // description: popis speciálu pro OG / meta (na kartě se nezobrazuje).
 const TILES = [
   { href: '/specialy/jaci-jsme-byli-jaci-jsme-1989-2026', title: 'Jací jsme byli, jací jsme', bg: '#101432', external: false, logoType: 'flag', coverImage: 'https://media.datatimes.org/datatimes-cz/articles/2026/11/jaci-jsme-byli-jaci-jsme-1989-2026/dlazdice-v4.png', roky: true },
+  // Řada Profily: interaktivní karta „archiv profilů“, pod myší jména osobností (components/specialy/profily)
+  { href: '/specialy/profily', title: 'Profily', bg: '#351040', external: false, logoType: 'profily', profily: true },
   { href: '/specialy/data-pro-budouci-premierku', title: 'Data pro budoucí premiérku', bg: '#ff3f30', external: false, logoType: 'dpbp', coverImage: '/images/specials/data-pro-budouci-premierku.svg' },
   { href: '/specialy/svobodna-media', title: 'Svobodná média', bg: '#812840', external: false, logoType: 'media', coverImage: '/images/specials/svobodna-media.svg' },
   // statická scrolly prezentace z přednášky GIS Day FSv ČVUT 18. 11. 2026 (apps/web/public/specialy/cvut-gis-day-2026/)
@@ -132,7 +135,7 @@ function TileLogo({ type }: { type: string }) {
 }
 
 /* ── Tile ─────────────────────────────────────────────────────────── */
-function SpecialTile({ href, title, bg, external, logoType, coverImage, roky }: typeof TILES[number] & { roky?: boolean }) {
+function SpecialTile({ href, title, bg, external, logoType, coverImage, roky, profily }: typeof TILES[number] & { roky?: boolean; profily?: boolean; coverImage?: string }) {
   const hasCover = Boolean(coverImage);
   const isFullBleed = logoType === 'media' || hasCover;
 
@@ -149,6 +152,20 @@ function SpecialTile({ href, title, bg, external, logoType, coverImage, roky }: 
     // titulek se zmenšuje podle šířky dlaždice (na mobilu ~100 px by jinak zakryl grafiku)
     containerType: 'inline-size',
   };
+
+  if (profily) {
+    return (
+      <a href={href} className="specials-tile" style={{ ...base, background: bg }}>
+        <ProfilyKarta />
+        <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', background: 'linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.1) 55%, transparent 100%)' }} />
+        <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, padding: 'clamp(6px, 5cqw, 12px) clamp(8px, 6cqw, 16px) clamp(8px, 6cqw, 16px)', pointerEvents: 'none' }}>
+          <Title order={3} style={{ color: WHITE, fontFamily: "'Roboto Slab', Georgia, serif", fontWeight: 500, fontSize: 'clamp(11px, 7.5cqw, var(--mantine-font-size-lg))', lineHeight: 1.25 }}>
+            {title}
+          </Title>
+        </div>
+      </a>
+    );
+  }
 
   if (hasCover) {
     return (

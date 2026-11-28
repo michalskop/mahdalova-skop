@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import { Arrow } from '@repo/ui/components/Arrow';
 import SupportBanner from '@/components/common/SupportBanner';
 import DlazdiceSpecialu from '@/components/specialy/jaciJsme/DlazdiceSpecialu';
+import ProfilyKarta from '@/components/specialy/profily/ProfilyKarta';
 
 export const metadata: Metadata = {
   title: 'Speciály',
@@ -20,7 +21,17 @@ export const metadata: Metadata = {
 const BG = '#044d5e';
 const WHITE = '#ffffff';
 
-const TILES = [
+const TILES: Array<{ href: string; title: string; description?: string; bg: string; external: boolean; logo: string; coverImage?: string; roky?: boolean; profily?: boolean }> = [
+  {
+    // Řada Profily: interaktivní karta „archiv profilů“ (components/specialy/profily), pod myší jména osobností.
+    href: '/specialy/profily',
+    title: 'Profily',
+    description: 'Kritické profily mocných',
+    bg: '#351040',
+    external: false,
+    logo: 'profily',
+    profily: true,
+  },
   {
     href: '/specialy/jaci-jsme-byli-jaci-jsme-1989-2026',
     title: 'Jací jsme byli, jací jsme',
@@ -125,7 +136,7 @@ function renderSpecialTitle(title: string) {
 }
 
 /* ── Tile ─────────────────────────────────────────────────────────── */
-function SpecialPageTile({ href, title, bg, external, coverImage, roky }: typeof TILES[number] & { roky?: boolean }) {
+function SpecialPageTile({ href, title, bg, external, coverImage, roky, profily }: typeof TILES[number]) {
   return (
     <a
       href={href}
@@ -148,10 +159,11 @@ function SpecialPageTile({ href, title, bg, external, coverImage, roky }: typeof
       {coverImage && (
         <div style={{ position: 'absolute', inset: 0, backgroundImage: `url(${coverImage})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
       )}
-      <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.1) 50%, transparent 100%)' }} />
+      {profily && <ProfilyKarta />}
+      <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', background: 'linear-gradient(to top, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.1) 50%, transparent 100%)' }} />
       {/* Speciál 1989 × 2026: animované letopočty jako v karuselu na titulce */}
       {roky && <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}><DlazdiceSpecialu /></div>}
-      <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, padding: '14px 20px 18px', minHeight: 72, display: 'flex', alignItems: 'flex-start' }}>
+      <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, padding: '14px 20px 18px', minHeight: 72, display: 'flex', alignItems: 'flex-start', pointerEvents: 'none' }}>
         <Title order={3} style={{
           color: WHITE,
           fontFamily: "'Roboto Slab', Georgia, serif",
