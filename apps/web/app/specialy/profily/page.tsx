@@ -10,7 +10,7 @@ import SupportBanner from '@/components/common/SupportBanner';
 import ProfilyHlavicka from '@/components/specialy/profily/ProfilyHlavicka';
 import { PROFILY } from '@/components/specialy/profily/profily';
 
-const POPIS = 'Kritické profily mocných: jak politici, podnikatelé a další vlivné osobnosti získávali moc a jak s ní zacházeli.';
+const POPIS = 'Kritické profily mocných z politiky, byznysu, showbyznysu i dalších oborů: jak moc získali a jak s ní zacházeli.';
 
 export const metadata: Metadata = {
   title: 'Profily',

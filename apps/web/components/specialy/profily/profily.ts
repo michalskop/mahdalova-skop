@@ -19,7 +19,10 @@ export type Profil = {
 export const PROFILY: Profil[] = [
   { jmeno: 'Nicolas Sarkozy', zeme: 'Francie', funkce: ['prezident (2007–2012)'] }, // href '/clanek/kontext-2026-12-02-profil-sarkozy' doplnit až s vydáním článku (2. 12. 2026)
   { jmeno: 'Dolly Parton', zeme: 'USA', funkce: ['zpěvačka (* 1946 – † 2026)'], href: '/clanek/kontext-2026-08-27-dolly-parton' },
-  { jmeno: 'Karin Kneissl', zeme: 'Rakousko', funkce: ['ministryně zahraničí (2017–2019)'], href: '/clanek/kontext-2025-07-01-profil-karin-kneissl' },
+  // Kneissl: článek z 1. 7. 2025 je překlad z Guardianu (Amanda Coakley) – zůstává jako kontext, vlastní profil píšeme znovu (Kateřina 30. 11. 2026).
+  { jmeno: 'Karin Kneissl', zeme: 'Rakousko', funkce: ['ministryně zahraničí (2017–2019)'] },
+  { jmeno: 'Vladimir Putin', zeme: 'Rusko', funkce: ['premiér (1999–2000)', 'prezident (2000–2008)', 'premiér (2008–2012)', 'prezident (od 2012)'] },
+  { jmeno: 'Michael Jackson', zeme: 'USA', funkce: ['zpěvák (* 1958 – † 2009)'] },
   { jmeno: 'Elon Musk', zeme: 'USA', funkce: ['podnikatel'] },
   { jmeno: 'Peter Thiel', zeme: 'USA', funkce: ['investor'] },
   { jmeno: 'Donald Trump', zeme: 'USA', funkce: ['prezident (2017–2021)', 'prezident (od 2025)'] },
