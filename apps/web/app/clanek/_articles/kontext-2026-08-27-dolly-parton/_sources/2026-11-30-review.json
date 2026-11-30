@@ -1,0 +1,44 @@
+{
+  "reviewedAt": "2026-11-30",
+  "scope": "Three additions to the existing profile; no new statistical calculations.",
+  "sources": [
+    {
+      "url": "https://southernequality.org/tennessee-couple-expresses-belief-in-marriage-equality-as-media-covers-dollywood-story/",
+      "published": "2011-07-26",
+      "supports": "The July 2011 shirt incident, participants and their reason for complying.",
+      "limitation": "Account from the organization supporting the couple; paired with Parton's published response."
+    },
+    {
+      "url": "https://www.advocate.com/news/daily-news/2011/08/01/dolly-apologizes-lesbian-couple",
+      "published": "2011-08-01",
+      "supports": "Parton's apology, inclusive statement and explanation of the clothing policy.",
+      "limitation": "No evidence that Parton personally instructed the employee."
+    },
+    {
+      "url": "https://www.wnycstudios.org/podcasts/dolly-partons-america/episodes/dollitics?tab=transcript",
+      "published": "2019-11-12",
+      "supports": "Recorded question about Trump's comments, Parton's refusal and response to Shima Oliaee; Abumrad's business and spiritual interpretation.",
+      "limitation": "Interpretation is attributed to the interviewer; no inference that profit was her sole motive."
+    },
+    {
+      "url": "https://www.etonline.com/dolly-parton-speaks-out-in-support-of-the-black-lives-matter-movement-151345",
+      "supports": "Parton's public support for racial justice protesters and Black Lives Matter in 2020."
+    },
+    {
+      "url": "https://longreads.com/2018/10/16/living-with-dolly-parton/",
+      "published": "2018-10-16",
+      "supports": "Jessica Wilkerson's reporting on employment, benefits, management response and operational division of responsibilities.",
+      "limitation": "Historical reporting, not evidence of current wages. The author's unverified anti-union anecdote is excluded."
+    },
+    {
+      "url": "https://www.aspeninstitute.org/blog-posts/upskilling-in-the-news-herschend-enterprises-11000-employees-to-receive-100-free-tuition/",
+      "published": "2022-02-08",
+      "supports": "GROW U launch in 2022, including seasonal and part-time employees."
+    },
+    {
+      "url": "https://www.dollywood.com/Jobs/Benefits/GrowU",
+      "supports": "Current employer description of fully funded selected programs and eligibility from the first day.",
+      "limitation": "Employer benefit description does not establish current wage adequacy; not all study programs are fully funded."
+    }
+  ]
+}
