@@ -7,6 +7,9 @@
 // Roky ověřeny 28. 11. 2026 (vlada.gov.sk, jinak wikipedie – hrad.cz, prezident.sk a vlada.cz nešly načíst);
 // před každým dílem znovu ověřit v primárním zdroji. Premiéři včetně období v rámci ČSFR (Klaus od 1992, Mečiar 1990–1991).
 // Nový díl = doplnit `href` (případně přesunout dopředu na index 0).
+// Řada = kritické profily mocných z jakéhokoli oboru (politika, byznys, showbyznys…). Data dílů jsou rozprostřená
+// zpětně přes rok 2026; text odpovídá stavu k datu dílu, novější vývoj jen v poznámce „Aktualizováno k …“ na konci
+// (Kateřina 30. 11. 2026).
 
 export type Profil = {
   jmeno: string;
