@@ -2,6 +2,7 @@
 
 import DlazdiceSpecialu from '@/components/specialy/jaciJsme/DlazdiceSpecialu';
 import ProfilyKarta from '@/components/specialy/profily/ProfilyKarta';
+import ProfilyKartoteka from '@/components/specialy/profily/ProfilyKartoteka';
 import { Box, Group, Stack, Title, Paper } from '@mantine/core';
 import { useState, useRef, useEffect, useLayoutEffect, useCallback } from 'react';
 import { Arrow } from '@repo/ui/components/Arrow';
@@ -136,7 +137,7 @@ function TileLogo({ type }: { type: string }) {
 }
 
 /* ── Tile ─────────────────────────────────────────────────────────── */
-function SpecialTile({ href, title, bg, external, logoType, coverImage, roky, profily }: typeof TILES[number] & { roky?: boolean; profily?: boolean; coverImage?: string }) {
+function SpecialTile({ href, title, bg, external, logoType, coverImage, roky, profily, art }: typeof TILES[number] & { roky?: boolean; profily?: boolean; coverImage?: string; art?: boolean }) {
   const hasCover = Boolean(coverImage);
   const isFullBleed = logoType === 'media' || hasCover;
 
@@ -156,7 +157,8 @@ function SpecialTile({ href, title, bg, external, logoType, coverImage, roky, pr
   if (profily) {
     return (
       <a href={href} className="specials-tile" style={{ ...base, background: bg }}>
-        <ProfilyKarta />
+        {/* náhled faceliftu: kartotéka bez jmen pod myší; dosavadní vzhled: archiv s jmény */}
+        {art ? <ProfilyKartoteka /> : <ProfilyKarta />}
         <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', background: 'linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.1) 55%, transparent 100%)' }} />
         <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, padding: 'clamp(6px, 5cqw, 12px) clamp(8px, 6cqw, 16px) clamp(8px, 6cqw, 16px)', pointerEvents: 'none' }}>
           <Title order={3} style={{ color: WHITE, fontFamily: "'Roboto Slab', Georgia, serif", fontWeight: 500, fontSize: 'clamp(11px, 7.5cqw, var(--mantine-font-size-lg))', lineHeight: 1.25 }}>
@@ -487,9 +489,16 @@ export default function SpecialsHero({ sectionLink = '/specialy', variant = 'ban
         }
         .specials-tile:hover > :first-child,
         .specials-tile:focus-visible > :first-child { transform: scale(1.07); }
+        /* „Jací jsme byli“: zvětšuje se jen mapka s tečkami, letopočty a popisek stojí */
+        .specials-tile .specials-zoom {
+          transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .specials-tile:hover .specials-zoom,
+        .specials-tile:focus-visible .specials-zoom { transform: scale(1.07); }
         @media (prefers-reduced-motion: reduce) {
           .specials-tile > :first-child { transition: none; }
-          .specials-tile:hover > :first-child { transform: none; }
+          .specials-tile:hover > :first-child, .specials-tile:hover .specials-zoom { transform: none; }
+          .specials-tile .specials-zoom { transition: none; }
         }
         .specials-tile::after {
           content: '';
@@ -585,7 +594,7 @@ export default function SpecialsHero({ sectionLink = '/specialy', variant = 'ban
             <Box ref={innerRef} className="carousel-track">
               {EXT_TILES.map((tile, i) => (
                 <Box key={`${tile.title}-${i}`} className="carousel-tile">
-                  <SpecialTile {...tile} />
+                  <SpecialTile {...tile} art={art} />
                 </Box>
               ))}
             </Box>
