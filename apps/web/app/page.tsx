@@ -72,10 +72,10 @@ export default async function HomePage() {
       comparePublishedAt(getPublishedAt(articles[0]), getPublishedAt(articles_elections[0])) > 0);
   const art = (list: typeof articles) => list.map(withReadingTime);
   const electionsArt = (
-    <SectionArt title="Volby" subtitle="Predikce, výsledky a jak volí vaši sousedé" href="/tag/volby" color="brand.6" skipTag="volby" moreLabel="Všechno o volbách" articles={art(articles_elections)} />
+    <SectionArt title="Volby" subtitle="Predikce, výsledky a mapy českých i zahraničních voleb" href="/tag/volby" color="brand.6" skipTag="volby" moreLabel="Všechno o volbách" articles={art(articles_elections)} />
   );
   const selectionArt = (
-    <SectionArt title="Nejnovější" subtitle="Nové analýzy a explainery, od nejčerstvějších" href="/vyber" color="brandRoyalBlue.5" moreLabel="Všechny analýzy" articles={art(articles)} />
+    <SectionArt title="Nejnovější" subtitle="Analýzy a vysvětlení postavená na datech" href="/vyber" color="brandRoyalBlue.5" moreLabel="Všechny články" articles={art(articles)} />
   );
   const [upperHero, lowerHero] = ART_PREVIEW
     ? (selectionFirst ? [selectionArt, electionsArt] : [electionsArt, selectionArt])
@@ -116,8 +116,8 @@ export default async function HomePage() {
 
       {ART_PREVIEW ? (
         <>
-          <SectionArt title="Kontext" subtitle="Vysvětlení a souvislosti k aktuálním událostem" href="/kontext" color="brandOrange.6" moreLabel="Další souvislosti" articles={art(articles_contexts)} />
-          <SectionArt title="Podcasty" subtitle="Rozhovory a vysvětlení k poslechu" href="/podcasty" color="brandRoyalBlue.9" skipTag="podcast" moreLabel="Všechny díly" articles={art(articles_podcasts)} big={0} small={4} />
+          <SectionArt title="Kontext" subtitle="Vysvětlení a souvislosti k aktuálním událostem" href="/kontext" color="brandOrange.6" moreLabel="Celý Kontext" articles={art(articles_contexts)} />
+          <SectionArt title="Podcasty" subtitle="Mahdalky a další podcasty" href="/podcasty" color="brandRoyalBlue.9" skipTag="podcast" moreLabel="Všechny díly" articles={art(articles_podcasts)} big={0} small={4} />
         </>
       ) : (
         <>

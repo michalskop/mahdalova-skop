@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { Article } from '@/components/common/getArticles';
 import CardArt from './CardArt';
+import { fixCzechTypography } from '@/lib/remark-czech-typography';
 import styles from './art.module.css';
 
 // NÁHLED facelift podle ČT Art (12/2026): blok rubriky na homepage.
@@ -46,7 +47,7 @@ export default function SectionArt({ title, href, articles, color, big = 2, smal
             {title}
           </Link>
         </h2>
-        {subtitle ? <p className={styles.subtitle}>{subtitle}</p> : null}
+        {subtitle ? <p className={styles.subtitle}>{fixCzechTypography(subtitle)}</p> : null}
       </header>
 
       {bigOnes.length ? (

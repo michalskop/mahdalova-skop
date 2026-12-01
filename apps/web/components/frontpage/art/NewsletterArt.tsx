@@ -22,7 +22,7 @@ export default function NewsletterArt({ actionUrl }: { actionUrl: string }) {
         </div>
         <div className={styles.text}>
           <h2 className={styles.title}>Odebírejte newsletter</h2>
-          <p className={styles.lead}>To hlavní z našich článků přímo do vašeho e-mailu.</p>
+          <p className={styles.lead}>To hlavní z našich článků přímo do vašeho e-mailu.</p>
         </div>
         <form
           className={styles.form}

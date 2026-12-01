@@ -544,7 +544,7 @@ export default function SpecialsHero({ sectionLink = '/specialy', variant = 'ban
                 Speciály
               </a>
             </h2>
-            <p className={artStyles.subtitle}>Velké projekty a série, ke kterým se vyplatí vracet</p>
+            <p className={artStyles.subtitle}>Dlouhodobé projekty a série</p>
           </header>
         ) : null}
         <Group gap={0} align="flex-start" wrap="wrap">

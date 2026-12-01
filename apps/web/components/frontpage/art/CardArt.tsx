@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { normalizeTag } from '@repo/ui/lib/tagNormalizer';
 import type { Article } from '@/components/common/getArticles';
+import { fixCzechTypography } from '@/lib/remark-czech-typography';
 import styles from './art.module.css';
 
 // NÁHLED facelift podle ČT Art (12/2026): karta bez rámečku a podkladu.
@@ -78,10 +79,10 @@ export default function CardArt({ article: a, size = 'small', skipTag }: Props) 
       </div>
 
       <h3 className={styles.title}>
-        <Link href={href}>{a.title}</Link>
+        <Link href={href}>{fixCzechTypography(a.title)}</Link>
       </h3>
 
-      {size === 'big' && a.excerpt ? <p className={styles.excerpt}>{a.excerpt}</p> : null}
+      {size === 'big' && a.excerpt ? <p className={styles.excerpt}>{fixCzechTypography(a.excerpt)}</p> : null}
 
       {size === 'small' ? (
         <div className={styles.metaSmall}>
