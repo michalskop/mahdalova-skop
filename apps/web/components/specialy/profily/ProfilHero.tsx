@@ -1,0 +1,226 @@
+'use client';
+
+// Hero hlavička profilu (Kateřina 30. 11. 2026): kreslená karta osobnosti + „archiv profilů“ jako listy knihy.
+// - Hlavička je zároveň záhlavím článku: štítek, jméno v akcentu a titulek článku jako jediný H1 (pod hlavičkou se
+//   neopakuje – ArticleRenderer hideTitle). Krátký příběh (coverPodtitulek) patří jen na covery a karty na landing page,
+//   v hlavičce by zdvojil titulek (Kateřina 30. 11.). Barva pozadí a akcent podle osobnosti (kresby.ts).
+// - Text tam, kam se kresba dívá, a lícuje na tu stranu (text vpravo = zarovnaný vpravo, Kateřina 1. 12.); kresbu nikdy nezrcadlit. Na mobilu (≤ 768 px) kresba nahoře, text pod ní.
+// - Pod kresbou (ne za obličejem – Kateřina 1. 12. 2026) leží řada listů knihy: přesně stejné 2D kopie linie profilu
+//   (archiv.ts), každý list jedna osobnost řady, kresba na nich stojí jako na polici. List aktuální osobnosti svítí,
+//   pod myší se rozsvítí nejbližší list a nad ním se ukáže záložka se jménem a funkcí; klik na hotový profil vede
+//   na článek. Na dotyku první klepnutí ukáže záložku, druhé přejde.
+
+import { useEffect, useRef, useState } from 'react';
+import { ibmPlexSans, ibmPlexSerif } from '@/app/fonts';
+import { fixCzechTypography } from '@/lib/remark-czech-typography';
+import { PROFILY, PROFILY_HREF } from './profily';
+import { PROFIL_D as D, bodyLinie, mix } from './archiv';
+import { BARVY_PROFILU, KRESBY_BASE, type Kresba } from './kresby';
+
+const W = 600; // viewBox pruhu s listy pod kresbou
+const H = 116;
+const SC = 0.2; // linie profilu (x 72–238, y 64–540) zmenšená na ~95 px vysoký list
+const OKRAJ = 16;
+const ARCHIV = 14; // tiché listy bez jmen na konci
+const N = PROFILY.length + ARCHIV;
+
+type Props = { kresba: Kresba; jmeno: string; titulek: string; zeme?: string };
+
+export default function ProfilHero({ kresba, jmeno, titulek, zeme }: Props) {
+  const [bg, akcent] = BARVY_PROFILU[kresba.barva];
+  const kresbaVlevo = kresba.text === 'vpravo';
+  const ja = PROFILY.findIndex((p) => p.jmeno === jmeno);
+  // když titulek článku jméno obsahuje („Kamala Harris nevyhrála…“), samostatný řádek se jménem by ho zdvojil
+  const prijmeni = jmeno.split(' ').pop() ?? jmeno;
+  const jmenoVTitulku = titulek.includes(prijmeni);
+  const zemeTxt = zeme ?? (ja >= 0 ? PROFILY[ja].zeme : undefined);
+
+  // listy v řadě pod kresbou vždy zleva doprava, jak se čte (Kateřina 1. 12.): vlevo nejjasnější, doprava blednou do archivu
+  const sirkaListu = (238 - 72) * SC;
+  const s = (W - 2 * OKRAJ - sirkaListu) / (N - 1);
+  const smer = 1;
+  const x0 = OKRAJ - 72 * SC;
+  const listy = Array.from({ length: N }, (_, i) => {
+    const t = i / (N - 1);
+    return {
+      i,
+      x: x0 + smer * i * s,
+      y: H - 6 - 540 * SC,
+      barva: mix(akcent, bg, Math.min(0.85, 0.3 + t * 0.7)),
+      pruhlednost: i < PROFILY.length ? 0.75 : 0.6 * Math.pow(1 - (i - PROFILY.length) / ARCHIV, 1.5),
+    };
+  });
+
+  const svgRef = useRef<SVGSVGElement>(null);
+  const zakladRef = useRef<SVGPathElement>(null);
+  const body = useRef<[number, number][]>([]);
+  const dotykem = useRef(false);
+  const [pod, setPod] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (zakladRef.current) body.current = bodyLinie(zakladRef.current);
+  }, []);
+
+  function najdi(clientX: number, clientY: number): number | null {
+    const svg = svgRef.current;
+    const ctm = svg?.getScreenCTM();
+    if (!svg || !ctm || !body.current.length) return null;
+    const pt = svg.createSVGPoint();
+    pt.x = clientX;
+    pt.y = clientY;
+    const q = pt.matrixTransform(ctm.inverse());
+    let bi = -1;
+    let bd = Infinity;
+    for (let i = 0; i < PROFILY.length; i++) {
+      const sx = listy[i].x, sy = listy[i].y;
+      for (let j = 0; j < body.current.length; j += 2) {
+        const [bx, by] = body.current[j];
+        const d = Math.hypot(sx + bx * SC - q.x, sy + by * SC - q.y);
+        if (d < bd) {
+          bd = d;
+          bi = i;
+        }
+      }
+    }
+    const naPx = W / svg.getBoundingClientRect().width;
+    return bd < 12 * naPx ? bi : null;
+  }
+
+  const kdo = pod !== null ? PROFILY[pod] : null;
+  const linka = (i: number, barva: string, sirka: number, ref?: React.Ref<SVGPathElement>, opacity = 1) => (
+    <path
+      key={i}
+      ref={ref}
+      d={D}
+      transform={`translate(${listy[i].x} ${listy[i].y}) scale(${SC})`}
+      fill="none"
+      stroke={barva}
+      strokeWidth={sirka / SC}
+      strokeLinecap="round"
+      opacity={opacity}
+      style={{ pointerEvents: 'none' }}
+    />
+  );
+
+  return (
+    <section
+      className="profil-hero"
+      aria-label={`Profil: ${jmeno}`}
+      style={{ background: bg, ['--ph-akcent' as string]: akcent }}
+      data-kresba={kresbaVlevo ? 'vlevo' : 'vpravo'}
+    >
+      <style>{`
+        .profil-hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,50%);align-items:center;color:#fff;overflow:hidden;border-radius:6px;min-height:420px}
+        .profil-hero[data-kresba=vlevo]{grid-template-columns:minmax(0,50%) minmax(0,1fr)}
+        .profil-hero[data-kresba=vlevo] .ph-obraz{order:-1}
+        .ph-text{position:relative;z-index:2;padding:40px 28px 84px 48px}
+        .profil-hero[data-kresba=vlevo] .ph-text{padding:40px 48px 84px 28px;text-align:right}
+        .profil-hero[data-kresba=vlevo] .ph-titulek{margin-left:auto}
+        .ph-stitek{display:inline-block;font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--ph-akcent);text-decoration:none;margin-bottom:14px}
+        .ph-stitek:hover{text-decoration:underline}
+        .ph-jmeno{font-weight:700;font-size:clamp(22px,2.2vw,28px);line-height:1.15;margin:0 0 10px;color:var(--ph-akcent)}
+        .ph-titulek{font-weight:700;font-size:clamp(28px,3.3vw,42px);line-height:1.12;margin:0;max-width:20ch;color:#fff;text-wrap:balance}
+        .ph-obraz{position:relative;align-self:stretch;min-height:460px;display:flex;flex-direction:column;container-type:inline-size}
+        .ph-kresba{position:relative;flex:1;min-height:300px;background:radial-gradient(ellipse 55% 60% at 50% 55%,rgba(255,255,255,.13),transparent 70%)}
+        .ph-kresba>img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:100%;max-height:440px;width:auto;max-width:96%;aspect-ratio:1/1;object-fit:contain;object-position:bottom;pointer-events:none}
+        .ph-listy{display:block;width:100%;height:auto;flex:none}
+        .ph-zalozka{position:absolute;z-index:3;transform:translateX(-50%);white-space:nowrap;padding:6px 12px;border-radius:4px;background:var(--ph-akcent);color:${bg};font-weight:700;font-size:14px;line-height:1.35;pointer-events:none;max-width:70%}
+        .ph-zalozka small{display:block;font-weight:500;font-size:12.5px}
+        .ph-logo{position:absolute;z-index:3;bottom:26px;display:flex;align-items:center;gap:9px;font-weight:700;font-size:18px;color:#fff}
+        .ph-logo img{width:28px;height:28px}
+        .ph-logo-m{display:none;position:absolute;z-index:3;right:18px;bottom:9%;align-items:center;gap:8px;font-weight:700;font-size:17px;color:#fff;pointer-events:none}
+        .profil-hero[data-kresba=vlevo] .ph-logo-m{right:auto;left:18px}
+        .ph-logo-m img{width:26px;height:26px}
+        @media (max-width:768px){
+          .profil-hero,.profil-hero[data-kresba=vlevo]{grid-template-columns:1fr;min-height:0}
+          .profil-hero .ph-obraz,.profil-hero[data-kresba=vlevo] .ph-obraz{order:-1;min-height:0}
+          .ph-kresba{min-height:0;height:min(80vw,340px);flex:none}
+          .ph-text,.profil-hero[data-kresba=vlevo] .ph-text{padding:4px 22px 30px;text-align:left}
+          .ph-titulek,.profil-hero[data-kresba=vlevo] .ph-titulek{margin-left:0;max-width:none}
+          .profil-hero>.ph-logo{display:none}
+          .ph-logo-m{display:flex!important}
+          .ph-logo{left:22px!important;right:auto!important;bottom:22px}
+        }
+      `}</style>
+
+      <div className="ph-text" style={{ fontFamily: ibmPlexSans.style.fontFamily }}>
+        <a className="ph-stitek" href={PROFILY_HREF}>
+          Profily{zemeTxt ? ` • ${zemeTxt}` : ''}
+        </a>
+        {!jmenoVTitulku && (
+          <p className="ph-jmeno" style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>
+            {jmeno}
+          </p>
+        )}
+        <h1 className="ph-titulek" style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>
+          {fixCzechTypography(titulek)}
+        </h1>
+      </div>
+
+      <div className="ph-obraz">
+        <div className="ph-kresba">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={`${KRESBY_BASE}${kresba.kresba}.webp`} alt={`Kresba: ${jmeno}`} />
+          {/* na mobilu logo v obraze v úrovni ramen kresby, na straně za hlavou (Kateřina 1. 12.) – nejde snadno odříznout */}
+          <div className="ph-logo-m" style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/datatimes-donut.svg" alt="" />
+            DataTimes.cz
+          </div>
+        </div>
+        <svg
+          ref={svgRef}
+          className="ph-listy"
+          viewBox={`0 0 ${W} ${H}`}
+          role="img"
+          aria-label={kdo ? `${kdo.jmeno}, ${kdo.zeme}: ${kdo.funkce.join(', ')}` : 'Archiv profilů: každý list je jedna osobnost. Najeďte na list a ukáže se jméno.'}
+          style={{ cursor: kdo?.href ? 'pointer' : 'default', touchAction: 'manipulation' }}
+          onPointerMove={(e) => e.pointerType !== 'touch' && setPod(najdi(e.clientX, e.clientY))}
+          onPointerLeave={(e) => e.pointerType !== 'touch' && setPod(null)}
+          onPointerDown={(e) => {
+            if (e.pointerType === 'mouse') return;
+            const i = najdi(e.clientX, e.clientY);
+            dotykem.current = i !== null && i !== pod;
+            setPod(i);
+          }}
+          onClick={() => {
+            if (dotykem.current) {
+              dotykem.current = false;
+              return;
+            }
+            if (kdo?.href) window.location.href = kdo.href;
+          }}
+        >
+          {listy
+            .slice()
+            .reverse()
+            .map((l) => linka(l.i, l.barva, 1.6, l.i === 0 ? zakladRef : undefined, l.pruhlednost))}
+          {ja >= 0 && linka(ja, akcent, 2.4)}
+          {pod !== null && pod !== ja && linka(pod, '#ffffff', 2.4)}
+        </svg>
+        {kdo && pod !== null && (
+          <div
+            className="ph-zalozka"
+            style={{
+              fontFamily: ibmPlexSans.style.fontFamily,
+              left: `clamp(90px, ${((listy[pod].x + 155 * SC) / W) * 100}%, calc(100% - 90px))`,
+              bottom: `calc(${(H / W) * 100}cqw + 4px)`,
+            }}
+            aria-hidden
+          >
+            {kdo.jmeno}, {kdo.zeme}
+            {kdo.funkce.map((f) => (
+              <small key={f}>{f}</small>
+            ))}
+          </div>
+        )}
+      </div>
+
+      <div className="ph-logo" style={{ fontFamily: ibmPlexSerif.style.fontFamily, ...(kresbaVlevo ? { right: 48 } : { left: 48 }) }}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/datatimes-donut.svg" alt="" />
+        DataTimes.cz
+      </div>
+    </section>
+  );
+}

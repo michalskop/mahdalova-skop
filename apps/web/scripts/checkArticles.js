@@ -16,6 +16,8 @@ const ENFORCED_FROM = '2026-10-13';
 const articlesDir = path.join(__dirname, '../app/clanek/_articles');
 
 const SLUG_RE = /^(kontext|analyza|explainer|komentar|cislo-dne|podcast(-[a-z]+)?|europarlament|volby-[a-z]+|mandaty)-(\d{4}-\d{2}-\d{2})-[a-z0-9-]+$/;
+// Řada Profily: nadčasová URL bez data (manuál, Část VII → URL a rubrika → výjimka Profily).
+const PROFIL_RE = /^profil-[a-z0-9]+(-[a-z0-9]+)+$/;
 
 // REDAKCNI_MANUAL.md → Část II „Jazyk bez berliček“ and Část III „Zakázané u dat“.
 const BANNED = [
@@ -48,7 +50,11 @@ function checkArticle(slug) {
 
   // URL and metadata
   const m = SLUG_RE.exec(slug);
-  if (!m) err(slug, 'slug nemá tvar <rubrika>-RRRR-MM-DD-<popis> (manuál, Část VII → URL a rubrika)');
+  if (PROFIL_RE.test(slug)) {
+    // Řada Profily (Kateřina 29. 11. 2026): nadčasová URL bez data, profil-<jmeno-prijmeni>; datum jen ve frontmatteru.
+    if (!(fm.tags || []).includes('profily')) err(slug, 'profil musí mít tag „profily“');
+    if (![].concat(fm.filter || []).includes('kontext')) err(slug, 'profil patří do rubriky kontext (filter: ["kontext"])');
+  } else if (!m) err(slug, 'slug nemá tvar <rubrika>-RRRR-MM-DD-<popis> nebo profil-<jmeno-prijmeni> (manuál, Část VII → URL a rubrika)');
   else if (fm.date && m[3] !== String(fm.date)) err(slug, `datum ve slugu (${m[3]}) nesedí s frontmatter date (${fm.date})`);
   for (const k of ['title', 'date', 'author', 'excerpt', 'filter', 'tags']) if (!fm[k]) err(slug, `chybí frontmatter „${k}“`);
   if (slug.startsWith('volby-') && !(fm.tags || []).includes('volby')) err(slug, 'volební článek musí mít tag „volby“');

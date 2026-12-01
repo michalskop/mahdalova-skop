@@ -17,9 +17,9 @@ export type Profil = {
 };
 
 export const PROFILY: Profil[] = [
-  { jmeno: 'Nicolas Sarkozy', zeme: 'Francie', funkce: ['prezident (2007–2012)'] }, // href '/clanek/kontext-2026-12-02-profil-sarkozy' doplnit až s vydáním článku (2. 12. 2026)
+  { jmeno: 'Nicolas Sarkozy', zeme: 'Francie', funkce: ['prezident (2007–2012)'] }, // href '/clanek/profil-nicolas-sarkozy' doplnit až s vydáním článku (2. 12. 2026)
   { jmeno: 'Dolly Parton', zeme: 'USA', funkce: ['zpěvačka (* 1946 – † 2026)'], href: '/clanek/kontext-2026-08-27-dolly-parton' },
-  { jmeno: 'Karin Kneissl', zeme: 'Rakousko', funkce: ['ministryně zahraničí (2017–2019)'], href: '/clanek/kontext-2025-07-01-profil-karin-kneissl' },
+  { jmeno: 'Karin Kneissl', zeme: 'Rakousko', funkce: ['ministryně zahraničí (2017–2019)'], href: '/clanek/profil-karin-kneissl' },
   { jmeno: 'Elon Musk', zeme: 'USA', funkce: ['podnikatel'] },
   { jmeno: 'Peter Thiel', zeme: 'USA', funkce: ['investor'] },
   { jmeno: 'Donald Trump', zeme: 'USA', funkce: ['prezident (2017–2021)', 'prezident (od 2025)'] },
@@ -28,7 +28,7 @@ export const PROFILY: Profil[] = [
   { jmeno: 'Josef Tošovský', zeme: 'Česko', funkce: ['premiér (1998)'] },
   { jmeno: 'Miloš Zeman', zeme: 'Česko', funkce: ['premiér (1998–2002)', 'prezident (2013–2023)'] },
   { jmeno: 'Vladimír Špidla', zeme: 'Česko', funkce: ['premiér (2002–2004)'] },
-  { jmeno: 'Stanislav Gross', zeme: 'Česko', funkce: ['premiér (2004–2005)'] },
+  { jmeno: 'Stanislav Gross', zeme: 'Česko', funkce: ['premiér (2004–2005)'], href: '/clanek/profil-stanislav-gross' },
   { jmeno: 'Jiří Paroubek', zeme: 'Česko', funkce: ['premiér (2005–2006)'] },
   { jmeno: 'Jan Fischer', zeme: 'Česko', funkce: ['premiér (2009–2010)'] },
   { jmeno: 'Petr Nečas', zeme: 'Česko', funkce: ['premiér (2010–2013)'] },
@@ -39,10 +39,10 @@ export const PROFILY: Profil[] = [
   { jmeno: 'Václav Havel', zeme: 'Česko', funkce: ['prezident ČSFR (1989–1992)', 'prezident (1993–2003)'] },
   { jmeno: 'Petr Pavel', zeme: 'Česko', funkce: ['prezident (od 2023)'] },
   { jmeno: 'Vladimír Mečiar', zeme: 'Slovensko', funkce: ['premiér (1990–1991)', 'premiér (1992–1994)', 'premiér (1994–1998)'] },
-  { jmeno: 'Jozef Moravčík', zeme: 'Slovensko', funkce: ['premiér (1994)'] },
+  { jmeno: 'Jozef Moravčík', zeme: 'Slovensko', funkce: ['premiér (1994)'], href: '/clanek/profil-jozef-moravcik' },
   { jmeno: 'Mikuláš Dzurinda', zeme: 'Slovensko', funkce: ['premiér (1998–2006)'] },
   { jmeno: 'Robert Fico', zeme: 'Slovensko', funkce: ['premiér (2006–2010)', 'premiér (2012–2018)', 'premiér (od 2023)'] },
-  { jmeno: 'Iveta Radičová', zeme: 'Slovensko', funkce: ['premiérka (2010–2012)'] },
+  { jmeno: 'Iveta Radičová', zeme: 'Slovensko', funkce: ['premiérka (2010–2012)'], href: '/clanek/profil-iveta-radicova' },
   { jmeno: 'Peter Pellegrini', zeme: 'Slovensko', funkce: ['premiér (2018–2020)', 'prezident (od 2024)'] },
   { jmeno: 'Igor Matovič', zeme: 'Slovensko', funkce: ['premiér (2020–2021)'] },
   { jmeno: 'Eduard Heger', zeme: 'Slovensko', funkce: ['premiér (2021–2023)'] },
@@ -52,6 +52,15 @@ export const PROFILY: Profil[] = [
   { jmeno: 'Ivan Gašparovič', zeme: 'Slovensko', funkce: ['prezident (2004–2014)'] },
   { jmeno: 'Andrej Kiska', zeme: 'Slovensko', funkce: ['prezident (2014–2019)'] },
   { jmeno: 'Zuzana Čaputová', zeme: 'Slovensko', funkce: ['prezidentka (2019–2024)'] },
+  // další díly řady (30. 11. 2026; href doplnit s vydáním)
+  { jmeno: 'Vladimir Putin', zeme: 'Rusko', funkce: ['premiér (1999–2000)', 'prezident (2000–2008)', 'premiér (2008–2012)', 'prezident (od 2012)'] },
+  { jmeno: 'Kamala Harris', zeme: 'USA', funkce: ['viceprezidentka (2021–2025)'], href: '/clanek/profil-kamala-harris' },
+  { jmeno: 'Friedrich Merz', zeme: 'Německo', funkce: ['kancléř (od 2025)'] },
+  { jmeno: 'Giorgia Meloni', zeme: 'Itálie', funkce: ['premiérka (od 2022)'] },
+  { jmeno: 'Karol Nawrocki', zeme: 'Polsko', funkce: ['prezident (od 2025)'] },
+  { jmeno: 'Nicușor Dan', zeme: 'Rumunsko', funkce: ['prezident (od 2025)'] },
+  { jmeno: 'Lula da Silva', zeme: 'Brazílie', funkce: ['prezident (2003–2010)', 'prezident (od 2023)'] },
+  { jmeno: 'Klan Bolsonarů', zeme: 'Brazílie', funkce: ['Jair Bolsonaro: prezident (2019–2022)'] },
 ];
 
 export const PROFILY_HREF = '/specialy/profily';

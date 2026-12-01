@@ -88,6 +88,7 @@ interface ArticleProps {
   textColor?: string;       // Optional text color
   withContainer?: boolean;  // Optional flag to control Container wrapper
   withSupportBanner?: boolean; // Full-width donate strip below the article (default true)
+  hideTitle?: boolean; // H1 už je v hero hlavičce nad článkem (řada Profily – ProfilHero); title zůstává pro sdílení
 }
 
 export function ArticleRenderer({ 
@@ -103,7 +104,8 @@ export function ArticleRenderer({
   backgroundColor,
   textColor,
   withContainer = true,  // Default to true for backward compatibility
-  withSupportBanner = true
+  withSupportBanner = true,
+  hideTitle = false
 }: ArticleProps) {
 
   const theme = useMantineTheme();
@@ -388,16 +390,18 @@ export function ArticleRenderer({
 
     ScrollyTelling: (props) => {
       const { yamlFile, ...rest } = props as any;
-      // Now we can use the pre-loaded content directly
-      if (!scrollyContent) {
+      // scrollytelling.yaml = výchozí; další soubory jsou ve scope.scrollyData (víc scrollytellingů v jednom článku)
+      const extra = (mdxSource.scope as any)?.scrollyData as Record<string, any> | undefined;
+      const data = (yamlFile && extra?.[yamlFile]) || scrollyContent;
+      if (!data) {
         return <div className="text-red-500">Scrollytelling content not found</div>;
       }
 
       return (
         <ScrollyTelling
-          steps={scrollyContent.steps}
-          defaultContent={scrollyContent.defaultContent}
-          textAlignment={scrollyContent.textAlignment}
+          steps={data.steps}
+          defaultContent={data.defaultContent}
+          textAlignment={data.textAlignment}
           className="my-8"
           slug={slug}
           {...rest}
@@ -534,7 +538,7 @@ export function ArticleRenderer({
       }}
     >
       <Stack gap="md">
-        {title && (
+        {title && !hideTitle && (
           <Title
             order={1}
             size="h1"

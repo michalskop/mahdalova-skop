@@ -14,6 +14,8 @@ import ArticleRating from '@/components/common/ArticleRating';
 import { ArticleJsonLd } from '@/components/seo/ArticleJsonLd';
 import { resolveArticleOgImage } from '@/lib/coverMetadata';
 import { getAuthorKeys } from '@/lib/schema';
+import ProfilHero from '@/components/specialy/profily/ProfilHero';
+import { kresbaProSlug } from '@/components/specialy/profily/kresby';
 import { JACI_JSME_ZDROJE } from '@/lib/jaciJsme';
 
 
@@ -101,6 +103,10 @@ export default async function ArticlePage({ params }: PageProps) {
     const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.mahdalova-skop.cz';
     const articleUrl = `${baseUrl}/clanek/${params.slug}`;
     
+    // řada Profily: kreslená karta osobnosti jako hero hlavička (jen když má článek kresbu a kreslený cover: coverTitulek = jméno, coverPodtitulek = příběh)
+    const kresba = kresbaProSlug(params.slug);
+    // titulek článku je pak H1 v hero hlavičce a pod ní se neopakuje; krátký příběh (coverPodtitulek) jen na coverech
+    const profilHero = Boolean(kresba && article.coverTitulek && article.coverPodtitulek);
     const imageUrl = resolveArticleOgImage(article.ogImage || article.coverImage, params.slug, baseUrl).url;
 
     return (
@@ -116,8 +122,13 @@ export default async function ArticlePage({ params }: PageProps) {
           tags={article.tags}
           authorKeys={getAuthorKeys(article.author)}
         />
+        {profilHero ? (
+          <Container size="lg" maw="1200px" w="100%" px={0} pt="md" m="0 auto">
+            <ProfilHero kresba={kresba!} jmeno={article.coverTitulek!} titulek={article.title} />
+          </Container>
+        ) : null}
         <div data-pagefind-body>
-          <ArticleRenderer {...article} slug={params.slug} shareUrl={articleUrl} />
+          <ArticleRenderer {...article} slug={params.slug} shareUrl={articleUrl} hideTitle={Boolean(profilHero)} />
         </div>
         <Box my="lg">
           <TagList tags={article.tags} />

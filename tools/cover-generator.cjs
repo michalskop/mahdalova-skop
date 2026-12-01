@@ -323,18 +323,20 @@ function html(c0, klic, { ucha = false } = {}) {
   // levý horní, s vpravo = true pravý (text zarovnaný doprava), s dole = true dolní. Prvky: kicker, nad, titulek, pod,
   // legenda, logo; mezery mezi nimi jako v běžném sloupci.
   const bloky = c.rozlozeni?.[klic];
-  const prvek = (p, i, vpravo) => {
+  // bl.sirka = pevná šířka bloku v px: titulek se zalomí sám (text-wrap: balance), konfigurace pak snese delší
+  // i kratší titulek bez ručních <br> (řada Profily, 30. 11. 2026); bez sirka blok drží šířku textu (max-content)
+  const prvek = (p, i, vpravo, sirka) => {
     const m = (v) => (i ? `margin-top:${v}px;` : '');
     if (p === 'kicker') return kicker.replace('class="kick"', `class="kick" style="${vpravo ? 'margin-left:auto;' : ''}${m(f.t * 0.3)}"`);
     if (p === 'nad') return nad && `<div style="${m(f.t * 0.45)}">${nad}</div>`;
-    if (p === 'titulek') return `<h1 style="${m(f.t * 0.3)}">${c.titulek}</h1>`;
+    if (p === 'titulek') return `<h1 style="${m(f.t * 0.3)}${sirka ? 'text-wrap:balance;' : ''}">${c.titulek}</h1>`;
     if (p === 'pod') return pod && `<div style="${m(f.t * 0.3)}">${pod}</div>`;
     if (p === 'legenda') return c.legenda ? `<div class="leg" style="position:static;${m(f.t * 0.25)}">${c.legenda.map(([b, t]) => `<div>${vpravo ? t : ''}${b ? `<i style="background:${b};box-shadow:0 0 0 2px #f8f6f0;${vpravo ? 'margin:0 0 0 .4em' : ''}"></i>` : ''}${vpravo ? '' : t}</div>`).join('')}</div>` : '';
     if (p === 'logo') return `<div class="halo" style="display:inline-block;position:relative;${m(f.t * 0.3)}">${logo}</div>`;
     throw new Error(`rozlozeni: neznámý prvek ${p}`);
   };
   const text = bloky
-    ? bloky.map((bl) => `<div style="position:absolute;${bl.vpravo ? `right:${w - bl.x}px;text-align:right` : `left:${bl.x}px`};${bl.dole ? `bottom:${h - bl.y}px` : `top:${bl.y}px`};width:max-content;display:flex;flex-direction:column;align-items:${bl.vpravo ? 'flex-end' : 'flex-start'}">${bl.prvky.map((p, i) => prvek(p, i, bl.vpravo)).join('')}</div>`).join('')
+    ? bloky.map((bl) => `<div style="position:absolute;${bl.vpravo ? `right:${w - bl.x}px;text-align:right` : `left:${bl.x}px`};${bl.dole ? `bottom:${h - bl.y}px` : `top:${bl.y}px`};width:${bl.sirka ? `${bl.sirka}px` : 'max-content'};display:flex;flex-direction:column;align-items:${bl.vpravo ? 'flex-end' : 'flex-start'}">${bl.prvky.map((p, i) => prvek(p, i, bl.vpravo, bl.sirka)).join('')}</div>`).join('')
     : f.stred
     ? `<div style="position:absolute;left:${bx0}px;top:${by0}px;width:${bx1 - bx0}px;height:${by1 - by0}px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:${f.t * 0.22}px">
          ${ikonaOg}${kicker}${nad}<h1>${c.titulek}</h1>${pod}<div style="margin-top:${f.t * 0.2}px">${logo}</div></div>`
@@ -378,7 +380,7 @@ function html(c0, klic, { ucha = false } = {}) {
      plný podklad .halo dostane jen tehdy, když kontrola kompozice najde pod textem světlý motiv */
   .jemny{text-shadow:0 0 .3em ${NAVY},0 0 .1em ${NAVY},0 1px 2px ${NAVY}}
   .halo{isolation:isolate}
-  .halo::before{content:'';position:absolute;inset:-.45em -.7em;background:${NAVY};opacity:.9;filter:blur(16px);border-radius:1em;z-index:-1}
+  .halo::before{content:'';position:absolute;inset:-.45em -.7em;background:${b.halo ?? NAVY};opacity:.9;filter:blur(16px);border-radius:1em;z-index:-1}
   .leg i{display:inline-block;width:${(f.leg ?? 26) * 0.6}px;height:${(f.leg ?? 26) * 0.6}px;border-radius:50%;margin-right:${(f.leg ?? 26) * 0.4}px}
   .logo{display:flex;align-items:center;gap:${f.logo * 0.3}px;font-family:'IBM Plex Serif',Georgia,serif;font-weight:700;font-size:${f.logo}px;text-shadow:0 1px 6px rgba(0,0,0,.4)}
   .logo svg{width:${f.logo * 1.5}px;height:${f.logo * 1.5}px}
@@ -676,8 +678,9 @@ if (require.main === module) (async () => {
     // 2. rozvrh a kontrola kompozice před uložením (OG „čtverec s ušima“ nese obsah čtverce – zóny čtverce)
     const kf = ucha ? { ...FORMATY.square, ...(c.format?.square ?? {}) } : { ...f, ...(c.format?.[klic] ?? {}) };
     const k = await kontrolaKompozice(page, c, klic, kf, { ucha });
-    const out = path.join(vystup, f.soubor);
-    await page.screenshot(f.soubor.endsWith('.jpg') ? { path: out, type: 'jpeg', quality: 88 } : { path: out });
+    // c.format.<klíč>.soubor = jiný název výstupu (fotografické covery: 'cover-homepage.jpg' → JPEG místo PNG)
+    const out = path.join(vystup, kf.soubor);
+    await page.screenshot(kf.soubor.endsWith('.jpg') ? { path: out, type: 'jpeg', quality: 88 } : { path: out });
     const nahled = path.join(slozka, `_kontrola-${klic}.png`);
     const maNahled = await nahledKontroly(page, k.spatne, nahled);
     await page.close();
