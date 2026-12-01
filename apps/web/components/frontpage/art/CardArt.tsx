@@ -6,7 +6,7 @@ import styles from './art.module.css';
 
 // NÁHLED facelift podle ČT Art (12/2026): karta bez rámečku a podkladu.
 // Obrázek 5:4 (cover se neořízne), pod ním řádek údajů ve stylu ČT Art:
-// [téma] Rubrika | autor | datum | ⏱ N min, pak titulek (a u velké karty perex).
+// [téma] autor | datum | ⏱ N min (rubrika se nepíše: je v nadpisu bloku i na coveru), pak titulek (a u velké karty perex).
 
 const RUBRIKY: Record<string, string> = {
   'analýza': 'Analýza',
@@ -70,7 +70,6 @@ export default function CardArt({ article: a, size = 'small', skipTag }: Props) 
         ) : null}
         {size === 'big' ? (
           <span className={styles.metaLine}>
-            {rubrika ? <span className={styles.rub}>{rubrika}</span> : null}
             {autor ? <span>{autor}</span> : null}
             <span>{formatCardDate(a.date)}</span>
             {a.readingTime ? <span className={styles.time}><Clock />{a.readingTime}&nbsp;min</span> : null}
@@ -86,7 +85,6 @@ export default function CardArt({ article: a, size = 'small', skipTag }: Props) 
 
       {size === 'small' ? (
         <div className={styles.metaSmall}>
-          {rubrika ? <span className={styles.rub}>{rubrika}</span> : null}
           <span>{formatCardDate(a.date)}</span>
           {a.readingTime ? <span className={styles.time}><Clock />{a.readingTime}&nbsp;min</span> : null}
         </div>
