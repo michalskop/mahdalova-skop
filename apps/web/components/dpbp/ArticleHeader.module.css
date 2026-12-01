@@ -106,6 +106,9 @@
   color: #5a564d;
   margin-top: 2px;
 }
+.readTime {
+  white-space: nowrap;
+}
 
 .share {
   display: flex;

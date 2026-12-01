@@ -2,7 +2,13 @@
 // 'use client';
 
 import { Container } from '@mantine/core';
-import { getArticles, getPublishedAt, comparePublishedAt, withLeadText } from '@/components/common/getArticles';
+import { getArticles, getPublishedAt, comparePublishedAt, withLeadText, withReadingTime } from '@/components/common/getArticles';
+import SectionArt from '@/components/frontpage/art/SectionArt';
+
+// NÁHLED facelift podle ČT Art (12/2026): bloky rubrik s nadpisem nahoře,
+// karty bez rámečků, štítek tématu + rubrika | datum | doba čtení.
+// false = dosavadní barevné pásy (FeaturedHero / ArticlesSection).
+const ART_PREVIEW = true;
 // import { ArticlesGrid } from '@/components/common/ArticlesGrid';
 import Testimonials from '@/components/common/Testimonials';
 import HeroTitle from '@/components/frontpage/HeroTitle';
@@ -63,9 +69,18 @@ export default async function HomePage() {
     articles.length > 0 &&
     (articles_elections.length === 0 ||
       comparePublishedAt(getPublishedAt(articles[0]), getPublishedAt(articles_elections[0])) > 0);
-  const [upperHero, lowerHero] = selectionFirst
-    ? [selectionHero, electionsHero]
-    : [electionsHero, selectionHero];
+  const art = (list: typeof articles) => list.map(withReadingTime);
+  const electionsArt = (
+    <SectionArt title="Volby" href="/tag/volby" color="brand.6" skipTag="volby" articles={art(articles_elections)} />
+  );
+  const selectionArt = (
+    <SectionArt title="Výběr" href="/vyber" color="brandRoyalBlue.5" articles={art(articles)} />
+  );
+  const [upperHero, lowerHero] = ART_PREVIEW
+    ? (selectionFirst ? [selectionArt, electionsArt] : [electionsArt, selectionArt])
+    : selectionFirst
+      ? [selectionHero, electionsHero]
+      : [electionsHero, selectionHero];
 
   return (
     <Container 
@@ -94,20 +109,29 @@ export default async function HomePage() {
 
       {lowerHero}
 
-      {/* Kontext: oranžový pás bez nadpisu (jako Volby / Výběr), 3+3 karty ve
-          dvou řadách a dole „Více" → /kontext. */}
-      <ArticlesSection
-        sectionTitle="Kontext"
-        sectionLink="/kontext"
-        articles={articles_contexts}
-        themeColor="brandOrange.4" variant="standard"
-        adaptiveRows={2} moreBelow />
+      {ART_PREVIEW ? (
+        <>
+          <SectionArt title="Kontext" href="/kontext" color="brandOrange.6" articles={art(articles_contexts)} />
+          <SectionArt title="Podcasty" href="/podcasty" color="brandRoyalBlue.9" articles={art(articles_podcasts)} big={0} small={4} />
+        </>
+      ) : (
+        <>
+        {/* Kontext: oranžový pás bez nadpisu (jako Volby / Výběr), 3+3 karty ve
+            dvou řadách a dole „Více" → /kontext. */}
+        <ArticlesSection
+          sectionTitle="Kontext"
+          sectionLink="/kontext"
+          articles={articles_contexts}
+          themeColor="brandOrange.4" variant="standard"
+          adaptiveRows={2} moreBelow />
 
-      <ArticlesSection
-        sectionTitle="Podcasty"
-        sectionLink="/podcasty"
-        articles={articles_podcasts}
-        themeColor="brandRoyalBlue.9" variant="standard" />
+        <ArticlesSection
+          sectionTitle="Podcasty"
+          sectionLink="/podcasty"
+          articles={articles_podcasts}
+          themeColor="brandRoyalBlue.9" variant="standard" />
+        </>
+      )}
 
       <Testimonials />
 

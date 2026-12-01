@@ -17,6 +17,9 @@ import { getAuthorKeys } from '@/lib/schema';
 import ProfilHero from '@/components/specialy/profily/ProfilHero';
 import { kresbaProSlug } from '@/components/specialy/profily/kresby';
 import { JACI_JSME_ZDROJE } from '@/lib/jaciJsme';
+import ArticleHeroArt from '@/components/clanek/ArticleHeroArt';
+import { readingMinutes } from '@/lib/readingTime';
+
 
 
 interface PageProps {
@@ -128,7 +131,10 @@ export default async function ArticlePage({ params }: PageProps) {
           </Container>
         ) : null}
         <div data-pagefind-body>
-          <ArticleRenderer {...article} slug={params.slug} shareUrl={articleUrl} hideTitle={Boolean(profilHero)} />
+          {!profilHero ? (
+            <ArticleHeroArt title={article.title} filter={article.filter ?? undefined} tags={article.tags} />
+          ) : null}
+          <ArticleRenderer {...article} slug={params.slug} shareUrl={articleUrl} hideTitle readingMinutes={readingMinutes(article.content)} leadBig />
         </div>
         <Box my="lg">
           <TagList tags={article.tags} />

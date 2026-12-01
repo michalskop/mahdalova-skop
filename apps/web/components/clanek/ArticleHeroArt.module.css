@@ -1,0 +1,62 @@
+/* NÁHLED facelift podle ČT Art: velký vycentrovaný titulek, štítky pod ním. */
+.hero {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 56px 24px 28px;
+  text-align: center;
+}
+
+.title {
+  font-family: var(--mantine-font-family-headings);
+  font-weight: 600;
+  font-size: clamp(2.1rem, 4.4vw, 3.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  color: var(--mantine-color-brand-6);
+  text-wrap: balance;
+  margin: 0 0 24px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.chip {
+  font-family: var(--mantine-font-family-headings);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  padding: 5px 9px;
+  border: 1px solid var(--mantine-color-brandNavy-9);
+  border-radius: 4px;
+  color: var(--mantine-color-brandNavy-9);
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+a.chip:hover,
+a.chip:focus-visible {
+  background: var(--mantine-color-brandNavy-9);
+  color: #fff;
+}
+
+.rubrika {
+  background: var(--mantine-color-brandNavy-9);
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    /* 32 px = Container (16) + Paper p="md" (16): lícuje s bylinou a textem */
+    padding: 32px 32px 12px;
+    text-align: left;
+  }
+  .chips {
+    justify-content: flex-start;
+  }
+}
