@@ -50,6 +50,8 @@ export default function CardArt({ article: a, size = 'small', skipTag }: Props) 
   const tema = a.tags?.find((t) => !skipTag || !t.toLowerCase().startsWith(skipTag.toLowerCase()));
   const rubrika = rubrikaOf(a);
   const contain = a.coverFit === 'contain';
+  // u podcastu doba čtení nedává smysl (text je jen anotace dílu)
+  if (rubrika === 'Podcast') a = { ...a, readingTime: undefined };
   const autor = a.author?.replace(/\s*,\s*/g, ' & ');
 
   return (
@@ -67,7 +69,7 @@ export default function CardArt({ article: a, size = 'small', skipTag }: Props) 
         ) : null}
         {size === 'big' ? (
           <span className={styles.metaLine}>
-            {rubrika ? <span>{rubrika}</span> : null}
+            {rubrika ? <span className={styles.rub}>{rubrika}</span> : null}
             {autor ? <span>{autor}</span> : null}
             <span>{formatCardDate(a.date)}</span>
             {a.readingTime ? <span className={styles.time}><Clock />{a.readingTime}&nbsp;min</span> : null}
@@ -83,7 +85,7 @@ export default function CardArt({ article: a, size = 'small', skipTag }: Props) 
 
       {size === 'small' ? (
         <div className={styles.metaSmall}>
-          {rubrika ? <span>{rubrika}</span> : null}
+          {rubrika ? <span className={styles.rub}>{rubrika}</span> : null}
           <span>{formatCardDate(a.date)}</span>
           {a.readingTime ? <span className={styles.time}><Clock />{a.readingTime}&nbsp;min</span> : null}
         </div>

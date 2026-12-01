@@ -5,8 +5,9 @@ import styles from './art.module.css';
 
 // NÁHLED facelift podle ČT Art (12/2026): blok rubriky na homepage.
 // Nadpis rubriky NAHOŘE vlevo (s barevnou značkou rubriky – barva zůstává jako
-// akcent, ne jako plný pás), vpravo „Další články →“. Pod ním dvě velké karty
-// a řada čtyř malých; bloky odděluje jen tenká linka.
+// akcent, ne jako plný pás). Pod ním dvě velké karty a řada čtyř malých, dole
+// uprostřed tlačítko do rubriky (jako „Další články“ na ČT Art, ale s názvem
+// podle rubriky). Bloky odděluje jen tenká linka.
 
 interface Props {
   title: string;
@@ -18,6 +19,10 @@ interface Props {
   big?: number;
   /** Kolik malých karet pod nimi. */
   small?: number;
+  /** Jedna věta pod nadpisem: co v bloku čtenář najde. */
+  subtitle?: string;
+  /** Text tlačítka pod blokem (např. „Všechny analýzy“). */
+  moreLabel?: string;
   /** Téma bloku – na kartách se jako štítek neopakuje. */
   skipTag?: string;
 }
@@ -27,7 +32,7 @@ function cssColor(spec: string): string {
   return m ? `var(--mantine-color-${m[1]}-${m[2]})` : spec;
 }
 
-export default function SectionArt({ title, href, articles, color, big = 2, small = 4, skipTag }: Props) {
+export default function SectionArt({ title, href, articles, color, big = 2, small = 4, skipTag, moreLabel = 'Další články', subtitle }: Props) {
   if (!articles.length) return null;
   const bigOnes = articles.slice(0, big);
   const smallOnes = articles.slice(big, big + small);
@@ -41,7 +46,7 @@ export default function SectionArt({ title, href, articles, color, big = 2, smal
             {title}
           </Link>
         </h2>
-        <Link href={href} className={styles.moreTop}>Další články →</Link>
+        {subtitle ? <p className={styles.subtitle}>{subtitle}</p> : null}
       </header>
 
       {bigOnes.length ? (
@@ -55,6 +60,10 @@ export default function SectionArt({ title, href, articles, color, big = 2, smal
           {smallOnes.map((a) => <CardArt key={a.slug} article={a} size="small" skipTag={skipTag} />)}
         </div>
       ) : null}
+
+      <div className={styles.moreRow}>
+        <Link href={href} className={styles.moreBtn}>{moreLabel}</Link>
+      </div>
     </section>
   );
 }

@@ -4,8 +4,9 @@
 import { Container } from '@mantine/core';
 import { getArticles, getPublishedAt, comparePublishedAt, withLeadText, withReadingTime } from '@/components/common/getArticles';
 import SectionArt from '@/components/frontpage/art/SectionArt';
+import NewsletterArt from '@/components/frontpage/art/NewsletterArt';
 
-// NÁHLED facelift podle ČT Art (12/2026): bloky rubrik s nadpisem nahoře,
+// NÁHLED facelift (inspirace ČT Art, 12/2026): bloky rubrik s nadpisem nahoře,
 // karty bez rámečků, štítek tématu + rubrika | datum | doba čtení.
 // false = dosavadní barevné pásy (FeaturedHero / ArticlesSection).
 const ART_PREVIEW = true;
@@ -71,10 +72,10 @@ export default async function HomePage() {
       comparePublishedAt(getPublishedAt(articles[0]), getPublishedAt(articles_elections[0])) > 0);
   const art = (list: typeof articles) => list.map(withReadingTime);
   const electionsArt = (
-    <SectionArt title="Volby" href="/tag/volby" color="brand.6" skipTag="volby" articles={art(articles_elections)} />
+    <SectionArt title="Volby" subtitle="Predikce, výsledky a jak volí vaši sousedé" href="/tag/volby" color="brand.6" skipTag="volby" moreLabel="Všechno o volbách" articles={art(articles_elections)} />
   );
   const selectionArt = (
-    <SectionArt title="Výběr" href="/vyber" color="brandRoyalBlue.5" articles={art(articles)} />
+    <SectionArt title="Nejnovější" subtitle="Nové analýzy a explainery, od nejčerstvějších" href="/vyber" color="brandRoyalBlue.5" moreLabel="Všechny analýzy" articles={art(articles)} />
   );
   const [upperHero, lowerHero] = ART_PREVIEW
     ? (selectionFirst ? [selectionArt, electionsArt] : [electionsArt, selectionArt])
@@ -98,21 +99,25 @@ export default async function HomePage() {
 
       {/* <SubscribeHH /> */}
 
-      <SpecialsHero sectionLink="/specialy" />
+      <SpecialsHero sectionLink="/specialy" variant={ART_PREVIEW ? 'art' : 'band'} />
 
       {/* Volby (červená „brand", → /tag/volby) a Výběr (modrá, → /vyber; nedubluje
           Volby) – styl The Nerve: velký hlavní článek vlevo, 3 nejnovější vpravo.
           Pořadí obou pásů je automatické, viz selectionFirst výše. */}
       {upperHero}
 
-      <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/>
+      {ART_PREVIEW ? (
+        <NewsletterArt actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088' />
+      ) : (
+        <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/>
+      )}
 
       {lowerHero}
 
       {ART_PREVIEW ? (
         <>
-          <SectionArt title="Kontext" href="/kontext" color="brandOrange.6" articles={art(articles_contexts)} />
-          <SectionArt title="Podcasty" href="/podcasty" color="brandRoyalBlue.9" articles={art(articles_podcasts)} big={0} small={4} />
+          <SectionArt title="Kontext" subtitle="Vysvětlení a souvislosti k aktuálním událostem" href="/kontext" color="brandOrange.6" moreLabel="Další souvislosti" articles={art(articles_contexts)} />
+          <SectionArt title="Podcasty" subtitle="Rozhovory a vysvětlení k poslechu" href="/podcasty" color="brandRoyalBlue.9" skipTag="podcast" moreLabel="Všechny díly" articles={art(articles_podcasts)} big={0} small={4} />
         </>
       ) : (
         <>

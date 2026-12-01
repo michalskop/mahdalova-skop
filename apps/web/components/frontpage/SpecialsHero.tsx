@@ -5,6 +5,7 @@ import ProfilyKarta from '@/components/specialy/profily/ProfilyKarta';
 import { Box, Group, Stack, Title, Paper } from '@mantine/core';
 import { useState, useRef, useEffect, useLayoutEffect, useCallback } from 'react';
 import { Arrow } from '@repo/ui/components/Arrow';
+import artStyles from './art/art.module.css';
 
 const BG = '#044d5e';
 const WHITE = '#ffffff';
@@ -147,7 +148,6 @@ function SpecialTile({ href, title, bg, external, logoType, coverImage, roky, pr
     overflow: 'hidden',
     position: 'relative' as const,
     cursor: 'pointer',
-    transition: 'transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94)',
     aspectRatio: '1 / 1',
     // titulek se zmenšuje podle šířky dlaždice (na mobilu ~100 px by jinak zakryl grafiku)
     containerType: 'inline-size',
@@ -243,7 +243,10 @@ function animateScroll(el: HTMLElement, targetLeft: number, duration = SCROLL_DU
 }
 
 /* ── SpecialsHero ─────────────────────────────────────────────────── */
-export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLink?: string }) {
+// variant 'art' = NÁHLED faceliftu (inspirace ČT Art): světlý podklad, nadpis bloku
+// nahoře jako ostatní bloky homepage, tlačítko dole; 'band' = dosavadní tyrkysový pás.
+export default function SpecialsHero({ sectionLink = '/specialy', variant = 'band' }: { sectionLink?: string; variant?: 'band' | 'art' }) {
+  const art = variant === 'art';
   const [titleHovered, setTitleHovered] = useState(false);
   const [logicalPos, setLogicalPos] = useState(0);
   const [dragging, setDragging] = useState(false);
@@ -476,7 +479,18 @@ export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLin
     <>
       <style dangerouslySetInnerHTML={{ __html: `
         .specials-tile { -webkit-mask-image: -webkit-radial-gradient(white, black); }
-        .specials-tile:hover { transform: scale(1.025); }
+        /* Rámeček dlaždice zůstává pevný, zvětšuje se jen obsah uvnitř
+           (obrázek / kresba / logo); titulek dole stojí. */
+        .specials-tile > :first-child {
+          transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+          transform-origin: center;
+        }
+        .specials-tile:hover > :first-child,
+        .specials-tile:focus-visible > :first-child { transform: scale(1.07); }
+        @media (prefers-reduced-motion: reduce) {
+          .specials-tile > :first-child { transition: none; }
+          .specials-tile:hover > :first-child { transform: none; }
+        }
         .specials-tile::after {
           content: '';
           position: absolute;
@@ -493,6 +507,9 @@ export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLin
           cursor: grab;
         }
         .carousel-outer.is-dragging { cursor: grabbing; }
+        /* Náhled faceliftu: dlaždice se už nezvětšují, ořez tedy nepotřebuje
+           boční rezervu (jinak by vykukoval proužek další dlaždice). */
+        .specials-art .carousel-outer { margin: -16px 0; padding: 16px 0; }
         .carousel-track {
           display: flex;
           gap: ${GAP}px;
@@ -516,11 +533,24 @@ export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLin
         }
       ` }} />
 
-      <Paper py={16} bg={BG} radius={0}>
+      <Paper py={art ? undefined : 16} bg={art ? undefined : BG} radius={0}
+        className={art ? `${artStyles.section} specials-art` : undefined}
+        style={art ? ({ ['--rubrika' as string]: BG } as React.CSSProperties) : undefined}>
+        {art ? (
+          <header className={artStyles.head}>
+            <h2 className={artStyles.heading}>
+              <a href={sectionLink}>
+                <span className={artStyles.mark} aria-hidden="true" />
+                Speciály
+              </a>
+            </h2>
+            <p className={artStyles.subtitle}>Velké projekty a série, ke kterým se vyplatí vracet</p>
+          </header>
+        ) : null}
         <Group gap={0} align="flex-start" wrap="wrap">
 
           {/* Nadpis vlevo (na užších displejích mizí – viz .specials-side-title) */}
-          <Stack className="specials-side-title" pt={15} pl="md">
+          {!art && <Stack className="specials-side-title" pt={15} pl="md">
             <a
               href={sectionLink}
               onMouseEnter={() => setTitleHovered(true)}
@@ -532,10 +562,10 @@ export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLin
                 <Arrow size={80} color={WHITE} />
               </Title>
             </a>
-          </Stack>
+          </Stack>}
 
           {/* Karusel vpravo */}
-          <Box flex={1} px="md" style={{ minWidth: 0, overflow: 'visible' }}>
+          <Box flex={1} px={art ? 0 : 'md'} style={{ minWidth: 0, overflow: 'visible' }}>
             {/* Outer: scroll container + horizontální clip */}
             <div
               ref={trackRef}
@@ -571,7 +601,7 @@ export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLin
                     width: 8,
                     height: 8,
                     borderRadius: '50%',
-                    background: WHITE,
+                    background: art ? 'var(--mantine-color-brandNavy-9)' : WHITE,
                     opacity: i === logicalPos ? 1 : 0.3,
                     cursor: 'pointer',
                     transition: 'opacity 0.35s ease',
@@ -583,6 +613,11 @@ export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLin
           </Box>
 
         </Group>
+        {art ? (
+          <div className={artStyles.moreRow}>
+            <a href={sectionLink} className={artStyles.moreBtn}>Všechny speciály</a>
+          </div>
+        ) : null}
       </Paper>
     </>
   );
