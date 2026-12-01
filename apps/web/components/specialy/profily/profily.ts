@@ -7,6 +7,9 @@
 // Roky ověřeny 28. 11. 2026 (vlada.gov.sk, jinak wikipedie – hrad.cz, prezident.sk a vlada.cz nešly načíst);
 // před každým dílem znovu ověřit v primárním zdroji. Premiéři včetně období v rámci ČSFR (Klaus od 1992, Mečiar 1990–1991).
 // Nový díl = doplnit `href` (případně přesunout dopředu na index 0).
+// Řada = kritické profily mocných z jakéhokoli oboru (politika, byznys, showbyznys…). Data dílů jsou rozprostřená
+// zpětně přes rok 2026; text odpovídá stavu k datu dílu, novější vývoj jen v poznámce „Aktualizováno k …“ na konci
+// (Kateřina 30. 11. 2026).
 
 export type Profil = {
   jmeno: string;
@@ -19,7 +22,10 @@ export type Profil = {
 export const PROFILY: Profil[] = [
   { jmeno: 'Nicolas Sarkozy', zeme: 'Francie', funkce: ['prezident (2007–2012)'] }, // href '/clanek/profil-nicolas-sarkozy' doplnit až s vydáním článku (2. 12. 2026)
   { jmeno: 'Dolly Parton', zeme: 'USA', funkce: ['zpěvačka (* 1946 – † 2026)'], href: '/clanek/kontext-2026-08-27-dolly-parton' },
+  // Kneissl: článek z 1. 7. 2025 je překlad z Guardianu (Amanda Coakley) – zůstává jako kontext, vlastní profil je profil-karin-kneissl (Kateřina 30. 11. 2026).
   { jmeno: 'Karin Kneissl', zeme: 'Rakousko', funkce: ['ministryně zahraničí (2017–2019)'], href: '/clanek/profil-karin-kneissl' },
+  { jmeno: 'Vladimir Putin', zeme: 'Rusko', funkce: ['premiér (1999–2000)', 'prezident (2000–2008)', 'premiér (2008–2012)', 'prezident (od 2012)'] },
+  { jmeno: 'Michael Jackson', zeme: 'USA', funkce: ['zpěvák (* 1958 – † 2009)'] },
   { jmeno: 'Elon Musk', zeme: 'USA', funkce: ['podnikatel'] },
   { jmeno: 'Peter Thiel', zeme: 'USA', funkce: ['investor'] },
   { jmeno: 'Donald Trump', zeme: 'USA', funkce: ['prezident (2017–2021)', 'prezident (od 2025)'] },
@@ -53,7 +59,6 @@ export const PROFILY: Profil[] = [
   { jmeno: 'Andrej Kiska', zeme: 'Slovensko', funkce: ['prezident (2014–2019)'] },
   { jmeno: 'Zuzana Čaputová', zeme: 'Slovensko', funkce: ['prezidentka (2019–2024)'] },
   // další díly řady (30. 11. 2026; href doplnit s vydáním)
-  { jmeno: 'Vladimir Putin', zeme: 'Rusko', funkce: ['premiér (1999–2000)', 'prezident (2000–2008)', 'premiér (2008–2012)', 'prezident (od 2012)'] },
   { jmeno: 'Kamala Harris', zeme: 'USA', funkce: ['viceprezidentka (2021–2025)'], href: '/clanek/profil-kamala-harris' },
   { jmeno: 'Friedrich Merz', zeme: 'Německo', funkce: ['kancléř (od 2025)'] },
   { jmeno: 'Giorgia Meloni', zeme: 'Itálie', funkce: ['premiérka (od 2022)'] },
