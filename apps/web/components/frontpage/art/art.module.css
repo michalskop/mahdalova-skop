@@ -34,8 +34,11 @@
   color: var(--ink);
   text-decoration: none;
 }
-.heading a:hover {
+.heading a:hover,
+.heading a:focus-visible {
   text-decoration: underline;
+  /* stejná barva jako podtržení titulků karet v bloku (barva rubriky) */
+  text-decoration-color: var(--rubrika, currentColor);
   text-decoration-thickness: 2px;
   text-underline-offset: 5px;
 }
