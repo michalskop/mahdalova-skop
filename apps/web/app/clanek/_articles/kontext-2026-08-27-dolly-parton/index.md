@@ -83,7 +83,29 @@ Obraz laskavé babičky národa se ale nedá udržet čistý, a Dolly sama by o 
 
 Změnila to až v roce 2018, [po rasistickém shromáždění v Charlottesville](https://globalnews.ca/news/3959545/dolly-parton-dixie-stampede/), kdy z názvu „Dixie" vypustila. Vysvětlení, které dala magazínu Billboard, je poučné v obou směrech: „Existuje něco jako nevinná nevědomost a hodně z nás je jí vinno. Když mi řekli, že ,Dixie' je urážlivé slovo, řekla jsem si: no, nechci nikoho urazit." Část dlouholetých fanoušků jí změnu vyčítala jako ústup „politické korektnosti"; kritici zase upozorňovali, že jí trvalo roky, než si všimla něčeho, co bylo ostatním zřejmé dávno. Obojí je legitimní. Ona sama později vyprávěla, jaký byl její přístup k nelehkým situacím, na nichž se sama mohla podílet: „Jakmile zjistíš, že něco je problém, měl bys to spravit. Nebuď blbec."
 
-S tím souvisí druhá dlouhá výtka: Dolly se roky programově vyhýbala jasným politickým postojům. Prohlašovala se za bavičku, ne za komentátorku, a když v roce 2017 její kolegyně na předávání cen kritizovaly prezidenta, nepřidala se. Jedni v tom viděli chytrou snahu udržet si publikum napříč tábory, druzí zbabělost člověka, který má vliv a nepoužívá ho. Když se v roce 2020 přece jen ozvala – „samozřejmě že na černošských životech záleží" – sklidila pochvalu i výčitku, že přišla pozdě. Její životní dráha ukazuje i to, že laskavost a schopnost vycházet s druhými, za kterou ji část lidí obdivovala, měly i odvrácenou stranu: opatrnost, možná i nedostatek statečnosti vyslovit svůj postoj, což jí vyčítali zase jiní.
+## Aby se nikdo neurazil
+
+Snaha nikoho neodradit měla konkrétní hranice i v podniku nesoucím její jméno. V červenci 2011 přišla Olivier Odom do vodního parku Dollywood’s Splash Country s partnerkou Jennifer Tipton a dětmi jejich přítelkyně. Zaměstnanec ji požádal, aby obrátila naruby tričko s nápisem „Marriage Is So Gay“, kterým vyjadřovala podporu rovnoprávnému manželství. Vyhověla, aby dětem nepokazila výlet. [Případ zaznamenala organizace Campaign for Southern Equality](https://southernequality.org/tennessee-couple-expresses-belief-in-marriage-equality-as-media-covers-dollywood-story/), která dvojici pomáhala.
+
+Dolly se za způsobenou bolest a ponížení omluvila a ujistila dvojici, že v parku jsou vítané všechny rodiny. Současně ale vysvětlovala, že pravidla proti kontroverzním nápisům mají chránit jejich nositele a předcházet konfliktům. Doufala, že za incidentem stálo spíš uplatnění pravidel než necitlivost, a slíbila ho prověřit. [Její vyjádření zveřejnil The Advocate](https://www.advocate.com/news/daily-news/2011/08/01/dolly-apologizes-lesbian-couple).
+
+Z dostupných zpráv neplyne, že Dolly zaměstnanci dala pokyn. Rozpor byl v její následné reakci: podporu gayů a leseb spojila s obhajobou smyslu pravidel, která v tomto případě vedla ke skrytí podpory jejich práv. Klid mezi návštěvníky zajistilo to, že ustoupila lesbická návštěvnice.
+
+## Na otázku o ponižování žen odpověděla výzvou k respektu
+
+Dolly se vyhýbala také situacím, kdy by jasné stanovisko mohlo odradit část jejího publika. Podcast [Dolly Parton’s America v epizodě Dollitics z roku 2019](https://www.wnycstudios.org/podcasts/dolly-partons-america/episodes/dollitics?tab=transcript) zachytil, jak v Londýně dostala otázku na výroky tehdejšího prezidenta Donalda Trumpa o sahání ženám na intimní místa. Odmítla je rozebírat a odpověděla obecnou výzvou, aby se lidé k sobě chovali s respektem.
+
+Spoluautorka podcastu Shima Oliaee se jí pak zeptala přímo, zda mlčením nemůže druhým ubližovat. Dolly odpověděla, že až přijde správná chvíle, ozve se, a že svému načasování důvěřuje. Autor Jad Abumrad její přístup vysvětloval obchodní logikou i duchovním přesvědčením: chtěla udržet prostor, v němž se budou cítit přijati lidé z různých táborů. U konkrétního výroku o ženách však tento přístup znamenal, že se jeho původce veřejné kritice z její strany vyhnul.
+
+Nebylo by přitom přesné tvrdit, že lidská práva vždy přehlížela. V roce 2020 se [veřejně postavila za protestující proti rasové nespravedlnosti a za Black Lives Matter](https://www.etonline.com/dolly-parton-speaks-out-in-support-of-the-black-lives-matter-movement-151345). Její podpora menšin a neochota vstupovat do konkrétních politických konfliktů existovaly vedle sebe.
+
+## Dobročinnost a výplaty zaměstnanců
+
+Další otázku otevřela historička Jessica Wilkerson v [reportážním eseji Living with Dolly Parton z roku 2018](https://longreads.com/2018/10/16/living-with-dolly-parton/). Srovnala obraz zpěvačky, která vrací peníze rodnému kraji, s podmínkami lidí pracujících v Dollywoodu. Popsala nízko placenou práci a velký podíl sezonních a částečných úvazků. Zástupce parku Tim Berry jí vysvětloval, že u většiny pracovníků mimo stálé kariérní pozice podnik ani nepředpokládá, že půjde o dlouhodobé profesní uplatnění.
+
+Wilkerson zaznamenala také spokojené zaměstnance a benefity, včetně přístupu ke zdravotnímu středisku. Provozní řízení podle vyjádření podniku zajišťoval partner Herschend Family Entertainment, zatímco Dolly měla tvůrčí roli. Kritika proto nemůže automaticky připsat každé personální rozhodnutí zpěvačce. Ukazuje ale rozdíl mezi dobročinnými dary a tím, jak podnik odměňuje práci, z níž vznikají jeho příjmy.
+
+Podmínky popsané v roce 2018 nelze vydávat za dnešní. Herschend v roce 2022 [oznámil vzdělávací program GROW U](https://www.aspeninstitute.org/blog-posts/upskilling-in-the-news-herschend-enterprises-11000-employees-to-receive-100-free-tuition/), dostupný také sezonním pracovníkům a lidem na částečný úvazek. Dollywood nyní [nabízí plně hrazené vybrané studijní programy od prvního dne zaměstnání](https://www.dollywood.com/Jobs/Benefits/GrowU). Je to konkrétní rozšíření zaměstnanecké podpory; samo o sobě však neodpovídá na otázku, zda výdělky stačí na živobytí. K posouzení dnešních mezd by bylo potřeba nové šetření.
 
 ## Pomoc, která dorazila, když bylo potřeba
 
@@ -107,5 +129,7 @@ Když se poskládá dohromady, na co za život upínala peníze a jméno, vyjde 
 - **Gramotnost a čtení obecně** – dětské knihy a alba, jejichž výtěžek mířil zpět do knižního programu.
 
 </div>
+
+*Doplněno 30. listopadu 2026: článek jsme rozšířili o případ návštěvnice Dollywoodu, reakci Dolly Parton na otázku o Trumpových výrocích a dobovou kritiku pracovních podmínek včetně pozdějšího vzdělávacího programu pro zaměstnance.*
 
 <RelatedArticles slugs={["kontext-2026-08-02-novinar-nema-vyvazovat-ale-overovat", "kontext-2025-07-01-profil-karin-kneissl", "kontext-2026-01-26-filmove-ceny-a-festivaly-kalendar-2026"]} heading="🔻🔻🔻" />
