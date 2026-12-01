@@ -250,6 +250,15 @@
   }
 }
 
+/* NÁHLED facelift (Kleanity): citace v článku jako světle šedé pole s tenkou linkou. */
+.facelift-k .markdown-content blockquote {
+  margin: 28px 0;
+  padding: 18px 24px;
+  background: #f3f1ec;
+  border-left: 3px solid var(--mantine-color-brandNavy-9);
+  font-style: italic;
+}
+
 /* NÁHLED facelift (ČT Art): první odstavec článku jako velký úvod. */
 .article-lead-big .article-content > :nth-child(1 of .md-p) {
   /* !important: Mantine Text dává velikost (fz) inline stylem */

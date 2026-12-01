@@ -18,6 +18,8 @@ import ProfilHero from '@/components/specialy/profily/ProfilHero';
 import { kresbaProSlug } from '@/components/specialy/profily/kresby';
 import { JACI_JSME_ZDROJE } from '@/lib/jaciJsme';
 import ArticleHeroArt from '@/components/clanek/ArticleHeroArt';
+import ArticleHeroK from '@/components/clanek/ArticleHeroK';
+import { FACELIFT } from '@/lib/facelift';
 import { readingMinutes } from '@/lib/readingTime';
 
 
@@ -131,10 +133,20 @@ export default async function ArticlePage({ params }: PageProps) {
           </Container>
         ) : null}
         <div data-pagefind-body>
-          {!profilHero ? (
+          {/* NÁHLED faceliftu, přepínač v lib/facelift.ts */}
+          {!profilHero && FACELIFT === 'kleanity' ? (
+            <ArticleHeroK title={article.title} coverImage={article.coverImage} author={article.author}
+              date={article.date} readingMinutes={readingMinutes(article.content)} tags={article.tags} />
+          ) : null}
+          {!profilHero && FACELIFT === 'ct' ? (
             <ArticleHeroArt title={article.title} filter={article.filter ?? undefined} tags={article.tags} />
           ) : null}
-          <ArticleRenderer {...article} slug={params.slug} shareUrl={articleUrl} hideTitle readingMinutes={readingMinutes(article.content)} leadBig />
+          <div className={FACELIFT === 'kleanity' ? 'facelift-k' : undefined}>
+            <ArticleRenderer {...article} slug={params.slug} shareUrl={articleUrl}
+              hideTitle={FACELIFT !== 'off' || Boolean(profilHero)}
+              readingMinutes={FACELIFT === 'ct' ? readingMinutes(article.content) : undefined}
+              leadBig={FACELIFT === 'ct'} />
+          </div>
         </div>
         <Box my="lg">
           <TagList tags={article.tags} />

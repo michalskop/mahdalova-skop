@@ -6,10 +6,18 @@ import { getArticles, getPublishedAt, comparePublishedAt, withLeadText, withRead
 import SectionArt from '@/components/frontpage/art/SectionArt';
 import TestimonialsArt from '@/components/frontpage/art/TestimonialsArt';
 
-// NÁHLED facelift (inspirace ČT Art, 12/2026): bloky rubrik s nadpisem nahoře,
-// karty bez rámečků, štítek tématu + rubrika | datum | doba čtení.
-// false = dosavadní barevné pásy (FeaturedHero / ArticlesSection).
-const ART_PREVIEW = true;
+import { FACELIFT } from '@/lib/facelift';
+import LeadK from '@/components/frontpage/kleanity/LeadK';
+import SectionK from '@/components/frontpage/kleanity/SectionK';
+import AboutK from '@/components/frontpage/kleanity/AboutK';
+import QuotesK from '@/components/frontpage/kleanity/QuotesK';
+
+// NÁHLED faceliftu (12/2026), přepínač v lib/facelift.ts:
+//  'ct'       – bloky rubrik s nadpisem nahoře, karty bez rámečků (inspirace ČT Art)
+//  'kleanity' – střídání bílých, šedých a tmavých bloků, hlavní článek s obrazem,
+//               O nás s portréty, ohlasy v tmavém pásu (inspirace šablonou Kleanity)
+//  'off'      – dosavadní barevné pásy (FeaturedHero / ArticlesSection)
+const ART_PREVIEW = FACELIFT === 'ct';
 // import { ArticlesGrid } from '@/components/common/ArticlesGrid';
 import Testimonials from '@/components/common/Testimonials';
 import HeroTitle from '@/components/frontpage/HeroTitle';
@@ -82,6 +90,32 @@ export default async function HomePage() {
     : selectionFirst
       ? [selectionHero, electionsHero]
       : [electionsHero, selectionHero];
+
+  if (FACELIFT === 'kleanity') {
+    // Nejnovější článek z Výběru i Voleb jde nahoru jako velký obraz; v bloku se pak neopakuje.
+    const lead = selectionFirst ? articles[0] : articles_elections[0];
+    const restSelection = selectionFirst ? articles.slice(1) : articles;
+    const restElections = selectionFirst ? articles_elections : articles_elections.slice(1);
+    const newsletter = 'https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088';
+    // Rytmus bloků: šedá (obraz) → bílá → šedá → vínová → bílá → šedá s portréty → bílá → šedá → tmavá
+    return (
+      <Container size="lg" bg="#ffffff" maw="1200px" w="100%" p={0} m="0 auto">
+        {lead ? <LeadK a={withReadingTime(lead)} /> : null}
+        <SpecialsHero sectionLink="/specialy" variant="art" />
+        <SectionK title="Nejnovější" desc="Analýzy a vysvětlení postavená na datech." href="/vyber"
+          color="brandRoyalBlue.5" bg="gray" moreLabel="Všechny články" articles={art(restSelection)} />
+        <SubscribeNewsletter actionUrl={newsletter} />
+        <SectionK title="Volby" desc="Predikce, výsledky a mapy českých i zahraničních voleb." href="/tag/volby"
+          color="brand.6" bg="white" skipTag="volby" moreLabel="Všechno o volbách" articles={art(restElections)} />
+        <AboutK />
+        <SectionK title="Kontext" desc="Vysvětlení a souvislosti k aktuálním událostem." href="/kontext"
+          color="brandOrange.6" bg="white" moreLabel="Celý Kontext" articles={art(articles_contexts)} />
+        <SectionK title="Podcasty" desc="Mahdalky a další podcasty." href="/podcasty"
+          color="brandRoyalBlue.9" bg="gray" count={3} podcast skipTag="podcast" moreLabel="Všechny díly" articles={articles_podcasts} />
+        <QuotesK />
+      </Container>
+    );
+  }
 
   return (
     <Container 
