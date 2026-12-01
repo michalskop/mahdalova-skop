@@ -2,10 +2,10 @@
 
 import DlazdiceSpecialu from '@/components/specialy/jaciJsme/DlazdiceSpecialu';
 import ProfilyKarta from '@/components/specialy/profily/ProfilyKarta';
-import ProfilyKartoteka from '@/components/specialy/profily/ProfilyKartoteka';
 import { Box, Group, Stack, Title, Paper } from '@mantine/core';
 import { useState, useRef, useEffect, useLayoutEffect, useCallback } from 'react';
 import { Arrow } from '@repo/ui/components/Arrow';
+import { IconChevronLeft, IconChevronRight } from '@tabler/icons-react';
 import artStyles from './art/art.module.css';
 
 const BG = '#044d5e';
@@ -157,8 +157,8 @@ function SpecialTile({ href, title, bg, external, logoType, coverImage, roky, pr
   if (profily) {
     return (
       <a href={href} className="specials-tile" style={{ ...base, background: bg }}>
-        {/* náhled faceliftu: kartotéka bez jmen pod myší; dosavadní vzhled: archiv s jmény */}
-        {art ? <ProfilyKartoteka /> : <ProfilyKarta />}
+        {/* náhled faceliftu: linky profilů bez jmen pod myší, jen přiblížení; dosavadní vzhled: se jmény */}
+        <ProfilyKarta bezJmen={art} />
         <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', background: 'linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.1) 55%, transparent 100%)' }} />
         <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, padding: 'clamp(6px, 5cqw, 12px) clamp(8px, 6cqw, 16px) clamp(8px, 6cqw, 16px)', pointerEvents: 'none' }}>
           <Title order={3} style={{ color: WHITE, fontFamily: "'Roboto Slab', Georgia, serif", fontWeight: 500, fontSize: 'clamp(11px, 7.5cqw, var(--mantine-font-size-lg))', lineHeight: 1.25 }}>
@@ -546,7 +546,8 @@ export default function SpecialsHero({ sectionLink = '/specialy', variant = 'ban
         className={art ? `${artStyles.section} specials-art` : undefined}
         style={art ? ({ ['--rubrika' as string]: BG } as React.CSSProperties) : undefined}>
         {art ? (
-          <header className={artStyles.head}>
+          <header className={`${artStyles.head} ${artStyles.headRow}`}>
+            <div>
             <h2 className={artStyles.heading}>
               <a href={sectionLink}>
                 <span className={artStyles.mark} aria-hidden="true" />
@@ -554,6 +555,18 @@ export default function SpecialsHero({ sectionLink = '/specialy', variant = 'ban
               </a>
             </h2>
             <p className={artStyles.subtitle}>Dlouhodobé projekty a série</p>
+            </div>
+            {/* šipky dopředu a dozadu jako u „Co o nás říkají“ */}
+            <div className={artStyles.arrows}>
+              <button type="button" className={artStyles.arrowBtn} aria-label="Předchozí speciál"
+                onClick={() => goToExt(posRef.current - 1)}>
+                <IconChevronLeft size={18} />
+              </button>
+              <button type="button" className={artStyles.arrowBtn} aria-label="Další speciál"
+                onClick={() => goToExt(posRef.current + 1)}>
+                <IconChevronRight size={18} />
+              </button>
+            </div>
           </header>
         ) : null}
         <Group gap={0} align="flex-start" wrap="wrap">
