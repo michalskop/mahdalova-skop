@@ -4,7 +4,7 @@
 import { Container } from '@mantine/core';
 import { getArticles, getPublishedAt, comparePublishedAt, withLeadText, withReadingTime } from '@/components/common/getArticles';
 import SectionArt from '@/components/frontpage/art/SectionArt';
-import NewsletterArt from '@/components/frontpage/art/NewsletterArt';
+import TestimonialsArt from '@/components/frontpage/art/TestimonialsArt';
 
 // NÁHLED facelift (inspirace ČT Art, 12/2026): bloky rubrik s nadpisem nahoře,
 // karty bez rámečků, štítek tématu + rubrika | datum | doba čtení.
@@ -106,11 +106,7 @@ export default async function HomePage() {
           Pořadí obou pásů je automatické, viz selectionFirst výše. */}
       {upperHero}
 
-      {ART_PREVIEW ? (
-        <NewsletterArt actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088' />
-      ) : (
-        <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/>
-      )}
+      <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/>
 
       {lowerHero}
 
@@ -138,7 +134,7 @@ export default async function HomePage() {
         </>
       )}
 
-      <Testimonials />
+      {ART_PREVIEW ? <TestimonialsArt /> : <Testimonials />}
 
       {/* <ContactsBlock /> */}
     </Container>
