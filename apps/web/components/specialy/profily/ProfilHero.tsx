@@ -15,7 +15,7 @@ import { ibmPlexSans, ibmPlexSerif } from '@/app/fonts';
 import { fixCzechTypography } from '@/lib/remark-czech-typography';
 import { PROFILY, PROFILY_HREF } from './profily';
 import { PROFIL_D as D, bodyLinie, mix } from './archiv';
-import { BARVY_PROFILU, KRESBY_BASE, type Kresba } from './kresby';
+import { BARVY_LISTU, BARVY_PROFILU, KRESBY_BASE, type Kresba } from './kresby';
 
 const W = 600; // viewBox pruhu s listy pod kresbou
 const H = 116;
@@ -28,6 +28,8 @@ type Props = { kresba: Kresba; jmeno: string; titulek: string; zeme?: string };
 
 export default function ProfilHero({ kresba, jmeno, titulek, zeme }: Props) {
   const [bg, akcent] = BARVY_PROFILU[kresba.barva];
+  // listy v jiném odstínu než štítek a jméno (akcent), ať nesplývají
+  const [listBarva, listJa] = BARVY_LISTU[kresba.barva];
   const kresbaVlevo = kresba.text === 'vpravo';
   const ja = PROFILY.findIndex((p) => p.jmeno === jmeno);
   // když titulek článku jméno obsahuje („Kamala Harris nevyhrála…“), samostatný řádek se jménem by ho zdvojil
@@ -46,7 +48,7 @@ export default function ProfilHero({ kresba, jmeno, titulek, zeme }: Props) {
       i,
       x: x0 + smer * i * s,
       y: H - 6 - 540 * SC,
-      barva: mix(akcent, bg, Math.min(0.85, 0.3 + t * 0.7)),
+      barva: mix(listBarva, bg, Math.min(0.85, 0.25 + t * 0.7)),
       pruhlednost: i < PROFILY.length ? 0.75 : 0.6 * Math.pow(1 - (i - PROFILY.length) / ARCHIV, 1.5),
     };
   });
@@ -195,7 +197,7 @@ export default function ProfilHero({ kresba, jmeno, titulek, zeme }: Props) {
             .slice()
             .reverse()
             .map((l) => linka(l.i, l.barva, 1.6, l.i === 0 ? zakladRef : undefined, l.pruhlednost))}
-          {ja >= 0 && linka(ja, akcent, 2.4)}
+          {ja >= 0 && linka(ja, listJa, 2.6)}
           {pod !== null && pod !== ja && linka(pod, '#ffffff', 2.4)}
         </svg>
         {kdo && pod !== null && (

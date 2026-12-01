@@ -19,8 +19,19 @@ export const BARVY_PROFILU: Record<BarvaProfilu, [string, string]> = {
   navy: ['#101432', '#de1743'],
 };
 
-// Dočasně lokálně z apps/web/public/profily-kresby/ (NEcommitovat – binární soubory jdou na CDN);
-// před commitem nahrát na media.datatimes.org a přepsat na CDN adresu.
+/** Listy archivu v hlavičce: [ostatní listy, list této osobnosti] – světlé odstíny škály pozadí (ThemeProvider.tsx),
+ *  aby listy nesplývaly se štítkem a jménem v akcentu (Kateřina 1. 12. 2026). */
+export const BARVY_LISTU: Record<BarvaProfilu, [string, string]> = {
+  ametyst: ['#c49ad8', '#e0c8ee'], // brandAmethyst.3 / .2
+  teal: ['#5fcce6', '#8cdfef'], // brandTeal.3 / .2
+  vinova: ['#e87c91', '#efa0af'], // brandDeepRed.3 / .2
+  cokolada: ['#c19a78', '#d4b89e'], // brandChocolate.3 / .2
+  kralovska: ['#899aeb', '#a9b5f0'], // brandRoyalBlue.3 / .2
+  smaragd: ['#c2f0e4', '#e8f9f4'], // brandEmeraldMint.1 / .0 (akcent je mint .4)
+  koralova: ['#ff7e6e', '#ffa99c'], // brandCoralRed.3 / .2
+  navy: ['#a6b0d4', '#bcc4df'], // brandNavy.3 / .2
+};
+
 // Kresby pro web: WebP max. 900 px na CDN shared/profily/kresby/<kresba>.webp (scripts/upload_media.py). Hlavička
 // s kresbou se ukáže jen u profilu s coverPodtitulek – před tím kresbu nahrát, jinak bude obrázek prázdný.
 export const KRESBY_BASE = 'https://media.datatimes.org/shared/profily/kresby/';
