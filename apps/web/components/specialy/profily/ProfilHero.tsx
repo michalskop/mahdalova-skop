@@ -211,9 +211,7 @@ export default function ProfilHero({ kresba, jmeno, titulek, zeme }: Props) {
             aria-hidden
           >
             {kdo.jmeno}, {kdo.zeme}
-            {kdo.funkce.map((f) => (
-              <small key={f}>{f}</small>
-            ))}
+            <small>{kdo.funkce.join(', ')}</small>
           </div>
         )}
       </div>

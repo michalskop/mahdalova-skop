@@ -168,9 +168,7 @@ export default function ProfilyHlavicka({ dily }: { dily: HotovyDil[] }) {
                 {osoba.jmeno}, {osoba.zeme}
               </div>
               <div style={{ color: C.tabSub, fontSize: 14, lineHeight: 1.55, textAlign: 'center', padding: '8px 14px 10px', borderBottom: `1px solid ${C.back}` }}>
-                {osoba.funkce.map((f) => (
-                  <div key={f}>{f}</div>
-                ))}
+                {osoba.funkce.join(', ')}
               </div>
               <div style={{ padding: '10px 14px 14px', display: 'flex', flexDirection: 'column', gap: 6, flex: 1 }}>
                 {dil ? (
