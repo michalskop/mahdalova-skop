@@ -1,0 +1,79 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-homepage.jpg",
+      "otisk": "975b2e5a88a3b6ca",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "bf764989da4b14aa"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-og.jpg",
+      "otisk": "4fdb57013ef26cff",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "bf764989da4b14aa"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-square.jpg",
+      "otisk": "9dcf7092f1afad69",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "bf764989da4b14aa"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-instagram.jpg",
+      "otisk": "60caf0d2dbf5638a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "bf764989da4b14aa"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-story.jpg",
+      "otisk": "6608dca1279e1b84",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "bf764989da4b14aa"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-04T09:33:50.737Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-petr-necas/index.md",
+  "titulekClanku": "Do vlády šel se slibem boje proti korupci. Nakonec se stal prvním pravomocně odsouzeným českým expremiérem",
+  "texty": {
+    "stitek": "Profily • Česko",
+    "nadtitulek": "",
+    "titulek": "Petr Nečas",
+    "podtitulek": "Do vlády šel se slibem boje proti korupci. Nakonec se stal prvním pravomocně odsouzeným českým expremiérem"
+  }
+}

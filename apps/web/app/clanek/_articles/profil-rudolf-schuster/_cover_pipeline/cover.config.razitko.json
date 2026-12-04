@@ -1,0 +1,81 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-homepage.jpg",
+      "otisk": "115e11673fe79f79",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "08782d709cfc53eb"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "motiv zabírá 10 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-og.jpg",
+      "otisk": "ee82134ede5e6b95",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "08782d709cfc53eb"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-square.jpg",
+      "otisk": "ba44b1ef8601b275",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "08782d709cfc53eb"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-instagram.jpg",
+      "otisk": "d77fbcff25c444b2",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "08782d709cfc53eb"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-story.jpg",
+      "otisk": "ba90ccace86c7223",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "08782d709cfc53eb"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-04T09:31:11.866Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-rudolf-schuster/index.md",
+  "titulekClanku": "Do prezidentské volby šel s podporou vlády a porazil Mečiara. Jako prezident se pak s vládou rozešel",
+  "texty": {
+    "stitek": "Profily • Slovensko",
+    "nadtitulek": "",
+    "titulek": "Rudolf Schuster",
+    "podtitulek": "Do prezidentské volby šel s podporou vlády a porazil Mečiara. Jako prezident se pak s vládou rozešel"
+  }
+}

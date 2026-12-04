@@ -1,0 +1,81 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-homepage.jpg",
+      "otisk": "62eb0c3eaf0de308",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "79816f62d003e76d"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "motiv zabírá 9 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-og.jpg",
+      "otisk": "1e1459503601d2fe",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "79816f62d003e76d"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-square.jpg",
+      "otisk": "06e6ddeb29aff4c7",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "79816f62d003e76d"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-instagram.jpg",
+      "otisk": "ffbad1322ab4ef7e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "79816f62d003e76d"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-story.jpg",
+      "otisk": "992f9886a0cffe5d",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "79816f62d003e76d"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-04T09:33:06.322Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-mirek-topolanek/index.md",
+  "titulekClanku": "Vládl díky dvěma přeběhlíkům. Po odchodu z politiky skončil ve službách Křetínského",
+  "texty": {
+    "stitek": "Profily • Česko",
+    "nadtitulek": "",
+    "titulek": "Mirek Topolánek",
+    "podtitulek": "Vládl díky dvěma přeběhlíkům. Po odchodu z politiky skončil ve službách Křetínského"
+  }
+}

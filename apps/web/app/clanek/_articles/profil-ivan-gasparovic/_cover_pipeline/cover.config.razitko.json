@@ -1,0 +1,81 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-homepage.jpg",
+      "otisk": "aa7bd0a2fc824384",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "f12f9c499976cc96"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "motiv zabírá 5 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-og.jpg",
+      "otisk": "5627a5883317ff58",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "f12f9c499976cc96"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-square.jpg",
+      "otisk": "ee14b92ea4b089e1",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "f12f9c499976cc96"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-instagram.jpg",
+      "otisk": "5f7be3c5b47f2956",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "f12f9c499976cc96"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-story.jpg",
+      "otisk": "5f06e908c3f06dbf",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "f12f9c499976cc96"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-04T09:30:47.172Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/index.md",
+  "titulekClanku": "Řídil Mečiarův parlament, pak Mečiara porazil v prezidentské volbě. Zvoleného generálního prokurátora odmítl jmenovat",
+  "texty": {
+    "stitek": "Profily • Slovensko",
+    "nadtitulek": "",
+    "titulek": "Ivan Gašparovič",
+    "podtitulek": "Řídil Mečiarův parlament, pak Mečiara porazil v prezidentské volbě. Zvoleného generálního prokurátora odmítl jmenovat"
+  }
+}
