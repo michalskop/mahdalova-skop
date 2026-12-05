@@ -41,7 +41,7 @@ export type Kresba = { kresba: string; barva: BarvaProfilu; text: 'vlevo' | 'vpr
 // Strana textu podle pohledu kresby (kontrola všech 42 kreseb 30. 11. 2026): vpravo = dívá se doprava (i slabě,
 // u Kneissl a Pellegriniho rozhodují oči); přímo nebo doleva = text vlevo. Moravčík a Nečas hledí těsně k pravému okraji.
 export const KRESBY: Record<string, Kresba> = {
-  'kontext-2026-08-27-dolly-parton': { kresba: 'dolly-parton', barva: 'vinova', text: 'vpravo' }, // dívá se doprava
+  'kontext-2026-08-27-dolly-parton': { kresba: 'dolly-parton-v2', barva: 'vinova', text: 'vpravo' }, // dívá se doprava
   'profil-andrej-babis': { kresba: 'andrej-babis', barva: 'koralova', text: 'vlevo' },
   'profil-andrej-kiska': { kresba: 'andrej-kiska', barva: 'smaragd', text: 'vlevo' },
   'profil-bohuslav-sobotka': { kresba: 'bohuslav-sobotka', barva: 'koralova', text: 'vlevo' },

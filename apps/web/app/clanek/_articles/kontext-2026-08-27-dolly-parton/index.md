@@ -14,12 +14,12 @@ tags:
   - country
   - vzdělávání
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-story.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-homepage-v2.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-homepage-v2.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-story-v2.jpg"
 ---
 
 *Byla čtvrtá z dvanácti dětí a vyrostla v horské chalupě, kde se zpívalo a vyprávělo. Vydělala jmění a část ho vracela dětem, rodinám v nouzi a nemocným. Dolly Parton zemřela 25. srpna 2026 ve věku 80 let po krátké nemoci.* [Úmrtí potvrdila rodina a její zástupci, příčinou byla rakovina.](https://www.npr.org/2026/08/25/nx-s1-3650175/dolly-parton-obituary)
