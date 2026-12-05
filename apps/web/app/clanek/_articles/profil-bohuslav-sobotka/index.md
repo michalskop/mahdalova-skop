@@ -10,7 +10,7 @@ tags: ["profily", "Bohuslav Sobotka", "Česko", "ČSSD", "Andrej Babiš", "Milo�
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-homepage-v3.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-og-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-og-v4.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-square-v3.jpg"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-instagram-v3.jpg"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-story-v3.jpg"

@@ -13,4 +13,5 @@ module.exports = kresba(__dirname, {
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/kamala-harris.png',
   barva: 'modra',
   zeme: 'USA',
+  uprava: { og: { S: 620, x: 480, y: 20 } }, // OG: vlasy dál od podtitulku
 });

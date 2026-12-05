@@ -10,7 +10,7 @@ tags: ["profily", "Jiří Paroubek", "Česko", "ČSSD", "vláda", "Kubiceho zpr�
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-homepage-v3.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-og-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-og-v4.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-square-v3.jpg"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-instagram-v3.jpg"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-story-v3.jpg"

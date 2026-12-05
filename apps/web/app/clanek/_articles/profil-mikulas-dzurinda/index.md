@@ -10,7 +10,7 @@ tags: ["profily", "Mikuláš Dzurinda", "Slovensko", "Gorila", "SDKÚ", "privati
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-homepage-v5.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-homepage-v5.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-og-v5.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-og-v6.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-square-v5.jpg"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-instagram-v5.jpg"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-story-v5.jpg"

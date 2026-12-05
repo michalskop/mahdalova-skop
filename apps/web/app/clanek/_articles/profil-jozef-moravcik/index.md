@@ -10,7 +10,7 @@ tags: ["profily", "Jozef Moravčík", "Slovensko", "Vladimír Mečiar", "HZDS", 
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-homepage-v3.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-og-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-og-v4.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-square-v3.jpg"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-instagram-v3.jpg"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-story-v3.jpg"

@@ -10,7 +10,7 @@ tags: ["profily", "Iveta Radičová", "Slovensko", "ženy v politice", "euroval"
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-homepage-v3.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-og-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-og-v4.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-square-v3.jpg"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-instagram-v3.jpg"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-story-v3.jpg"

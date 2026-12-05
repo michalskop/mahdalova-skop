@@ -16,7 +16,7 @@ tags:
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-homepage-v5.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-homepage-v5.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-og-v5.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-og-v6.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-square-v5.jpg"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-instagram-v5.jpg"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-story-v5.jpg"

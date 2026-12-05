@@ -10,7 +10,7 @@ tags: ["profily", "Ivan Gašparovič", "Slovensko", "Vladimír Mečiar", "HZDS",
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-homepage-v3.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-og-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-og-v4.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-square-v3.jpg"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-instagram-v3.jpg"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-story-v3.jpg"

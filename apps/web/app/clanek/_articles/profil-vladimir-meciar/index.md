@@ -10,7 +10,7 @@ tags: ["profily", "Vladimír Mečiar", "Slovensko", "HZDS", "Mečiarovy amnestie
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-homepage-v3.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-og-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-og-v4.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-square-v3.jpg"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-instagram-v3.jpg"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-story-v3.jpg"

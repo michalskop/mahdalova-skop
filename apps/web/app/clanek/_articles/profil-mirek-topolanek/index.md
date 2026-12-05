@@ -10,7 +10,7 @@ tags: ["profily", "Mirek Topolánek", "Česko", "ODS", "vláda", "Marek Dalík",
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-homepage-v3.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-og-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-og-v4.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-square-v3.jpg"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-instagram-v3.jpg"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-story-v3.jpg"

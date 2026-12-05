@@ -172,7 +172,7 @@ const KRESBA = {
   square: { S: 1000, x: 260, y: 230 },
   instagram: { S: 1050, x: 160, y: 380 },
   story: { S: 1000, x: 40, y: 570 },
-  og: { S: 760, x: 540, y: -20 },
+  og: { S: 660, x: 440, y: 10 }, // celý obličej ve středním čtverci 630 (WhatsApp ořez x 285–915), text úzký sloupec vedle (5. 12. 2026)
 };
 const TEXT_KRESBA = {
   vlevo: {
@@ -180,7 +180,7 @@ const TEXT_KRESBA = {
     square: { blok: { x: 70, y: 70, sirka: 520 }, logo: [70, 1010] },
     instagram: { blok: { x: 70, y: 110, sirka: 820 }, logo: [70, 1240] },
     story: { blok: { x: 80, y: 260, sirka: 880 }, logo: [80, 1570] },
-    og: { blok: { x: 320, y: 70, sirka: 330 }, logo: [320, 584] },
+    og: { blok: { x: 320, y: 70, sirka: 250 }, logo: [320, 584] },
   },
   // text vpravo lícuje vpravo (Kateřina 1. 12. 2026): x = PRAVÝ okraj bloku, štítek, jméno, příběh i logo zarovnané doprava
   vpravo: {
@@ -188,7 +188,7 @@ const TEXT_KRESBA = {
     square: { blok: { x: 1010, y: 70, sirka: 460, vpravo: true }, logo: [1010, 1010, true] },
     instagram: { blok: { x: 1010, y: 110, sirka: 820, vpravo: true }, logo: [1010, 1240, true] },
     story: { blok: { x: 1000, y: 260, sirka: 880, vpravo: true }, logo: [1000, 1570, true] },
-    og: { blok: { x: 880, y: 70, sirka: 320, vpravo: true }, logo: [880, 584, true] },
+    og: { blok: { x: 880, y: 70, sirka: 250, vpravo: true }, logo: [880, 584, true] },
   },
 };
 const VELIKOST_KRESBA = { homepage: [92, 40], square: [70, 32], instagram: [80, 36], story: [92, 42], og: [40, 19] };

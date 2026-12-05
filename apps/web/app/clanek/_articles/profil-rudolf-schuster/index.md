@@ -10,7 +10,7 @@ tags: ["profily", "Rudolf Schuster", "Slovensko", "Košice", "Vladimír Mečiar"
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-homepage-v3.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-og-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-og-v4.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-square-v3.jpg"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-instagram-v3.jpg"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-story-v3.jpg"

@@ -10,7 +10,7 @@ tags: ["profily", "Stanislav Gross", "Česko", "ČSSD", "premiéři", "Miloš Ze
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-homepage-v3.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-og-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-og-v4.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-square-v3.jpg"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-instagram-v3.jpg"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-story-v3.jpg"

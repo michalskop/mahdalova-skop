@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-jozef-moravcik/images/cover-og.jpg",
-      "otisk": "3d40ea4ede32ceae",
+      "otisk": "4b2f4bdd5c29f2ba",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "6ceda18daffbf457"
       },
@@ -67,7 +67,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T11:42:53.187Z",
+  "vyrenderovano": "2026-12-05T12:30:34.301Z",
   "clanek": "apps/web/app/clanek/_articles/profil-jozef-moravcik/index.md",
   "titulekClanku": "Pomohl sesadit Mečiara a převzal po něm vládu. O devět měsíců později mu ji vracel zpátky",
   "texty": {

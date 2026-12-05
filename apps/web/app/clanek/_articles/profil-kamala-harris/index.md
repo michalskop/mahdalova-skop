@@ -10,7 +10,7 @@ tags: ["profily", "Kamala Harris", "USA", "Demokratická strana", "prezidentské
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-homepage-v3.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-og-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-og-v4.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-square-v3.jpg"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-instagram-v3.jpg"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-story-v3.jpg"

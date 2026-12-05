@@ -10,7 +10,7 @@ tags: ["profily", "Ľudovít Ódor", "Slovensko", "Progresívne Slovensko", "Ná
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-homepage-v3.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-og-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-og-v4.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-square-v3.jpg"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-instagram-v3.jpg"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-story-v3.jpg"

@@ -13,4 +13,5 @@ module.exports = kresba(__dirname, {
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/iveta-radicova.png',
   barva: 'ametyst',
   zeme: 'Slovensko',
+  uprava: { og: { S: 640, x: 490, y: 20 } }, // OG: vlasy dál od podtitulku, ať nevznikne podklad
 });

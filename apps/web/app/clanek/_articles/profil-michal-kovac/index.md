@@ -10,7 +10,7 @@ tags: ["profily", "Michal Kováč", "Slovensko", "Vladimír Mečiar", "HZDS", "S
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-homepage-v3.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-og-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-og-v4.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-square-v3.jpg"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-instagram-v3.jpg"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-story-v3.jpg"

@@ -19,7 +19,7 @@ module.exports = kresba(__dirname, {
   uprava: {
     // text vždy na čistém pozadí, bez podkladu (Kateřina 5. 12. 2026: „stejně jako Kneissl a ostatní“)
     homepage: { S: 860, x: 720, y: 210 }, // 5:4 karta jako ostatní profily, hlava víc vlevo
-    og: { S: 700, x: 660, y: -40 },
+    og: { S: 580, x: 530, y: 20 }, // obličej celý ve středním čtverci 630 (WhatsApp)
     square: { S: 800, x: 340, y: 300 },
     instagram: { S: 920, x: 220, y: 330 },
     story: { S: 960, x: 120, y: 590 },

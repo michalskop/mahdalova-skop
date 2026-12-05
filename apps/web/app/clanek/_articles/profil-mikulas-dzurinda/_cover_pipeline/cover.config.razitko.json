@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/images/cover-og.jpg",
-      "otisk": "499f70771a8d4107",
+      "otisk": "6da553a62815de30",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "d501c65eafc45fbe"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/images/cover-instagram.jpg",
-      "otisk": "6501dcaab38a168e",
+      "otisk": "f18cf80d9228ef85",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "d501c65eafc45fbe"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/images/cover-story.jpg",
-      "otisk": "9775952b354197e6",
+      "otisk": "1a4d5350f3788f5b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "d501c65eafc45fbe"
       },
@@ -67,7 +67,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T11:57:09.990Z",
+  "vyrenderovano": "2026-12-05T12:31:52.879Z",
   "clanek": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/index.md",
   "titulekClanku": "Dovedl Slovensko do NATO i Evropské unie. Otázky po penězích své strany nikdy úplně nezodpověděl",
   "texty": {

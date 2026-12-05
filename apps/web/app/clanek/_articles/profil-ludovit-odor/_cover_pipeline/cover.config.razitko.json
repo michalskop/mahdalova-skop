@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-ludovit-odor/images/cover-og.jpg",
-      "otisk": "5c2056f928d2883e",
+      "otisk": "2c4f141310272874",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs": "fa2e37f526332422"
       },
@@ -67,7 +67,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T11:44:46.085Z",
+  "vyrenderovano": "2026-12-05T12:32:05.407Z",
   "clanek": "apps/web/app/clanek/_articles/profil-ludovit-odor/index.md",
   "titulekClanku": "Jeho úřednické vládě poslanci nedali důvěru. O rok později dostal v eurovolbách nejvíc kroužků ze všech kandidátů",
   "texty": {

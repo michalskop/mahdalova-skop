@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/images/cover-og.jpg",
-      "otisk": "aca55834132cd342",
+      "otisk": "fae14134eb4dda38",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/_cover_pipeline/cover.config.cjs": "5d5126002286db9f"
       },
@@ -67,7 +67,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T11:45:33.795Z",
+  "vyrenderovano": "2026-12-05T12:32:44.041Z",
   "clanek": "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/index.md",
   "titulekClanku": "Vyhodil Babiše z vlády. O pět měsíců později dostalo ANO ve volbách čtyřikrát víc hlasů než jeho ČSSD",
   "texty": {

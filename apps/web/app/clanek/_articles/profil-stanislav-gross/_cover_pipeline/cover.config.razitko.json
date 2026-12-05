@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-og.jpg",
-      "otisk": "6c6882a572d18369",
+      "otisk": "a6052075b2cbec41",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "46162d68875b7c09"
       },
@@ -67,7 +67,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T11:42:21.630Z",
+  "vyrenderovano": "2026-12-05T12:30:08.693Z",
   "clanek": "apps/web/app/clanek/_articles/profil-stanislav-gross/index.md",
   "titulekClanku": "Nejmladší český premiér a jeho „křišťálově čisté peníze“: po odchodu z politiky zázračně zbohatl, brzy krutě zemřel",
   "texty": {
