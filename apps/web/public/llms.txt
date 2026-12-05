@@ -22,8 +22,8 @@ Mahdalová & Škop je projekt datové žurnalistiky zaměřený na politické a 
 
 ### Volební analýzy a modely
 - [Glosa: Dezinformace jako nikdy](https://www.mahdalova-skop.cz/clanek/komentar-2025-01-22-dezinformace-jako-nikdy)
-- [ANO vládne ve velkých městech se sněmovní opozicí. Se SPD a Motoristy nikde](https://www.mahdalova-skop.cz/clanek/volby-cr-2026-11-04-ano-vladne-s-opozici)
-- [Jak Trump prohrál republikánům Kongres](https://www.mahdalova-skop.cz/clanek/volby-usa-2026-11-04-proc-vyhrali-demokrate)
+- [ANO vládne ve velkých městech se sněmovní opozicí. S Motoristy a SPD nikde](https://www.mahdalova-skop.cz/clanek/volby-cr-2026-11-04-ano-vladne-s-opozici)
+- [Velká města se přelila ke Starostům](https://www.mahdalova-skop.cz/clanek/volby-cr-2026-11-04-sila-stran-ve-mestech)
 
 ### Ekonomika a ceny
 - [Neschopenek přibylo, prostonaných dnů ubylo. Návrat karenční doby data nepodporují](https://www.mahdalova-skop.cz/clanek/analyza-2026-09-24-navrat-karencni-doby-nedava-smysl)
@@ -37,8 +37,8 @@ Mahdalová & Škop je projekt datové žurnalistiky zaměřený na politické a 
 
 ### Dezinformace a média
 - [Glosa: Dezinformace jako nikdy](https://www.mahdalova-skop.cz/clanek/komentar-2025-01-22-dezinformace-jako-nikdy)
-- [Politici sahají na poplatky za ČT a rozhlas 35 let. Zrušit je chce poprvé vláda](https://www.mahdalova-skop.cz/clanek/kontext-2026-11-03-doba-35-let-politickych-pokusu-ochocit-media)
-- [Počet obyvatel genocidu neměří. Proč neobstojí graf, podle kterého v Gaze o genocidu nejde](https://www.mahdalova-skop.cz/clanek/explainer-2026-10-30-pocet-obyvatel-genocidu-nemeri)
+- [Do politiky vstoupil jako kritik politiků. Poslanecká imunita ho teď drží mimo soudní síň](https://www.mahdalova-skop.cz/clanek/profil-andrej-babis)
+- [Šest z deseti dotázaných z britských médií obtěžování nenahlásilo. Případ Russella Branda ukazuje proč](https://www.mahdalova-skop.cz/clanek/kontext-2026-11-10-mlceni-za-kamerou-brand)
 
 ### Vzdělávání a společnost
 - [Vučić voliče neztratil. Porazila ho sjednocená opozice a vyšší účast](https://www.mahdalova-skop.cz/clanek/volby-srbsko-2026-10-26-studenti)
@@ -49,6 +49,22 @@ Mahdalová & Škop je projekt datové žurnalistiky zaměřený na politické a 
 - [Vibe coding: když aplikaci postaví AI a nikdo neví, co je uvnitř](https://www.mahdalova-skop.cz/clanek/podcast-mahdalky-2026-03-24-ai-a-bezpecnost)
 - [Počet obyvatel genocidu neměří. Proč neobstojí graf, podle kterého v Gaze o genocidu nejde](https://www.mahdalova-skop.cz/clanek/explainer-2026-10-30-pocet-obyvatel-genocidu-nemeri)
 - [Komu prezidenti dávají medaile: Klaus politickým vězňům, Zeman podnikatelům](https://www.mahdalova-skop.cz/clanek/analyza-2026-10-28-statni-vyznamenani-komu)
+
+### Jací jsme byli, jací jsme (1989 × 2026)
+- [Rozcestník speciálu](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026)
+- [Přehled](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/prehled)
+- [Rodina](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/rodina)
+- [Zdraví a délka života](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/zdravi)
+- [Duševní zdraví](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/dusevni-zdravi)
+- [Vzdělávání](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/vzdelavani)
+- [Peníze](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/penize)
+- [Bydlení](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/bydleni)
+- [Doprava](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/doprava)
+- [Ovzduší](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/ovzdusi)
+- [Kriminalita a bezpečnost](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/kriminalita-a-bezpecnost)
+- [Politika](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/politika)
+- [Svoboda](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/svoboda)
+- [Volný čas a spotřeba](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/volny-cas)
 
 ## Kontakt
 

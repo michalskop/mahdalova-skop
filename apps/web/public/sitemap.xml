@@ -31,6 +31,89 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/prehled</loc>
+    <lastmod>2026-11-17T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/rodina</loc>
+    <lastmod>2026-11-17T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/zdravi</loc>
+    <lastmod>2026-11-17T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/dusevni-zdravi</loc>
+    <lastmod>2026-11-17T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/vzdelavani</loc>
+    <lastmod>2026-11-17T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/penize</loc>
+    <lastmod>2026-11-17T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/bydleni</loc>
+    <lastmod>2026-11-17T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/doprava</loc>
+    <lastmod>2026-11-17T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/ovzdusi</loc>
+    <lastmod>2026-11-17T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/kriminalita-a-bezpecnost</loc>
+    <lastmod>2026-11-17T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/politika</loc>
+    <lastmod>2026-11-17T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/svoboda</loc>
+    <lastmod>2026-11-17T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/volny-cas</loc>
+    <lastmod>2026-11-17T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.mahdalova-skop.cz/clanek/analyza-2024-10-10-digitalizace-stavebniho-rizeni-analyza-prvnich-dostupnych-dat</loc>
     <lastmod>2024-10-10T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -213,6 +296,12 @@
   <url>
     <loc>https://www.mahdalova-skop.cz/clanek/analyza-2026-10-31-osadnici-na-zapadnim-brehu</loc>
     <lastmod>2026-10-31T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein</loc>
+    <lastmod>2026-11-09T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -541,6 +630,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/kontext-2026-11-10-mlceni-za-kamerou-brand</loc>
+    <lastmod>2026-11-10T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.mahdalova-skop.cz/clanek/mandaty-2024-10-31-ctyrkoalice-by-se-nad-vodou-drzela-jen-stezi</loc>
     <lastmod>2024-10-31T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -585,6 +680,132 @@
   <url>
     <loc>https://www.mahdalova-skop.cz/clanek/podcast-mahdalky-2026-03-24-ai-a-bezpecnost</loc>
     <lastmod>2027-03-26T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-andrej-babis</loc>
+    <lastmod>2026-11-26T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-bohuslav-sobotka</loc>
+    <lastmod>2026-05-18T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-ivan-gasparovic</loc>
+    <lastmod>2026-03-13T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-iveta-radicova</loc>
+    <lastmod>2026-05-07T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-jiri-paroubek</loc>
+    <lastmod>2026-02-23T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-jozef-moravcik</loc>
+    <lastmod>2026-01-26T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-kamala-harris</loc>
+    <lastmod>2026-01-02T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-karin-kneissl</loc>
+    <lastmod>2026-07-22T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-ludovit-odor</loc>
+    <lastmod>2026-09-10T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-michal-kovac</loc>
+    <lastmod>2026-03-04T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-mikulas-dzurinda</loc>
+    <lastmod>2026-04-10T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-milos-zeman</loc>
+    <lastmod>2026-06-15T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-mirek-topolanek</loc>
+    <lastmod>2026-09-19T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-peter-pellegrini</loc>
+    <lastmod>2026-11-09T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-petr-necas</loc>
+    <lastmod>2026-04-29T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-robert-fico</loc>
+    <lastmod>2026-10-15T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-rudolf-schuster</loc>
+    <lastmod>2026-10-23T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-stanislav-gross</loc>
+    <lastmod>2026-02-04T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-vaclav-havel</loc>
+    <lastmod>2026-10-07T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-vaclav-klaus</loc>
+    <lastmod>2026-07-03T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-vladimir-meciar</loc>
+    <lastmod>2026-02-13T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -853,7 +1074,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/volby-cr-2026-10-31-spd-prispevek-na-mandat</loc>
+    <lastmod>2026-10-31T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/volby-cr-2026-11-02-senat-pojistka-demokracie</loc>
+    <lastmod>2026-11-02T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.mahdalova-skop.cz/clanek/volby-cr-2026-11-04-ano-vladne-s-opozici</loc>
+    <lastmod>2026-11-04T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/volby-cr-2026-11-04-sila-stran-ve-mestech</loc>
     <lastmod>2026-11-04T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
