@@ -23,6 +23,15 @@ const BARVY = {
   ametyst: ['#351040', '#ffcf02'], teal: ['#023440', '#ffcf02'], vinova: ['#431320', '#ffcf02'],
   cokolada: ['#24150b', '#f76800'], kralovska: ['#272a59', '#ffcf02'], smaragd: ['#042319', '#4fd6b4'],
   koralova: ['#7d1810', '#ffcf02'], navy: ['#101432', '#de1743'],
+  // pestřejší střední odstíny (Kateřina 5. 12. 2026), stejné jako BARVY_PROFILU v kresby.ts
+  losos: ['#c93020', '#fff7d9'],
+  karmin: ['#a81134', '#ffcf02'],
+  ruzova: ['#a03250', '#ffcf02'],
+  purpur: ['#9f319e', '#fff7d9'],
+  oranzova: ['#994800', '#fff7d9'],
+  modra: ['#4a51ab', '#ffcf02'],
+  tyrkys: ['#06677d', '#fff7d9'],
+  zelena: ['#0b6b4e', '#fff7d9'],
 };
 
 // Portrét pro text vlevo (pro text vpravo se X zrcadlí): X = střed obličeje, temeno = y temene na plátně,
@@ -162,7 +171,7 @@ const KRESBA = {
   homepage: { S: 1060, x: 560, y: 170 },
   square: { S: 1000, x: 260, y: 230 },
   instagram: { S: 1050, x: 160, y: 380 },
-  story: { S: 1100, x: -10, y: 430 },
+  story: { S: 1000, x: 40, y: 570 },
   og: { S: 760, x: 540, y: -20 },
 };
 const TEXT_KRESBA = {

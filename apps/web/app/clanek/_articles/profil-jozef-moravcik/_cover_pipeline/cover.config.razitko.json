@@ -54,22 +54,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-jozef-moravcik/images/cover-story.jpg",
-      "otisk": "3cf6ea3a69b664c1",
+      "otisk": "ba4cb9b1b698911c",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "6ceda18daffbf457"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "podtitulek: podklad pod textem (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T11:01:45.144Z",
+  "vyrenderovano": "2026-12-05T11:42:53.187Z",
   "clanek": "apps/web/app/clanek/_articles/profil-jozef-moravcik/index.md",
   "titulekClanku": "Pomohl sesadit Mečiara a převzal po něm vládu. O devět měsíců později mu ji vracel zpátky",
   "texty": {

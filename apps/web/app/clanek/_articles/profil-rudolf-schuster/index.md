@@ -8,12 +8,12 @@ excerpt: "Rudolf Schuster byl komunistickým funkcionářem v Košicích až do 
 filter: ["kontext"]
 tags: ["profily", "Rudolf Schuster", "Slovensko", "Košice", "Vladimír Mečiar", "Mikuláš Dzurinda", "prezidenti", "přímá volba prezidenta", "KSČ", "NATO"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-square-v2.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-instagram-v2.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-story-v2.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-homepage-v3.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-homepage-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-og-v3.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-square-v3.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-instagram-v3.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-rudolf-schuster/cover-story-v3.jpg"
 ---
 
 Rudolfu Schusterovi je 92 let. Na novoroční oběd, který prezident Peter Pellegrini pořádá pro své předchůdce, přišel v [lednu 2026](https://www.tasr.sk/tasr-clanok/TASR:2026011300000355) spolu s Ivanem Gašparovičem, Andrejem Kiskou a Zuzanou Čaputovou. Patří k politikům, kteří vedli totéž město za komunistů i po nich, a k mála lidem, kteří ve vrcholné funkci zažili rok 1989 i vstup Slovenska do NATO.

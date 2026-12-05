@@ -14,7 +14,7 @@ const STRANA = 'vpravo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se d
 module.exports = kresba(__dirname, {
   strana: STRANA,
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/dolly-parton.png',
-  barva: 'vinova',
+  barva: 'ruzova',
   zeme: 'USA',
   uprava: {
     // text vždy na čistém pozadí, bez podkladu (Kateřina 5. 12. 2026: „stejně jako Kneissl a ostatní“)

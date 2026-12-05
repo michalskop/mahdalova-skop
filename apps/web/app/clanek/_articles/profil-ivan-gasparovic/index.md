@@ -8,12 +8,12 @@ excerpt: "Ivan Gašparovič řídil slovenský parlament v letech, kdy Mečiarov
 filter: ["kontext"]
 tags: ["profily", "Ivan Gašparovič", "Slovensko", "Vladimír Mečiar", "HZDS", "Robert Fico", "Smer", "Jozef Čentéš", "Ústavní soud", "prezidenti"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-square-v2.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-instagram-v2.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-story-v2.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-homepage-v3.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-homepage-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-og-v3.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-square-v3.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-instagram-v3.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-ivan-gasparovic/cover-story-v3.jpg"
 ---
 
 Jozef Čentéš se generálním prokurátorem Slovenska nikdy nestal, přestože ho Národní rada v roce 2011 do funkce zvolila. Prezident Ivan Gašparovič ho 28. prosince 2012 odmítl jmenovat. Ústavní soud 4. prosince 2014 rozhodl, že tím [porušil Čentéšovo právo na přístup k veřejným funkcím](https://www.najpravo.sk/clanky/oficialny-vyrok-o-poruseni-zakladnych-prav-doc-jozefa-centesa-phd.html) (nález sp. zn. I. ÚS 397/2014), jeho rozhodnutí zrušil a Kanceláři prezidenta uložil zaplatit Čentéšovi 60 000 eur. Gašparovič tehdy už půl roku nebyl v úřadu. Na rozhodnutí přišel osobně a označil ho za prohru občanů v boji s korupcí.

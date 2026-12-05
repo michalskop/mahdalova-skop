@@ -11,6 +11,6 @@ const STRANA = 'vpravo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se d
 module.exports = kresba(__dirname, {
   strana: STRANA,
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/stanislav-gross.png',
-  barva: 'cokolada',
+  barva: 'oranzova',
   zeme: 'Česko',
 });

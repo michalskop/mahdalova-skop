@@ -8,12 +8,12 @@ excerpt: "Bohuslav Sobotka vedl v letech 2014–2017 vládu, za které vznikl re
 filter: ["kontext"]
 tags: ["profily", "Bohuslav Sobotka", "Česko", "ČSSD", "Andrej Babiš", "Miloš Zeman", "střet zájmů", "vláda", "OKD", "premiéři"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-square-v2.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-instagram-v2.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-story-v2.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-homepage-v3.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-homepage-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-og-v3.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-square-v3.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-instagram-v3.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-story-v3.jpg"
 ---
 
 Andrej Babiš je od prosince 2025 znovu předsedou české vlády. Muž, který ho v květnu 2017 jako premiér nechal odvolat z ministerstva financí, se z veřejného života stáhl před osmi lety. Bohuslav Sobotka podle [Blesku z března 2026](https://www.blesk.cz/clanek/830907) pracuje jako manažer v české firmě BTL, která vyrábí zdravotnickou techniku, a sám zdůrazňuje, že jde o soukromý sektor bez lobbingu.

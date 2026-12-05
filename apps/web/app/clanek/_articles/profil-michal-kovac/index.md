@@ -8,12 +8,12 @@ excerpt: "Michal Kováč pomohl Vladimíru Mečiarovi k moci a jako první prezi
 filter: ["kontext"]
 tags: ["profily", "Michal Kováč", "Slovensko", "Vladimír Mečiar", "HZDS", "SIS", "Ivan Lexa", "Mečiarovy amnestie", "prezidenti", "justice"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-square-v2.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-instagram-v2.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-story-v2.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-homepage-v3.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-homepage-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-og-v3.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-square-v3.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-instagram-v3.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michal-kovac/cover-story-v3.jpg"
 ---
 
 Bratislavský městský soud 21. října 2025 poprvé sestavil senát, který může soudit únos syna prvního slovenského prezidenta. Případ na to čekal od roku 2017. Část spisu je utajená, a soud proto potřeboval přísedící s bezpečnostní prověrkou na stupeň přísně tajné. Národní bezpečnostní úřad je čtyřem přísedícím vydal až v létě 2025. Termín hlavního líčení předseda senátu Karol Posluch tehdy [stanovit nechtěl, dokud se přísedící neseznámí se spisem](https://www.noviny.sk/krimi/1124071-senat-je-zlozeny-kauza-unosu-michala-kovaca-mladsieho-moze-ist-pred-sud). Mezi obžalovanými je bývalý ředitel Slovenské informační služby (SIS) Ivan Lexa.

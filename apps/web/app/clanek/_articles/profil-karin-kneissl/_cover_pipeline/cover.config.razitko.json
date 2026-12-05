@@ -2,14 +2,14 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-homepage.jpg",
-      "otisk": "f1c5e22004c830fb",
+      "otisk": "f731aee885ba3e37",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "9385eaf07ed03544"
+        "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "c5c4d7caca6b6848"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [
-          "motiv zabírá 7 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+          "motiv zabírá 6 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
         ],
         "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
@@ -17,9 +17,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-og.jpg",
-      "otisk": "55feb2c944d13528",
+      "otisk": "11eb8db1ed4d0174",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "9385eaf07ed03544"
+        "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "c5c4d7caca6b6848"
       },
       "kontrola": {
         "chyby": [],
@@ -30,9 +30,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-square.jpg",
-      "otisk": "d6de841ddc1f247a",
+      "otisk": "de0e61e894c5be72",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "9385eaf07ed03544"
+        "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "c5c4d7caca6b6848"
       },
       "kontrola": {
         "chyby": [],
@@ -43,9 +43,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-instagram.jpg",
-      "otisk": "731342c82545a873",
+      "otisk": "87c227dce475a5c5",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "9385eaf07ed03544"
+        "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "c5c4d7caca6b6848"
       },
       "kontrola": {
         "chyby": [],
@@ -56,22 +56,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-story.jpg",
-      "otisk": "13ffd0c57b2b8e96",
+      "otisk": "ac68cb47e9b7facc",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "9385eaf07ed03544"
+        "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "c5c4d7caca6b6848"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "podtitulek: podklad pod textem (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T11:01:56.222Z",
+  "vyrenderovano": "2026-12-05T11:43:09.583Z",
   "clanek": "apps/web/app/clanek/_articles/profil-karin-kneissl/index.md",
   "titulekClanku": "Rakouská ministryně tančila na své svatbě s Putinem. Nakonec přesídlila do Ruska, ale štěstí tam nenašla",
   "texty": {

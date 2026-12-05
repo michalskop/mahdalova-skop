@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-homepage.jpg",
-      "otisk": "aa7bd0a2fc824384",
+      "otisk": "303ab7b57e09b0cd",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "f12f9c499976cc96"
+        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "65721b565bc5e7ae"
       },
       "kontrola": {
         "chyby": [],
@@ -17,9 +17,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-og.jpg",
-      "otisk": "ed737f8c8d8a61f7",
+      "otisk": "a490730fa92fb9e0",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "f12f9c499976cc96"
+        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "65721b565bc5e7ae"
       },
       "kontrola": {
         "chyby": [],
@@ -30,9 +30,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-square.jpg",
-      "otisk": "75dd7ad35a472df8",
+      "otisk": "9362178dc30ce865",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "f12f9c499976cc96"
+        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "65721b565bc5e7ae"
       },
       "kontrola": {
         "chyby": [],
@@ -43,9 +43,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-instagram.jpg",
-      "otisk": "bb016f45ecc4eab3",
+      "otisk": "91def94093f357b2",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "f12f9c499976cc96"
+        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "65721b565bc5e7ae"
       },
       "kontrola": {
         "chyby": [],
@@ -56,22 +56,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-story.jpg",
-      "otisk": "c7c5170d1f878b96",
+      "otisk": "0cf51f24a8e29c9c",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "f12f9c499976cc96"
+        "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "65721b565bc5e7ae"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "podtitulek: podklad pod textem (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T11:02:33.194Z",
+  "vyrenderovano": "2026-12-05T11:43:58.362Z",
   "clanek": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/index.md",
   "titulekClanku": "Řídil Mečiarův parlament, pak Mečiara porazil v prezidentské volbě. Zvoleného generálního prokurátora odmítl jmenovat",
   "texty": {

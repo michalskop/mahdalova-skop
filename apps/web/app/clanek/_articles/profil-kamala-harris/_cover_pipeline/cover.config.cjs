@@ -11,6 +11,6 @@ const STRANA = 'vlevo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se do
 module.exports = kresba(__dirname, {
   strana: STRANA,
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/kamala-harris.png',
-  barva: 'kralovska',
+  barva: 'modra',
   zeme: 'USA',
 });

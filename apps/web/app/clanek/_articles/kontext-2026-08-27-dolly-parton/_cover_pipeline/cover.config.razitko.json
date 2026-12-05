@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-homepage.jpg",
-      "otisk": "a319bbcb5f455da6",
+      "otisk": "a6883c1bec622773",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6ca88b7e763fec5f"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "8b5b2bbf417c20a1"
       },
       "kontrola": {
         "chyby": [],
@@ -15,9 +15,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-og.jpg",
-      "otisk": "a072c9b5162b771b",
+      "otisk": "84ebdecb5aecde1d",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6ca88b7e763fec5f"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "8b5b2bbf417c20a1"
       },
       "kontrola": {
         "chyby": [],
@@ -28,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-square.jpg",
-      "otisk": "9b8cd038ec185d00",
+      "otisk": "1040c2f22ed8a945",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6ca88b7e763fec5f"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "8b5b2bbf417c20a1"
       },
       "kontrola": {
         "chyby": [],
@@ -41,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-instagram.jpg",
-      "otisk": "3ea2edbd3def58cc",
+      "otisk": "ebde666396d5ab43",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6ca88b7e763fec5f"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "8b5b2bbf417c20a1"
       },
       "kontrola": {
         "chyby": [],
@@ -54,9 +54,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-story.jpg",
-      "otisk": "8ebd878bf6820fcc",
+      "otisk": "3f71fbfb9451d7dc",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6ca88b7e763fec5f"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "8b5b2bbf417c20a1"
       },
       "kontrola": {
         "chyby": [],
@@ -67,7 +67,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T11:09:20.939Z",
+  "vyrenderovano": "2026-12-05T11:46:08.885Z",
   "clanek": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/index.md",
   "titulekClanku": "Vyrostla s otcem, který neuměl číst. Dětem pak poslala přes 300 milionů knih",
   "texty": {
