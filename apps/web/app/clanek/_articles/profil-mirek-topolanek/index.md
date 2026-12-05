@@ -90,4 +90,4 @@ Otevřená zůstává i otázka, co bývalý premiér smí dělat po odchodu z �
 
 **Aktualizováno k 30. listopadu 2026:** [Rejstříkový výpis](https://or.justice.cz/ias/ui/rejstrik-$osoba?jmeno=Mirek&prijmeni=Topol%C3%A1nek&datumNarozeni=15.05.1956&typHledani=STARTS_WITH) k Topolánkovu jménu uváděl k 28. listopadu 2026 sedm platných zápisů v Česku. Kromě funkcí popsaných výše je mezi nimi i zápis jako statutárního orgánu firmy TopTal21.
 
-<RelatedArticles heading="🔻🔻🔻" slugs={["analyza-2026-09-24-navrat-karencni-doby-nedava-smysl","profil-jiri-paroubek","analyza-2026-09-04-kdo-smi-k-ministrovi","profil-vaclav-klaus","profil-petr-necas","profil-jan-fischer"]} />
+<RelatedArticles heading="🔻🔻🔻" slugs={["analyza-2026-09-24-navrat-karencni-doby-nedava-smysl","profil-jiri-paroubek","analyza-2026-09-04-kdo-smi-k-ministrovi","profil-petr-necas"]} />

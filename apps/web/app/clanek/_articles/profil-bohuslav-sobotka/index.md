@@ -24,7 +24,7 @@ Tenhle profil sleduje, jak se k moci dostal politik, který vstoupil do ČSSD v 
 
 ## Ministrem financí byl ve třiceti, na prodej OKD se ho ptali i jako premiéra
 
-<RelatedArticles preset="sidebar" position="right" heading="🔻🔻🔻" slugs={["profil-vladimir-spidla","profil-jiri-paroubek","kontext-2025-07-01-profil-karin-kneissl"]} />Bohuslav Sobotka se narodil 23. října 1971 v Telnici u Brna. Do sociální demokracie vstoupil [v prosinci 1989](https://vlada.gov.cz/cz/clenove-vlady/premier/zivotopis/bohuslav-sobotka-115457/), krátce po osmnáctých narozeninách. Přihlášku podle vlastního vyprávění podepsal cestou na sraz fanoušků sci-fi. V roce 1990 spoluzakládal Mladé sociální demokraty, práva vystudoval na Masarykově univerzitě v roce 1995.
+<RelatedArticles preset="sidebar" position="right" heading="🔻🔻🔻" slugs={["profil-jiri-paroubek","profil-stanislav-gross","profil-petr-necas"]} />Bohuslav Sobotka se narodil 23. října 1971 v Telnici u Brna. Do sociální demokracie vstoupil [v prosinci 1989](https://vlada.gov.cz/cz/clenove-vlady/premier/zivotopis/bohuslav-sobotka-115457/), krátce po osmnáctých narozeninách. Přihlášku podle vlastního vyprávění podepsal cestou na sraz fanoušků sci-fi. V roce 1990 spoluzakládal Mladé sociální demokraty, práva vystudoval na Masarykově univerzitě v roce 1995.
 
 Do Sněmovny ho voliči z jižní Moravy poprvé poslali v roce 1996, ve 25 letech. Zůstal v ní skoro 22 let. V červenci 2002 se stal ministrem financí a místopředsedou vlády a úřad držel ve třech vládách po sobě, Vladimíra Špidly, Stanislava Grosse a Jiřího Paroubka, až do září 2006.
 
@@ -96,4 +96,4 @@ Z pravidel, která vznikla za Sobotkovy vlády, platí dál registr smluv i [zá
 
 **Aktualizováno k 30. listopadu 2026:** Zákaz vlastnit média i zákaz zakázek a dotací pro firmy členů vlády obsahuje i [znění zákona o střetu zájmů](https://www.zakonyprolidi.cz/cs/2006-159) platné od 1. listopadu 2026. Jeroným Tejc je podle [webu vlády](https://vlada.gov.cz/cz/vlada/) k 29. listopadu 2026 dál ministrem spravedlnosti.
 
-<RelatedArticles heading="🔻🔻🔻" slugs={["profil-vladimir-spidla","profil-jiri-paroubek","profil-stanislav-gross","profil-petr-necas","profil-jiri-rusnok","volby-cr-2025-10-08-presuny-volicu-2021-2025"]} />
+<RelatedArticles heading="🔻🔻🔻" slugs={["profil-jiri-paroubek","profil-stanislav-gross","profil-petr-necas","volby-cr-2025-10-08-presuny-volicu-2021-2025"]} />

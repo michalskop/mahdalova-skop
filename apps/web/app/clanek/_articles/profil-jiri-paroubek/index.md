@@ -84,4 +84,4 @@ Výsledky voleb 2024 a 2025 ukazují, že voliči sociální demokracie zkratku 
 
 **Aktualizováno k 30. listopadu 2026:** Podle rejstříku politických stran ministerstva vnitra Paroubek stranu dál vede, zápis ze 17. února 2024 platí. V obchodním rejstříku je [zapsaný ve vedení spolku Nespokojení](https://or.justice.cz/ias/ui/rejstrik-$osoba?jmeno=Ji%C5%99%C3%AD&prijmeni=Paroubek&datumNarozeni=21.08.1952&typHledani=STARTS_WITH) a Společnosti Willyho Brandta a Bruno Kreiskyho.
 
-<RelatedArticles heading="🔻🔻🔻" slugs={["volby-cr-2025-10-08-presuny-volicu-2021-2025","europarlament-2024-12-23-kdo-hlasuje-pro-rusky","volby-cr-2025-10-04-nejvetsi-prekvapeni-voleb-2025","profil-stanislav-gross","profil-jan-fischer","kontext-2025-07-01-profil-karin-kneissl"]} />
+<RelatedArticles heading="🔻🔻🔻" slugs={["volby-cr-2025-10-08-presuny-volicu-2021-2025","europarlament-2024-12-23-kdo-hlasuje-pro-rusky","volby-cr-2025-10-04-nejvetsi-prekvapeni-voleb-2025","profil-stanislav-gross","kontext-2025-07-01-profil-karin-kneissl"]} />
