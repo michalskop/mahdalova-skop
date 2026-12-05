@@ -83,7 +83,7 @@ export const KRESBY: Record<string, Kresba> = {
   'profil-ludovit-odor': { kresba: 'ludovit-odor', barva: 'teal', text: 'vlevo' },
   'profil-luiz-inacio-lula-da-silva': { kresba: 'lula-da-silva', barva: 'koralova', text: 'vlevo' },
   'profil-michal-kovac': { kresba: 'michal-kovac', barva: 'navy', text: 'vlevo' },
-  'profil-mikulas-dzurinda': { kresba: 'mikulas-dzurinda', barva: 'tyrkys', text: 'vlevo' },
+  'profil-mikulas-dzurinda': { kresba: 'mikulas-dzurinda-v2', barva: 'tyrkys', text: 'vpravo' },
   'profil-milos-zeman': { kresba: 'milos-zeman', barva: 'koralova', text: 'vlevo' },
   'profil-mirek-topolanek': { kresba: 'mirek-topolanek-v2', barva: 'smaragd', text: 'vlevo' },
   'profil-nicolas-sarkozy': { kresba: 'nicolas-sarkozy', barva: 'navy', text: 'vlevo' },

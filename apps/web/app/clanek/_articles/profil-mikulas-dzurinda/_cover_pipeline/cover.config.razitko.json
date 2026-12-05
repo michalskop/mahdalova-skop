@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/images/cover-homepage.jpg",
-      "otisk": "e29f4ea25aee5074",
+      "otisk": "97d9fb0e399189e7",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "9a917a289181a46e"
+        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "d501c65eafc45fbe"
       },
       "kontrola": {
         "chyby": [],
@@ -15,9 +15,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/images/cover-og.jpg",
-      "otisk": "cd51a5acbcd7efea",
+      "otisk": "499f70771a8d4107",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "9a917a289181a46e"
+        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "d501c65eafc45fbe"
       },
       "kontrola": {
         "chyby": [],
@@ -28,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/images/cover-square.jpg",
-      "otisk": "8f8c7651a1bbd2d5",
+      "otisk": "dcd3cab1d2ea25b5",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "9a917a289181a46e"
+        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "d501c65eafc45fbe"
       },
       "kontrola": {
         "chyby": [],
@@ -41,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/images/cover-instagram.jpg",
-      "otisk": "ac2e55b7a381915f",
+      "otisk": "6501dcaab38a168e",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "9a917a289181a46e"
+        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "d501c65eafc45fbe"
       },
       "kontrola": {
         "chyby": [],
@@ -54,9 +54,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/images/cover-story.jpg",
-      "otisk": "32d94b31171ebbb4",
+      "otisk": "9775952b354197e6",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "9a917a289181a46e"
+        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "d501c65eafc45fbe"
       },
       "kontrola": {
         "chyby": [],
@@ -67,7 +67,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T11:44:30.115Z",
+  "vyrenderovano": "2026-12-05T11:57:09.990Z",
   "clanek": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/index.md",
   "titulekClanku": "Dovedl Slovensko do NATO i Evropské unie. Otázky po penězích své strany nikdy úplně nezodpověděl",
   "texty": {
