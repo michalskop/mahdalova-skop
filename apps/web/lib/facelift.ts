@@ -1,5 +1,6 @@
 // NÁHLED faceliftu (12/2026): který návrh se na webu ukazuje.
 //  'kleanity' – střídání bloků, práce s obrazem, skandinávský minimalismus (inspirace šablonou Kleanity)
 //  'ct'       – bloky rubrik s nadpisem nahoře, karty bez rámečků (inspirace ČT Art)
+//  'newyorker' – patkové titulky, nadtitulky malými verzálkami, perexy kurzívou, jemné linky (inspirace New Yorker)
 //  'off'      – dosavadní web
-export const FACELIFT: 'kleanity' | 'ct' | 'off' = 'kleanity';
+export const FACELIFT: 'newyorker' | 'kleanity' | 'ct' | 'off' = 'newyorker';

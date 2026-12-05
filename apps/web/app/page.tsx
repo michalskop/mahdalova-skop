@@ -11,6 +11,8 @@ import LeadK from '@/components/frontpage/kleanity/LeadK';
 import SectionK from '@/components/frontpage/kleanity/SectionK';
 import AboutK from '@/components/frontpage/kleanity/AboutK';
 import QuotesK from '@/components/frontpage/kleanity/QuotesK';
+import { Mast, TopNY, Row4NY, SplitNY } from '@/components/frontpage/newyorker/HomeNY';
+import QuotesNY from '@/components/frontpage/newyorker/QuotesNY';
 
 // NÁHLED faceliftu (12/2026), přepínač v lib/facelift.ts:
 //  'ct'       – bloky rubrik s nadpisem nahoře, karty bez rámečků (inspirace ČT Art)
@@ -49,7 +51,7 @@ export default async function HomePage() {
     ([] as string[]).concat(a.filter ?? []).some((f) => f.toLowerCase() === name);
   const articles = (await getArticles(1000))
     .filter((a) => !a.tags?.includes("volby") && !inRubric(a, "kontext") && !inRubric(a, "podcast") && !inSpecial(a))
-    .slice(0, 8);
+    .slice(0, 12); // 12: varianta New Yorker ukazuje 5 v seznamu + 4 v „Další analýzy“ + hlavní článek
   const articles_contexts = await getArticles(8, "kontext");
   const articles_podcasts = await getArticles(8, "podcast");
 
@@ -90,6 +92,31 @@ export default async function HomePage() {
     : selectionFirst
       ? [selectionHero, electionsHero]
       : [electionsHero, selectionHero];
+
+  if (FACELIFT === 'newyorker') {
+    // Nejnovější článek z Výběru i Voleb je uprostřed úvodní mřížky; nikde se neopakuje.
+    const lead = selectionFirst ? articles[0] : articles_elections[0];
+    const restSelection = selectionFirst ? articles.slice(1) : articles;
+    const restElections = selectionFirst ? articles_elections : articles_elections.slice(1);
+    const newsletter = 'https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088';
+    return (
+      <Container size="lg" bg="#ffffff" maw="1200px" w="100%" p={0} m="0 auto">
+        <Mast />
+        {lead ? (
+          <TopNY lead={lead} latest={restSelection.slice(0, 5)} side={restElections.slice(0, 3)}
+            sideTitle="Volby" sideHref="/tag/volby" sideSkip="volby" />
+        ) : null}
+        <SpecialsHero sectionLink="/specialy" variant="ny" />
+        <Row4NY title="Kontext" href="/kontext" articles={articles_contexts} more="Celý Kontext" />
+        <SubscribeNewsletter actionUrl={newsletter} />
+        <div style={{ height: 40 }} />
+        <SplitNY title="Volby" href="/tag/volby" articles={restElections.slice(3)} more="Všechno o volbách" skip="volby" />
+        <Row4NY title="Další analýzy" href="/vyber" articles={restSelection.slice(5)} more="Všechny články" />
+        <Row4NY title="Podcasty" href="/podcasty" articles={articles_podcasts} more="Všechny díly" skip="podcast" />
+        <QuotesNY />
+      </Container>
+    );
+  }
 
   if (FACELIFT === 'kleanity') {
     // Nejnovější článek z Výběru i Voleb jde nahoru jako velký obraz; v bloku se pak neopakuje.

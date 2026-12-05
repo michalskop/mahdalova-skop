@@ -250,6 +250,24 @@
   }
 }
 
+/* NÁHLED facelift (New Yorker): mezititulky patkovým písmem, citace jako vytažený
+   citát mezi linkami (kurzíva, patkové písmo, uprostřed). */
+.facelift-ny .markdown-content h2,
+.facelift-ny .markdown-content h3 {
+  font-family: var(--mantine-font-family);
+  color: #111;
+}
+.facelift-ny .markdown-content blockquote {
+  margin: 32px auto;
+  padding: 20px 8px;
+  border-top: 1px solid #111;
+  border-bottom: 1px solid #111;
+  font-family: var(--mantine-font-family);
+  font-style: italic;
+  font-size: 1.2em;
+  text-align: center;
+}
+
 /* NÁHLED facelift (Kleanity): citace v článku jako světle šedé pole s tenkou linkou. */
 .facelift-k .markdown-content blockquote {
   margin: 28px 0;

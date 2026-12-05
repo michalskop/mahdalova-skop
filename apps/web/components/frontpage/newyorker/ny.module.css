@@ -1,0 +1,234 @@
+/* NÁHLED faceliftu „New Yorker“: bílý papír, černý inkoust, patkové titulky,
+   nadtitulky malými verzálkami v jedné akcentové barvě (karmínová), perexy kurzívou,
+   jemné linky mezi sloupci a sekcemi. */
+
+/* proměnné na každém kořenovém bloku (tiráž, úvodní mřížka, sekce) */
+.page,
+.mast,
+.top,
+.section {
+  --ink: #111111;
+  --muted: #5f5f5f;
+  --rule: #d6d6d6;
+  --accent: var(--mantine-color-brand-6);
+  --serif: var(--mantine-font-family);
+  --sans: var(--mantine-font-family-headings);
+  color: var(--ink);
+}
+
+/* ── tiráž nahoře ── */
+.mast {
+  text-align: center;
+  padding: 40px 24px 0;
+}
+.mastName {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(1.9rem, 6vw, 4.6rem);
+  white-space: nowrap;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.mastName span { color: var(--accent); }
+.mastRule {
+  margin: 22px auto 0;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  height: 4px;
+  max-width: 1120px;
+}
+.mastLine {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 12px 0 0;
+}
+
+/* ── společné prvky teaseru ── */
+.kicker {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  text-decoration: none;
+}
+.kicker:hover { text-decoration: underline; }
+.hl {
+  margin: 6px 0 0;
+  font-family: var(--serif);
+  font-weight: 700;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.hl a { color: inherit; text-decoration: none; }
+.hl a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.dek {
+  margin: 8px 0 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: #333;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.by {
+  margin-top: 10px;
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.by time { color: var(--muted); font-weight: 500; margin-left: 8px; white-space: nowrap; }
+.img { display: block; aspect-ratio: 5 / 4; overflow: hidden; background: #eee; }
+.img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity 0.3s ease; }
+.img:hover img { opacity: 0.9; }
+
+/* ── úvodní mřížka: seznam | hlavní článek | sloupec ── */
+.top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr) minmax(0, 1fr);
+  max-width: 1120px;
+  margin: 28px auto 0;
+  padding: 0 24px 48px;
+}
+.top > * { padding: 0 24px; }
+.top > * + * { border-left: 1px solid var(--rule); }
+.top > :first-child { padding-left: 0; }
+.top > :last-child { padding-right: 0; }
+
+.colLabel {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--ink);
+  margin-bottom: 4px;
+}
+.listItem { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+.listItem:last-child { border-bottom: 0; }
+.listItem .hl { font-size: 1.02rem; line-height: 1.3; }
+.listItem .by { margin-top: 6px; }
+
+.lead { text-align: center; }
+.lead .hl { font-size: clamp(1.9rem, 3vw, 2.6rem); line-height: 1.1; margin-top: 14px; letter-spacing: -0.01em; }
+.lead .dek { font-size: 18px; -webkit-line-clamp: 4; margin-top: 12px; }
+.lead .kicker { margin-top: 18px; }
+
+.side .item + .item { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--rule); }
+.side .hl { font-size: 1.1rem; line-height: 1.25; }
+.side .img { margin: 10px 0 10px; }
+
+/* ── sekce s nadpisem uprostřed mezi linkami ── */
+.section { max-width: 1120px; margin: 0 auto; padding: 8px 24px 56px; }
+.sectionHead {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 8px 0 28px;
+}
+.sectionHead::before,
+.sectionHead::after { content: ''; flex: 1; border-top: 1px solid var(--ink); }
+.sectionTitle {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.7rem;
+  line-height: 1;
+}
+.sectionTitle a { color: var(--ink); text-decoration: none; }
+.sectionTitle a:hover { color: var(--accent); }
+
+/* čtyři sloupce s jemnými svislými linkami */
+.row4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.row4 > * { padding: 0 20px; }
+.row4 > * + * { border-left: 1px solid var(--rule); }
+.row4 > :first-child { padding-left: 0; }
+.row4 > :last-child { padding-right: 0; }
+.row4 .hl { font-size: 1.12rem; line-height: 1.25; }
+.row4 .kicker { margin-top: 12px; }
+
+/* velký článek vlevo + seznam vpravo */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+}
+.split > * { padding: 0 28px; }
+.split > :first-child { padding-left: 0; }
+.split > :last-child { padding-right: 0; border-left: 1px solid var(--rule); }
+.split .big .hl { font-size: 1.8rem; line-height: 1.12; }
+.split .big .kicker { margin-top: 14px; }
+
+.more { text-align: center; margin-top: 32px; }
+.more a {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 3px;
+}
+.more a:hover { color: var(--accent); border-color: var(--accent); }
+
+/* ── ohlasy: jedna citace uprostřed ── */
+.quote { max-width: 760px; margin: 0 auto; text-align: center; }
+.quoteText {
+  margin: 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(1.3rem, 2.3vw, 1.75rem);
+  line-height: 1.45;
+  color: var(--ink);
+}
+.quoteNav { display: flex; justify-content: center; gap: 10px; margin-top: 20px; }
+.quoteBtn {
+  width: 34px; height: 34px; border-radius: 50%;
+  border: 1px solid var(--ink); background: #fff; color: var(--ink);
+  display: grid; place-items: center; cursor: pointer;
+}
+.quoteBtn:hover { background: var(--ink); color: #fff; }
+
+/* ── tablet / mobil ── */
+@media (max-width: 991.98px) {
+  .top { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); }
+  .top > :first-child { order: 2; padding-left: 0; padding-right: 24px; border-left: 0; }
+  .top > .lead { order: 1; grid-column: 1 / -1; padding: 0 0 28px; border-left: 0; border-bottom: 1px solid var(--rule); margin-bottom: 20px; }
+  .top > :last-child { order: 3; }
+  .row4 { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 28px; }
+  .row4 > :nth-child(3) { padding-left: 0; border-left: 0; }
+}
+@media (max-width: 767.98px) {
+  .mast { padding-top: 28px; }
+  .top { grid-template-columns: 1fr; padding: 0 16px 36px; }
+  .top > * { padding: 0 !important; border-left: 0 !important; }
+  .top > :first-child { margin-top: 8px; }
+  .top > :last-child { margin-top: 28px; }
+  .section { padding: 0 16px 40px; }
+  .row4 { grid-template-columns: 1fr; }
+  .row4 > * { padding: 0 0 22px !important; border-left: 0 !important; border-bottom: 1px solid var(--rule); }
+  .row4 > :last-child { border-bottom: 0; }
+  .split { grid-template-columns: 1fr; }
+  .split > * { padding: 0 !important; border-left: 0 !important; }
+  .split > :last-child { margin-top: 24px; }
+}

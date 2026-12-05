@@ -7,6 +7,7 @@ import { useState, useRef, useEffect, useLayoutEffect, useCallback } from 'react
 import { Arrow } from '@repo/ui/components/Arrow';
 import { IconChevronLeft, IconChevronRight } from '@tabler/icons-react';
 import artStyles from './art/art.module.css';
+import nyStyles from './newyorker/ny.module.css';
 
 const BG = '#044d5e';
 const WHITE = '#ffffff';
@@ -247,8 +248,10 @@ function animateScroll(el: HTMLElement, targetLeft: number, duration = SCROLL_DU
 /* ── SpecialsHero ─────────────────────────────────────────────────── */
 // variant 'art' = NÁHLED faceliftu (inspirace ČT Art): světlý podklad, nadpis bloku
 // nahoře jako ostatní bloky homepage, tlačítko dole; 'band' = dosavadní tyrkysový pás.
-export default function SpecialsHero({ sectionLink = '/specialy', variant = 'band' }: { sectionLink?: string; variant?: 'band' | 'art' }) {
-  const art = variant === 'art';
+// variant 'ny' = NÁHLED faceliftu (inspirace New Yorker): jako 'art', ale nadpis uprostřed mezi linkami, bílý papír.
+export default function SpecialsHero({ sectionLink = '/specialy', variant = 'band' }: { sectionLink?: string; variant?: 'band' | 'art' | 'ny' }) {
+  const art = variant === 'art' || variant === 'ny';
+  const ny = variant === 'ny';
   const [titleHovered, setTitleHovered] = useState(false);
   const [logicalPos, setLogicalPos] = useState(0);
   const [dragging, setDragging] = useState(false);
@@ -543,9 +546,25 @@ export default function SpecialsHero({ sectionLink = '/specialy', variant = 'ban
       ` }} />
 
       <Paper py={art ? undefined : 16} bg={art ? undefined : BG} radius={0}
-        className={art ? `${artStyles.section} specials-art` : undefined}
+        className={ny ? `${nyStyles.section} specials-art` : art ? `${artStyles.section} specials-art` : undefined}
         style={art ? ({ ['--rubrika' as string]: BG } as React.CSSProperties) : undefined}>
-        {art ? (
+        {ny ? (
+          <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
+            <div className={nyStyles.sectionHead} style={{ flex: 1 }}>
+              <h2 className={nyStyles.sectionTitle}><a href={sectionLink}>Speciály</a></h2>
+            </div>
+            <div className={artStyles.arrows} style={{ paddingTop: 0 }}>
+              <button type="button" className={nyStyles.quoteBtn} aria-label="Předchozí speciál"
+                onClick={() => goToExt(posRef.current - 1)}>
+                <IconChevronLeft size={16} />
+              </button>
+              <button type="button" className={nyStyles.quoteBtn} aria-label="Další speciál"
+                onClick={() => goToExt(posRef.current + 1)}>
+                <IconChevronRight size={16} />
+              </button>
+            </div>
+          </div>
+        ) : art ? (
           <header className={`${artStyles.head} ${artStyles.headRow}`}>
             <div>
             <h2 className={artStyles.heading}>
@@ -635,7 +654,9 @@ export default function SpecialsHero({ sectionLink = '/specialy', variant = 'ban
           </Box>
 
         </Group>
-        {art ? (
+        {ny ? (
+          <div className={nyStyles.more}><a href={sectionLink}>Všechny speciály</a></div>
+        ) : art ? (
           <div className={artStyles.moreRow}>
             <a href={sectionLink} className={artStyles.moreBtn}>Všechny speciály</a>
           </div>
