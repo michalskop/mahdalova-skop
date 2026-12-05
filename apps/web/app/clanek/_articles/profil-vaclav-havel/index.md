@@ -72,4 +72,4 @@ Nejtrvalejší stopa Havlova prezidentství leží ve Sbírce zákonů. Nálezy 
 
 **Aktualizováno k 30. listopadu 2026:** Jak se po amnestii z roku 1990 vyvíjela kriminalita a kolik vězňů dnes v Česku sedí ve srovnání s rokem 1989, jsme později rozebrali v [analýze kriminality a bezpečnosti](/clanek/analyza-2026-11-17-jaci-jsme-kriminalita-a-bezpecnost).
 
-<RelatedArticles heading="🔻🔻🔻" slugs={["kontext-2026-10-05-vaclav-havel-odkaz-vyroci-90-let","profil-vladimir-meciar","profil-michal-kovac"]} />
+<RelatedArticles heading="🔻🔻🔻" slugs={["kontext-2026-10-05-vaclav-havel-odkaz-vyroci-90-let","profil-vaclav-klaus","profil-milos-zeman","profil-vladimir-meciar","profil-michal-kovac"]} />

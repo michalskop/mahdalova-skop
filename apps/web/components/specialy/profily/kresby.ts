@@ -9,7 +9,9 @@ export type BarvaProfilu = 'ametyst' | 'teal' | 'vinova' | 'cokolada' | 'kralovs
   // pestřejší střední odstíny (Kateřina 5. 12. 2026: „ať je to pestrý, ne jen nejtmavší“); bílý text má kontrast ≥ 5,3 : 1
   | 'losos' | 'karmin' | 'ruzova' | 'purpur' | 'oranzova' | 'modra' | 'tyrkys' | 'zelena'
   // další modré a oranžová podle stranické barvy (Kateřina 5. 12. 2026: ODS, SDKÚ, HZDS modré v různých odstínech; ČSSD oranžová)
-  | 'modra2' | 'navy2' | 'navy3' | 'oceanska' | 'cihlova';
+  | 'modra2' | 'navy2' | 'navy3' | 'oceanska' | 'cihlova'
+  // Smer červená (Pellegrini vedle Ficovy vínové) a ČSSD oranžová pro Zemana (Kateřina 5. 12. 2026)
+  | 'malinova' | 'rezava';
 
 /** pozadí / akcent – stejné hodnoty jako BARVY v tools/profil-cover.cjs (paleta ThemeProvider.tsx) */
 export const BARVY_PROFILU: Record<BarvaProfilu, [string, string]> = {
@@ -34,6 +36,8 @@ export const BARVY_PROFILU: Record<BarvaProfilu, [string, string]> = {
   navy3: ['#2f325c', '#ffcf02'], // brandNavy.8
   oceanska: ['#044d5e', '#ffcf02'], // brandTeal.8
   cihlova: ['#a32318', '#fff7d9'], // brandCoralRed.8, akcent brandYellow.1
+  malinova: ['#812840', '#ffcf02'], // brandDeepRed.7
+  rezava: ['#663200', '#ffc89f'], // brandOrange.9, akcent brandOrange.2
 };
 
 /** Listy archivu v hlavičce: [ostatní listy, list této osobnosti] – světlé odstíny škály pozadí (ThemeProvider.tsx),
@@ -60,6 +64,8 @@ export const BARVY_LISTU: Record<BarvaProfilu, [string, string]> = {
   navy3: ['#a6b0d4', '#bcc4df'], // brandNavy.3 / .2
   oceanska: ['#5fcce6', '#8cdfef'], // brandTeal.3 / .2
   cihlova: ['#ff7e6e', '#ffa99c'], // brandCoralRed.3 / .2
+  malinova: ['#e87c91', '#efa0af'], // brandDeepRed.3 / .2
+  rezava: ['#fda668', '#ffc89f'], // brandOrange.3 / .2
 };
 
 // Kresby pro web: WebP max. 900 px na CDN shared/profily/kresby/<kresba>.webp (scripts/upload_media.py). Hlavička
@@ -96,20 +102,20 @@ export const KRESBY: Record<string, Kresba> = {
   'profil-luiz-inacio-lula-da-silva': { kresba: 'lula-da-silva', barva: 'koralova', text: 'vlevo' },
   'profil-michal-kovac': { kresba: 'michal-kovac', barva: 'navy3', text: 'vlevo' },
   'profil-mikulas-dzurinda': { kresba: 'mikulas-dzurinda-v2', barva: 'teal', text: 'vpravo' },
-  'profil-milos-zeman': { kresba: 'milos-zeman', barva: 'koralova', text: 'vlevo' },
+  'profil-milos-zeman': { kresba: 'milos-zeman-v2', barva: 'rezava', text: 'vlevo' },
   'profil-mirek-topolanek': { kresba: 'mirek-topolanek-v2', barva: 'modra2', text: 'vlevo' },
   'profil-nicolas-sarkozy': { kresba: 'nicolas-sarkozy', barva: 'navy', text: 'vlevo' },
   'profil-nicusor-dan': { kresba: 'nicusor-dan', barva: 'teal', text: 'vlevo' },
-  'profil-peter-pellegrini': { kresba: 'peter-pellegrini', barva: 'ametyst', text: 'vlevo' },
+  'profil-peter-pellegrini': { kresba: 'peter-pellegrini-v2', barva: 'malinova', text: 'vlevo' },
   'profil-peter-thiel': { kresba: 'peter-thiel', barva: 'vinova', text: 'vlevo' },
   'profil-petr-fiala': { kresba: 'petr-fiala', barva: 'kralovska', text: 'vlevo' },
   'profil-petr-necas': { kresba: 'petr-necas', barva: 'navy2', text: 'vpravo' },
   'profil-petr-pavel': { kresba: 'petr-pavel', barva: 'teal', text: 'vlevo' },
-  'profil-robert-fico': { kresba: 'robert-fico', barva: 'vinova', text: 'vlevo' },
+  'profil-robert-fico': { kresba: 'robert-fico-v2', barva: 'vinova', text: 'vlevo' },
   'profil-rudolf-schuster': { kresba: 'rudolf-schuster', barva: 'vinova', text: 'vlevo' },
   'profil-stanislav-gross': { kresba: 'stanislav-gross', barva: 'oranzova', text: 'vpravo' },
   'profil-vaclav-havel': { kresba: 'vaclav-havel-v2', barva: 'koralova', text: 'vlevo' },
-  'profil-vaclav-klaus': { kresba: 'vaclav-klaus', barva: 'kralovska', text: 'vlevo' },
+  'profil-vaclav-klaus': { kresba: 'vaclav-klaus-v2', barva: 'kralovska', text: 'vlevo' },
   'profil-vladimir-meciar': { kresba: 'vladimir-meciar', barva: 'navy', text: 'vlevo' },
   'profil-vladimir-putin': { kresba: 'vladimir-putin', barva: 'ametyst', text: 'vlevo' },
   'profil-vladimir-spidla': { kresba: 'vladimir-spidla', barva: 'oranzova', text: 'vpravo' },

@@ -49,7 +49,7 @@ export default function ProfilHero({ kresba, jmeno, titulek, zeme }: Props) {
       x: x0 + smer * i * s,
       y: H - 6 - 540 * SC,
       barva: mix(listBarva, bg, Math.min(0.85, 0.25 + t * 0.7)),
-      pruhlednost: i < PROFILY.length ? 0.75 : 0.6 * Math.pow(1 - (i - PROFILY.length) / ARCHIV, 1.5),
+      pruhlednost: i < PROFILY.length ? 0.75 : Math.round(600 * Math.pow(1 - (i - PROFILY.length) / ARCHIV, 1.5)) / 1000, // zaokrouhleno kvůli hydrataci
     };
   });
 
