@@ -72,7 +72,7 @@ export type Kresba = { kresba: string; barva: BarvaProfilu; text: 'vlevo' | 'vpr
 // u Kneissl a Pellegriniho rozhodují oči); přímo nebo doleva = text vlevo. Moravčík a Nečas hledí těsně k pravému okraji.
 export const KRESBY: Record<string, Kresba> = {
   'kontext-2026-08-27-dolly-parton': { kresba: 'dolly-parton-v2', barva: 'ruzova', text: 'vpravo' }, // dívá se doprava
-  'profil-andrej-babis': { kresba: 'andrej-babis', barva: 'koralova', text: 'vlevo' },
+  'profil-andrej-babis': { kresba: 'andrej-babis-v2', barva: 'modra', text: 'vlevo' },
   'profil-andrej-kiska': { kresba: 'andrej-kiska', barva: 'smaragd', text: 'vlevo' },
   'profil-bohuslav-sobotka': { kresba: 'bohuslav-sobotka', barva: 'cihlova', text: 'vlevo' },
   'profil-donald-trump': { kresba: 'donald-trump', barva: 'vinova', text: 'vpravo' },
@@ -108,7 +108,7 @@ export const KRESBY: Record<string, Kresba> = {
   'profil-robert-fico': { kresba: 'robert-fico', barva: 'vinova', text: 'vlevo' },
   'profil-rudolf-schuster': { kresba: 'rudolf-schuster', barva: 'vinova', text: 'vlevo' },
   'profil-stanislav-gross': { kresba: 'stanislav-gross', barva: 'oranzova', text: 'vpravo' },
-  'profil-vaclav-havel': { kresba: 'vaclav-havel', barva: 'navy', text: 'vlevo' },
+  'profil-vaclav-havel': { kresba: 'vaclav-havel-v2', barva: 'koralova', text: 'vlevo' },
   'profil-vaclav-klaus': { kresba: 'vaclav-klaus', barva: 'kralovska', text: 'vlevo' },
   'profil-vladimir-meciar': { kresba: 'vladimir-meciar', barva: 'navy', text: 'vlevo' },
   'profil-vladimir-putin': { kresba: 'vladimir-putin', barva: 'ametyst', text: 'vlevo' },
