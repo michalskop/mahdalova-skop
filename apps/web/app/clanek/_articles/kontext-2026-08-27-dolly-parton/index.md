@@ -1,11 +1,10 @@
 ---
-title: "Dolly Parton: Vyrostla s otcem, který neuměl číst. Dětem pak poslala přes 300 milionů knih"
+title: "Vyrostla s otcem, který neuměl číst. Dětem pak poslala přes 300 milionů knih"
+coverTitulek: "Dolly Parton"
+coverPodtitulek: "Vyrostla s otcem, který neuměl číst. Dětem pak poslala přes 300 milionů knih"
 date: "2026-08-27"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Byla čtvrtá z dvanácti dětí a vyrostla v horské chalupě, kde se zpívalo a vyprávělo. Vydělala jmění a část ho vracela dětem, rodinám v nouzi a nemocným. Dolly Parton zemřela 25. srpna 2026 ve věku 80 let po krátké nemoci."
-coverImage: "images/cover-dolly-datatimes.jpg"
-coverFit: "contain"
-coverBg: "brandDeepRed.9"
 filter:
   - kontext
 tags:
@@ -15,6 +14,12 @@ tags:
   - country
   - vzdělávání
 promoted: 1
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-homepage.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-homepage.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-og.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-square.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-instagram.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/kontext-2026-08-27-dolly-parton/cover-story.jpg"
 ---
 
 *Byla čtvrtá z dvanácti dětí a vyrostla v horské chalupě, kde se zpívalo a vyprávělo. Vydělala jmění a část ho vracela dětem, rodinám v nouzi a nemocným. Dolly Parton zemřela 25. srpna 2026 ve věku 80 let po krátké nemoci.* [Úmrtí potvrdila rodina a její zástupci, příčinou byla rakovina.](https://www.npr.org/2026/08/25/nx-s1-3650175/dolly-parton-obituary)
