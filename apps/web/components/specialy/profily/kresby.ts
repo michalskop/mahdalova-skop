@@ -1,0 +1,93 @@
+// Řada Profily – kreslené karty (Kateřina 30. 11. 2026): tužková kresba (transparentní PNG 627×627) na barvě osobnosti.
+// Používá je hero hlavička profilu (ProfilHero) a stejnou kompozici mají covery (tools/profil-cover.cjs → kresba()).
+// - barva = schéma z coverů (BARVY v tools/profil-cover.cjs – při změně upravit obojí),
+// - text = strana textu: tam, kam se kresba dívá ('vpravo' = kresba vlevo); při přímém pohledu 'vlevo'. Kresbu nezrcadlit.
+// - jméno a krátký příběh se berou z frontmatteru článku (coverTitulek, coverPodtitulek).
+// Soubory kreseb: zdroj Desktop/Mahdalova & Skop/Profily/kresby/ (mimo git); na webu z CDN (KRESBY_BASE).
+
+export type BarvaProfilu = 'ametyst' | 'teal' | 'vinova' | 'cokolada' | 'kralovska' | 'smaragd' | 'koralova' | 'navy';
+
+/** pozadí / akcent – stejné hodnoty jako BARVY v tools/profil-cover.cjs (paleta ThemeProvider.tsx) */
+export const BARVY_PROFILU: Record<BarvaProfilu, [string, string]> = {
+  ametyst: ['#351040', '#ffcf02'],
+  teal: ['#023440', '#ffcf02'],
+  vinova: ['#431320', '#ffcf02'],
+  cokolada: ['#24150b', '#f76800'],
+  kralovska: ['#272a59', '#ffcf02'],
+  smaragd: ['#042319', '#4fd6b4'],
+  koralova: ['#7d1810', '#ffcf02'],
+  navy: ['#101432', '#de1743'],
+};
+
+/** Listy archivu v hlavičce: [ostatní listy, list této osobnosti] – světlé odstíny škály pozadí (ThemeProvider.tsx),
+ *  aby listy nesplývaly se štítkem a jménem v akcentu (Kateřina 1. 12. 2026). */
+export const BARVY_LISTU: Record<BarvaProfilu, [string, string]> = {
+  ametyst: ['#c49ad8', '#e0c8ee'], // brandAmethyst.3 / .2
+  teal: ['#5fcce6', '#8cdfef'], // brandTeal.3 / .2
+  vinova: ['#e87c91', '#efa0af'], // brandDeepRed.3 / .2
+  cokolada: ['#c19a78', '#d4b89e'], // brandChocolate.3 / .2
+  kralovska: ['#899aeb', '#a9b5f0'], // brandRoyalBlue.3 / .2
+  smaragd: ['#c2f0e4', '#e8f9f4'], // brandEmeraldMint.1 / .0 (akcent je mint .4)
+  koralova: ['#ff7e6e', '#ffa99c'], // brandCoralRed.3 / .2
+  navy: ['#a6b0d4', '#bcc4df'], // brandNavy.3 / .2
+};
+
+// Kresby pro web: WebP max. 900 px na CDN shared/profily/kresby/<kresba>.webp (scripts/upload_media.py). Hlavička
+// s kresbou se ukáže jen u profilu s coverPodtitulek – před tím kresbu nahrát, jinak bude obrázek prázdný.
+export const KRESBY_BASE = 'https://media.datatimes.org/shared/profily/kresby/';
+
+export type Kresba = { kresba: string; barva: BarvaProfilu; text: 'vlevo' | 'vpravo' };
+
+// Strana textu podle pohledu kresby (kontrola všech 42 kreseb 30. 11. 2026): vpravo = dívá se doprava (i slabě,
+// u Kneissl a Pellegriniho rozhodují oči); přímo nebo doleva = text vlevo. Moravčík a Nečas hledí těsně k pravému okraji.
+export const KRESBY: Record<string, Kresba> = {
+  'profil-andrej-babis': { kresba: 'andrej-babis', barva: 'koralova', text: 'vlevo' },
+  'profil-andrej-kiska': { kresba: 'andrej-kiska', barva: 'smaragd', text: 'vlevo' },
+  'profil-bohuslav-sobotka': { kresba: 'bohuslav-sobotka', barva: 'koralova', text: 'vlevo' },
+  'profil-donald-trump': { kresba: 'donald-trump', barva: 'vinova', text: 'vpravo' },
+  'profil-eduard-heger': { kresba: 'eduard-heger', barva: 'teal', text: 'vpravo' },
+  'profil-elon-musk': { kresba: 'elon-musk', barva: 'teal', text: 'vlevo' },
+  'profil-friedrich-merz': { kresba: 'friedrich-merz', barva: 'navy', text: 'vpravo' },
+  'profil-giorgia-meloni': { kresba: 'giorgia-meloni', barva: 'smaragd', text: 'vpravo' },
+  'profil-igor-matovic': { kresba: 'igor-matovic', barva: 'teal', text: 'vlevo' },
+  'profil-ivan-gasparovic': { kresba: 'ivan-gasparovic', barva: 'cokolada', text: 'vlevo' },
+  'profil-iveta-radicova': { kresba: 'iveta-radicova', barva: 'ametyst', text: 'vlevo' },
+  'profil-jan-fischer': { kresba: 'jan-fischer', barva: 'smaragd', text: 'vlevo' },
+  'profil-jiri-paroubek': { kresba: 'jiri-paroubek', barva: 'koralova', text: 'vlevo' },
+  'profil-jiri-rusnok': { kresba: 'jiri-rusnok', barva: 'smaragd', text: 'vpravo' },
+  'profil-josef-tosovsky': { kresba: 'josef-tosovsky', barva: 'kralovska', text: 'vpravo' },
+  'profil-jozef-moravcik': { kresba: 'jozef-moravcik', barva: 'kralovska', text: 'vpravo' },
+  'profil-kamala-harris': { kresba: 'kamala-harris', barva: 'kralovska', text: 'vlevo' },
+  'profil-karin-kneissl': { kresba: 'karin-kneissl', barva: 'ametyst', text: 'vlevo' },
+  'profil-karol-nawrocki': { kresba: 'karol-nawrocki', barva: 'vinova', text: 'vlevo' },
+  'profil-klan-bolsonaro': { kresba: 'klan-bolsonaru', barva: 'cokolada', text: 'vlevo' },
+  'profil-ludovit-odor': { kresba: 'ludovit-odor', barva: 'teal', text: 'vlevo' },
+  'profil-luiz-inacio-lula-da-silva': { kresba: 'lula-da-silva', barva: 'koralova', text: 'vlevo' },
+  'profil-michal-kovac': { kresba: 'michal-kovac', barva: 'navy', text: 'vlevo' },
+  'profil-mikulas-dzurinda': { kresba: 'mikulas-dzurinda', barva: 'kralovska', text: 'vlevo' },
+  'profil-milos-zeman': { kresba: 'milos-zeman', barva: 'koralova', text: 'vlevo' },
+  'profil-mirek-topolanek': { kresba: 'mirek-topolanek', barva: 'smaragd', text: 'vlevo' },
+  'profil-nicolas-sarkozy': { kresba: 'nicolas-sarkozy', barva: 'navy', text: 'vlevo' },
+  'profil-nicusor-dan': { kresba: 'nicusor-dan', barva: 'teal', text: 'vlevo' },
+  'profil-peter-pellegrini': { kresba: 'peter-pellegrini', barva: 'ametyst', text: 'vlevo' },
+  'profil-peter-thiel': { kresba: 'peter-thiel', barva: 'vinova', text: 'vlevo' },
+  'profil-petr-fiala': { kresba: 'petr-fiala', barva: 'kralovska', text: 'vlevo' },
+  'profil-petr-necas': { kresba: 'petr-necas', barva: 'cokolada', text: 'vpravo' },
+  'profil-petr-pavel': { kresba: 'petr-pavel', barva: 'teal', text: 'vlevo' },
+  'profil-robert-fico': { kresba: 'robert-fico', barva: 'vinova', text: 'vlevo' },
+  'profil-rudolf-schuster': { kresba: 'rudolf-schuster', barva: 'cokolada', text: 'vlevo' },
+  'profil-stanislav-gross': { kresba: 'stanislav-gross', barva: 'cokolada', text: 'vpravo' },
+  'profil-vaclav-havel': { kresba: 'vaclav-havel', barva: 'navy', text: 'vlevo' },
+  'profil-vaclav-klaus': { kresba: 'vaclav-klaus', barva: 'kralovska', text: 'vlevo' },
+  'profil-vladimir-meciar': { kresba: 'vladimir-meciar', barva: 'vinova', text: 'vlevo' },
+  'profil-vladimir-putin': { kresba: 'vladimir-putin', barva: 'ametyst', text: 'vlevo' },
+  'profil-vladimir-spidla': { kresba: 'vladimir-spidla', barva: 'vinova', text: 'vpravo' },
+  'profil-zuzana-caputova': { kresba: 'zuzana-caputova', barva: 'smaragd', text: 'vlevo' },
+};
+
+/** Kresba k článku: nový slug profilu i starší díl Kneissl (kontext-2025-07-01-profil-karin-kneissl). */
+export function kresbaProSlug(slug: string): Kresba | undefined {
+  if (KRESBY[slug]) return KRESBY[slug];
+  if (slug === 'kontext-2025-07-01-profil-karin-kneissl') return KRESBY['profil-karin-kneissl'];
+  return undefined;
+}

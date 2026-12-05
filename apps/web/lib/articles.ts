@@ -54,5 +54,8 @@ export async function getArticleBySlug(directorySlug: string) {
     excerpt: data.excerpt || '',
     coverImage: data.coverImage || null,
     ogImage: data.ogImage || null,
+    // kreslená karta řady Profily (ProfilHero): jméno a krátký příběh = texty coveru
+    coverTitulek: (data.coverTitulek as string | undefined) || null,
+    coverPodtitulek: (data.coverPodtitulek as string | undefined) || null,
   };
 }

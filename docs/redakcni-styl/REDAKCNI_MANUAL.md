@@ -348,6 +348,8 @@ Ptáme se vždy na tři věci:
 
 **Změna data = změna URL.** Datum ve slugu musí sedět s `date`, jinak `checkArticles` zastaví build a na Cloudflare se nenasadí nic, ani ostatní změny z `main`. Hub to zatím nehlídá: když v něm změníš datum, commit projde do `main`, ale web zůstane na starém stavu, dokud se složka nepřejmenuje (s 301 jako výše). *(3. 11. 2026, ženy a preferenční hlasy: datum 26. 10. z hubu se nepropsalo.)*
 
+**Výjimka: řada Profily (od 29. 11. 2026).** Kritické nadčasové profily mocných mají URL bez data: `/clanek/profil-<jmeno-prijmeni>` (malá písmena, bez diakritiky, např. `profil-mirek-topolanek`), rubrika `kontext`, povinný tag `profily`. Profil se průběžně aktualizuje, adresa s datem by po aktualizaci tvrdila staré datum; datum vydání nese jen frontmatter `date` (Google ho čte z metadat článku). Jiné rubriky výjimku nemají. Hlídá `checkArticles.js` (`PROFIL_RE`). Starší přeložený text o Karin Kneissl (`kontext-2025-07-01-profil-karin-kneissl`) zůstává pod původní adresou; nový profil na něj odkazuje inline. *Rozhodla Kateřina Mahdalová.*
+
 *Pravidlo platí od 2026-09-23 (po chybném přejmenování Steigerova profilu na slug bez rubriky a data). Vlastník: Kateřina Mahdalová.*
 
 ## Skrytý čas publikace (`time`)

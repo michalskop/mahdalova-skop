@@ -167,7 +167,8 @@ ani zmenšenina jedné šablony. Kompozice se řídí motivem konkrétního čl�
 - **Technicky:** `og: 'siroky', ogScrim: false` a textové bloky v `rozlozeni: { og: [{ prvky: ['kicker', 'titulek'],
   x: 320, y: 48 }, { prvky: ['pod'], x: 880, y: 100, vpravo: true }, { prvky: ['logo'], x: 320, y: 584, dole: true }] }`.
   Prvky: kicker, nad, titulek, pod, legenda, logo; `vpravo` zarovná blok k pravé svislici, `dole` ukotví spodní
-  hranu. Motiv do středu posune jeho plocha v `motiv.cjs` (např. `og: [1200, 630, [215, 200, 985, 615]]`).
+  hranu, `sirka: 600` dá bloku pevnou šířku – titulek se v ní zalomí sám a vyváženě (`text-wrap: balance`,
+  bez ručních `<br>`; řada Profily). Motiv do středu posune jeho plocha v `motiv.cjs` (např. `og: [1200, 630, [215, 200, 985, 615]]`).
   Velikost titulku jen pro OG: `format: { og: { t: 54 } }`.
 
 ### Animace a GIF
@@ -264,6 +265,22 @@ na oko zbývá motiv, sdělení a celkový dojem:
 
 **Ponaučení z oprav (zapisovat sem, ať se chyby neopakují; co platí obecně, přenést do kapitoly *Kompozice podle
 formátu*):**
+- *30. 11. 2026 – Profily: kreslené karty a hero bez zdvojení.* Řada přechází na tužkové kresby (transparentní PNG, zdroj `Desktop/Mahdalova & Skop/Profily/kresby/`). Cover = karta: `kresba()` v `tools/profil-cover.cjs`, jméno = `coverTitulek`, krátký příběh = `coverPodtitulek`, kresba bez masek, text tam, kam se kresba dívá. Na webu je hero hlavička profilu (`ProfilHero`) zároveň záhlavím článku: štítek + titulek článku jako jediný H1, pod ní se titulek neopakuje (`ArticleRenderer hideTitle`); krátký příběh do hlavičky nepatří, zdvojil by titulek (Kateřina: „dublují se nápisy“). Jméno se v hlavičce vynechá, když ho titulek obsahuje. Listy archivu profilů leží v řadě POD kresbou (kresba na nich stojí jako na polici), nikdy za obličejem v pozadí (Kateřina 1. 12. 2026). Text vpravo od kresby lícuje vpravo (štítek, jméno, příběh i logo zarovnané doprava), text vlevo lícuje vlevo. Rozhoduje natočení hlavy, ne jen zorničky: Kneissl a Pellegrini mají hlavu natočenou doleva, proto text vlevo (Kateřina 1. 12. 2026). Listy archivu mají vlastní světlý odstín škály pozadí (BARVY_LISTU v kresby.ts), ne akcent štítku a jména – jinak splývají (Kateřina 1. 12. 2026).
+- *30. 11. 2026 – Profily: text tam, kam se dívá portrét; fotky co největší.* Kateřina: portréty v řadě Profily
+  byly zbytečně malé, Kneissl měla uříznutou hlavu, Thiel byl zbytečně oříznutý a Moravčík, Tošovský, Trump
+  a Nečas se dívali z coveru ven. Pravidla: (1) obličej nese cover – hlava (temeno → brada) má na homepage
+  ~600 px z 1200, temeno vždy uvnitř plátna; titulek nikdy přes oči a obočí (čelo a vlasy smějí), jméno přes
+  hrudník, logo nikdy přes tvář. (2) Kdo se dívá nebo má obličej natočený doprava (z pohledu diváka), má portrét
+  vlevo a štítek s titulkem vpravo; přímý pohled a pohled doleva = text vlevo. Fotku nikdy nezrcadlit, zrcadlí se
+  rozložení. Titulek vpravo zarovnaný doleva (zkoušeno na Trumpovi: zarovnání doprava dělá zubatý levý okraj
+  u obličeje) a na homepage začíná pod rohem štítku rubriky (y ≥ 290); logo pak v pravém dolním rohu, jméno vlevo
+  přes hrudník. (3) Kompozice je pro celou řadu jedna, v `tools/profil-cover.cjs`: konfigurace profilu jen popíše
+  fotku (`hlava: { x, temeno, brada }` v podílech fotky, z nich se počítá zvětšení ve všech formátech), barvu
+  a `const STRANA = 'vlevo' | 'vpravo'`; titulek se bere z `coverTitulek` a zalamuje se sám do pevné šířky
+  sloupce (generátor: `rozlozeni[].sirka` → `text-wrap: balance`), velikost písma podle délky – nový titulek stačí
+  znovu vyrenderovat. Neklidné nebo světlé pozadí schová `vineta` (elipsa kolem hlavy a ramen), lidi okolo
+  `okno`; nápis za hlavou (Kneissl) odřízne `okno` a vlasy nad ním ukáže `vrsek` (elipsa kolem temene). Ve story
+  fotka dole mizí nad logem (`dolu`), jinak logo padne na světlou košili.
 - *17. 11. 2026 – barva pozadí podle tématu (clo na balíky z Číny).* Záře pozadí nejsou automaticky karmínová ×
   navy: na homepage jich pak bylo moc a u Číny červeno-modrá nesedí. Barvu záře volit podle tématu z palety, ne
   podle vlajky (Čína: tyrkysová brandTeal.6 `#0e839e` × brandTeal.8 `#044d5e`, podtitulek brandTeal.1). Akcent

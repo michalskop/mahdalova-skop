@@ -116,6 +116,11 @@ export async function loadArticleData(content: string, frontmatter: Record<strin
   let scrollyContent: ScrollyContent | null = null;
   const scrollyFile = await read('scrollytelling.yaml');
   if (scrollyFile !== null) scrollyContent = yaml.load(scrollyFile) as ScrollyContent;
+  // Další scrollytellingy v jednom článku: <ScrollyTelling yamlFile="jiny.yaml" /> (scrollytelling.yaml zůstává výchozí)
+  const scrollyData: Record<string, ScrollyContent> = {};
+  for (const f of filesOf(content, /<ScrollyTelling\b[^>]*yamlFile="([^"]+)"[^>]*\/?>/g)) {
+    if (f !== 'scrollytelling.yaml') scrollyData[f] = yaml.load(await need(f, 'ScrollyTelling yaml file')) as ScrollyContent;
+  }
 
   // Timeline / RouteTimeline (same YAML format, multiple instances)
   const timelineData: Record<string, TimelineContent> = {};
@@ -187,7 +192,7 @@ export async function loadArticleData(content: string, frontmatter: Record<strin
   return {
     htmlContent,
     scrollyContent,
-    scope: { tableData, timelineData, keyNumbersData, styledTableData, htmlEmbedData, attendanceSwarmData, vegaChartData, obceHodnotaData, jaciJsmeData, personsData },
+    scope: { tableData, timelineData, scrollyData, keyNumbersData, styledTableData, htmlEmbedData, attendanceSwarmData, vegaChartData, obceHodnotaData, jaciJsmeData, personsData },
   };
 }
 
