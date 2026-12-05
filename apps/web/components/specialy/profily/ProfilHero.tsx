@@ -111,7 +111,7 @@ export default function ProfilHero({ kresba, jmeno, titulek, zeme }: Props) {
       style={{ background: bg, ['--ph-akcent' as string]: akcent }}
       data-kresba={kresbaVlevo ? 'vlevo' : 'vpravo'}
     >
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .profil-hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,50%);align-items:center;color:#fff;overflow:hidden;border-radius:6px;min-height:420px}
         .profil-hero[data-kresba=vlevo]{grid-template-columns:minmax(0,50%) minmax(0,1fr)}
         .profil-hero[data-kresba=vlevo] .ph-obraz{order:-1}
@@ -143,7 +143,7 @@ export default function ProfilHero({ kresba, jmeno, titulek, zeme }: Props) {
           .ph-logo-m{display:flex!important}
           .ph-logo{left:22px!important;right:auto!important;bottom:22px}
         }
-      `}</style>
+      ` }} />
 
       <div className="ph-text" style={{ fontFamily: ibmPlexSans.style.fontFamily }}>
         <a className="ph-stitek" href={PROFILY_HREF}>
