@@ -10,10 +10,10 @@ tags: ["profily", "Mikuláš Dzurinda", "Slovensko", "Gorila", "SDKÚ", "privati
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-homepage.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-story.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-story-v2.jpg"
 ---
 
 Strana Modrí – Európske Slovensko, kterou Mikuláš Dzurinda založil v roce 2023, zanikla v únoru 2025. Slovenské ministerstvo vnitra jako důvod uvedlo [vyhlášení konkurzu](https://www.teraz.sk/slovensko/mv-vznikli-strany-pravo-na-pravdu-a-du/931587-clanok.html). Ve stejné době předsedal bývalý premiér v Bruselu think-tanku Evropské lidové strany, Martensovu centru pro evropská studia. Do čela ho zvolili v prosinci 2013 a v dubnu 2023 mu [mandát prodloužili](https://www.martenscentre.eu/media-mentions/new-changes-in-the-composition-of-the-martens-centre-bodies/).

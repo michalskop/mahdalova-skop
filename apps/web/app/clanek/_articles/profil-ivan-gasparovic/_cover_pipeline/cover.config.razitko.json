@@ -17,7 +17,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-og.jpg",
-      "otisk": "5627a5883317ff58",
+      "otisk": "ed737f8c8d8a61f7",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "f12f9c499976cc96"
       },
@@ -30,7 +30,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-square.jpg",
-      "otisk": "ee14b92ea4b089e1",
+      "otisk": "75dd7ad35a472df8",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "f12f9c499976cc96"
       },
@@ -43,7 +43,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-instagram.jpg",
-      "otisk": "5f7be3c5b47f2956",
+      "otisk": "bb016f45ecc4eab3",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "f12f9c499976cc96"
       },
@@ -56,20 +56,22 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-story.jpg",
-      "otisk": "5f06e908c3f06dbf",
+      "otisk": "c7c5170d1f878b96",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "f12f9c499976cc96"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "podtitulek: podklad pod textem (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-04T09:30:47.172Z",
+  "vyrenderovano": "2026-12-05T11:02:33.194Z",
   "clanek": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/index.md",
   "titulekClanku": "Řídil Mečiarův parlament, pak Mečiara porazil v prezidentské volbě. Zvoleného generálního prokurátora odmítl jmenovat",
   "texty": {

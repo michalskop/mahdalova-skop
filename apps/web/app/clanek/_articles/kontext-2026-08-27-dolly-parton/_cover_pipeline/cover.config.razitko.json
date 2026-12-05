@@ -2,83 +2,72 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-homepage.jpg",
-      "otisk": "d35b96943403e477",
+      "otisk": "a319bbcb5f455da6",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6379ec292774eb06"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6ca88b7e763fec5f"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "podtitulek: podklad pod textem (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-og.jpg",
-      "otisk": "866350bff024de56",
+      "otisk": "a072c9b5162b771b",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6379ec292774eb06"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6ca88b7e763fec5f"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "podtitulek: podklad pod textem (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-square.jpg",
-      "otisk": "a13e74c5c8f4372f",
+      "otisk": "9b8cd038ec185d00",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6379ec292774eb06"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6ca88b7e763fec5f"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "podtitulek: podklad pod textem (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-instagram.jpg",
-      "otisk": "7ba685134f1df890",
+      "otisk": "3ea2edbd3def58cc",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6379ec292774eb06"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6ca88b7e763fec5f"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)",
-          "podtitulek: podklad pod textem (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-story.jpg",
-      "otisk": "c0c9975f855541af",
+      "otisk": "8ebd878bf6820fcc",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6379ec292774eb06"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6ca88b7e763fec5f"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "podtitulek: podklad pod textem (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T10:55:49.474Z",
+  "vyrenderovano": "2026-12-05T11:09:20.939Z",
   "clanek": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/index.md",
   "titulekClanku": "Vyrostla s otcem, který neuměl číst. Dětem pak poslala přes 300 milionů knih",
   "texty": {

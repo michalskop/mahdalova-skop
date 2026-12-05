@@ -10,10 +10,10 @@ tags: ["profily", "Petr Nečas", "Česko", "ODS", "korupce", "justice", "Jana Ne
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-petr-necas/cover-homepage.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-petr-necas/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-petr-necas/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-petr-necas/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-petr-necas/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-petr-necas/cover-story.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-petr-necas/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-petr-necas/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-petr-necas/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-petr-necas/cover-story-v2.jpg"
 ---
 
 Ústavní soud 12. března 2026 [odmítl stížnost bývalého náměstka ministra zemědělství Romana Bočka](https://nalus.usoud.cz/Search/GetText.aspx?sz=3-103-25_1) jako zjevně neopodstatněnou a uzavřel tím po 13 letech kauzu takzvaných poslaneckých trafik. Bývalý premiér Petr Nečas v ní byl pravomocně odsouzen za podplacení tří poslanců ODS. Dostal souhrnný trest dva a půl roku vězení s podmíněným odkladem na čtyři roky a pokutu milion korun. Ústavní stížnost podle dostupných informací sám nepodal.

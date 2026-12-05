@@ -10,10 +10,10 @@ tags: ["profily", "Iveta Radičová", "Slovensko", "ženy v politice", "euroval"
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-homepage.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-story.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-story-v2.jpg"
 ---
 
 Iveta Radičová v únoru 2025 v podcastu Seznam Zpráv řekla, že si o slovenské politice několikrát myslela, že už to dál zajít nemůže, a pokaždé se mýlila. Vládu Roberta Fica popsala jako [„cynickou politiku na udržení moci“](https://seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-myslela-jsem-ze-na-dne-uz-jsme-byli-rika-slovenska-expremierka-270169). Z politiky odešla v roce 2012 a do žádné strany se od té doby nevrátila.

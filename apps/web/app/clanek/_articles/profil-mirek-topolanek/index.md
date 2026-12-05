@@ -10,10 +10,10 @@ tags: ["profily", "Mirek Topolánek", "Česko", "ODS", "vláda", "Marek Dalík",
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-homepage.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-story.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-mirek-topolanek/cover-story-v2.jpg"
 ---
 
 Bývalý premiér Mirek Topolánek komentuje českou politiku v podcastu Zlámaný Topol, který od prosince 2024 vysílá [server Info.cz ze skupiny Czech Media Invest kolem miliardáře Daniela Křetínského](https://www.mediar.cz/topolanek-se-vraci-na-info-cz-se-zlamalovou-ma-novy-podcast-zlamany-topol/). V tomtéž podcastu v říjnu 2025 [oznámil, že má rakovinu slinivky](https://www.novinky.cz/clanek/domaci-topolanek-ma-rakovinu-slinivky-40543749). V září 2026 řekl, že se mu nemoc rozšířila do plic, a [založil nadační fond](https://www.novinky.cz/clanek/domaci-topolanek-ma-metastazy-na-plicich-40596955), který má podporovat včasnou diagnostiku.

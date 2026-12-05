@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-og.jpg",
-      "otisk": "e300f896cfd03161",
+      "otisk": "f667260a327f4793",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "20d67e0b49a23770"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-square.jpg",
-      "otisk": "23ef84ff5f90e383",
+      "otisk": "b8d887980323b3c4",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "20d67e0b49a23770"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-instagram.jpg",
-      "otisk": "4ab3e28addc6dd93",
+      "otisk": "1786f13567274024",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "20d67e0b49a23770"
       },
@@ -54,20 +54,22 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-story.jpg",
-      "otisk": "014b8c6fbe68f1a6",
+      "otisk": "16d683b364184954",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "20d67e0b49a23770"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "podtitulek: podklad pod textem (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-01T18:58:38.672Z",
+  "vyrenderovano": "2026-12-05T11:01:21.743Z",
   "clanek": "apps/web/app/clanek/_articles/profil-stanislav-gross/index.md",
   "titulekClanku": "Nejmladší český premiér a jeho „křišťálově čisté peníze“: po odchodu z politiky zázračně zbohatl, brzy krutě zemřel",
   "texty": {

@@ -17,7 +17,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-og.jpg",
-      "otisk": "ee0ff39b95120df6",
+      "otisk": "55feb2c944d13528",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "9385eaf07ed03544"
       },
@@ -30,7 +30,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-square.jpg",
-      "otisk": "1522ae2f801b937a",
+      "otisk": "d6de841ddc1f247a",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "9385eaf07ed03544"
       },
@@ -43,7 +43,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-instagram.jpg",
-      "otisk": "5aff437eb51981be",
+      "otisk": "731342c82545a873",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "9385eaf07ed03544"
       },
@@ -56,20 +56,22 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-story.jpg",
-      "otisk": "69d014673a4e3020",
+      "otisk": "13ffd0c57b2b8e96",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "9385eaf07ed03544"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "podtitulek: podklad pod textem (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-01T19:03:40.116Z",
+  "vyrenderovano": "2026-12-05T11:01:56.222Z",
   "clanek": "apps/web/app/clanek/_articles/profil-karin-kneissl/index.md",
   "titulekClanku": "Rakouská ministryně tančila na své svatbě s Putinem. Nakonec přesídlila do Ruska, ale štěstí tam nenašla",
   "texty": {

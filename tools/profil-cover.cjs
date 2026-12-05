@@ -156,12 +156,14 @@ function profil(slozka, o) {
 // štítek „PROFILY • ZEMĚ“, jméno (coverTitulek) Plex Serif, krátký příběh (coverPodtitulek) Plex Sans, logo.
 // Text tam, kam se kresba dívá: strana 'vpravo' = kresba vlevo a text lícuje vpravo. Kresbu nikdy nezrcadlit.
 // KRESBA[formát] pro text vlevo: S = strana čtverce kresby, x/y = levý horní roh (pro text vpravo x = W − x − S).
+// Homepage (5:4 karta na webu a v přehledu řady) zůstává střídmá; čtverec, OG, 4:5 a story mají hlavu co největší, ramena
+// smí odříznout spodní okraj (Kateřina 5. 12. 2026: „ať je potenciál využit“, vzor zvětšená Dolly Parton).
 const KRESBA = {
   homepage: { S: 1060, x: 560, y: 170 },
-  square: { S: 760, x: 400, y: 330 },
-  instagram: { S: 780, x: 340, y: 470 },
-  story: { S: 880, x: 100, y: 650 },
-  og: { S: 600, x: 640, y: 40 },
+  square: { S: 1000, x: 260, y: 230 },
+  instagram: { S: 1050, x: 160, y: 380 },
+  story: { S: 1100, x: -10, y: 430 },
+  og: { S: 760, x: 540, y: -20 },
 };
 const TEXT_KRESBA = {
   vlevo: {

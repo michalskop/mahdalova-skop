@@ -10,10 +10,10 @@ tags: ["profily", "Ľudovít Ódor", "Slovensko", "Progresívne Slovensko", "Ná
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-homepage.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-story.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/profil-ludovit-odor/cover-story-v2.jpg"
 ---
 
 Ľudovít Ódor podal v červenci 2024, měsíc po zvolení, své [prohlášení o finančních zájmech v Evropském parlamentu](https://www.europarl.europa.eu/erpl-app-public/mep-documents/DPI/10/b79f65e6-cd42-4675-9a6e-00f83112e98a_1721085725470.pdf). Žádnou placenou činnost vedle mandátu europoslance, členství ve správní radě ani podíl ve firmě v něm neuvádí. Europoslanci smějí mít vedlejší příjmy, musí je ale v prohlášení uvést, jakmile za rok přesáhnou 5 000 eur hrubého.

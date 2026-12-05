@@ -10,10 +10,10 @@ tags: ["profily", "Jozef Moravčík", "Slovensko", "Vladimír Mečiar", "HZDS", 
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-homepage.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-story.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-story-v2.jpg"
 ---
 
 Mezi červnem 1992 a říjnem 1998 vládl Slovensku Vladimír Mečiar s jedinou přestávkou. Trvala od [15. března do 13. prosince 1994](https://www.vlada.gov.sk/vlada-sr/historia-vlad-sr/) a premiérem byl v té době Jozef Moravčík, do té doby Mečiarův ministr zahraničí a člen jeho hnutí.

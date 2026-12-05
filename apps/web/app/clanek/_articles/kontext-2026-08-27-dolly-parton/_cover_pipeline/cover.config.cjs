@@ -17,10 +17,11 @@ module.exports = kresba(__dirname, {
   barva: 'vinova',
   zeme: 'USA',
   uprava: {
-    homepage: { S: 1250, x: 480, y: -30 },
-    og: { S: 760, x: 500, y: -70 },
-    square: { S: 950, x: 260, y: 130 },
-    instagram: { S: 1100, x: 150, y: 120 },
-    story: { S: 1020, x: 90, y: 490 },
+    // text vždy na čistém pozadí, bez podkladu (Kateřina 5. 12. 2026: „stejně jako Kneissl a ostatní“)
+    homepage: { S: 860, x: 720, y: 210 }, // 5:4 karta jako ostatní profily, hlava víc vlevo
+    og: { S: 700, x: 660, y: -40 },
+    square: { S: 800, x: 340, y: 300 },
+    instagram: { S: 920, x: 220, y: 330 },
+    story: { S: 960, x: 120, y: 590 },
   },
 });

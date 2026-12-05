@@ -10,10 +10,10 @@ tags: ["profily", "Bohuslav Sobotka", "Česko", "ČSSD", "Andrej Babiš", "Milo�
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-homepage.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-story.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-story-v2.jpg"
 ---
 
 Andrej Babiš je od prosince 2025 znovu předsedou české vlády. Muž, který ho v květnu 2017 jako premiér nechal odvolat z ministerstva financí, se z veřejného života stáhl před osmi lety. Bohuslav Sobotka podle [Blesku z března 2026](https://www.blesk.cz/clanek/830907) pracuje jako manažer v české firmě BTL, která vyrábí zdravotnickou techniku, a sám zdůrazňuje, že jde o soukromý sektor bez lobbingu.

@@ -10,10 +10,10 @@ tags: ["profily", "Jiří Paroubek", "Česko", "ČSSD", "vláda", "Kubiceho zpr�
 promoted: 1
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-homepage.jpg"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-story.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-story-v2.jpg"
 ---
 
 Na mimořádném sjezdu v Praze 17. února 2024 zvolilo 142 delegátů Jiřího Paroubka [jednomyslně předsedou strany Česká suverenita sociální demokracie](https://zpravy.aktualne.cz/domaci/paroubek-byl-zvolen-predsedou-cssd-nahradil-janu-volfovou/r~887b1b92cd8b11ee83060cc47ab5f122/). Mezi hosty seděl bývalý prezident Miloš Zeman. Strana, kterou do té doby vedla bývalá poslankyně ČSSD Jana Volfová, vznikla v roce 2011 jako Česká suverenita a dnes používá zkratku ČSSD. Vzala si ji poté, co se původní Česká strana sociálně demokratická v červnu 2023 přejmenovala na SOCDEM. Tehdejší předseda SOCDEM Michal Šmarda podle Novinek [řešil věc právní cestou kvůli porušení ochranné známky](https://www.novinky.cz/clanek/domaci-znacka-cssd-znovu-na-scene-a-zrejme-i-s-paroubkem-podle-smardy-to-neni-moc-vtipne-40453503) a o přestupu Paroubka řekl: „Pokud to dělají dospělí lidé, je to smutné.“
