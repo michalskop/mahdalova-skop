@@ -11,6 +11,6 @@ const STRANA = 'vlevo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se do
 module.exports = kresba(__dirname, {
   strana: STRANA,
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/bohuslav-sobotka.png',
-  barva: 'koralova',
+  barva: 'cihlova',
   zeme: 'Česko',
 });

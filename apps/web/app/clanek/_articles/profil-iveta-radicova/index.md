@@ -8,12 +8,12 @@ excerpt: "Iveta Radičová je dosud jedinou ženou, která vedla slovenskou vlá
 filter: ["kontext"]
 tags: ["profily", "Iveta Radičová", "Slovensko", "ženy v politice", "euroval", "generální prokurátor", "justice", "Gorila", "SDKÚ"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-homepage-v3.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-og-v4.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-square-v3.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-instagram-v3.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-story-v3.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-homepage-v4.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-homepage-v4.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-og-v5.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-square-v4.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-instagram-v4.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-iveta-radicova/cover-story-v4.jpg"
 ---
 
 Iveta Radičová v únoru 2025 v podcastu Seznam Zpráv řekla, že si o slovenské politice několikrát myslela, že už to dál zajít nemůže, a pokaždé se mýlila. Vládu Roberta Fica popsala jako [„cynickou politiku na udržení moci“](https://seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-myslela-jsem-ze-na-dne-uz-jsme-byli-rika-slovenska-expremierka-270169). Z politiky odešla v roce 2012 a do žádné strany se od té doby nevrátila.

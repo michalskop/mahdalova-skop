@@ -7,7 +7,9 @@
 
 export type BarvaProfilu = 'ametyst' | 'teal' | 'vinova' | 'cokolada' | 'kralovska' | 'smaragd' | 'koralova' | 'navy'
   // pestřejší střední odstíny (Kateřina 5. 12. 2026: „ať je to pestrý, ne jen nejtmavší“); bílý text má kontrast ≥ 5,3 : 1
-  | 'losos' | 'karmin' | 'ruzova' | 'purpur' | 'oranzova' | 'modra' | 'tyrkys' | 'zelena';
+  | 'losos' | 'karmin' | 'ruzova' | 'purpur' | 'oranzova' | 'modra' | 'tyrkys' | 'zelena'
+  // další modré a oranžová podle stranické barvy (Kateřina 5. 12. 2026: ODS, SDKÚ, HZDS modré v různých odstínech; ČSSD oranžová)
+  | 'modra2' | 'navy2' | 'navy3' | 'oceanska' | 'cihlova';
 
 /** pozadí / akcent – stejné hodnoty jako BARVY v tools/profil-cover.cjs (paleta ThemeProvider.tsx) */
 export const BARVY_PROFILU: Record<BarvaProfilu, [string, string]> = {
@@ -27,6 +29,11 @@ export const BARVY_PROFILU: Record<BarvaProfilu, [string, string]> = {
   modra: ['#4a51ab', '#ffcf02'], // brandRoyalBlue.6
   tyrkys: ['#06677d', '#fff7d9'], // brandTeal.7, akcent brandYellow.1
   zelena: ['#0b6b4e', '#fff7d9'], // brandEmeraldMint.7, akcent brandYellow.1
+  modra2: ['#383d82', '#ffcf02'], // brandRoyalBlue.7
+  navy2: ['#4c4f8e', '#ffcf02'], // brandNavy.7
+  navy3: ['#2f325c', '#ffcf02'], // brandNavy.8
+  oceanska: ['#044d5e', '#ffcf02'], // brandTeal.8
+  cihlova: ['#a32318', '#fff7d9'], // brandCoralRed.8, akcent brandYellow.1
 };
 
 /** Listy archivu v hlavičce: [ostatní listy, list této osobnosti] – světlé odstíny škály pozadí (ThemeProvider.tsx),
@@ -48,6 +55,11 @@ export const BARVY_LISTU: Record<BarvaProfilu, [string, string]> = {
   modra: ['#a9b5f0', '#c9d0f5'], // brandRoyalBlue.2 / .1
   tyrkys: ['#8cdfef', '#b8eff6'], // brandTeal.2 / .1
   zelena: ['#9be8d4', '#c2f0e4'], // brandEmeraldMint.2 / .1
+  modra2: ['#899aeb', '#a9b5f0'], // brandRoyalBlue.3 / .2
+  navy2: ['#bcc4df', '#d2d8e9'], // brandNavy.2 / .1
+  navy3: ['#a6b0d4', '#bcc4df'], // brandNavy.3 / .2
+  oceanska: ['#5fcce6', '#8cdfef'], // brandTeal.3 / .2
+  cihlova: ['#ff7e6e', '#ffa99c'], // brandCoralRed.3 / .2
 };
 
 // Kresby pro web: WebP max. 900 px na CDN shared/profily/kresby/<kresba>.webp (scripts/upload_media.py). Hlavička
@@ -62,15 +74,15 @@ export const KRESBY: Record<string, Kresba> = {
   'kontext-2026-08-27-dolly-parton': { kresba: 'dolly-parton-v2', barva: 'ruzova', text: 'vpravo' }, // dívá se doprava
   'profil-andrej-babis': { kresba: 'andrej-babis', barva: 'koralova', text: 'vlevo' },
   'profil-andrej-kiska': { kresba: 'andrej-kiska', barva: 'smaragd', text: 'vlevo' },
-  'profil-bohuslav-sobotka': { kresba: 'bohuslav-sobotka', barva: 'koralova', text: 'vlevo' },
+  'profil-bohuslav-sobotka': { kresba: 'bohuslav-sobotka', barva: 'cihlova', text: 'vlevo' },
   'profil-donald-trump': { kresba: 'donald-trump', barva: 'vinova', text: 'vpravo' },
   'profil-eduard-heger': { kresba: 'eduard-heger', barva: 'teal', text: 'vpravo' },
   'profil-elon-musk': { kresba: 'elon-musk', barva: 'teal', text: 'vlevo' },
   'profil-friedrich-merz': { kresba: 'friedrich-merz', barva: 'navy', text: 'vpravo' },
   'profil-giorgia-meloni': { kresba: 'giorgia-meloni', barva: 'smaragd', text: 'vpravo' },
   'profil-igor-matovic': { kresba: 'igor-matovic', barva: 'teal', text: 'vlevo' },
-  'profil-ivan-gasparovic': { kresba: 'ivan-gasparovic', barva: 'zelena', text: 'vlevo' },
-  'profil-iveta-radicova': { kresba: 'iveta-radicova', barva: 'ametyst', text: 'vlevo' },
+  'profil-ivan-gasparovic': { kresba: 'ivan-gasparovic', barva: 'karmin', text: 'vlevo' },
+  'profil-iveta-radicova': { kresba: 'iveta-radicova', barva: 'oceanska', text: 'vlevo' },
   'profil-jan-fischer': { kresba: 'jan-fischer', barva: 'smaragd', text: 'vlevo' },
   'profil-jiri-paroubek': { kresba: 'jiri-paroubek', barva: 'losos', text: 'vlevo' },
   'profil-jiri-rusnok': { kresba: 'jiri-rusnok', barva: 'smaragd', text: 'vpravo' },
@@ -80,27 +92,27 @@ export const KRESBY: Record<string, Kresba> = {
   'profil-karin-kneissl': { kresba: 'karin-kneissl', barva: 'purpur', text: 'vlevo' },
   'profil-karol-nawrocki': { kresba: 'karol-nawrocki', barva: 'vinova', text: 'vlevo' },
   'profil-klan-bolsonaro': { kresba: 'klan-bolsonaru', barva: 'cokolada', text: 'vlevo' },
-  'profil-ludovit-odor': { kresba: 'ludovit-odor', barva: 'teal', text: 'vlevo' },
+  'profil-ludovit-odor': { kresba: 'ludovit-odor', barva: 'tyrkys', text: 'vlevo' },
   'profil-luiz-inacio-lula-da-silva': { kresba: 'lula-da-silva', barva: 'koralova', text: 'vlevo' },
-  'profil-michal-kovac': { kresba: 'michal-kovac', barva: 'navy', text: 'vlevo' },
-  'profil-mikulas-dzurinda': { kresba: 'mikulas-dzurinda-v2', barva: 'tyrkys', text: 'vpravo' },
+  'profil-michal-kovac': { kresba: 'michal-kovac', barva: 'navy3', text: 'vlevo' },
+  'profil-mikulas-dzurinda': { kresba: 'mikulas-dzurinda-v2', barva: 'teal', text: 'vpravo' },
   'profil-milos-zeman': { kresba: 'milos-zeman', barva: 'koralova', text: 'vlevo' },
-  'profil-mirek-topolanek': { kresba: 'mirek-topolanek-v2', barva: 'smaragd', text: 'vlevo' },
+  'profil-mirek-topolanek': { kresba: 'mirek-topolanek-v2', barva: 'modra2', text: 'vlevo' },
   'profil-nicolas-sarkozy': { kresba: 'nicolas-sarkozy', barva: 'navy', text: 'vlevo' },
   'profil-nicusor-dan': { kresba: 'nicusor-dan', barva: 'teal', text: 'vlevo' },
   'profil-peter-pellegrini': { kresba: 'peter-pellegrini', barva: 'ametyst', text: 'vlevo' },
   'profil-peter-thiel': { kresba: 'peter-thiel', barva: 'vinova', text: 'vlevo' },
   'profil-petr-fiala': { kresba: 'petr-fiala', barva: 'kralovska', text: 'vlevo' },
-  'profil-petr-necas': { kresba: 'petr-necas', barva: 'karmin', text: 'vpravo' },
+  'profil-petr-necas': { kresba: 'petr-necas', barva: 'navy2', text: 'vpravo' },
   'profil-petr-pavel': { kresba: 'petr-pavel', barva: 'teal', text: 'vlevo' },
   'profil-robert-fico': { kresba: 'robert-fico', barva: 'vinova', text: 'vlevo' },
-  'profil-rudolf-schuster': { kresba: 'rudolf-schuster', barva: 'cokolada', text: 'vlevo' },
+  'profil-rudolf-schuster': { kresba: 'rudolf-schuster', barva: 'vinova', text: 'vlevo' },
   'profil-stanislav-gross': { kresba: 'stanislav-gross', barva: 'oranzova', text: 'vpravo' },
   'profil-vaclav-havel': { kresba: 'vaclav-havel', barva: 'navy', text: 'vlevo' },
   'profil-vaclav-klaus': { kresba: 'vaclav-klaus', barva: 'kralovska', text: 'vlevo' },
-  'profil-vladimir-meciar': { kresba: 'vladimir-meciar', barva: 'vinova', text: 'vlevo' },
+  'profil-vladimir-meciar': { kresba: 'vladimir-meciar', barva: 'navy', text: 'vlevo' },
   'profil-vladimir-putin': { kresba: 'vladimir-putin', barva: 'ametyst', text: 'vlevo' },
-  'profil-vladimir-spidla': { kresba: 'vladimir-spidla', barva: 'vinova', text: 'vpravo' },
+  'profil-vladimir-spidla': { kresba: 'vladimir-spidla', barva: 'oranzova', text: 'vpravo' },
   'profil-zuzana-caputova': { kresba: 'zuzana-caputova', barva: 'smaragd', text: 'vlevo' },
 };
 

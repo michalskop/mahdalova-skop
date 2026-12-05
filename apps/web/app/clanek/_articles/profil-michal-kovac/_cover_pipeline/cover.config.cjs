@@ -11,6 +11,6 @@ const STRANA = 'vlevo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se do
 module.exports = kresba(__dirname, {
   strana: STRANA,
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/michal-kovac.png',
-  barva: 'navy',
+  barva: 'navy3',
   zeme: 'Slovensko',
 });

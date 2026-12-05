@@ -11,6 +11,6 @@ const STRANA = 'vpravo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se d
 module.exports = kresba(__dirname, {
   strana: STRANA,
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/mikulas-dzurinda.png',
-  barva: 'tyrkys',
+  barva: 'teal',
   zeme: 'Slovensko',
 });

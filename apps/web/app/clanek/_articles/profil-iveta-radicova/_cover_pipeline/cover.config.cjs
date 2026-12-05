@@ -11,7 +11,7 @@ const STRANA = 'vlevo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se do
 module.exports = kresba(__dirname, {
   strana: STRANA,
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/iveta-radicova.png',
-  barva: 'ametyst',
+  barva: 'oceanska',
   zeme: 'Slovensko',
   uprava: { og: { S: 640, x: 490, y: 20 } }, // OG: vlasy dál od podtitulku, ať nevznikne podklad
 });

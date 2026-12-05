@@ -2,14 +2,14 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-homepage.jpg",
-      "otisk": "b795204b176a1fd4",
+      "otisk": "65160ccdaf6b875d",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "8b284abc1ea695ac"
+        "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [
-          "motiv zabírá 6 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+          "motiv zabírá 5 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
         ],
         "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
@@ -17,9 +17,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-og.jpg",
-      "otisk": "751f9f71f74c1a33",
+      "otisk": "35c2c66bf4ae03cf",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "8b284abc1ea695ac"
+        "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
       "kontrola": {
         "chyby": [],
@@ -30,9 +30,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-square.jpg",
-      "otisk": "feb27f7b4ac0a35f",
+      "otisk": "f09162d43ce59df9",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "8b284abc1ea695ac"
+        "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
       "kontrola": {
         "chyby": [],
@@ -43,9 +43,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-instagram.jpg",
-      "otisk": "304a72d3bc5f71ce",
+      "otisk": "c2619efa8cb56654",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "8b284abc1ea695ac"
+        "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
       "kontrola": {
         "chyby": [],
@@ -56,9 +56,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-story.jpg",
-      "otisk": "1d764b709b6aa8e8",
+      "otisk": "5992b840c2abe1e8",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "8b284abc1ea695ac"
+        "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
       "kontrola": {
         "chyby": [],
@@ -69,7 +69,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T12:31:15.027Z",
+  "vyrenderovano": "2026-12-05T12:42:30.489Z",
   "clanek": "apps/web/app/clanek/_articles/profil-michal-kovac/index.md",
   "titulekClanku": "Prezidentem ho zvolili Mečiarovi poslanci, on se pak Mečiarovi postavil. Jeho syna unesli a rozsudek dodnes nepadl",
   "texty": {

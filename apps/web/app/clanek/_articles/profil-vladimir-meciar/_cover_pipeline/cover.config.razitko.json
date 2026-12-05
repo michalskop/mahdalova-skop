@@ -2,14 +2,14 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-meciar/images/cover-homepage.jpg",
-      "otisk": "5cff1ead375a11d2",
+      "otisk": "8763d27fbf18170f",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "6e938440f3268b88"
+        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "ace6589ca9ce6cee"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [
-          "motiv zabírá 9 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+          "motiv zabírá 10 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
         ],
         "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
@@ -17,9 +17,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-meciar/images/cover-og.jpg",
-      "otisk": "a912a9fb4f5ac44a",
+      "otisk": "cc9fc68dc0b3eca5",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "6e938440f3268b88"
+        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "ace6589ca9ce6cee"
       },
       "kontrola": {
         "chyby": [],
@@ -30,9 +30,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-meciar/images/cover-square.jpg",
-      "otisk": "a5d31338df4bad56",
+      "otisk": "6be13e5e85c6b5eb",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "6e938440f3268b88"
+        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "ace6589ca9ce6cee"
       },
       "kontrola": {
         "chyby": [],
@@ -43,9 +43,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-meciar/images/cover-instagram.jpg",
-      "otisk": "17940c0e112c4119",
+      "otisk": "55afc7fb1f8e073f",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "6e938440f3268b88"
+        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "ace6589ca9ce6cee"
       },
       "kontrola": {
         "chyby": [],
@@ -56,9 +56,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-meciar/images/cover-story.jpg",
-      "otisk": "da2b365e1649dda2",
+      "otisk": "6fabce3e71fe4296",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "6e938440f3268b88"
+        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "ace6589ca9ce6cee"
       },
       "kontrola": {
         "chyby": [],
@@ -69,7 +69,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T12:31:02.535Z",
+  "vyrenderovano": "2026-12-05T12:42:16.704Z",
   "clanek": "apps/web/app/clanek/_articles/profil-vladimir-meciar/index.md",
   "titulekClanku": "Dohodl s Klausem rozdělení Československa. Jako zastupující prezident pak amnestoval únos prezidentova syna",
   "texty": {

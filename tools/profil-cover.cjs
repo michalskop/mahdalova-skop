@@ -32,6 +32,9 @@ const BARVY = {
   modra: ['#4a51ab', '#ffcf02'],
   tyrkys: ['#06677d', '#fff7d9'],
   zelena: ['#0b6b4e', '#fff7d9'],
+  // stranické modré a oranžová (Kateřina 5. 12. 2026)
+  modra2: ['#383d82', '#ffcf02'], navy2: ['#4c4f8e', '#ffcf02'], navy3: ['#2f325c', '#ffcf02'],
+  oceanska: ['#044d5e', '#ffcf02'], cihlova: ['#a32318', '#fff7d9'],
 };
 
 // Portrét pro text vlevo (pro text vpravo se X zrcadlí): X = střed obličeje, temeno = y temene na plátně,

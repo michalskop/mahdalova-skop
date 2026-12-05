@@ -11,6 +11,6 @@ const STRANA = 'vlevo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se do
 module.exports = kresba(__dirname, {
   strana: STRANA,
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/mirek-topolanek.png',
-  barva: 'smaragd',
+  barva: 'modra2',
   zeme: 'Česko',
 });

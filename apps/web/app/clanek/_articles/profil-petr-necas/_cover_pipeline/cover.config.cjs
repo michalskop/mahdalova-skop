@@ -11,6 +11,6 @@ const STRANA = 'vpravo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se d
 module.exports = kresba(__dirname, {
   strana: STRANA,
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/petr-necas.png',
-  barva: 'karmin',
+  barva: 'navy2',
   zeme: 'Česko',
 });

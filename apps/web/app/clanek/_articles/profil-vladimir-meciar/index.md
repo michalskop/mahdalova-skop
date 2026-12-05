@@ -8,12 +8,12 @@ excerpt: "Vladimír Mečiar byl třikrát slovenským premiérem a v březnu 199
 filter: ["kontext"]
 tags: ["profily", "Vladimír Mečiar", "Slovensko", "HZDS", "Mečiarovy amnestie", "Michal Kováč", "SIS", "rozdělení Československa", "privatizace", "justice"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-homepage-v3.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-og-v4.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-square-v3.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-instagram-v3.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-story-v3.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-homepage-v4.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-homepage-v4.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-og-v5.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-square-v4.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-instagram-v4.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-vladimir-meciar/cover-story-v4.jpg"
 ---
 
 Bratislavský městský soud 21. října 2025 poprvé sestavil senát, který může soudit únos syna prvního slovenského prezidenta z 31. srpna 1995. Mezi obžalovanými je [bývalý ředitel Slovenské informační služby Ivan Lexa](https://www.noviny.sk/krimi/1124071-senat-je-zlozeny-kauza-unosu-michala-kovaca-mladsieho-moze-ist-pred-sud), termín hlavního líčení soud tehdy neurčil. Případ ležel téměř dvacet let u ledu kvůli amnestii, kterou v březnu 1998 podepsal tehdejší premiér Vladimír Mečiar v roli zastupujícího prezidenta.
