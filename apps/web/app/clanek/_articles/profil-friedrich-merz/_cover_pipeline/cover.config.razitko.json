@@ -1,0 +1,81 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-homepage.jpg",
+      "otisk": "2ce424b43b9cbfaf",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "motiv zabírá 12 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-og.jpg",
+      "otisk": "394d06e770d1929a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-square.jpg",
+      "otisk": "a190d5b2683327b3",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-instagram.jpg",
+      "otisk": "9dcf3e17b276fd12",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-story.jpg",
+      "otisk": "76678ae1d9385733",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-06T01:33:30.031Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-friedrich-merz/index.md",
+  "titulekClanku": "K moci se dostal dvěma obraty, které dřív odmítal. Po roce s ním byla spokojená jen šestina Němců",
+  "texty": {
+    "stitek": "Profily • Německo",
+    "nadtitulek": "",
+    "titulek": "Friedrich Merz",
+    "podtitulek": "K moci se dostal dvěma obraty, které dřív odmítal. Po roce s ním byla spokojená jen šestina Němců"
+  }
+}

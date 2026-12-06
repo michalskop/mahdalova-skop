@@ -1,0 +1,81 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-homepage.jpg",
+      "otisk": "77a337bca0a9b3da",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "motiv zabírá 11 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-og.jpg",
+      "otisk": "a9e7e00dfdd1f7a1",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-square.jpg",
+      "otisk": "b66d0cbc5649d692",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-instagram.jpg",
+      "otisk": "c0ab7be1d06691ed",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-story.jpg",
+      "otisk": "3be2ffa1698e41d9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-06T01:35:00.523Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-vladimir-putin/index.md",
+  "titulekClanku": "Vládne Rusku od roku 1999. Ústavu si přepisoval a soupeře k volbám nepouštěl",
+  "texty": {
+    "stitek": "Profily • Rusko",
+    "nadtitulek": "",
+    "titulek": "Vladimir Putin",
+    "podtitulek": "Vládne Rusku od roku 1999. Ústavu si přepisoval a soupeře k volbám nepouštěl"
+  }
+}
