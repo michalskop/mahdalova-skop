@@ -1,11 +1,11 @@
 {
   "id": "PISA_SKORE",
-  "number": "-29",
-  "unit": "bodů",
+  "number": "27",
+  "unit": "%",
   "perUnit": "",
-  "label": "Pokles matematiky od roku 2003",
-  "sublabel": "Pokles matematiky od roku 2003",
-  "context": "Česko je v PISA stále nad průměrem OECD, ale matematická gramotnost od roku 2003 klesla z 516 na 487 bodů. Není to kolaps, ale dlouhý sestup schopnosti používat matematiku v praxi.",
-  "source": "OECD PISA 2022 / MŠMT 2025",
+  "label": "Patnáctiletých nezvládá základ čtení",
+  "sublabel": "Patnáctiletých nezvládá základ čtení",
+  "context": "V šetření PISA 2025 nezvládlo základní úroveň čtení 27 % českých patnáctiletých, před třemi lety to bylo 21 %. Průměr zemí OECD je 31 %. Co propad způsobilo, z dat nevyplývá.",
+  "source": "OECD PISA 2025, ČŠI",
   "accent": "#de1743"
 }
