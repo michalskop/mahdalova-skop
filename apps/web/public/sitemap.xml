@@ -696,6 +696,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-barack-obama</loc>
+    <lastmod>2026-01-20T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.mahdalova-skop.cz/clanek/profil-bohuslav-sobotka</loc>
     <lastmod>2026-05-18T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -798,8 +804,20 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-michael-jackson</loc>
+    <lastmod>2026-03-23T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.mahdalova-skop.cz/clanek/profil-michal-kovac</loc>
     <lastmod>2026-03-04T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-michelle-obama</loc>
+    <lastmod>2026-03-08T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
