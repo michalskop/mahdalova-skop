@@ -85,14 +85,14 @@ export type Kresba = { kresba: string; barva: BarvaProfilu; text: 'vlevo' | 'vpr
 export const KRESBY: Record<string, Kresba> = {
   'kontext-2026-08-27-dolly-parton': { kresba: 'dolly-parton-v2', barva: 'ruzova', text: 'vpravo' }, // dívá se doprava
   'profil-andrej-babis': { kresba: 'andrej-babis-v2', barva: 'modra', text: 'vlevo' },
-  'profil-andrej-kiska': { kresba: 'andrej-kiska', barva: 'smaragd', text: 'vlevo' },
+  'profil-andrej-kiska': { kresba: 'andrej-kiska-v2', barva: 'cihlova', text: 'vlevo' },
   'profil-bohuslav-sobotka': { kresba: 'bohuslav-sobotka', barva: 'cihlova', text: 'vlevo' },
   'profil-donald-trump': { kresba: 'donald-trump', barva: 'vinova', text: 'vpravo' },
-  'profil-eduard-heger': { kresba: 'eduard-heger', barva: 'teal', text: 'vpravo' },
+  'profil-eduard-heger': { kresba: 'eduard-heger-v2', barva: 'smaragd', text: 'vlevo' },
   'profil-elon-musk': { kresba: 'elon-musk', barva: 'teal', text: 'vlevo' },
   'profil-friedrich-merz': { kresba: 'friedrich-merz', barva: 'navy', text: 'vpravo' },
   'profil-giorgia-meloni': { kresba: 'giorgia-meloni', barva: 'smaragd', text: 'vpravo' },
-  'profil-igor-matovic': { kresba: 'igor-matovic', barva: 'teal', text: 'vlevo' },
+  'profil-igor-matovic': { kresba: 'igor-matovic-v2', barva: 'zelena', text: 'vlevo' },
   'profil-ivan-gasparovic': { kresba: 'ivan-gasparovic', barva: 'karmin', text: 'vlevo' },
   'profil-iveta-radicova': { kresba: 'iveta-radicova', barva: 'oceanska', text: 'vlevo' },
   'profil-jan-fischer': { kresba: 'jan-fischer-v2', barva: 'zelena', text: 'vlevo' },
@@ -111,7 +111,7 @@ export const KRESBY: Record<string, Kresba> = {
   'profil-milos-zeman': { kresba: 'milos-zeman-v2', barva: 'rezava', text: 'vlevo' },
   'profil-mirek-topolanek': { kresba: 'mirek-topolanek-v2', barva: 'modra2', text: 'vlevo' },
   'profil-nicolas-sarkozy': { kresba: 'nicolas-sarkozy', barva: 'navy', text: 'vlevo' },
-  'profil-nicusor-dan': { kresba: 'nicusor-dan', barva: 'teal', text: 'vlevo' },
+  'profil-nicusor-dan': { kresba: 'nicusor-dan-v2', barva: 'modra', text: 'vlevo' },
   'profil-peter-pellegrini': { kresba: 'peter-pellegrini-v2', barva: 'malinova', text: 'vlevo' },
   'profil-peter-thiel': { kresba: 'peter-thiel', barva: 'vinova', text: 'vlevo' },
   'profil-petr-fiala': { kresba: 'petr-fiala-v2', barva: 'levandulova', text: 'vlevo' },
@@ -125,7 +125,7 @@ export const KRESBY: Record<string, Kresba> = {
   'profil-vladimir-meciar': { kresba: 'vladimir-meciar', barva: 'navy', text: 'vlevo' },
   'profil-vladimir-putin': { kresba: 'vladimir-putin', barva: 'ametyst', text: 'vlevo' },
   'profil-vladimir-spidla': { kresba: 'vladimir-spidla-v2', barva: 'oriskova', text: 'vlevo' },
-  'profil-zuzana-caputova': { kresba: 'zuzana-caputova', barva: 'smaragd', text: 'vlevo' },
+  'profil-zuzana-caputova': { kresba: 'zuzana-caputova-v2', barva: 'purpur', text: 'vlevo' },
 };
 
 /** Kresba k článku: nový slug profilu i starší díl Kneissl (kontext-2025-07-01-profil-karin-kneissl). */
