@@ -1,10 +1,10 @@
 {
- "_source": "IPR Praha / Mahdalová & Škop (vlastní výpočty, Seznam Zprávy 2024) / SocialHousing.wien",
+ "_source": "IPR Praha (obecní byty, konec roku 2024) / Statistik Austria, Wohnen 2025",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Praha, Ostrava a Vídeň: orientační velikost stabilizační vrstvy bydlení",
+ "description": "Praha a Vídeň: obecní bydlení",
  "title": {
-  "text": "Vídeň má stabilizační vrstvu, česká města jen zlomek",
-  "subtitle": "Praha: podíl obecního bytového fondu; Ostrava: podíl města v bytovkách (4+ bytů); Vídeň: podíl obyvatel v dotovaném bydlení. Nejde o plně harmonizovanou statistiku."
+  "text": "Vídeň má obecního bydlení pětkrát víc než Praha",
+  "subtitle": "Praha: podíl obecních bytů na bytovém fondu (4,1 %). Vídeň: podíl domácností v obecním bytě (20 %). Nejde o plně harmonizovanou statistiku."
  },
  "width": 450,
  "height": 260,
@@ -20,21 +20,14 @@
     "metric": "Obecní bytový fond",
     "value": 4.1,
     "label": "4,1 %",
-    "note": "podíl bytového fondu"
-   },
-   {
-    "city": "Ostrava",
-    "metric": "Podíl města v bytovkách",
-    "value": 11,
-    "label": "11 %",
-    "note": "podíl města v bytovkách (4+ bytů)"
+    "note": "podíl bytů v obecním fondu"
    },
    {
     "city": "Vídeň",
-    "metric": "Dotované bydlení",
-    "value": 50,
-    "label": "cca 50 %",
-    "note": "přibližný podíl obyvatel"
+    "metric": "Obecní bydlení",
+    "value": 20,
+    "label": "20 %",
+    "note": "podíl domácností v obecním bytě"
    }
   ]
  },
@@ -52,7 +45,6 @@
      "title": null,
      "sort": [
       "Praha",
-      "Ostrava",
       "Vídeň"
      ]
     },
@@ -63,7 +55,7 @@
      "scale": {
       "domain": [
        0,
-       55
+       25
       ]
      },
      "axis": {
@@ -76,7 +68,6 @@
      "scale": {
       "domain": [
        "Praha",
-       "Ostrava",
        "Vídeň"
       ],
       "range": [
@@ -104,7 +95,6 @@
      "type": "nominal",
      "sort": [
       "Praha",
-      "Ostrava",
       "Vídeň"
      ]
     },

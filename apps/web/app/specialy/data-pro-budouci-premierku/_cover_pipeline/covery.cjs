@@ -88,6 +88,71 @@ const MOTIVY = {
         { body: [[2024, 10.9], [2050, 10.7]], barva: MOD, popisky: [['10,9', 'u'], ['Česko 10,7', 'de']] }] })
       .replace('</svg>', `<text x="0" y="${h - f * 0.2}" font-family="IBM Plex Sans" font-weight="500" font-size="${f * 0.9}" fill="${BILA}" fill-opacity=".85">obyvatel v milionech, projekce OSN a ČSÚ</text></svg>`).replace(/height="\d+" viewBox="0 0 (\d+) \d+"/, `height="${h}" viewBox="0 0 $1 ${h}"`);
   },
+  // 13: ženy ve věku 25–34 let k 1. 1.: 572 790 (2026), 525 143 (2030), 628 058 (2040); střední varianta projekce ČSÚ (článek 13)
+  // bez osy: roky jsou v popiscích bodů, čárkovaně výchozí úroveň 2026
+  zeny(w, h) {
+    const f = fsOf(w), hh = h - f * 1.7, L = f * 0.8, R = w - f * 0.8, yT = f * 2.1, yB = hh - f * 2.6;
+    const X = (r) => L + r * (R - L), Y = (v) => yT + (1 - (v - 515) / (630 - 515)) * (yB - yT);
+    const P = [[X(0), Y(573)], [X(4 / 14), Y(525)], [X(1), Y(628)]];
+    let g = `<line x1="${P[0][0]}" x2="${R}" y1="${P[0][1]}" y2="${P[0][1]}" stroke="${BILA}" stroke-opacity=".35" stroke-width="2" stroke-dasharray="${f * 0.5} ${f * 0.4}"/>`;
+    g += `<polyline points="${P.map((q) => q.map((v) => v.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="${CORAL}" stroke-width="${f * 0.42}" stroke-linejoin="round" stroke-linecap="round"/>`;
+    P.forEach(([a, b]) => { g += C(a, b, f * 0.6, CORAL, ` stroke="${NAVY}" stroke-width="${f * 0.16}"`); });
+    g += T(P[0][0] - f * 0.4, P[0][1] - f * 1.1, '2026: 573 tis.', 'start', BILA, f * 1.25, 700);
+    g += T(P[1][0], P[1][1] + f * 2.1, '2030: 525 tis.  −8 %', 'middle', BILA, f * 1.25, 700);
+    g += T(P[2][0] + f * 0.4, P[2][1] - f * 1.1, '2040: 628 tis.  +20 %', 'end', BILA, f * 1.25, 700);
+    g += `<text x="0" y="${h - f * 0.2}" font-family="IBM Plex Sans" font-weight="500" font-size="${f * 0.9}" fill="${BILA}" fill-opacity=".85">ženy ve věku 25–34 let k 1. lednu, projekce ČSÚ</text>`;
+    return svgWrap(w, h, g);
+  },
+  // vodorovné pruhy s podkladem: radky = [[popisek, hodnota, text hodnoty, zvýraznit]]; max = hodnota, které odpovídá celá délka podkladu
+  podily(w, h, { radky, max, jednotka }) {
+    const f = fsOf(w), n = radky.length, nameW = Math.max(...radky.map((r) => r[0].length)) * f * 0.6, L = Math.min(nameW + f * 0.6, w * 0.4), R = f * 5.6, lane = (h - (jednotka ? f * 2 : 0)) / n, bh = Math.min(lane * 0.5, f * 2.2);
+    const x = (v) => L + (v / max) * (w - L - R);
+    let s = '';
+    radky.forEach(([nazev, v, text, zv], i) => {
+      const cy = lane * (i + 0.5), b = zv ? ZLU : CORAL;
+      s += `<rect x="${L}" y="${(cy - bh / 2).toFixed(1)}" width="${(w - L - R).toFixed(1)}" height="${bh.toFixed(1)}" rx="${(bh * 0.2).toFixed(1)}" fill="${SED}" fill-opacity=".45"/>`;
+      s += `<rect x="${L}" y="${(cy - bh / 2).toFixed(1)}" width="${(x(v) - L).toFixed(1)}" height="${bh.toFixed(1)}" rx="${(bh * 0.2).toFixed(1)}" fill="${b}"/>`;
+      s += T(L - f * 0.6, cy + f * 0.38, nazev, 'end', BILA, f * 1.05, zv ? 700 : 600) + T(x(v) + f * 0.6, cy + f * 0.45, text, 'start', zv ? ZLU : BILA, f * 1.3, 700);
+    });
+    if (jednotka) s += `<text x="${L}" y="${h - f * 0.2}" font-family="IBM Plex Sans" font-weight="500" font-size="${f * 0.9}" fill="${BILA}" fill-opacity=".85">${jednotka}</text>`;
+    return svgWrap(w, h, s);
+  },
+  // dvě mřížky 10 × 10 teček vedle sebe (1 tečka = 1 %): panely = [{ nazev, pocet, text, zv }]; na širokých plochách je popisek vlevo od mřížky
+  dvemrizky(w, h, { panely, jednotka }) {
+    const f = fsOf(w), wide = w / h > 2.1, cap = jednotka ? f * 1.8 : 0;
+    let s = '';
+    const dots = (gx, gy, k, p) => { const b = p.zv ? ZLU : CORAL; let g = ''; for (let i = 0; i < 100; i++) { const cx = gx + (i % 10 + 0.5) * k, cy = gy + (Math.floor(i / 10) + 0.5) * k; g += i < p.pocet ? C(cx, cy, k * 0.4, b) : C(cx, cy, k * 0.34, 'none', ` stroke="${BILA}" stroke-opacity=".45" stroke-width="${Math.max(2, k * 0.07)}"`); } return g; };
+    if (wide) {
+      const labW = f * 6.2, blk = w / 2, k = Math.min((blk - labW - f) / 10, (h - cap) / 10), gh = k * 10, gy = (h - cap - gh) / 2;
+      panely.forEach((p, j) => {
+        const bx = j * blk, gx = bx + labW, b = p.zv ? ZLU : CORAL;
+        s += T(bx, gy + gh / 2 - f * 0.4, p.nazev, 'start', BILA, f * 1.1, 700) + T(bx, gy + gh / 2 + f * 1.9, p.text, 'start', b, f * 1.8, 700) + dots(gx, gy, k, p);
+      });
+    } else {
+      const gap = f * 2.2, lab = f * 3.2, k = Math.min((w - gap) / 20, (h - lab - cap) / 10), gw = k * 10, x0 = (w - 2 * gw - gap) / 2;
+      panely.forEach((p, j) => {
+        const gx = x0 + j * (gw + gap), b = p.zv ? ZLU : CORAL;
+        s += T(gx, f * 1.2, p.nazev, 'start', BILA, f * 1.1, 700) + T(gx + gw, f * 1.2, p.text, 'end', b, f * 1.3, 700) + dots(gx, lab - f * 0.6, k, p);
+      });
+    }
+    if (jednotka) s += `<text x="0" y="${h - f * 0.2}" font-family="IBM Plex Sans" font-weight="500" font-size="${f * 0.9}" fill="${BILA}" fill-opacity=".85">${jednotka}</text>`;
+    return svgWrap(w, h, s);
+  },
+  // dva vodorovné pruhy 100 % s ryskou v polovině; v pruhu je zvýrazněná část (bez čísel): radky = [[popisek, podíl 0–100, zvýraznit]]
+  pulka(w, h, { radky, uvnitr }) {
+    const f = fsOf(w), n = radky.length, nameW = Math.max(...radky.map((r) => r[0].length)) * f * 0.62, L = nameW + f * 0.8, bw = w - L, lane = (h - f * 1.8) / n, bh = Math.min(lane * 0.62, f * 3.4);
+    let s = '';
+    radky.forEach(([nazev, v, zv], i) => {
+      const cy = lane * (i + 0.5), b = zv ? ZLU : CORAL;
+      s += `<rect x="${L}" y="${(cy - bh / 2).toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="${(bh * 0.2).toFixed(1)}" fill="${SED}" fill-opacity=".45"/>`;
+      s += `<rect x="${L}" y="${(cy - bh / 2).toFixed(1)}" width="${(bw * v / 100).toFixed(1)}" height="${bh.toFixed(1)}" rx="${(bh * 0.2).toFixed(1)}" fill="${b}"/>`;
+      s += T(L - f * 0.7, cy + f * 0.4, nazev, 'end', BILA, f * 1.2, 700);
+      if (uvnitr) s += `<text x="${(L + f * 0.9).toFixed(1)}" y="${(cy + f * 0.42).toFixed(1)}" font-family="IBM Plex Sans" font-weight="700" font-size="${(f * 1.15).toFixed(1)}" fill="${NAVY}">${uvnitr}</text>`;
+    });
+    const xm = L + bw / 2;
+    s += `<line x1="${xm}" x2="${xm}" y1="0" y2="${h - f * 2.2}" stroke="${BILA}" stroke-width="${f * 0.12}" stroke-dasharray="${f * 0.5} ${f * 0.4}"/>` + T(xm, h - f * 0.7, 'polovina', 'middle', BILA, f * 1.0, 600);
+    return svgWrap(w, h, s);
+  },
   // hantle: jedna řada = země; prázdný bod = začátek (vyšší hodnota vlevo), plný bod = konec (pokles doprava); hodnoty vně bodů; plná šířka
   hantle(w, h, spec) {
     const f = fsOf(w), n = spec.rady.length, Lname = f * 7.2, V = f * 3.2, lane = Math.min(f * 3.3, (h - f * 1.8) / n), fl = f * 0.78;
@@ -252,6 +317,19 @@ const DEF = {
   '19-plodnost-muzu': { rubrika: 'Explainer', motiv: 'kolecka', logoVpravo: true, posun: { homepage: 0.05, square: 0.04, og: 0.04, instagram: 0.02, story: 0.012 }, titulek: 'Plodnost mužů se dá spočítat, vychází o 10 až 17 % níž než u žen', pod: 'V roce 2024 vychází na jednoho muže 1,14 až 1,23 dítěte, na jednu ženu 1,37',
     spec: { pozn: '1 kolečko = 1 dítě, rok 2024', rady: [{ n: 'na jednu ženu', v: 1.37 }, { n: 'na jednoho muže', v: 1.23 }, { n: 'k obnově populace', v: 2.1, obrys: true }] } },
   '20-pracujici-duchodci': { motiv: 'desatina', titulek: 'Stát odpouští pracujícím důchodcům odvody.<br>Zda to funguje, nikdo neví', pod: 'Slevu 6,5 % z hrubé mzdy využívalo v říjnu 2025 asi 145&nbsp;600 lidí, za deset měsíců stála přes 3,56 miliardy korun' },
+  '13-generace-z': { motiv: 'zeny', titulek: 'Žen ve věku 25–34 let<br>ubude do roku 2030<br>skoro o desetinu', pod: 'Pak jich podle ČSÚ do roku 2040 přibude o pětinu' },
+  '06-zeny-rozhodovani': { rubrika: 'Přesah', motiv: 'podily', titulek: 'Ve Sněmovně sedí<br>třetina žen, v krajích<br>jen pětina', pod: 'Po volbách 2025 je mezi poslanci třetina žen, v krajských zastupitelstvech pětina',
+    spec: { max: 100, jednotka: 'podíl žen mezi zvolenými', radky: [['Sněmovna', 33.5, '34 %'], ['obecní zastupitelstva', 30, '30 %'], ['krajská zastupitelstva', 21, '21 %', true]] } },
+  '07-kohortni-plodnost': { rubrika: 'Explainer', motiv: 'kolecka', logoVpravo: true, titulek: 'Ženy narozené<br>v roce 1980 mají<br>1,7 dítěte, ne 1,28', pod: 'Obě čísla jsou správná, každé měří něco jiného',
+    spec: { pozn: '1 kolečko = 1 dítě', rady: [{ n: 'roční plodnost 2025', v: 1.28 }, { n: 'ženy narozené 1980', v: 1.69 }, { n: 'k obnově populace', v: 2.1, obrys: true }] } },
+  '09-pary-a-partnerstvi': { motiv: 'podily', titulek: 'Páry v Česku<br>nemizí, přibývá jich', pod: 'Ve věku 25–49 let žije v páru víc lidí než před dvaceti lety',
+    spec: { max: 100, jednotka: 'podíl lidí ve věku 25–49 let, kteří žijí v páru', radky: [['Česko 2006', 48.7, '49 %'], ['Česko 2025', 57.3, '57 %', true], ['EU 2025', 50.8, '51 %']] } },
+  '14-vzdelanostni-propast': { motiv: 'podily', titulek: 'Karlovarsko:<br>základní vzdělání<br>má 15 % mladých', pod: 'Ve věku 25–34 let, v Praze jen 4 %, podle sčítání 2021',
+    spec: { max: 20, jednotka: 'podíl lidí 25–34 let se základním vzděláním', radky: [['Karlovarský kraj', 15.4, '15 %', true], ['Ústecký kraj', 14.1, '14 %'], ['Praha', 3.6, '4 %']] } },
+  '15-volicska-zakladna': { motiv: 'pulka', titulek: 'Po volbách 2029<br>budou většinu<br>dospělých tvořit<br>padesátiletí', pod: 'Dospělých od 50 let v populaci přibývá',
+    spec: { uvnitr: 'od 50 let', radky: [['po volbách 2017', 46.8], ['po volbách 2029', 53.4, true]] } },
+  '17-migrace-demografie': { rubrika: 'Explainer', motiv: 'podily', tz: 0.82, titulek: 'Bez migrace<br>by se populace Česka<br>během tří generací<br>zmenšila skoro o třetinu', pod: 'Podíl seniorů ale poroste i s migrací',
+    spec: { max: 12, jednotka: 'obyvatel v milionech, projekce ČSÚ', radky: [['rok 2018', 10.61, '10,6'], ['2101 s migrací', 10.53, '10,5'], ['2101 bez migrace', 7.40, '7,4', true]] } },
   '08-politicke-sliby': { motiv: 'bloky', titulek: 'Jesle a školky má v Česku 8 % dětí do tří let', pod: 'V Evropské unii je to 40,6 %, dostupná péče o děti patří k nejúčinnějším opatřením' },
 };
 
@@ -261,7 +339,7 @@ const BG = (bez) => bez ? '' : `background:radial-gradient(ellipse 80% 70% at 0%
 function coverHtml(F, d, bez, fmt) {
   const bok = d.bok && fmt === 'homepage', ps = (d.posun && d.posun[fmt]) || 0; // posun: optické vyvážení mezery nad a pod motivem (podíl velikosti titulku)
   const { W, H, m } = F;
-  const dlouhy = d.titulek.replace(/<br>/g, ' ').length > 50, tz = dlouhy ? 0.92 : 1, tl = dlouhy ? 1.17 : 1.1; // dlouhé titulky: menší písmo, větší řádkování
+  const dlouhy = d.titulek.replace(/<br>/g, ' ').length > 50, tz = (dlouhy ? 0.92 : 1) * (d.tz || 1), tl = dlouhy ? 1.17 : 1.1; // dlouhé titulky: menší písmo, větší řádkování
   return `<div id="cv" style="position:relative;width:${W}px;height:${H}px;overflow:hidden;${BG(bez)};font-family:'IBM Plex Sans',Arial,sans-serif;color:#fff;display:flex;flex-direction:column;padding:${F.top}px ${m}px ${F.bot}px ${m}px;box-sizing:border-box">
     <div style="display:flex;align-items:center;gap:${F.head * 0.14}px;flex:none;height:${F.head * 0.84}px">
       <div style="height:${F.head * 0.84}px;width:${F.head * 0.84 * 0.78}px;flex:none">${hlava}</div>
