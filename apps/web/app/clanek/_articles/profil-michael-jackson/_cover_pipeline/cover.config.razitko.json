@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-homepage.jpg",
-      "otisk": "a821c1b8ddc22011",
+      "otisk": "2a640c069e76999f",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "1425adb39bfe2cb6"
+        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "fdc02d3a22fd3095"
       },
       "kontrola": {
         "chyby": [],
@@ -15,9 +15,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-og.jpg",
-      "otisk": "1789ca2f54ac9a46",
+      "otisk": "652465fa4a5ab475",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "1425adb39bfe2cb6"
+        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "fdc02d3a22fd3095"
       },
       "kontrola": {
         "chyby": [],
@@ -28,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-square.jpg",
-      "otisk": "fab88fa970025821",
+      "otisk": "1595a25331a41cce",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "1425adb39bfe2cb6"
+        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "fdc02d3a22fd3095"
       },
       "kontrola": {
         "chyby": [],
@@ -41,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-instagram.jpg",
-      "otisk": "db3311a2b4a1f519",
+      "otisk": "1e61f38b65f3eaa4",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "1425adb39bfe2cb6"
+        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "fdc02d3a22fd3095"
       },
       "kontrola": {
         "chyby": [],
@@ -54,9 +54,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-story.jpg",
-      "otisk": "51ff9a2a383eaf4b",
+      "otisk": "53c878bb887d2eea",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "1425adb39bfe2cb6"
+        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "fdc02d3a22fd3095"
       },
       "kontrola": {
         "chyby": [],
@@ -67,7 +67,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-06T02:48:26.607Z",
+  "vyrenderovano": "2026-12-06T02:59:41.872Z",
   "clanek": "apps/web/app/clanek/_articles/profil-michael-jackson/index.md",
   "titulekClanku": "Nahrál nejprodávanější album historie. Porota ho zprostila obvinění ze zneužívání dětí, jeho dědicové dnes spory o ně vedou přes smlouvy a arbitráže",
   "texty": {
