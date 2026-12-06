@@ -23,6 +23,20 @@ const BARVY = {
   ametyst: ['#351040', '#ffcf02'], teal: ['#023440', '#ffcf02'], vinova: ['#431320', '#ffcf02'],
   cokolada: ['#24150b', '#f76800'], kralovska: ['#272a59', '#ffcf02'], smaragd: ['#042319', '#4fd6b4'],
   koralova: ['#7d1810', '#ffcf02'], navy: ['#101432', '#de1743'],
+  // pestřejší střední odstíny (Kateřina 5. 12. 2026), stejné jako BARVY_PROFILU v kresby.ts
+  losos: ['#c93020', '#fff7d9'],
+  karmin: ['#a81134', '#ffcf02'],
+  ruzova: ['#a03250', '#ffcf02'],
+  purpur: ['#9f319e', '#fff7d9'],
+  oranzova: ['#994800', '#fff7d9'],
+  modra: ['#4a51ab', '#ffcf02'],
+  tyrkys: ['#06677d', '#fff7d9'],
+  zelena: ['#0b6b4e', '#fff7d9'],
+  // stranické modré a oranžová (Kateřina 5. 12. 2026)
+  modra2: ['#383d82', '#ffcf02'], navy2: ['#4c4f8e', '#ffcf02'], navy3: ['#2f325c', '#ffcf02'],
+  oceanska: ['#044d5e', '#ffcf02'], cihlova: ['#a32318', '#fff7d9'],
+  malinova: ['#812840', '#ffcf02'], rezava: ['#663200', '#ffc89f'], // Smer (Pellegrini), ČSSD (Zeman)
+  oriskova: ['#8b6240', '#ffcf02'], levandulova: ['#6267a3', '#ffcf02'], // ČSSD (Špidla), ODS (Fiala)
 };
 
 // Portrét pro text vlevo (pro text vpravo se X zrcadlí): X = střed obličeje, temeno = y temene na plátně,
@@ -156,12 +170,14 @@ function profil(slozka, o) {
 // štítek „PROFILY • ZEMĚ“, jméno (coverTitulek) Plex Serif, krátký příběh (coverPodtitulek) Plex Sans, logo.
 // Text tam, kam se kresba dívá: strana 'vpravo' = kresba vlevo a text lícuje vpravo. Kresbu nikdy nezrcadlit.
 // KRESBA[formát] pro text vlevo: S = strana čtverce kresby, x/y = levý horní roh (pro text vpravo x = W − x − S).
+// Homepage (5:4 karta na webu a v přehledu řady) zůstává střídmá; čtverec, OG, 4:5 a story mají hlavu co největší, ramena
+// smí odříznout spodní okraj (Kateřina 5. 12. 2026: „ať je potenciál využit“, vzor zvětšená Dolly Parton).
 const KRESBA = {
   homepage: { S: 1060, x: 560, y: 170 },
-  square: { S: 760, x: 400, y: 330 },
-  instagram: { S: 780, x: 340, y: 470 },
-  story: { S: 880, x: 100, y: 650 },
-  og: { S: 600, x: 640, y: 40 },
+  square: { S: 1000, x: 260, y: 230 },
+  instagram: { S: 1050, x: 160, y: 380 },
+  story: { S: 1000, x: 40, y: 570 },
+  og: { S: 660, x: 440, y: 10 }, // celý obličej ve středním čtverci 630 (WhatsApp ořez x 285–915), text úzký sloupec vedle (5. 12. 2026)
 };
 const TEXT_KRESBA = {
   vlevo: {
@@ -169,7 +185,7 @@ const TEXT_KRESBA = {
     square: { blok: { x: 70, y: 70, sirka: 520 }, logo: [70, 1010] },
     instagram: { blok: { x: 70, y: 110, sirka: 820 }, logo: [70, 1240] },
     story: { blok: { x: 80, y: 260, sirka: 880 }, logo: [80, 1570] },
-    og: { blok: { x: 320, y: 70, sirka: 330 }, logo: [320, 584] },
+    og: { blok: { x: 320, y: 70, sirka: 250 }, logo: [320, 584] },
   },
   // text vpravo lícuje vpravo (Kateřina 1. 12. 2026): x = PRAVÝ okraj bloku, štítek, jméno, příběh i logo zarovnané doprava
   vpravo: {
@@ -177,7 +193,7 @@ const TEXT_KRESBA = {
     square: { blok: { x: 1010, y: 70, sirka: 460, vpravo: true }, logo: [1010, 1010, true] },
     instagram: { blok: { x: 1010, y: 110, sirka: 820, vpravo: true }, logo: [1010, 1240, true] },
     story: { blok: { x: 1000, y: 260, sirka: 880, vpravo: true }, logo: [1000, 1570, true] },
-    og: { blok: { x: 880, y: 70, sirka: 320, vpravo: true }, logo: [880, 584, true] },
+    og: { blok: { x: 880, y: 70, sirka: 250, vpravo: true }, logo: [880, 584, true] },
   },
 };
 const VELIKOST_KRESBA = { homepage: [92, 40], square: [70, 32], instagram: [80, 36], story: [92, 42], og: [40, 19] };

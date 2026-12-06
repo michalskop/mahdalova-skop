@@ -1,0 +1,79 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/images/cover-homepage.jpg",
+      "otisk": "ad339fe06774d0e1",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "a11e601ba0dd527e"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/images/cover-og.jpg",
+      "otisk": "b96ad9de010b7cf9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "a11e601ba0dd527e"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/images/cover-square.jpg",
+      "otisk": "4e1e5c825c0183b8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "a11e601ba0dd527e"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/images/cover-instagram.jpg",
+      "otisk": "4edd49a189521d86",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "a11e601ba0dd527e"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/images/cover-story.jpg",
+      "otisk": "edd5d0aeefc197ee",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs": "a11e601ba0dd527e"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-05T12:41:51.197Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-mikulas-dzurinda/index.md",
+  "titulekClanku": "Dovedl Slovensko do NATO i Evropské unie. Otázky po penězích své strany nikdy úplně nezodpověděl",
+  "texty": {
+    "stitek": "Profily • Slovensko",
+    "nadtitulek": "",
+    "titulek": "Mikuláš Dzurinda",
+    "podtitulek": "Dovedl Slovensko do NATO i Evropské unie. Otázky po penězích své strany nikdy úplně nezodpověděl"
+  }
+}

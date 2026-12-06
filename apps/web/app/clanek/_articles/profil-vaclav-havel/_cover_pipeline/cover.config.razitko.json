@@ -1,0 +1,81 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-homepage.jpg",
+      "otisk": "16a0266a69a9f3ea",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "c7e3823b96af3cb6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "motiv zabírá 15 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-og.jpg",
+      "otisk": "c7222a9aad46dea6",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "c7e3823b96af3cb6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-square.jpg",
+      "otisk": "921517fa14bd782d",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "c7e3823b96af3cb6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-instagram.jpg",
+      "otisk": "1cdcdbe59404b36b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "c7e3823b96af3cb6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-story.jpg",
+      "otisk": "30c5beddf15eb8f5",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "c7e3823b96af3cb6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-05T13:19:12.472Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-vaclav-havel/index.md",
+  "titulekClanku": "Do prezidentského úřadu přišel z disentu. Spory o moc se stranami vyhrával u Ústavního soudu",
+  "texty": {
+    "stitek": "Profily • Česko",
+    "nadtitulek": "",
+    "titulek": "Václav Havel",
+    "podtitulek": "Do prezidentského úřadu přišel z disentu. Spory o moc se stranami vyhrával u Ústavního soudu"
+  }
+}

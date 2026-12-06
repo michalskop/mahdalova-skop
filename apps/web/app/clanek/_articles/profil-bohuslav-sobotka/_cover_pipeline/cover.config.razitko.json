@@ -1,0 +1,79 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/images/cover-homepage.jpg",
+      "otisk": "f12853ae8a62cae3",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/_cover_pipeline/cover.config.cjs": "15a0420b330da729"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/images/cover-og.jpg",
+      "otisk": "71258dac373c3448",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/_cover_pipeline/cover.config.cjs": "15a0420b330da729"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/images/cover-square.jpg",
+      "otisk": "34579ed614e1bb2b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/_cover_pipeline/cover.config.cjs": "15a0420b330da729"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/images/cover-instagram.jpg",
+      "otisk": "8846128fecbd85ff",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/_cover_pipeline/cover.config.cjs": "15a0420b330da729"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/images/cover-story.jpg",
+      "otisk": "212af9d5d19db7e2",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/_cover_pipeline/cover.config.cjs": "15a0420b330da729"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-05T12:41:08.556Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-bohuslav-sobotka/index.md",
+  "titulekClanku": "Vyhodil Babiše z vlády. O pět měsíců později dostalo ANO ve volbách čtyřikrát víc hlasů než jeho ČSSD",
+  "texty": {
+    "stitek": "Profily • Česko",
+    "nadtitulek": "",
+    "titulek": "Bohuslav Sobotka",
+    "podtitulek": "Vyhodil Babiše z vlády. O pět měsíců později dostalo ANO ve volbách čtyřikrát víc hlasů než jeho ČSSD"
+  }
+}

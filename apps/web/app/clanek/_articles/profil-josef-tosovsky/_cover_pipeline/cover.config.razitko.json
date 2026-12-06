@@ -1,0 +1,81 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-homepage.jpg",
+      "otisk": "4141248386da64ee",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "motiv zabírá 12 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-og.jpg",
+      "otisk": "3f0330769cd49ceb",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-square.jpg",
+      "otisk": "e974071740bbbdd1",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-instagram.jpg",
+      "otisk": "700baac78ed967fe",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-story.jpg",
+      "otisk": "5437e93266bad1f8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-06T00:56:14.402Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-josef-tosovsky/index.md",
+  "titulekClanku": "Jako premiér dokončil prodej IPB japonské Nomuře. Jeho centrální banka pak tutéž banku poslala do nucené správy",
+  "texty": {
+    "stitek": "Profily • Česko",
+    "nadtitulek": "",
+    "titulek": "Josef Tošovský",
+    "podtitulek": "Jako premiér dokončil prodej IPB japonské Nomuře. Jeho centrální banka pak tutéž banku poslala do nucené správy"
+  }
+}

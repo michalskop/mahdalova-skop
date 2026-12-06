@@ -1,0 +1,79 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-homepage.jpg",
+      "otisk": "a6883c1bec622773",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "30bad2d1b9c4f548"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-og.jpg",
+      "otisk": "2f37224528d761c0",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "30bad2d1b9c4f548"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-square.jpg",
+      "otisk": "1040c2f22ed8a945",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "30bad2d1b9c4f548"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-instagram.jpg",
+      "otisk": "ebde666396d5ab43",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "30bad2d1b9c4f548"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-story.jpg",
+      "otisk": "3f71fbfb9451d7dc",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "30bad2d1b9c4f548"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-05T12:33:11.766Z",
+  "clanek": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/index.md",
+  "titulekClanku": "Vyrostla s otcem, který neuměl číst. Dětem pak poslala přes 300 milionů knih",
+  "texty": {
+    "stitek": "Profily • USA",
+    "nadtitulek": "",
+    "titulek": "Dolly Parton",
+    "podtitulek": "Vyrostla s otcem, který neuměl číst. Dětem pak poslala přes 300 milionů knih"
+  }
+}

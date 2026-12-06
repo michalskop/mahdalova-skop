@@ -1,0 +1,81 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jan-fischer/images/cover-homepage.jpg",
+      "otisk": "860fbd0d7313abf9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "16c3cd22f470b78d"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "motiv zabírá 10 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jan-fischer/images/cover-og.jpg",
+      "otisk": "603e1ac86c7279ac",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "16c3cd22f470b78d"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jan-fischer/images/cover-square.jpg",
+      "otisk": "d20d2e199d0ae2bf",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "16c3cd22f470b78d"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jan-fischer/images/cover-instagram.jpg",
+      "otisk": "f684b839c8adc2f3",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "16c3cd22f470b78d"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jan-fischer/images/cover-story.jpg",
+      "otisk": "618ec27f88dff7be",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "16c3cd22f470b78d"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-06T00:58:45.758Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-jan-fischer/index.md",
+  "titulekClanku": "Premiérem se stal jako nestranný statistik, na kterém se shodli Topolánek s Paroubkem. Po odchodu z politiky radil Korejcům, kteří chtěli stavět Dukovany",
+  "texty": {
+    "stitek": "Profily • Česko",
+    "nadtitulek": "",
+    "titulek": "Jan Fischer",
+    "podtitulek": "Premiérem se stal jako nestranný statistik, na kterém se shodli Topolánek s Paroubkem. Po odchodu z politiky radil Korejcům, kteří chtěli stavět Dukovany"
+  }
+}

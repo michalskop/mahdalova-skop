@@ -8,12 +8,12 @@ excerpt: "Karin Kneissl vedla v letech 2017–2019 rakouskou diplomacii na návr
 filter: ["kontext"]
 tags: ["profily", "Karin Kneissl", "Rakousko", "Rusko", "Vladimir Putin", "FPÖ", "ruský vliv", "Rosněfť", "zahraniční politika", "propaganda"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-karin-kneissl/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-karin-kneissl/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-karin-kneissl/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-karin-kneissl/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-karin-kneissl/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-karin-kneissl/cover-story.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-karin-kneissl/cover-homepage-v3.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-karin-kneissl/cover-homepage-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-karin-kneissl/cover-og-v4.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-karin-kneissl/cover-square-v3.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-karin-kneissl/cover-instagram-v3.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-karin-kneissl/cover-story-v3.jpg"
 ---
 
 Karin Kneissl, rakouská ministryně zahraničí z let 2017–2019, poskytla 21. července 2026 dlouhý [rozhovor regionálnímu serveru YA62](https://ya62.ru/text/world/2026/07/21/76543599/) z vesnice v Rjazaňské oblasti, kde opravuje starý dům. Mluvila o pomluvách, o alkoholu a o tom, že ji sousedé mají za chodící bankomat. Z Ruska ale odejít nechce. Žije tu od září 2023 a vede think tank G.O.R.K.I. při Petrohradské státní univerzitě.

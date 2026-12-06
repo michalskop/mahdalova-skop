@@ -1,0 +1,79 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ludovit-odor/images/cover-homepage.jpg",
+      "otisk": "703fc6416c9a11bc",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs": "f89970bba7342fe2"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ludovit-odor/images/cover-og.jpg",
+      "otisk": "616f75deb1f389e0",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs": "f89970bba7342fe2"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ludovit-odor/images/cover-square.jpg",
+      "otisk": "645938bf34c8cf8f",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs": "f89970bba7342fe2"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ludovit-odor/images/cover-instagram.jpg",
+      "otisk": "b44335a1603ec3cd",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs": "f89970bba7342fe2"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ludovit-odor/images/cover-story.jpg",
+      "otisk": "660fdc6946e3c9e9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs": "f89970bba7342fe2"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-05T12:42:04.905Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-ludovit-odor/index.md",
+  "titulekClanku": "Jeho úřednické vládě poslanci nedali důvěru. O rok později dostal v eurovolbách nejvíc kroužků ze všech kandidátů",
+  "texty": {
+    "stitek": "Profily • Slovensko",
+    "nadtitulek": "",
+    "titulek": "Ľudovít Ódor",
+    "podtitulek": "Jeho úřednické vládě poslanci nedali důvěru. O rok později dostal v eurovolbách nejvíc kroužků ze všech kandidátů"
+  }
+}

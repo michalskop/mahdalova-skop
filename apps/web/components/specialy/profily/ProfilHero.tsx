@@ -49,7 +49,7 @@ export default function ProfilHero({ kresba, jmeno, titulek, zeme }: Props) {
       x: x0 + smer * i * s,
       y: H - 6 - 540 * SC,
       barva: mix(listBarva, bg, Math.min(0.85, 0.25 + t * 0.7)),
-      pruhlednost: i < PROFILY.length ? 0.75 : 0.6 * Math.pow(1 - (i - PROFILY.length) / ARCHIV, 1.5),
+      pruhlednost: i < PROFILY.length ? 0.75 : Math.round(600 * Math.pow(1 - (i - PROFILY.length) / ARCHIV, 1.5)) / 1000, // zaokrouhleno kvůli hydrataci
     };
   });
 
@@ -111,7 +111,7 @@ export default function ProfilHero({ kresba, jmeno, titulek, zeme }: Props) {
       style={{ background: bg, ['--ph-akcent' as string]: akcent }}
       data-kresba={kresbaVlevo ? 'vlevo' : 'vpravo'}
     >
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .profil-hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,50%);align-items:center;color:#fff;overflow:hidden;border-radius:6px;min-height:420px}
         .profil-hero[data-kresba=vlevo]{grid-template-columns:minmax(0,50%) minmax(0,1fr)}
         .profil-hero[data-kresba=vlevo] .ph-obraz{order:-1}
@@ -143,7 +143,7 @@ export default function ProfilHero({ kresba, jmeno, titulek, zeme }: Props) {
           .ph-logo-m{display:flex!important}
           .ph-logo{left:22px!important;right:auto!important;bottom:22px}
         }
-      `}</style>
+      ` }} />
 
       <div className="ph-text" style={{ fontFamily: ibmPlexSans.style.fontFamily }}>
         <a className="ph-stitek" href={PROFILY_HREF}>

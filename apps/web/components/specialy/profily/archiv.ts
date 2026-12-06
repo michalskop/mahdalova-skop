@@ -31,7 +31,8 @@ export function vzhledLinky(i: number, n: number, jmen: number) {
   const archiv = n - jmen;
   return {
     barva: i === 0 ? BARVY.front : mix(BARVY.front, BARVY.back, Math.min(1, 0.35 + t * 1.2)),
-    pruhlednost: i === 0 ? 1 : i < jmen ? 0.8 : 0.85 * Math.pow(1 - (i - jmen) / archiv, 1.6),
+    // zaokrouhleno: Math.pow dává na serveru a v prohlížeči jinou poslední číslici → chyba hydratace
+    pruhlednost: i === 0 ? 1 : i < jmen ? 0.8 : Math.round(850 * Math.pow(1 - (i - jmen) / archiv, 1.6)) / 1000,
   };
 }
 
