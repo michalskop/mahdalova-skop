@@ -25,6 +25,8 @@ export const PROFILY: Profil[] = [
   // Kneissl: článek z 1. 7. 2025 je překlad z Guardianu (Amanda Coakley) – zůstává jako kontext, vlastní profil je profil-karin-kneissl (Kateřina 30. 11. 2026).
   { jmeno: 'Karin Kneissl', zeme: 'Rakousko', funkce: ['ministryně zahraničí'], href: '/clanek/profil-karin-kneissl' },
   { jmeno: 'Vladimir Putin', zeme: 'Rusko', funkce: ['premiér', 'prezident'], href: '/clanek/profil-vladimir-putin' },
+  { jmeno: 'Barack Obama', zeme: 'USA', funkce: ['prezident'], href: '/clanek/profil-barack-obama' },
+  { jmeno: 'Michelle Obama', zeme: 'USA', funkce: ['první dáma'], href: '/clanek/profil-michelle-obama' },
   { jmeno: 'Michael Jackson', zeme: 'USA', funkce: ['zpěvák'], href: '/clanek/profil-michael-jackson' },
   { jmeno: 'Elon Musk', zeme: 'USA', funkce: ['podnikatel'] },
   { jmeno: 'Peter Thiel', zeme: 'USA', funkce: ['investor'], href: '/clanek/profil-peter-thiel' },
