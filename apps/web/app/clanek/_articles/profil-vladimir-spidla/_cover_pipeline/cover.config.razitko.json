@@ -1,0 +1,81 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-homepage.jpg",
+      "otisk": "ea925e1f06297037",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "motiv zabírá 10 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-og.jpg",
+      "otisk": "7eb0ac80113b5797",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-square.jpg",
+      "otisk": "c5f510073e4e9c78",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-instagram.jpg",
+      "otisk": "4d7bc476b7f842f0",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-story.jpg",
+      "otisk": "51cfb332467d868a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-06T01:00:22.471Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-vladimir-spidla/index.md",
+  "titulekClanku": "Vládl s většinou jediného hlasu a dovedl Česko do Evropské unie. Když se sociální demokraté spojili s komunisty, začal zakládat novou stranu",
+  "texty": {
+    "stitek": "Profily • Česko",
+    "nadtitulek": "",
+    "titulek": "Vladimír Špidla",
+    "podtitulek": "Vládl s většinou jediného hlasu a dovedl Česko do Evropské unie. Když se sociální demokraté spojili s komunisty, začal zakládat novou stranu"
+  }
+}

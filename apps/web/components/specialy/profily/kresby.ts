@@ -11,7 +11,9 @@ export type BarvaProfilu = 'ametyst' | 'teal' | 'vinova' | 'cokolada' | 'kralovs
   // další modré a oranžová podle stranické barvy (Kateřina 5. 12. 2026: ODS, SDKÚ, HZDS modré v různých odstínech; ČSSD oranžová)
   | 'modra2' | 'navy2' | 'navy3' | 'oceanska' | 'cihlova'
   // Smer červená (Pellegrini vedle Ficovy vínové) a ČSSD oranžová pro Zemana (Kateřina 5. 12. 2026)
-  | 'malinova' | 'rezava';
+  | 'malinova' | 'rezava'
+  // Špidla (ČSSD) teplá oříšková, Fiala (ODS) levandulově modrá – další odstíny stranických barev (6. 12. 2026)
+  | 'oriskova' | 'levandulova';
 
 /** pozadí / akcent – stejné hodnoty jako BARVY v tools/profil-cover.cjs (paleta ThemeProvider.tsx) */
 export const BARVY_PROFILU: Record<BarvaProfilu, [string, string]> = {
@@ -38,6 +40,8 @@ export const BARVY_PROFILU: Record<BarvaProfilu, [string, string]> = {
   cihlova: ['#a32318', '#fff7d9'], // brandCoralRed.8, akcent brandYellow.1
   malinova: ['#812840', '#ffcf02'], // brandDeepRed.7
   rezava: ['#663200', '#ffc89f'], // brandOrange.9, akcent brandOrange.2
+  oriskova: ['#8b6240', '#ffcf02'], // brandChocolate.5 (kontrast 5,4 : 1)
+  levandulova: ['#6267a3', '#ffcf02'], // brandNavy.6 (kontrast 5,3 : 1)
 };
 
 /** Listy archivu v hlavičce: [ostatní listy, list této osobnosti] – světlé odstíny škály pozadí (ThemeProvider.tsx),
@@ -66,6 +70,8 @@ export const BARVY_LISTU: Record<BarvaProfilu, [string, string]> = {
   cihlova: ['#ff7e6e', '#ffa99c'], // brandCoralRed.3 / .2
   malinova: ['#e87c91', '#efa0af'], // brandDeepRed.3 / .2
   rezava: ['#fda668', '#ffc89f'], // brandOrange.3 / .2
+  oriskova: ['#d4b89e', '#e6d5c3'], // brandChocolate.2 / .1
+  levandulova: ['#bcc4df', '#d2d8e9'], // brandNavy.2 / .1
 };
 
 // Kresby pro web: WebP max. 900 px na CDN shared/profily/kresby/<kresba>.webp (scripts/upload_media.py). Hlavička
@@ -89,10 +95,10 @@ export const KRESBY: Record<string, Kresba> = {
   'profil-igor-matovic': { kresba: 'igor-matovic', barva: 'teal', text: 'vlevo' },
   'profil-ivan-gasparovic': { kresba: 'ivan-gasparovic', barva: 'karmin', text: 'vlevo' },
   'profil-iveta-radicova': { kresba: 'iveta-radicova', barva: 'oceanska', text: 'vlevo' },
-  'profil-jan-fischer': { kresba: 'jan-fischer', barva: 'smaragd', text: 'vlevo' },
+  'profil-jan-fischer': { kresba: 'jan-fischer-v2', barva: 'zelena', text: 'vlevo' },
   'profil-jiri-paroubek': { kresba: 'jiri-paroubek', barva: 'losos', text: 'vlevo' },
-  'profil-jiri-rusnok': { kresba: 'jiri-rusnok', barva: 'smaragd', text: 'vpravo' },
-  'profil-josef-tosovsky': { kresba: 'josef-tosovsky', barva: 'kralovska', text: 'vpravo' },
+  'profil-jiri-rusnok': { kresba: 'jiri-rusnok-v2', barva: 'smaragd', text: 'vpravo' },
+  'profil-josef-tosovsky': { kresba: 'josef-tosovsky-v2', barva: 'purpur', text: 'vlevo' },
   'profil-jozef-moravcik': { kresba: 'jozef-moravcik', barva: 'kralovska', text: 'vpravo' },
   'profil-kamala-harris': { kresba: 'kamala-harris', barva: 'modra', text: 'vlevo' },
   'profil-karin-kneissl': { kresba: 'karin-kneissl', barva: 'purpur', text: 'vlevo' },
@@ -108,9 +114,9 @@ export const KRESBY: Record<string, Kresba> = {
   'profil-nicusor-dan': { kresba: 'nicusor-dan', barva: 'teal', text: 'vlevo' },
   'profil-peter-pellegrini': { kresba: 'peter-pellegrini-v2', barva: 'malinova', text: 'vlevo' },
   'profil-peter-thiel': { kresba: 'peter-thiel', barva: 'vinova', text: 'vlevo' },
-  'profil-petr-fiala': { kresba: 'petr-fiala', barva: 'kralovska', text: 'vlevo' },
+  'profil-petr-fiala': { kresba: 'petr-fiala-v2', barva: 'levandulova', text: 'vlevo' },
   'profil-petr-necas': { kresba: 'petr-necas', barva: 'navy2', text: 'vpravo' },
-  'profil-petr-pavel': { kresba: 'petr-pavel', barva: 'teal', text: 'vlevo' },
+  'profil-petr-pavel': { kresba: 'petr-pavel-v2', barva: 'tyrkys', text: 'vlevo' },
   'profil-robert-fico': { kresba: 'robert-fico-v2', barva: 'vinova', text: 'vlevo' },
   'profil-rudolf-schuster': { kresba: 'rudolf-schuster', barva: 'vinova', text: 'vlevo' },
   'profil-stanislav-gross': { kresba: 'stanislav-gross', barva: 'oranzova', text: 'vpravo' },
@@ -118,7 +124,7 @@ export const KRESBY: Record<string, Kresba> = {
   'profil-vaclav-klaus': { kresba: 'vaclav-klaus-v2', barva: 'kralovska', text: 'vlevo' },
   'profil-vladimir-meciar': { kresba: 'vladimir-meciar', barva: 'navy', text: 'vlevo' },
   'profil-vladimir-putin': { kresba: 'vladimir-putin', barva: 'ametyst', text: 'vlevo' },
-  'profil-vladimir-spidla': { kresba: 'vladimir-spidla', barva: 'oranzova', text: 'vpravo' },
+  'profil-vladimir-spidla': { kresba: 'vladimir-spidla-v2', barva: 'oriskova', text: 'vlevo' },
   'profil-zuzana-caputova': { kresba: 'zuzana-caputova', barva: 'smaragd', text: 'vlevo' },
 };
 
