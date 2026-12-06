@@ -8,12 +8,12 @@ excerpt: "Michael Jackson nebyl nikdy usvědčen: porota ho v roce 2005 zprostil
 filter: ["kontext"]
 tags: ["profily", "Michael Jackson", "USA", "showbyznys", "Leaving Neverland", "HBO", "justice", "média", "vyrovnání", "dědictví"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michael-jackson/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michael-jackson/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michael-jackson/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michael-jackson/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michael-jackson/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michael-jackson/cover-story.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michael-jackson/cover-homepage-v2.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michael-jackson/cover-homepage-v2.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michael-jackson/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michael-jackson/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michael-jackson/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michael-jackson/cover-story-v2.jpg"
 ---
 
 Čtyři dospělí sourozenci Casciovi podali na konci února 2026 u federálního soudu v Los Angeles žalobu na dědictví Michaela Jacksona. Tvrdí, že je zpěvák v 90. letech zmanipuloval, izoloval od dospělých, dával jim drogy a alkohol, ukazoval jim pornografii a sexuálně je zneužíval na turné, na ranči Neverland i v domech svých slavných přátel. Tak [jejich 23stránkovou žalobu popsala agentura City News Service](https://patch.com/california/los-angeles/estate-michael-jackson-sued-la-alleged-child-sex-trafficking). Rodina, která si kdysi říkala Jacksonova „druhá rodina“, ho dřív veřejně hájila. V roce 2019 s dědictvím uzavřela mnohamilionové vyrovnání bez přiznání viny, za které se vzdala všech nároků a slíbila mlčenlivost. Advokát dědictví Marty Singer žalobu označil za „zoufalou snahu o peníze“.
