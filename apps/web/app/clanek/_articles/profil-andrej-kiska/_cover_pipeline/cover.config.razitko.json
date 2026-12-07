@@ -2,24 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-homepage.jpg",
-      "otisk": "a8e56426b639dfec",
+      "otisk": "e060d163ddd233f2",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "be167d2099b31ea1"
+        "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 16 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
-        ],
+        "upozorneni": [],
         "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-og.jpg",
-      "otisk": "a4d958557400b0aa",
+      "otisk": "298d23c43f8a4d2c",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "be167d2099b31ea1"
+        "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
       "kontrola": {
         "chyby": [],
@@ -30,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-square.jpg",
-      "otisk": "6ecc6c6ec594af46",
+      "otisk": "030a6031ed5b2c7d",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "be167d2099b31ea1"
+        "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
       "kontrola": {
         "chyby": [],
@@ -43,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-instagram.jpg",
-      "otisk": "7b2cb12f94bf7863",
+      "otisk": "16d4868235c9d2df",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "be167d2099b31ea1"
+        "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
       "kontrola": {
         "chyby": [],
@@ -56,9 +54,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-story.jpg",
-      "otisk": "b1d17e9dcd6753f1",
+      "otisk": "a65dc7560230f0ff",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "be167d2099b31ea1"
+        "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
       "kontrola": {
         "chyby": [],
@@ -69,7 +67,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-06T01:25:24.884Z",
+  "vyrenderovano": "2026-12-07T07:06:49.025Z",
   "clanek": "apps/web/app/clanek/_articles/profil-andrej-kiska/index.md",
   "titulekClanku": "V prezidentské volbě porazil Fica a pět let mu dělal protiváhu. Pak ho soud pravomocně odsoudil za daňový podvod s vlastní kampaní",
   "texty": {

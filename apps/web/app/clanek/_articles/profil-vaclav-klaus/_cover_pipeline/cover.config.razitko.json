@@ -2,24 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-homepage.jpg",
-      "otisk": "a40907111c5f10ab",
+      "otisk": "49ba46b12ed85808",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "f7367917fd2f5dfc"
+        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 9 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
-        ],
+        "upozorneni": [],
         "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-og.jpg",
-      "otisk": "e0c4715c890e96ac",
+      "otisk": "f31e0a7c1347fa7b",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "f7367917fd2f5dfc"
+        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
       "kontrola": {
         "chyby": [],
@@ -30,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-square.jpg",
-      "otisk": "d5b764546494df84",
+      "otisk": "e0070ce037a6d845",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "f7367917fd2f5dfc"
+        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
       "kontrola": {
         "chyby": [],
@@ -43,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-instagram.jpg",
-      "otisk": "249e351420d83fb6",
+      "otisk": "ea0297cd9fd34aa1",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "f7367917fd2f5dfc"
+        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
       "kontrola": {
         "chyby": [],
@@ -56,9 +54,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-story.jpg",
-      "otisk": "74abe2e67e7a1804",
+      "otisk": "b89c44d45f693b86",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "f7367917fd2f5dfc"
+        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
       "kontrola": {
         "chyby": [],
@@ -69,7 +67,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T17:07:22.337Z",
+  "vyrenderovano": "2026-12-07T07:05:36.659Z",
   "clanek": "apps/web/app/clanek/_articles/profil-vaclav-klaus/index.md",
   "titulekClanku": "Postavil vlastní stranu a vedl první vládu samostatného Česka. Z Hradu odcházel s ústavní žalobou pro velezradu",
   "texty": {

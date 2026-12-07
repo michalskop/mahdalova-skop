@@ -8,12 +8,12 @@ excerpt: "Václav Klaus vedl první vládu samostatného Česka, s Milošem Zema
 filter: ["kontext"]
 tags: ["profily", "Václav Klaus", "Česko", "ODS", "privatizace", "opoziční smlouva", "amnestie", "Ústavní soud", "Rusko", "Petr Macinka"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vaclav-klaus/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vaclav-klaus/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vaclav-klaus/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vaclav-klaus/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vaclav-klaus/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vaclav-klaus/cover-story.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vaclav-klaus/cover-homepage-v2.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vaclav-klaus/cover-homepage-v2.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vaclav-klaus/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vaclav-klaus/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vaclav-klaus/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vaclav-klaus/cover-story-v2.jpg"
 ---
 
 Ministr zahraničních věcí Petr Macinka (Motoristé sobě) předal 18. června 2026 v Černínském paláci Václavu Klausovi [medaili Za zásluhy o diplomacii](https://www.novinky.cz/clanek/domaci-macinka-udelil-klausovi-medaili-40583879). Nazval ho „duchovním otcem českého moderního politického systému“. Macinka podle [svého vládního životopisu](https://vlada.gov.cz/cz/vlada/clenove-vlady/petr-macinka-223973/) pracoval v letech 2008–2013 v Klausově prezidentské kanceláři jako vedoucí tiskové služby a zástupce ředitele tiskového odboru a v letech 2013–2025 jako manažer Institutu Václava Klause. Den po předání oslavil Klaus 85. narozeniny.
