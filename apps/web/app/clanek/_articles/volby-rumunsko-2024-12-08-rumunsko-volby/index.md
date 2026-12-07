@@ -3,8 +3,7 @@ title: "Rumunsko: Krize demokracie u prezidentských voleb"
 date: "2024-12-08"  
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Anulování prezidentských voleb kvůli hybridnímu útoku odhaluje zranitelnost demokratických procesů."  
-coverImage: "images/Rumunsko-volby-zruseno-2024.png
-"
+coverImage: "images/Rumunsko-volby-zruseno-2024.png"
 filter: ["kontext"]  
 tags: ["zahraničí", "Rumunsko", "demokracie", "volby", "hybridní válka", "kybernetická bezpečnost"]  
 promoted: 1

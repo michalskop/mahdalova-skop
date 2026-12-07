@@ -43,6 +43,23 @@ function chapterLabel(chapterSlug: string, meta: ChapterMetaLite | null): string
   return CHAPTER_LABELS[chapterSlug] ?? meta?.title ?? chapterSlug;
 }
 
+const PUBLIC_DIR = path.join(process.cwd(), 'public');
+// Obrázek speciálu (stejný jako jeho karta v pásu Speciály) pro díly bez vlastního coveru.
+const SPECIAL_CARD_IMAGE = '/images/specials/data-pro-budouci-premierku.svg';
+
+/**
+ * Obrázek karty dílu ve výpisech (Výběr, štítky, související): frontmatter
+ * `homepageImage` → hotový cover z generátoru `/specialy/dpbp/og/<kapitola>/<díl>/
+ * cover-homepage.png` → obrázek speciálu. Nikdy šedý zástupný obrázek
+ * (7. 12. 2026: všech 149 dílů ho mělo, protože `homepageImage` nikdo nevyplnil).
+ */
+function cardImage(chapter: string, slug: string, homepageImage: unknown): string {
+  if (typeof homepageImage === 'string' && homepageImage) return homepageImage;
+  const generated = `/specialy/dpbp/og/${chapter}/${slug}/cover-homepage.png`;
+  if (fs.existsSync(path.join(PUBLIC_DIR, generated))) return generated;
+  return SPECIAL_CARD_IMAGE;
+}
+
 export function getDpbpArticles(): Article[] {
   if (!fs.existsSync(CONTENT_ROOT)) return [];
 
@@ -80,11 +97,10 @@ export function getDpbpArticles(): Article[] {
         date: data.date || '',
         author: data.author || 'Kateřina Mahdalová & Michal Škop',
         slug: `${chapter}-${slug}`,
-        // `homepageImage` (5:4 cover in DataTimes style, absolute path) puts the article
-        // card with a picture into the homepage feed and the Volby rubric; the speciál
-        // itself keeps its `coverImage` banner. Articles without it stay text-only.
-        coverImage: typeof data.homepageImage === 'string' ? data.homepageImage : null,
-        coverFit: typeof data.homepageImage === 'string' ? 'cover' : undefined,
+        // Card picture for listings (see cardImage); the speciál itself keeps
+        // its `coverImage` banner.
+        coverImage: cardImage(chapter, slug, data.homepageImage),
+        coverFit: 'cover',
         instagramImage: typeof data.instagramImage === 'string' ? data.instagramImage : null,
         filter: [],
         // Articles migrated from the older _articles/ system carry their own
