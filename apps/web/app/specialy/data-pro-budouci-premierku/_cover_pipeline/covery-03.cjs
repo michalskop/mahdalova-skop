@@ -106,7 +106,7 @@ const DEF = {
     spec: { karty: [{ kdo: 'Polsko v roce 2024', velke: '+19 %', pod: ['ceny nových bytů,', 'i když povolilo nejvíc v EU'] }, { kdo: 'Tokio od roku 2010', velke: 'dvojnásobek', pod: ['ceny bytů, i když se', 'tam staví víc než v Praze'], zv: true }] } },
   '06-obecni-a-neziskove-bydleni': { motiv: 'karty', titulek: 'Obecních bytů<br>nepřibývá,<br>Brno je prodává', pod: 'Brno jich v letech 2018 až 2024 prodalo víc, než postavilo',
     spec: { karty: [{ kdo: 'Brno 2018–2024', velke: '423', pod: ['obecních bytů prodáno,', 'postaveno jen 318'], zv: true }, { kdo: 'Praha do roku 2030', velke: '35 000', pod: ['obecních bytů chce město,', 'dnes jich je 29 836'] }] } },
-  '07-najmy-a-bytova-nouze': { motiv: 'podily', titulek: 'Příspěvek na bydlení<br>stojí třikrát víc<br>než v roce 2021', pod: 'V roce 2025 přes 23 miliard korun, v roce 2021 necelých 7',
+  '07-najmy-a-bytova-nouze': { motiv: 'podily', titulek: 'Příspěvek na bydlení<br>stál za rok 2025<br>třikrát víc než 2021', pod: 'Od července 2026 ho nahradila superdávka',
     spec: { max: 25, jednotka: 'miliardy korun ročně na příspěvek na bydlení', radky: [['rok 2021', 6.6, '7 mld.'], ['rok 2025', 23.5, '23 mld.', true]] } },
   '05-overili-159-mezd': { rubrika: 'Ověřeno', motiv: 'karty', titulek: 'Číslo 15,9 platů<br>za pražský byt<br>v indexu není', pod: 'Správně je 15, letos skoro 17 ročních mezd',
     spec: { karty: [{ kdo: 'Deloitte 2025', velke: '15', pod: ['ročních mezd', 'za byt v Praze'] }, { kdo: 'Deloitte 2026', velke: '17', pod: ['ročních mezd,', 'druhé nejhorší z 49 měst'], zv: true }] } },

@@ -2,7 +2,7 @@
 // 'use client';
 
 import { Container } from '@mantine/core';
-import { getArticles, getPublishedAt, comparePublishedAt, withLeadText } from '@/components/common/getArticles';
+import { getArticles, getPublishedAt, comparePublishedAt, withLeadText, isSpecialContent } from '@/components/common/getArticles';
 // import { ArticlesGrid } from '@/components/common/ArticlesGrid';
 import Testimonials from '@/components/common/Testimonials';
 import HeroTitle from '@/components/frontpage/HeroTitle';
@@ -25,18 +25,24 @@ export default async function HomePage() {
   // Zásobník článků na sekci – adaptivní mřížka z nich zobrazí tolik,
   // aby vyplnily celé řádky podle šířky displeje (3 na běžném desktopu, více na širokém).
   // Volby: červený pás na homepage (styl The Nerve) – vše s tagem „volby".
-  const articles_elections = await getArticles(8, undefined, false, "volby");
+  // Obsah speciálů (DPBP, kapitoly speciálů, řada Profily) se na homepage
+  // nemíchá do žádného volného pásu – ukazuje ho jen pás Speciály nahoře
+  // (isSpecialContent, pravidlo v REDAKCNI_MANUAL → Speciály na homepage).
+  // Proto se bere větší zásobník a speciály se odfiltrují až potom.
+  const notSpecial = <T extends Parameters<typeof isSpecialContent>[0]>(list: T[]) =>
+    list.filter((a) => !isSpecialContent(a)).slice(0, 8);
+  const articles_elections = notSpecial(await getArticles(1000, undefined, false, "volby"));
   // Modrý „Výběr" pás = vše, co nepatří do Voleb (tag „volby"), Kontextu ani
   // Podcastů, čistě podle data od nejnovějšího (bez ručního `promoted`).
-  // Články speciálů (href pod /specialy/) do Výběru nepatří, mají vlastní pás Speciály.
-  const inSpecial = (a: { href?: string }) => a.href?.startsWith('/specialy/') ?? false;
   const inRubric = (a: { filter?: string | string[] }, name: string) =>
     ([] as string[]).concat(a.filter ?? []).some((f) => f.toLowerCase() === name);
-  const articles = (await getArticles(1000))
-    .filter((a) => !a.tags?.includes("volby") && !inRubric(a, "kontext") && !inRubric(a, "podcast") && !inSpecial(a))
-    .slice(0, 8);
-  const articles_contexts = await getArticles(8, "kontext");
-  const articles_podcasts = await getArticles(8, "podcast");
+  const articles = notSpecial(
+    (await getArticles(1000)).filter(
+      (a) => !a.tags?.includes("volby") && !inRubric(a, "kontext") && !inRubric(a, "podcast")
+    )
+  );
+  const articles_contexts = notSpecial(await getArticles(1000, "kontext"));
+  const articles_podcasts = notSpecial(await getArticles(1000, "podcast"));
 
   // Volby 🔴 × Výběr 🔵 se automaticky prohazují: pás s aktuálnějším nejnovějším
   // článkem jde hned pod Speciály, druhý pod newsletter. Rozhoduje den, při

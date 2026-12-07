@@ -1,8 +1,8 @@
 {
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
  "title": {
-  "text": "Od roku 2003 ztratilo Česko v matematice skoro třicet bodů",
-  "subtitle": "Průměrné skóre PISA v matematice, 2003–2022; ČR vs. Estonsko a průměr OECD"
+  "text": "Od roku 2003 ztratilo Česko v matematice 39 bodů",
+  "subtitle": "Průměrné skóre PISA v matematice, 2003–2025; ČR, Estonsko a průměr 23 zemí OECD se srovnatelnou řadou"
  },
  "width": 450,
  "height": 300,
@@ -77,39 +77,54 @@
     "body": 510
    },
    {
+    "rok": 2025,
+    "zeme": "ČR",
+    "body": 477
+   },
+   {
+    "rok": 2025,
+    "zeme": "Estonsko",
+    "body": 508
+   },
+   {
     "rok": 2003,
     "zeme": "Průměr OECD",
-    "body": 500
+    "body": 502
    },
    {
     "rok": 2006,
     "zeme": "Průměr OECD",
-    "body": 498
+    "body": 501
    },
    {
     "rok": 2009,
     "zeme": "Průměr OECD",
-    "body": 496
+    "body": 502
    },
    {
     "rok": 2012,
     "zeme": "Průměr OECD",
-    "body": 494
+    "body": 499
    },
    {
     "rok": 2015,
     "zeme": "Průměr OECD",
-    "body": 490
+    "body": 496
    },
    {
     "rok": 2018,
     "zeme": "Průměr OECD",
-    "body": 489
+    "body": 496
    },
    {
     "rok": 2022,
     "zeme": "Průměr OECD",
-    "body": 472
+    "body": 480
+   },
+   {
+    "rok": 2025,
+    "zeme": "Průměr OECD",
+    "body": 469
    }
   ]
  },
@@ -121,7 +136,7 @@
    "scale": {
     "domain": [
      2003,
-     2022
+     2025
     ]
    },
    "axis": {
@@ -133,7 +148,8 @@
      2012,
      2015,
      2018,
-     2022
+     2022,
+     2025
     ],
     "grid": false,
     "domain": false,
@@ -224,7 +240,7 @@
   {
    "transform": [
     {
-     "filter": "datum.rok == 2022"
+     "filter": "datum.rok == 2025"
     }
    ],
    "mark": {
@@ -253,7 +269,7 @@
      "scale": {
       "domain": [
        2003,
-       2022
+       2025
       ]
      }
     },
