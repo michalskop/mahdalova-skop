@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-homepage.jpg",
-      "otisk": "2ce424b43b9cbfaf",
+      "otisk": "8ea7d9446b44c1fc",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
@@ -17,7 +17,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-og.jpg",
-      "otisk": "394d06e770d1929a",
+      "otisk": "e898141e3dac415e",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
@@ -30,7 +30,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-square.jpg",
-      "otisk": "a190d5b2683327b3",
+      "otisk": "d813e3b9c7ab7142",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
@@ -43,7 +43,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-instagram.jpg",
-      "otisk": "9dcf3e17b276fd12",
+      "otisk": "d3ec3cec660cf91b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
@@ -56,7 +56,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-story.jpg",
-      "otisk": "76678ae1d9385733",
+      "otisk": "8202759ad3c57464",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
@@ -69,7 +69,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-06T01:33:30.031Z",
+  "vyrenderovano": "2026-12-07T07:31:54.965Z",
   "clanek": "apps/web/app/clanek/_articles/profil-friedrich-merz/index.md",
   "titulekClanku": "K moci se dostal dvěma obraty, které dřív odmítal. Po roce s ním byla spokojená jen šestina Němců",
   "texty": {

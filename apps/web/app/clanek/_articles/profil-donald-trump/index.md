@@ -8,12 +8,12 @@ excerpt: "Donald Trump je první americký prezident, kterého porota uznala vin
 filter: ["kontext"]
 tags: ["profily", "Donald Trump", "USA", "střet zájmů", "kryptoměny", "justice", "Nejvyšší soud USA", "cla", "média", "Rusko"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-donald-trump/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-donald-trump/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-donald-trump/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-donald-trump/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-donald-trump/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-donald-trump/cover-story.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-donald-trump/cover-homepage-v2.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-donald-trump/cover-homepage-v2.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-donald-trump/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-donald-trump/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-donald-trump/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-donald-trump/cover-story-v2.jpg"
 ---
 
 Úřad pro vládní etiku 30. června 2026 [zveřejnil](https://www.oge.gov/web/oge.nsf/News+Releases/B8B9EA45F5EB86EC85258E2600701B77?opendocument) [majetkové přiznání Donalda Trumpa za rok 2025](https://oge.box.com/shared/static/zycb5i2ny8kssm51uzqm8ygyq2zkpkqq.pdf), první rok jeho druhého mandátu. Na 927 stranách v něm prezident uvádí, že firma DT Marks Defi dostala od rodinné kryptoměnové firmy World Liberty Financial 527 milionů dolarů z prodeje tokenů a 66 milionů z prodeje podílů. Sesterská DT Marks SC získala 197 milionů z prodeje podílů ve firmě na stablecoin, kryptoměnu krytou dolarem. Obě firmy vlastní ze 69 % Trumpova firma DTTM Operations a z 30 % další členové rodiny. Firma CIC Digital, která patří Trumpovu svěřenskému fondu a podle formuláře vybírá licenční poplatky za memecoiny a NFT, k tomu uvádí 635 milionů dolarů od firmy Celebration Coins. Dohromady je to přes 1,4 miliardy dolarů z odvětví, o jehož pravidlech rozhoduje jeho vláda. Média uvádějí různé součty, protože formulář rozepisuje výnos z tokenů do deseti řádků podle kryptoměn, v nichž byl vyplacen. My jsme sečetli všechny.

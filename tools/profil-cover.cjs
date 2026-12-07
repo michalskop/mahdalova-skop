@@ -197,6 +197,15 @@ const TEXT_KRESBA = {
   },
 };
 const VELIKOST_KRESBA = { homepage: [92, 40], square: [70, 32], instagram: [80, 36], story: [92, 42], og: [40, 19] };
+// Kde se kresba začne a přestane rozpouštět (podíl strany čtverce kresby od horního okraje).
+const ZTRACENI = [0.64, 0.97];
+// Story nahoře (Kateřina 7. 12. 2026): štítek, pod ním portrét přes celou šíři, pak jméno a příběh, dole logo.
+const KRESBA_STORY = { S: 960, x: 60, y: 290 };
+const TEXT_STORY = {
+  vlevo: { kicker: { x: 80, y: 270, sirka: 920 }, blok: { x: 80, y: 1090, sirka: 920 }, logo: [80, 1570] },
+  vpravo: { kicker: { x: 1000, y: 270, sirka: 920, vpravo: true }, blok: { x: 1000, y: 1090, sirka: 920, vpravo: true }, logo: [1000, 1570] },
+};
+const VELIKOST_STORY = [108, 42];
 
 /**
  * @param {string} slozka __dirname konfigurace (_cover_pipeline)
@@ -218,15 +227,37 @@ function kresba(slozka, o) {
       { prvky: ['logo'], x: lx, y: ly, dole: true, ...(lv ? { vpravo: true } : {}) },
     ];
   }
+  // Story (Kateřina 7. 12. 2026): portrét nahoře přes celou šíři, pod ním výrazně jméno a příběh
+  if (o.storyNahore !== false) {
+    const T = TEXT_STORY[strana];
+    // dlouhé jméno (Bohuslav Sobotka, Mikuláš Dzurinda) by se zalomilo a příběh by dosedl na logo → menší písmo, jeden řádek
+    let jmeno = '';
+    try { jmeno = (fs.readFileSync(path.join(slozka, '..', 'index.md'), 'utf8').match(/^coverTitulek:\s*"?([^"\n]*)/m) || [])[1] || ''; } catch { /* bez článku */ }
+    const t = jmeno.length > 15 ? Math.min(VELIKOST_STORY[0], Math.floor(1450 / jmeno.length)) : VELIKOST_STORY[0];
+    format.story = { ...format.story, t, sub: VELIKOST_STORY[1] };
+    rozlozeni.story = [
+      { prvky: ['kicker'], ...T.kicker },
+      { prvky: ['titulek', 'pod'], ...T.blok },
+      { prvky: ['logo'], x: T.logo[0], y: T.logo[1], dole: true, ...(strana === 'vpravo' ? { vpravo: true } : {}) },
+    ];
+  }
   const svg = vrstva((k) => {
     const [W, H] = ROZMERY[k];
-    const p = { ...KRESBA[k], ...(o.uprava?.[k] ?? {}) };
-    const x = strana === 'vpravo' ? W - p.x - p.S : p.x;
+    const nahore = k === 'story' && o.storyNahore !== false;
+    const p = nahore ? { ...KRESBA_STORY, ...(o.upravaStory ?? {}) } : { ...KRESBA[k], ...(o.uprava?.[k] ?? {}) };
+    const x = nahore ? p.x : strana === 'vpravo' ? W - p.x - p.S : p.x;
     // jemná záře za hlavou, ať kresba nevisí v ploché barvě (jako na webové kartě)
     const cx = x + p.S * 0.5, cy = p.y + p.S * 0.42;
-    return `<defs><radialGradient id="kz${k}" gradientUnits="userSpaceOnUse" cx="${cx}" cy="${cy}" r="${p.S * 0.62}"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+    // Roztřepený spodek bysty se rozpouští do pozadí (Kateřina 7. 12. 2026: „aby to nebylo tak nápadný, to roztřepení“):
+    // svislý přechod od hrudníku dolů × eliptický přechod, který ztlumí i konce ramen; obličej zůstává plně viditelný.
+    const y0 = p.y + p.S * ZTRACENI[0], y1 = p.y + p.S * ZTRACENI[1];
+    return `<defs><radialGradient id="kz${k}" gradientUnits="userSpaceOnUse" cx="${cx}" cy="${cy}" r="${p.S * 0.62}"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <linearGradient id="kfv${k}" gradientUnits="userSpaceOnUse" x1="0" y1="${y0}" x2="0" y2="${y1}"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#fff" stop-opacity=".62"/><stop offset=".78" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <radialGradient id="kfr${k}" gradientUnits="userSpaceOnUse" cx="${cx}" cy="${p.y + p.S * 0.36}" r="${p.S * 0.62}" gradientTransform="translate(${cx} ${p.y + p.S * 0.36}) scale(1 1.12) translate(${-cx} ${-(p.y + p.S * 0.36)})"><stop offset=".72" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <mask id="kmv${k}" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="url(#kfv${k})"/></mask>
+      <mask id="kmr${k}" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="url(#kfr${k})"/></mask></defs>
       <rect width="${W}" height="${H}" fill="url(#kz${k})"/>
-      <image href="${uri}" x="${x}" y="${p.y}" width="${p.S}" height="${p.S}" preserveAspectRatio="xMidYMid meet"/>`;
+      <g mask="url(#kmr${k})"><image mask="url(#kmv${k})" href="${uri}" x="${x}" y="${p.y}" width="${p.S}" height="${p.S}" preserveAspectRatio="xMidYMid meet"/></g>`;
   });
   return {
     vystup: path.join(slozka, '..', 'images'),

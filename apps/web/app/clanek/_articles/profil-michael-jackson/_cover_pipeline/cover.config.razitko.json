@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-homepage.jpg",
-      "otisk": "2a640c069e76999f",
+      "otisk": "f6f7515b9e1df878",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "fdc02d3a22fd3095"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-og.jpg",
-      "otisk": "652465fa4a5ab475",
+      "otisk": "faf5a5a7b68bd72c",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "fdc02d3a22fd3095"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-square.jpg",
-      "otisk": "1595a25331a41cce",
+      "otisk": "8704a8a0d8f203b0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "fdc02d3a22fd3095"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-instagram.jpg",
-      "otisk": "1e61f38b65f3eaa4",
+      "otisk": "da6d7e698f34c3c3",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "fdc02d3a22fd3095"
       },
@@ -54,20 +54,22 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-story.jpg",
-      "otisk": "53c878bb887d2eea",
+      "otisk": "56c63e32c88ff573",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "fdc02d3a22fd3095"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-06T02:59:41.872Z",
+  "vyrenderovano": "2026-12-07T07:34:57.676Z",
   "clanek": "apps/web/app/clanek/_articles/profil-michael-jackson/index.md",
   "titulekClanku": "Nahrál nejprodávanější album historie. Porota ho zprostila obvinění ze zneužívání dětí, jeho dědicové dnes spory o ně vedou přes smlouvy a arbitráže",
   "texty": {

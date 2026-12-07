@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-pellegrini/images/cover-homepage.jpg",
-      "otisk": "72d5c41c02a5f7b0",
+      "otisk": "00b93a767a73122a",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-pellegrini/_cover_pipeline/cover.config.cjs": "5864d5485eb05d20"
       },
@@ -17,7 +17,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-pellegrini/images/cover-og.jpg",
-      "otisk": "69a50fdcf36b741c",
+      "otisk": "470d60e01a51c0c9",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-pellegrini/_cover_pipeline/cover.config.cjs": "5864d5485eb05d20"
       },
@@ -30,7 +30,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-pellegrini/images/cover-square.jpg",
-      "otisk": "efb63e9c5188f97c",
+      "otisk": "bdbeb8ebc88f1eb6",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-pellegrini/_cover_pipeline/cover.config.cjs": "5864d5485eb05d20"
       },
@@ -45,7 +45,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-pellegrini/images/cover-instagram.jpg",
-      "otisk": "b332b99bce5e840b",
+      "otisk": "80ff57972579df67",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-pellegrini/_cover_pipeline/cover.config.cjs": "5864d5485eb05d20"
       },
@@ -58,7 +58,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-pellegrini/images/cover-story.jpg",
-      "otisk": "437d2acdbe1a3ce3",
+      "otisk": "c14d30049841b618",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-pellegrini/_cover_pipeline/cover.config.cjs": "5864d5485eb05d20"
       },
@@ -71,7 +71,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-peter-pellegrini/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T17:06:28.185Z",
+  "vyrenderovano": "2026-12-07T07:36:27.240Z",
   "clanek": "apps/web/app/clanek/_articles/profil-peter-pellegrini/index.md",
   "titulekClanku": "Dvakrát udržel Smer Roberta Fica u moci. Jako prezident ho brzdí jen občas",
   "texty": {

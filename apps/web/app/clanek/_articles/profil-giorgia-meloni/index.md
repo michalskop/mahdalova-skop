@@ -8,12 +8,12 @@ excerpt: "Giorgia Meloni, první italská premiérka, vede od 2. května 2026 dr
 filter: ["kontext"]
 tags: ["profily", "Giorgia Meloni", "Itálie", "Bratři Itálie", "krajní pravice", "justice", "média", "migrace", "Donald Trump", "Evropská unie"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-story.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-homepage-v2.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-homepage-v2.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-story-v2.jpg"
 ---
 
 Vláda Giorgie Meloni 2. května 2026 [dosáhla 1 288 dnů](https://www.avvenire.it/politica/il-governo-meloni-e-il-secondo-piu-longevo-di-sempre-1288-giorni_107844) od přísahy a stala se druhou nejdéle sloužící vládou Italské republiky. Delší byla jen druhá vláda Silvia Berlusconiho z let 2001–2005. Premiérka ten den [na sítích oznámila](https://tg24.sky.it/politica/2026/05/02/meloni-governo), že její vláda je od toho dne druhou nejdéle sloužící v dějinách republiky.

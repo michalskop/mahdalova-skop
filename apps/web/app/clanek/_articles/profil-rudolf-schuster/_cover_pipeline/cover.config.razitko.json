@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-homepage.jpg",
-      "otisk": "5ad8629bcb68823f",
+      "otisk": "02081f0f6465c2a8",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "c4e68c67970b3d81"
       },
@@ -17,7 +17,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-og.jpg",
-      "otisk": "8cf6c540e9eef10f",
+      "otisk": "e685132e58f364bf",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "c4e68c67970b3d81"
       },
@@ -30,7 +30,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-square.jpg",
-      "otisk": "a8c44f30399f71a8",
+      "otisk": "13dc22afbb21381c",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "c4e68c67970b3d81"
       },
@@ -43,7 +43,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-instagram.jpg",
-      "otisk": "c057ec7624f80947",
+      "otisk": "d1ac6f6703ed8413",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "c4e68c67970b3d81"
       },
@@ -56,7 +56,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-story.jpg",
-      "otisk": "09c10ad975b9abf6",
+      "otisk": "e2911ec16886631f",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "c4e68c67970b3d81"
       },
@@ -69,7 +69,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T12:42:42.274Z",
+  "vyrenderovano": "2026-12-07T07:37:45.251Z",
   "clanek": "apps/web/app/clanek/_articles/profil-rudolf-schuster/index.md",
   "titulekClanku": "Do prezidentské volby šel s podporou vlády a porazil Mečiara. Jako prezident se pak s vládou rozešel",
   "texty": {

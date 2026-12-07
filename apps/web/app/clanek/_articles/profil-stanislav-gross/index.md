@@ -8,12 +8,12 @@ excerpt: "Stanislav Gross se ve 34 letech stal nejmladším premiérem v dějin�
 filter: ["kontext"]
 tags: ["profily", "Stanislav Gross", "Česko", "ČSSD", "premiéři", "Miloš Zeman", "střet zájmů", "policie", "privatizace", "Mostecká uhelná"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-homepage-v3.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-og-v4.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-square-v3.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-instagram-v3.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-story-v3.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-homepage-v5.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-homepage-v5.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-og-v5.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-square-v5.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-instagram-v5.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-stanislav-gross/cover-story-v5.jpg"
 ---
 
 V dubnu 2014 seděl Stanislav Gross v pořadu České televize 168 hodin a řekl větu, kterou od něj veřejnost čekala devět let: [„Kdybych se nebál přiznat, že jsem byt financoval z poslaneckých náhrad, vyhnul bych se tomu, že jsem se zamotal do takových polopravd a lží.“](https://ct24.ceskatelevize.cz/clanek/domaci/premierske-pokani-gross-se-v-ct-verejne-omluvil-vsem-ktere-zklamal-330553) Ve stejném rozhovoru se omluvil všem, kdo mu kdysi důvěřovali a cítili se zklamaní, a o sobě řekl, že byl dobrý ministr vnitra, ale ne dobrý předseda vlády. Na otázku po zdraví [odpověděl](https://www.e15.cz/domaci/gross-priznal-jak-financoval-byt-a-ze-byl-spatny-premier-1081042), že je to jeho soukromá záležitost. V noci na 16. dubna 2015 zemřel ve věku 45 let.
