@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-homepage.jpg",
-      "otisk": "d0d799d5d2a6c953",
+      "otisk": "da04716eccd53c7e",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
       },
@@ -17,7 +17,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-og.jpg",
-      "otisk": "e6ac67ded7d5d5f8",
+      "otisk": "5d23df76af85d62f",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
       },
@@ -30,7 +30,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-square.jpg",
-      "otisk": "1a10f5a8246ac7b4",
+      "otisk": "d53b71f8f4a1ec34",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
       },
@@ -43,7 +43,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-instagram.jpg",
-      "otisk": "9c07a57b64632fdf",
+      "otisk": "a080c3cb76f22f69",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
       },
@@ -56,20 +56,22 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-story.jpg",
-      "otisk": "25a11eda6d2c1f92",
+      "otisk": "7cd8248c0b12855e",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-06T01:24:21.111Z",
+  "vyrenderovano": "2026-12-07T07:32:22.307Z",
   "clanek": "apps/web/app/clanek/_articles/profil-igor-matovic/index.md",
   "titulekClanku": "Volby vyhrál jako bojovník s korupcí. Premiérem přestal být po tajném nákupu Sputniku",
   "texty": {

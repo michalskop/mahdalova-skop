@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-homepage.jpg",
-      "otisk": "0007d478481276cf",
+      "otisk": "85f94bb11720f5d9",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "46162d68875b7c09"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-og.jpg",
-      "otisk": "a6052075b2cbec41",
+      "otisk": "9fa98df26251aa9e",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "46162d68875b7c09"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-square.jpg",
-      "otisk": "c4260f34ecee88a3",
+      "otisk": "bf04430e0715a159",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "46162d68875b7c09"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-instagram.jpg",
-      "otisk": "5e3445663258c528",
+      "otisk": "3379bdb35dba54de",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "46162d68875b7c09"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-story.jpg",
-      "otisk": "c5f20554638a7d61",
+      "otisk": "be1f7cffca6c5e69",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "46162d68875b7c09"
       },
@@ -67,7 +67,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T12:30:08.693Z",
+  "vyrenderovano": "2026-12-07T07:37:58.519Z",
   "clanek": "apps/web/app/clanek/_articles/profil-stanislav-gross/index.md",
   "titulekClanku": "Nejmladší český premiér a jeho „křišťálově čisté peníze“: po odchodu z politiky zázračně zbohatl, brzy krutě zemřel",
   "texty": {

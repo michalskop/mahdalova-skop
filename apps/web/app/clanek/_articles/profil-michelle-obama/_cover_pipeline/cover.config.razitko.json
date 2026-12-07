@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-homepage.jpg",
-      "otisk": "4735e0658bda8185",
+      "otisk": "3f4a92346fa32b45",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "1a85004a0a6d5674"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-og.jpg",
-      "otisk": "12a0dffda4fc02a3",
+      "otisk": "35dfff1283100543",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "1a85004a0a6d5674"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-square.jpg",
-      "otisk": "8ed1182ada477267",
+      "otisk": "17db4d9c7f632f3d",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "1a85004a0a6d5674"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-instagram.jpg",
-      "otisk": "272f08dc91161d74",
+      "otisk": "493b19c498dad4ae",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "1a85004a0a6d5674"
       },
@@ -54,20 +54,22 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-story.jpg",
-      "otisk": "5517bda51b131bc0",
+      "otisk": "858e94ca082dadb0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "1a85004a0a6d5674"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-06T02:09:49.884Z",
+  "vyrenderovano": "2026-12-07T07:35:22.683Z",
   "clanek": "apps/web/app/clanek/_articles/profil-michelle-obama/index.md",
   "titulekClanku": "Podle průzkumů by porazila Trumpa, kandidovat ale odmítla. Popularitu z Bílého domu proměnila v knihy, filmy a podcasty",
   "texty": {

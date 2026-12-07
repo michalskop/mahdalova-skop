@@ -8,12 +8,12 @@ excerpt: "Michelle Obama by podle průzkumu z léta 2024 porazila Donalda Trumpa
 filter: ["kontext"]
 tags: ["profily", "Michelle Obama", "USA", "Barack Obama", "Demokratická strana", "první dámy", "ženy v politice", "školní obědy", "Netflix", "podcasty", "knihy"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-story.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-homepage-v2.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-homepage-v2.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-story-v2.jpg"
 ---
 
 V pátek 6. března 2026 se v chicagském kostele House of Hope loučily tisíce lidí s Jessem Jacksonem, vůdcem hnutí za občanská práva, který zemřel 17. února ve věku 84 let. Na pětihodinovém obřadu promluvil Barack Obama, přišli bývalí prezidenti Bill Clinton a Joe Biden s manželkami i bývalá viceprezidentka Kamala Harris ([WBEZ](https://www.wbez.org/politics/2026/03/06/jesse-jackson-chicago-service-obama-biden-clinton-kamala-harris)). Michelle Obama podle deníku The Independent [na obřadu nebyla](https://www.aol.com/michelle-obama-raises-eyebrows-again-233107181.html). Obamovi přitom po Jacksonově smrti napsali, že první zkušenost s politickým organizováním získala jako teenagerka u kuchyňského stolu Jacksonových. Důvod její nepřítomnosti nikdo veřejně nevysvětlil.

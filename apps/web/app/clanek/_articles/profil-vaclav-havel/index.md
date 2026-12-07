@@ -8,12 +8,12 @@ excerpt: "Václava Havla poprvé zvolili prezidentem poslanci, kteří se do par
 filter: ["kontext"]
 tags: ["profily", "Václav Havel", "Česko", "prezident", "Ústavní soud", "opoziční smlouva", "Václav Klaus", "Miloš Zeman", "ČNB", "volební zákon"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-vaclav-havel/cover-homepage-v2.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-vaclav-havel/cover-homepage-v2.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-vaclav-havel/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-vaclav-havel/cover-square-v2.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-vaclav-havel/cover-instagram-v2.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-vaclav-havel/cover-story-v2.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-vaclav-havel/cover-homepage-v3.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-vaclav-havel/cover-homepage-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-vaclav-havel/cover-og-v3.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-vaclav-havel/cover-square-v3.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-vaclav-havel/cover-instagram-v3.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-vaclav-havel/cover-story-v3.jpg"
 ---
 
 Ústavní soud 24. ledna 2001 [zrušil jádro volebního zákona](https://www.zakonyprolidi.cz/cs/2001-64), který Sněmovna schválila v době opoziční smlouvy mezi ODS a ČSSD. Zákon měl rozdělit Česko na 35 volebních krajů, v každém přidělit nejméně čtyři mandáty a mandáty počítat s prvním dělitelem 1,42. Soud rozhodl, že takový systém se vzdaluje poměrnému zastoupení, které ústava pro Sněmovnu předepisuje. Zrušil i volební kauce a příspěvek státu stranám, které získají 2 % hlasů. Návrh podal prezident Václav Havel. Zákon předtím 26. června 2000 vrátil Sněmovně a ta ho 10. července přehlasovala 124 hlasy ze 129 přítomných poslanců.

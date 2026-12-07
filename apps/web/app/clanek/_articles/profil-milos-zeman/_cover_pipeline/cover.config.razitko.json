@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-homepage.jpg",
-      "otisk": "32c947dc746b7be1",
+      "otisk": "ca51b6ef03eb83b9",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "c858dbb269fd3011"
       },
@@ -17,7 +17,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-og.jpg",
-      "otisk": "4599916dd6c2bed4",
+      "otisk": "fd6850387daf7d5a",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "c858dbb269fd3011"
       },
@@ -30,7 +30,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-square.jpg",
-      "otisk": "c5b2a95e03ee5a46",
+      "otisk": "c25e8fd3972d2e08",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "c858dbb269fd3011"
       },
@@ -43,7 +43,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-instagram.jpg",
-      "otisk": "f60c0f7ccf211fca",
+      "otisk": "c7e09ae4473aa0a9",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "c858dbb269fd3011"
       },
@@ -56,20 +56,22 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-story.jpg",
-      "otisk": "6811698b13263087",
+      "otisk": "f9519cdfe0bc52c6",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "c858dbb269fd3011"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T17:06:43.852Z",
+  "vyrenderovano": "2026-12-07T07:35:48.117Z",
   "clanek": "apps/web/app/clanek/_articles/profil-milos-zeman/index.md",
   "titulekClanku": "Premiérem se stal díky dohodě s největším soupeřem. Jako prezident natahoval pravomoci až k hraně ústavy",
   "texty": {

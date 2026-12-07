@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-homepage.jpg",
-      "otisk": "d529b686539e36a8",
+      "otisk": "5ad5551aaaf665cb",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "1615cf2bb6b236a5"
       },
@@ -17,7 +17,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-og.jpg",
-      "otisk": "bcff10c9433797f6",
+      "otisk": "af80835533048717",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "1615cf2bb6b236a5"
       },
@@ -30,7 +30,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-square.jpg",
-      "otisk": "c655f0b30e928580",
+      "otisk": "2b5c90997422faa7",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "1615cf2bb6b236a5"
       },
@@ -43,7 +43,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-instagram.jpg",
-      "otisk": "7b4f09e77163e09b",
+      "otisk": "5277319d29e7f7e6",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "1615cf2bb6b236a5"
       },
@@ -56,20 +56,22 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-story.jpg",
-      "otisk": "0b2ee263a4d7be44",
+      "otisk": "774a26ce8898c3f9",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "1615cf2bb6b236a5"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T13:17:25.706Z",
+  "vyrenderovano": "2026-12-07T07:30:24.706Z",
   "clanek": "apps/web/app/clanek/_articles/profil-andrej-babis/index.md",
   "titulekClanku": "Do politiky vstoupil jako kritik politiků. Poslanecká imunita ho teď drží mimo soudní síň",
   "texty": {

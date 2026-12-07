@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-homepage.jpg",
-      "otisk": "4141248386da64ee",
+      "otisk": "f31befb109ad9c7e",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
@@ -17,7 +17,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-og.jpg",
-      "otisk": "3f0330769cd49ceb",
+      "otisk": "56767fab01c27b98",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
@@ -30,7 +30,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-square.jpg",
-      "otisk": "e974071740bbbdd1",
+      "otisk": "f1ba4140db608806",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
@@ -43,7 +43,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-instagram.jpg",
-      "otisk": "700baac78ed967fe",
+      "otisk": "28b416ec33e8a0b0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
@@ -56,7 +56,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-story.jpg",
-      "otisk": "5437e93266bad1f8",
+      "otisk": "a50a2724404f6fa1",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
@@ -69,7 +69,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-06T00:56:14.402Z",
+  "vyrenderovano": "2026-12-07T07:33:38.411Z",
   "clanek": "apps/web/app/clanek/_articles/profil-josef-tosovsky/index.md",
   "titulekClanku": "Jako premiér dokončil prodej IPB japonské Nomuře. Jeho centrální banka pak tutéž banku poslala do nucené správy",
   "texty": {
