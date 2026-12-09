@@ -3,9 +3,9 @@
   "number": "30",
   "unit": "%",
   "perUnit": "",
-  "label": "Učitelských úvazků patří lidem od 55 let",
-  "sublabel": "Učitelských úvazků patří lidem od 55 let",
-  "context": "Podle ministerstva školství patří asi 30 % úvazků učitelů základních a středních škol lidem od 55 let. Kolik kvalifikovaných učitelů bude chybět, se dá jen odhadovat.",
+  "label": "Učitelských úvazků, téměř třetina, patří lidem od 55 let",
+  "sublabel": "Učitelských úvazků, téměř třetina, patří lidem od 55 let",
+  "context": "Podle ministerstva školství patří asi 30 % úvazků učitelů základních a středních škol lidem od 55 let. Kolik učitelů odejde, se dá jen odhadovat, a věk sám podle ministerstva potřebu škol nevysvětluje. Do roku 2035 může kvalifikovaných učitelů chybět kolem 23 tisíc.",
   "source": "MŠMT 2025 (náš součet z tabulky)",
   "accent": "#de1743"
 }

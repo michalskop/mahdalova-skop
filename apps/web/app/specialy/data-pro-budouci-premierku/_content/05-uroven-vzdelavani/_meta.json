@@ -16,10 +16,10 @@
   },
   "introChart": "GRAF_01_PISA_TRENDS",
   "intro": {
-    "title": "České školství není v troskách, ale čeští žáci umějí matematiku hůř než před dvaceti lety",
-    "textBefore": "O českém školství se mluví hlavně jako o krizi. Mezinárodní šetření PISA 2025 ukazuje složitější obraz: čeští patnáctiletí jsou v přírodních vědách, matematice i čtení stále nad průměrem vyspělých zemí. Výsledek z matematiky v roce 2003 by ale dnes nepředstihla žádná evropská země.",
-    "textAfter": "Zhoršilo se hlavně čtení: základní úroveň nezvládá 27 % patnáctiletých, před třemi lety to bylo 21 %. O výsledcích v Česku navíc rozhoduje rodina víc než v průměru zemí OECD a víceletá gymnázia mají nejlepší výsledky i proto, že si žáky vybírají. Asi 30 % učitelských úvazků patří lidem od 55 let. Co pokles způsobilo, z dat nevyplývá.",
-    "textClosing": "Estonsko dosahuje nejlepších výsledků v Evropě a rozdíly podle rodiny jsou tam menší. Polsko předstihlo v matematice Finsko, svůj vzestup z počátku století ale ztratilo. Co z toho se dá přenést do Česka a co ne, rozebírají texty níže."
+    "title": "České školství není v troskách, ale matematiku umějí žáci hůř než před dvaceti lety a hodně záleží na rodině",
+    "textBefore": "O českém školství se mluví hlavně jako o krizi. Mezinárodní test PISA 2025, který OECD, klub převážně bohatých zemí, zadává patnáctiletým, ukazuje složitější obraz: čeští žáci jsou v přírodních vědách, matematice i čtení stále nad průměrem zemí OECD. Výsledek z matematiky v roce 2003 by ale dnes nepředstihla žádná evropská země.",
+    "textAfter": "Zhoršilo se hlavně čtení: základ nezvládá zhruba každý čtvrtý patnáctiletý (27 %), před třemi lety každý pátý (21 %). O výsledku rozhoduje rodina víc než v průměru zemí OECD a víceletá gymnázia mají nejlepší výsledky i proto, že si žáky vybírají. Devět z deseti obcí zřizuje jedinou školu a ředitelé často zůstávají s administrativou sami. Šest tisíc chybějících učitelů jsou úvazky pro kvalifikované a do roku 2035 jich podle odhadu může chybět kolem 23 tisíc. Co pokles způsobilo, z dat nevyplývá.",
+    "textClosing": "Estonsko je bývalá komunistická země jako Česko, je chudší a má nejlepší výsledky v Evropě i menší vliv rodiny. Polsko se po reformě zlepšilo a po jejím zrušení propadlo, Finsko z čela spadlo samo. Co si z toho Česko může vzít a co ne, rozebírají texty níže. Každý má oddíl Co z toho plyne s návrhy."
   },
   "tiles": [
     { "slug": "explainer-pisa", "topic": "Explainer", "image": "/specialy/dpbp/og/05-uroven-vzdelavani/explainer-pisa/cover-og.jpg", "imageAspect": "1200 / 630" },

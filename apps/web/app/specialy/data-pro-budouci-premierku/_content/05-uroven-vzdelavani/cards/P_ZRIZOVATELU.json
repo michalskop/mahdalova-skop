@@ -1,11 +1,11 @@
 {
   "id": "P_ZRIZOVATELU",
-  "number": "2 635",
-  "unit": "",
+  "number": "9",
+  "unit": "z 10",
   "perUnit": "",
-  "label": "Obcí, které zřizují základní školu",
-  "sublabel": "Obcí, které zřizují základní školu",
-  "context": "Devět z deseti z nich má jedinou základní školu (2 356 obcí). Údaje jsou za školní rok 2022/23.",
+  "label": "Obcí, které zřizují základní školu, má jedinou",
+  "sublabel": "Obcí, které zřizují základní školu, má jedinou",
+  "context": "Z 2 635 obcí zřizujících základní školu jich 2 356 spravuje jedinou. Malé obce často nemají odborníka na školství a ředitelé zůstávají s administrativou sami. Údaje jsou za školní rok 2022/23.",
   "source": "PAQ Research, 2022/23",
   "accent": "#de1743"
 }
