@@ -8,12 +8,12 @@ excerpt: "Jiří Paroubek byl premiérem 16 měsíců a jako předseda ČSSD vyh
 filter: ["kontext"]
 tags: ["profily", "Jiří Paroubek", "Česko", "ČSSD", "vláda", "Kubiceho zpráva", "volby", "Miloš Zeman", "Rusko"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-homepage-v3.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-og-v4.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-square-v3.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-instagram-v3.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-story-v3.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-homepage-v5.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-homepage-v5.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-og-v5.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-square-v5.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-instagram-v5.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/02/profil-jiri-paroubek/cover-story-v5.jpg"
 ---
 
 Na mimořádném sjezdu v Praze 17. února 2024 zvolilo 142 delegátů Jiřího Paroubka [jednomyslně předsedou strany Česká suverenita sociální demokracie](https://zpravy.aktualne.cz/domaci/paroubek-byl-zvolen-predsedou-cssd-nahradil-janu-volfovou/r~887b1b92cd8b11ee83060cc47ab5f122/). Mezi hosty seděl bývalý prezident Miloš Zeman. Strana, kterou do té doby vedla bývalá poslankyně ČSSD Jana Volfová, vznikla v roce 2011 jako Česká suverenita a dnes používá zkratku ČSSD. Vzala si ji poté, co se původní Česká strana sociálně demokratická v červnu 2023 přejmenovala na SOCDEM. Tehdejší předseda SOCDEM Michal Šmarda podle Novinek [řešil věc právní cestou kvůli porušení ochranné známky](https://www.novinky.cz/clanek/domaci-znacka-cssd-znovu-na-scene-a-zrejme-i-s-paroubkem-podle-smardy-to-neni-moc-vtipne-40453503) a o přestupu Paroubka řekl: „Pokud to dělají dospělí lidé, je to smutné.“

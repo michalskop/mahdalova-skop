@@ -8,12 +8,12 @@ excerpt: "Zuzana Čaputová byla v letech 2019–2024 první slovenskou preziden
 filter: ["kontext"]
 tags: ["profily", "Zuzana Čaputová", "Slovensko", "Robert Fico", "prezidentka", "Ústavní soud", "právní stát", "ženy v politice", "Progresivní Slovensko"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-zuzana-caputova/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-zuzana-caputova/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-zuzana-caputova/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-zuzana-caputova/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-zuzana-caputova/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-zuzana-caputova/cover-story.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-zuzana-caputova/cover-homepage-v3.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-zuzana-caputova/cover-homepage-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-zuzana-caputova/cover-og-v3.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-zuzana-caputova/cover-square-v3.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-zuzana-caputova/cover-instagram-v3.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-zuzana-caputova/cover-story-v3.jpg"
 ---
 
 Ústavní soud Slovenské republiky 3. července 2024 [rozhodl o Ficově trestní novele](https://spravy.stvr.sk/2025/07/ustavny-sud-rozhodol-zrusenie-specialnej-prokuratury-obstalo/), kterou jako celek napadla prezidentka Zuzana Čaputová spolu s opozičními poslanci. Soud zrušil čtyři části: zpětné otevírání dohod o vině a trestu, úpravu trestu propadnutí majetku, přechodná ustanovení o promlčení a použití nezákonně získaných důkazů ve prospěch obviněného. Zrušení Úřadu speciální prokuratury, nižší sazby trestů a vyšší hranice škody u majetkové trestné činnosti ale obstály.

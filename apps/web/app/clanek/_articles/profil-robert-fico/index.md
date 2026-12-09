@@ -8,12 +8,12 @@ excerpt: "Robert Fico vede slovenskou vládu počtvrté. V roce 2018 odstoupil p
 filter: ["kontext"]
 tags: ["profily", "Robert Fico", "Slovensko", "Smer", "justice", "nezávislost justice", "média", "Ján Kuciak", "Rusko", "korupce"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-story.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-homepage-v2.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-homepage-v2.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-story-v2.jpg"
 ---
 
 Koaliční Slovenská národná strana 29. září 2026 pomohla opozici [odvolat místopředsedu vlády Tomáše Tarabu](https://www.ta3.com/clanok/1074311/taraba-uz-nie-je-minister-pellegrini-ho-odvolal-z-postu-sefa-envirorezortu-ten-docasne-povedie-fico). Za odvolání hlasovalo 77 poslanců, prezident Peter Pellegrini Tarabu druhý den odvolal a ministerstvo životního prostředí dočasně převzal sám premiér Robert Fico. Koalice, se kterou Fico vede slovenskou vládu počtvrté, naposledy od října 2023, se drolí. Řádné parlamentní volby čekají Slovensko v roce 2027.

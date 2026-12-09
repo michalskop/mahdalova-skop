@@ -2,24 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-homepage.jpg",
-      "otisk": "e429d0efb909601e",
+      "otisk": "18f9419334aff5d3",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "95074504517d68a4"
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 13 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
-        ],
+        "upozorneni": [],
         "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-og.jpg",
-      "otisk": "f07a7d8982efd29b",
+      "otisk": "236d7b4567be1253",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "95074504517d68a4"
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
       },
       "kontrola": {
         "chyby": [],
@@ -30,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-square.jpg",
-      "otisk": "5a3719c7167a64a4",
+      "otisk": "bbbc1b294f4c735b",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "95074504517d68a4"
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
       },
       "kontrola": {
         "chyby": [],
@@ -43,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-instagram.jpg",
-      "otisk": "ff3bd6faba4f55b8",
+      "otisk": "b8a5d7e002060d79",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "95074504517d68a4"
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
       },
       "kontrola": {
         "chyby": [],
@@ -56,20 +54,22 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-story.jpg",
-      "otisk": "1309b6c3ec969116",
+      "otisk": "4381d548710eb804",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "95074504517d68a4"
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T12:40:56.593Z",
+  "vyrenderovano": "2026-12-07T07:36:01.103Z",
   "clanek": "apps/web/app/clanek/_articles/profil-mirek-topolanek/index.md",
   "titulekClanku": "Vládl díky dvěma přeběhlíkům. Po odchodu z politiky skončil ve službách Křetínského",
   "texty": {

@@ -8,12 +8,12 @@ excerpt: "Jiří Rusnok vedl v letech 2013–2014 vládu, kterou jmenoval prezid
 filter: ["kontext"]
 tags: ["profily", "Jiří Rusnok", "Česko", "Miloš Zeman", "ČNB", "inflace", "úřednická vláda", "nezávislost centrální banky", "SPOZ"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-story.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-homepage-v2.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-homepage-v2.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-story-v2.jpg"
 ---
 
 Bývalý premiér a guvernér České národní banky Jiří Rusnok je od ledna 2025 členem ekonomické rady pražského arcibiskupství. Funkci podle [Seznam Zpráv](https://www.seznamzpravy.cz/clanek/domaci-politika-byvaly-guverner-cnb-rusnok-radi-arcibiskupovi-s-penezi-271233) vykonává bez nároku na odměnu a sám ji označil za „čestnou záležitost“. Od května 2025 je podle [obchodního rejstříku](https://or.justice.cz/ias/ui/rejstrik-$firma?ico=19593872) také v dozorčí radě firmy APIF, osoba rizikového kapitálu, která spravuje majetek podobně jako investiční fond. Firma sídlí na Hradčanském náměstí 56/16, tedy na [adrese pražského arcibiskupství](https://apha.cz/kontakty-a-dokumenty/fakturacni-udaje/) v Arcibiskupském paláci.

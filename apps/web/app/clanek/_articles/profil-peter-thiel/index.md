@@ -8,12 +8,12 @@ excerpt: "Americké federální úřady se od října 2025 do poloviny srpna 202
 filter: ["kontext"]
 tags: ["profily", "Peter Thiel", "USA", "Palantir", "J. D. Vance", "peníze v politice", "svoboda médií", "dohled", "Elon Musk"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-peter-thiel/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-peter-thiel/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-peter-thiel/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-peter-thiel/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-peter-thiel/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-peter-thiel/cover-story.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-peter-thiel/cover-homepage-v2.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-peter-thiel/cover-homepage-v2.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-peter-thiel/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-peter-thiel/cover-square-v2.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-peter-thiel/cover-instagram-v2.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-peter-thiel/cover-story-v2.jpg"
 ---
 
 Americké federální úřady se od začátku fiskálního roku 2026 v říjnu 2025 do 18. srpna 2026 zavázaly zaplatit firmě Palantir a její vládní dceři 2,08 miliardy dolarů. Ukazují to [záznamy o federálních zakázkách na USAspending.gov](https://www.usaspending.gov/recipient/1ea8a9a4-3726-3491-9040-66950bb67606-C/latest). Za celý fiskální rok 2023 to bylo 381 milionů, tedy víc než pětkrát méně. Nejvíc platí ministerstvo obrany, 1,68 miliardy dolarů. Imigrační úřad ICE se Palantiru zavázal zaplatit 144 milionů, sedmkrát víc než za celý fiskální rok 2024.
