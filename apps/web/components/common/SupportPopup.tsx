@@ -10,20 +10,22 @@ import classes from './SupportPopup.module.css';
  * po otevření se od středu k okraji rozvine, poslední tečka zůstane prázdná
  * a pulzuje – „zde bude další díl“. Tlačítko vede na stejný Stripe odkaz jako SupportBanner.
  *
- * Kdy se ukáže (nikdy ne hned, nikdy ne na stránce Podpořte nás):
- *  - nejdřív po 20 s na stránce, a pak při prvním z: přečtení 55 % stránky,
+ * Kdy se ukáže (nikdy ne hned, nikdy ne na stránce Podpořte nás; jako vysouvací newsletter až po scrollu,
+ * a to na úvodní stránce i v článcích):
+ *  - nejdřív po 10 s na stránce, a pak při prvním z: přečtení 60 % stránky,
  *    60 s na stránce, nebo (desktop) pohybu myši k hornímu okraji = odchod;
- *  - po zavření 14 dní klid, po kliknutí na Podpořím 180 dní;
+ *  - jednou za návštěvu: komponenta žije v layoutu, takže při přechodu na další článek se už neukáže;
+ *    po reloadu nebo novém příchodu se ukáže znovu (zavření si nic neukládá);
+ *  - po kliknutí na Podpořím 180 dní klid;
  *  - `?podpora=demo` ji ukáže hned (`&tema=tma` = tmavá varianta).
  */
 
 const STRIPE_URL = 'https://buy.stripe.com/cNicN6damdlO7rY1x93ks0a';
 const STORAGE_KEY = 'dt-support-popup';
-const HIDE_AFTER_CLOSE_DAYS = 14;
 const HIDE_AFTER_CLICK_DAYS = 180;
-const MIN_SECONDS = 20;
+const MIN_SECONDS = 10;
 const MAX_SECONDS = 60;
-const SCROLL_TRIGGER = 0.55;
+const SCROLL_TRIGGER = 0.6;
 const SKIP_PATHS = ['/podporte-nas'];
 
 /* ---- slunečnice ---------------------------------------------------------- */
@@ -161,8 +163,8 @@ export default function SupportPopup() {
     };
   }, [skipped]);
 
-  const close = (days = HIDE_AFTER_CLOSE_DAYS) => {
-    hideFor(days);
+  const close = () => {
+    // Zavření si nic neukládá: shownRef drží „už bylo“ jen do reloadu nebo nové návštěvy.
     setOpen(false);
     track('zavreno');
     lastFocus.current?.focus?.();

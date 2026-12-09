@@ -10,6 +10,7 @@ import SpecialsHero from '@/components/frontpage/SpecialsHero';
 // import Citation from '@/components/frontpage/Citation';
 // import SubscribeHH from '@/components/frontpage/SubscribeHH';
 import SubscribeNewsletter from '@/components/common/SubscribeNewsletter';
+import NewsletterSlideIn from '@/components/common/NewsletterSlideIn';
 import { ArticlesSection } from '@/components/common/ArticlesSection';
 import { FeaturedHero } from '@/components/frontpage/FeaturedHero';
 import type { Metadata } from 'next';
@@ -118,6 +119,9 @@ export default async function HomePage() {
       <Testimonials />
 
       {/* <ContactsBlock /> */}
+
+      {/* Vysouvací newsletter jako v článku: ukáže se po scrollu, schová se u velkého boxu v textu. */}
+      <NewsletterSlideIn actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088' />
     </Container>
   );
 }
