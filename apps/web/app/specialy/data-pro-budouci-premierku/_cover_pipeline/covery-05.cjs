@@ -114,7 +114,7 @@ function sloupce(w, h, s) {
 }
 // tečková mapa Evropy (regiony NUTS 2, hodnoty Eurostat nama_10r_2gdp 2024, GISCO NUTS 2021): s.barva(kódRegionu, hodnota) → barva zvýraznění
 function evropa(w, h, s) {
-  const D = EU.dots.filter((d) => d[1] <= (s.yMax || 4160) && d[0] >= (s.xMinFn ? s.xMinFn(w, h) : (s.xMin || 2650))), xs = D.map((d) => d[0]), ys = D.map((d) => d[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const D = EU.dots.filter((d) => d[1] >= (s.yMin || 0) && d[1] <= (s.yMax || 4160) && d[0] >= (s.xMinFn ? s.xMinFn(w, h) : (s.xMin || 2650))), xs = D.map((d) => d[0]), ys = D.map((d) => d[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
   const sc = Math.min((w * 0.98) / (x1 - x0), (h * 0.98) / (y1 - y0)), ox = s.stred ? (w - (x1 - x0) * sc) / 2 : w - (x1 - x0) * sc, oy = (h - (y1 - y0) * sc) / 2;
   const P = (x, y) => [ox + (x - x0) * sc, oy + (y1 - y) * sc];
   const r = 33 * sc * 0.42, f = Math.max(22, Math.min(40, w * 0.05));
@@ -149,14 +149,14 @@ const DEF = {
   '07-propad-ve-cteni': { glow: ['#0a5a5a', '#5a1a5a'], motiv: 'tecky100', titulek: 'Čtvrtina patnáctiletých sice čte,<br>ale textu dobře nerozumí', pod: 'Před třemi lety to byla pětina',
     spec: { mrizky: [{ text: '21', nazev: 'před třemi lety', popis: 'nerozumělo textu', kolik: 21, barva: TEALS }, { text: '27', nazev: 'dnes', popis: 'nerozumí textu', kolik: 27, barva: CORAL }] } },
   '02-nerovnost': { glow: ['#4a3a00', '#1a1a76'], motiv: 'evropa', fix: true, titulek: 'U nás rodina rozhoduje o výsledcích<br>dětí víc než ve většině Evropy', pod: 'Nejméně o nich rozhoduje v Pobaltí a v Dánsku',
-    rE: { homepage: [180, 250, 1320, 1040], square: [70, 230, 1010, 1010], instagram: [70, 330, 1010, 1270], story: [70, 520, 1010, 1600] },
+    rE: { homepage: [0, 250, 1500, 1040], square: [0, 230, 1080, 1010], instagram: [0, 330, 1080, 1270], story: [0, 520, 1080, 1600] },
     spec: { stred: true, zaklad: rampa, barva: (k) => (k.startsWith('CZ') ? ZLU : ['EE', 'LV', 'LT'].includes(k.slice(0, 2)) ? TEALS : null),
-      popisky: [{ zeme: ['EE', 'LV', 'LT'], dx: 0, dy: -45, t: 'Pobaltí', a: 'middle', c: TEALS, s: 0.85, w: 600 }] } },
+      popisky: [{ zeme: ['EE', 'LV', 'LT'], dx: 55, dy: 40, t: 'Pobaltí', c: TEALS, s: 0.9, w: 700 }] } },
   '03-zrizovatele': { glow: ['#6a3a00', '#0a3a6a'], motiv: 'tecky100', titulek: 'Devět z deseti obcí spravuje jedinou<br>školu, často bez odborných rad', pod: 'Ředitelé tak často zůstávají s účetnictvím a opravami sami',
     spec: { mrizky: [{ text: '89', nazev: 'obcí ze sta', popis: 'spravuje jedinou školu', kolik: 89, barva: ORA }] } },
   '04-estonsko-rovnost': { rubrika: 'Komparace', glow: ['#0a5a62', '#4a1a5a'], motiv: 'evropa', fix: true, titulek: 'Estonští žáci jsou v Evropě nejlepší<br>v matematice a přírodních vědách', pod: 'Rodina tam o výsledku rozhoduje míň než u nás',
-    rE: { homepage: [180, 250, 1320, 1040], square: [70, 230, 1010, 1010], instagram: [70, 330, 1010, 1270], story: [70, 520, 1010, 1600] },
-    spec: { stred: true, barva: (k) => (['EE', 'LV', 'LT'].includes(k.slice(0, 2)) ? TEALS : k.startsWith('CZ') ? ZLU : null), popisky: [{ zeme: ['EE', 'LV', 'LT'], dx: 0, dy: -45, t: 'Pobaltí', a: 'middle', c: TEALS, s: 0.85, w: 600 }] } },
+    rE: { homepage: [0, 250, 1500, 1040], square: [0, 230, 1080, 1010], instagram: [0, 330, 1080, 1270], story: [0, 520, 1080, 1600] },
+    spec: { stred: true, barva: (k) => (['EE', 'LV', 'LT'].includes(k.slice(0, 2)) ? TEALS : k.startsWith('CZ') ? ZLU : null), popisky: [{ zeme: ['EE', 'LV', 'LT'], dx: 55, dy: 40, t: 'Pobaltí', c: TEALS, s: 0.9, w: 700 }] } },
   '08-vicelete-gymnazia': { glow: ['#5a1a76', '#7a4a00'], motiv: 'tecky100', titulek: 'Víceletá gymnázia si vyberou nejlepší žáky.<br>A co potenciál ostatních dětí?', pod: 'Výborné výsledky jsou předvídatelné: vybírá se už v páté třídě',
     spec: { mrizky: [{ text: '8', nazev: 'ze sta pátáků', popis: 'jde na víceleté gymnázium', casti: [[8, ZLU], [92, '#5b6bb0']], barva: ZLU }] } },
   '09-podpora-od-ucitelu': { glow: ['#1a6a2e', '#5a1a3a'], motiv: 'tecky100', titulek: 'Žáci cítí od učitelů<br>čím dál menší zájem', pod: 'Učitelé se o každého žáka zajímají podle něj míň než před deseti lety i než jinde',
@@ -165,9 +165,9 @@ const DEF = {
     spec: { nasobek: 2, sl: 4, jednotka: 'jedna tečka je 500 chybějících kvalifikovaných učitelů', sloupce: [{ nazev: 'příští rok', hodnota: 5.4, text: '5 tisíc', barva: ORA }, { nazev: 'za pět let', hodnota: 11.8, text: '12 tisíc', barva: CORAL }, { nazev: 'za deset let', hodnota: 23, text: '23 tisíc', barva: ZLU }] } },
   'explainer-pisa': { rubrika: 'Explainer', glow: ['#14602e', '#6a4a00'], motiv: 'mapa', velka: true, titulek: 'Propadly české školy? Jak číst žebříček<br>PISA, aby vás titulky nenachytaly', pod: 'Testuje se jen vzorek žáků, proto je pořadí zemí jen orientační',
     spec: { legenda: [[ZLU, 'Test píše jen asi osm tisíc žáků z 387 škol (rozmístění je ilustrační)']], barva: (k, o, i) => (((i * 2654435761) >>> 0) % 100 < 8 ? ZLU : null) } },
-  'svet-polsko-vs-finsko': { rubrika: 'Svět', glow: ['#3a1f7a', '#0a5a62'], motiv: 'evropa', fix: true, tw: { homepage: 0.62 }, rE: { homepage: [880, 240, 1320, 1050], square: [70, 420, 1010, 1010], instagram: [70, 540, 1010, 1270], story: [70, 820, 1010, 1600] }, titulek: 'Finské školy byly vzorem celého světa.<br>Co se s nimi stalo?', podZ: 1.15, pod: 'Polsko je dohnalo a pak zase kleslo. A kde je Česko?',
+  'svet-polsko-vs-finsko': { rubrika: 'Svět', glow: ['#3a1f7a', '#0a5a62'], motiv: 'evropa', fix: true, rE: { homepage: [0, 470, 1500, 1040], square: [0, 420, 1080, 1010], instagram: [0, 540, 1080, 1270], story: [0, 820, 1080, 1600] }, titulek: 'Finské školy byly vzorem celého světa.<br>Co se s nimi stalo?', podZ: 1.15, pod: 'Polsko je dohnalo a pak zase kleslo. A kde je Česko?',
     spec: { barva: (k) => (k.startsWith('FI') ? TEALS : k.startsWith('PL') ? CORAL : k.startsWith('EE') ? '#9be3a6' : k.startsWith('CZ') ? ZLU : null),
-      yMax: 4750, xMinFn: (w, h) => (h / w > 1.5 ? 4400 : 3500), stred: true, popisky: [{ zeme: ['FI'], dx: 0, dy: 10, t: 'Finsko', a: 'middle', c: '#fff', s: 1.0, w: 700 }, { zeme: ['EE'], dx: -45, dy: 12, t: 'Estonsko', a: 'end', c: '#9be3a6', s: 0.9, w: 700 }, { zeme: ['PL'], dx: 0, dy: 10, t: 'Polsko', a: 'middle', c: '#fff', s: 1.0, w: 700 }] } },
+      yMax: 4750, xMin: 2600, stred: true, popisky: [{ zeme: ['FI'], dx: 0, dy: 10, t: 'Finsko', a: 'middle', c: '#fff', s: 1.0, w: 700 }, { zeme: ['EE'], dx: -45, dy: 12, t: 'Estonsko', a: 'end', c: '#9be3a6', s: 0.9, w: 700 }, { zeme: ['PL'], dx: 0, dy: 10, t: 'Polsko', a: 'middle', c: '#fff', s: 1.0, w: 700 }] } },
   'one-pager': { rubrika: 'Přehled', glow: ['#4a1230', '#0a5a78'], motiv: 'sloupce', titulek: 'Čeští žáci umějí méně<br>než před dvaceti lety. Co se stalo?', pod: 'Pořád jsou nad průměrem vyspělých zemí, takhle špatně ale nedopadli od začátku měření',
     spec: { nasobek: 3, sl: 3, jednotka: 'výsledek v testu z matematiky (body PISA), tečky přibližně', sloupce: [{ nazev: '2003', hodnota: 11.6, text: '516 bodů', barva: TEALS }, { nazev: '2025', hodnota: 7.7, text: '477 bodů', barva: CORAL }] } },
 };
