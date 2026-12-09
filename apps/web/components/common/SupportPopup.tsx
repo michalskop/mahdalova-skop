@@ -1,0 +1,318 @@
+'use client';
+
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { usePathname } from 'next/navigation';
+import classes from './SupportPopup.module.css';
+
+/**
+ * Podpůrné okno „Slunečnice“. Motiv je naše tečková slunečnice z coverů
+ * (Vogelova spirála, zlatý úhel, poloměr ∝ √i, viz tools/COVER-VIZUALNI-IDENTITA.md 4.2):
+ * po otevření se od středu k okraji rozvine, poslední tečka zůstane prázdná
+ * a pulzuje – „zde bude další díl“. Tlačítko vede na stejný Stripe odkaz jako SupportBanner.
+ *
+ * Kdy se ukáže (nikdy ne hned, nikdy ne na stránce Podpořte nás):
+ *  - nejdřív po 20 s na stránce, a pak při prvním z: přečtení 55 % stránky,
+ *    60 s na stránce, nebo (desktop) pohybu myši k hornímu okraji = odchod;
+ *  - po zavření 14 dní klid, po kliknutí na Podpořím 180 dní;
+ *  - `?podpora=demo` ji ukáže hned (`&tema=tma` = tmavá varianta).
+ */
+
+const STRIPE_URL = 'https://buy.stripe.com/cNicN6damdlO7rY1x93ks0a';
+const STORAGE_KEY = 'dt-support-popup';
+const HIDE_AFTER_CLOSE_DAYS = 14;
+const HIDE_AFTER_CLICK_DAYS = 180;
+const MIN_SECONDS = 20;
+const MAX_SECONDS = 60;
+const SCROLL_TRIGGER = 0.55;
+const SKIP_PATHS = ['/podporte-nas'];
+
+/* ---- slunečnice ---------------------------------------------------------- */
+
+const DOTS = 420;
+const GOLDEN = 137.50776405003785; // ve stupních
+const HALF = 108; // polovina viewBoxu; vnější (prázdná) tečka leží na r = 100
+// Kam po otočení kreslíme prázdnou tečku: na desktopu nahoře těsně vlevo od svislice (popisek nad ní), na úzkém displeji
+// (slunečnice vykukuje zprava, střed na horní hraně karty) vlevo, aby zůstala vidět.
+const EMPTY_AT_DEG = -85;
+const EMPTY_AT_DEG_COMPACT = 168;
+const COMPACT_QUERY = '(max-width: 768px)';
+
+// Barvy podle vzdálenosti od středu – jen tokeny z naší palety.
+function dotColor(f: number, dark: boolean): string {
+  if (dark) {
+    if (f < 0.12) return '#ffcf02'; // brandYellow.6
+    if (f < 0.38) return '#ffdc33'; // brandYellow.4
+    if (f < 0.68) return '#f76800'; // brandOrange.6
+    return '#de1743'; // brand.6
+  }
+  if (f < 0.12) return '#101432'; // brandNavy.9 (ink)
+  if (f < 0.38) return '#9f319e'; // brandAmethyst.6
+  if (f < 0.68) return '#de1743'; // brand.6
+  return '#f76800'; // brandOrange.6
+}
+
+function buildFlower(compact: boolean) {
+  const rot = (compact ? EMPTY_AT_DEG_COMPACT : EMPTY_AT_DEG) - ((DOTS * GOLDEN) % 360);
+  const place = (i: number) => {
+    const f = i / DOTS;
+    const r = 100 * Math.sqrt(f);
+    const a = ((i * GOLDEN + rot) * Math.PI) / 180;
+    return { f, r, x: r * Math.cos(a), y: r * Math.sin(a) };
+  };
+  const dots = Array.from({ length: DOTS }, (_, i) => {
+    const p = place(i);
+    return { i, f: p.f, x: p.x, y: p.y, size: 2.7 + 1.4 * Math.sqrt(p.f) };
+  });
+  const empty = place(DOTS);
+  return { dots, empty: { x: empty.x, y: empty.y, size: 4.2 } };
+}
+
+/* ---- ukládání ------------------------------------------------------------ */
+
+function hiddenUntil(): number {
+  try {
+    return Number(window.localStorage.getItem(STORAGE_KEY)) || 0;
+  } catch {
+    return 0;
+  }
+}
+
+function hideFor(days: number) {
+  try {
+    window.localStorage.setItem(STORAGE_KEY, String(Date.now() + days * 864e5));
+  } catch {
+    // bez úložiště se okno ukáže zas při další návštěvě
+  }
+}
+
+function track(action: string) {
+  try {
+    (window as unknown as { _paq?: unknown[][] })._paq?.push(['trackEvent', 'Podpora', 'Popup', action]);
+  } catch {
+    // statistika nikdy nesmí shodit stránku
+  }
+}
+
+/* ---- komponenta ---------------------------------------------------------- */
+
+export default function SupportPopup() {
+  const pathname = usePathname();
+  const [open, setOpen] = useState(false);
+  const [dark, setDark] = useState(false);
+  const shownRef = useRef(false);
+  const ctaRef = useRef<HTMLAnchorElement>(null);
+  const lastFocus = useRef<HTMLElement | null>(null);
+
+  const [compact, setCompact] = useState(
+    () => typeof window !== 'undefined' && window.matchMedia(COMPACT_QUERY).matches,
+  );
+  useEffect(() => {
+    const mq = window.matchMedia(COMPACT_QUERY);
+    const on = () => setCompact(mq.matches);
+    on();
+    mq.addEventListener('change', on);
+    return () => mq.removeEventListener('change', on);
+  }, []);
+
+  const flower = useMemo(() => buildFlower(compact), [compact]);
+
+  const skipped = !pathname || SKIP_PATHS.some(p => pathname.startsWith(p));
+
+  useEffect(() => {
+    if (skipped) return;
+    const params = new URLSearchParams(window.location.search);
+    const demo = params.get('podpora') === 'demo';
+    if (params.get('tema') === 'tma') setDark(true);
+    if (!demo && hiddenUntil() > Date.now()) return;
+
+    const show = () => {
+      if (shownRef.current) return;
+      shownRef.current = true;
+      lastFocus.current = document.activeElement as HTMLElement | null;
+      setOpen(true);
+      track('zobrazeno');
+    };
+
+    if (demo) {
+      const t = window.setTimeout(show, 400);
+      return () => window.clearTimeout(t);
+    }
+
+    const start = Date.now();
+    const elapsed = () => (Date.now() - start) / 1000;
+
+    const onScroll = () => {
+      if (elapsed() < MIN_SECONDS) return;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      if (max > 0 && window.scrollY / max >= SCROLL_TRIGGER) show();
+    };
+    const onMouseOut = (e: MouseEvent) => {
+      if (elapsed() < MIN_SECONDS) return;
+      if (e.clientY <= 0 && !e.relatedTarget) show();
+    };
+    const timer = window.setTimeout(show, MAX_SECONDS * 1000);
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    document.addEventListener('mouseout', onMouseOut);
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener('scroll', onScroll);
+      document.removeEventListener('mouseout', onMouseOut);
+    };
+  }, [skipped]);
+
+  const close = (days = HIDE_AFTER_CLOSE_DAYS) => {
+    hideFor(days);
+    setOpen(false);
+    track('zavreno');
+    lastFocus.current?.focus?.();
+  };
+
+  useEffect(() => {
+    if (!open) return;
+    ctaRef.current?.focus();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') close();
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [open]);
+
+  if (skipped || !open) return null;
+
+  const emptyLeft = ((flower.empty.x + HALF) / (2 * HALF)) * 100;
+  const emptyTop = ((flower.empty.y + HALF) / (2 * HALF)) * 100;
+
+  return (
+    <div
+      className={classes.backdrop}
+      onClick={e => {
+        // Zavře klik nebo tap kamkoliv (křížek, karta i okolí); jen tlačítko Podpořím jde dál na platbu.
+        if ((e.target as HTMLElement).closest('a')) return;
+        close();
+      }}
+    >
+      <section
+        className={`${classes.card} ${dark ? classes.dark : ''}`}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="dt-support-title"
+      >
+        <button type="button" className={classes.close} aria-label="Zavřít">
+          <svg viewBox="0 0 14 14" width="14" height="14" className={classes.closeIcon} aria-hidden="true">
+            <path d="M1.5 1.5l11 11M12.5 1.5l-11 11" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
+          </svg>
+        </button>
+
+        <div className={classes.copy}>
+          <p className={classes.kicker} aria-label="DataTimes.cz">
+            <span className={classes.kickerCap}>D</span>ata<span className={classes.kickerCap}>T</span>imes.cz
+          </p>
+          <h2 id="dt-support-title" className={classes.title}>
+            <span className={classes.titleLine}>Za každým číslem je příběh</span>
+            <span className={`${classes.titleLine} ${classes.titleAccent}`}>Pomozte nám ho vyprávět</span>
+          </h2>
+          <p className={classes.text}>
+            V DataTimes propojujeme data a souvislosti. Aby bylo jasnější a srozumitelnější, co se kolem nás
+            děje – a co to znamená pro životy nás všech.
+          </p>
+          <p className={classes.text}>
+            Vaše podpora nám dává čas ověřovat, hledat souvislosti a zpracovávat témata do hloubky.
+          </p>
+          <div className={classes.actions}>
+            <a
+              ref={ctaRef}
+              className={classes.cta}
+              href={STRIPE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => {
+                hideFor(HIDE_AFTER_CLICK_DAYS);
+                track('kliknuto');
+                setOpen(false);
+              }}
+            >
+              Podpořím DataTimes
+            </a>
+          </div>
+        </div>
+
+        <div className={classes.flowerWrap} aria-hidden="true">
+          <div className={classes.flower}>
+            <svg viewBox={`${-HALF} ${-HALF} ${2 * HALF} ${2 * HALF}`} className={classes.svg}>
+              {flower.dots.map(d => (
+                <circle
+                  key={d.i}
+                  className={classes.dot}
+                  cx={d.x.toFixed(2)}
+                  cy={d.y.toFixed(2)}
+                  r={d.size.toFixed(2)}
+                  fill={dotColor(d.f, dark)}
+                  style={{ ['--i' as string]: d.i }}
+                />
+              ))}
+              <circle
+                className={classes.emptyRing}
+                cx={flower.empty.x.toFixed(2)}
+                cy={flower.empty.y.toFixed(2)}
+                r={flower.empty.size}
+                fill="none"
+                strokeWidth="2"
+              />
+            </svg>
+            <span className={classes.callout} style={{ left: `${emptyLeft}%`, top: `${emptyTop}%` }}>
+              {/* Desktop: šipka klesá shora zleva k tečce, špička 34 px od jejího středu, aby ji nezasáhlo pulzování. */}
+              <svg viewBox="-52 -86 56 72" className={`${classes.arrow} ${classes.arrowWide}`}>
+                <path
+                  className={classes.arrowLine}
+                  pathLength={1}
+                  d="M-6 -80 C -40 -64, -42.8 -36.2, -26 -22"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.6"
+                  strokeLinecap="round"
+                />
+                <path
+                  className={classes.arrowHead}
+                  d="M-29.7 -32.4 L-26 -22 L-36.8 -24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              {/* Úzký displej: popisek leží vlevo dole, šipka z něj stoupá k tečce. Hrot je souměrný podle tečny konce čáry. */}
+              <svg viewBox="-70 10 48 46" className={`${classes.arrow} ${classes.arrowNarrow}`}>
+                <path
+                  className={classes.arrowLine}
+                  pathLength={1}
+                  d="M-56 50 C -64 36, -37.5 26, -26 18"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.4"
+                  strokeLinecap="round"
+                />
+                <path
+                  className={classes.arrowHead}
+                  d="M-36 18.8 L-26 18 L-30.3 27"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.4"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              <span className={classes.emptyLabel}>
+                Zde bude
+                <br />
+                další díl
+              </span>
+            </span>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
