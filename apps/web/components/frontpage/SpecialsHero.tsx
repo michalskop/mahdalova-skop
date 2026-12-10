@@ -5,7 +5,7 @@ import ProfilyKarta from '@/components/specialy/profily/ProfilyKarta';
 import { Box, Group, Stack, Title, Paper } from '@mantine/core';
 import { useState, useRef, useEffect, useLayoutEffect, useCallback } from 'react';
 import { Arrow } from '@repo/ui/components/Arrow';
-import { IconArrowRight, IconChevronLeft, IconChevronRight } from '@tabler/icons-react';
+import { IconChevronLeft, IconChevronRight } from '@tabler/icons-react';
 import artStyles from './art/art.module.css';
 import nyStyles from './newyorker/ny.module.css';
 
@@ -661,14 +661,8 @@ export default function SpecialsHero({ sectionLink = '/specialy', variant = 'ban
           </Box>
 
         </Group>
-        {ny ? (
-          <div className={nyStyles.more}>
-            <a href={sectionLink} className={nyStyles.moreNormal}>
-              Všechny speciály
-              <IconArrowRight size={15} stroke={1.6} aria-hidden="true" />
-            </a>
-          </div>
-        ) : art ? (
+        {/* ny (facelift 'datatimes'): bez „Všechny speciály“ – do rubriky vede nadpis (Kateřina 10. 12. 2026) */}
+        {ny ? null : art ? (
           <div className={artStyles.moreRow}>
             <a href={sectionLink} className={artStyles.moreBtn}>Všechny speciály</a>
           </div>

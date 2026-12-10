@@ -56,12 +56,13 @@ export default async function HomePage() {
   // Podcastů, čistě podle data od nejnovějšího (bez ručního `promoted`).
   const inRubric = (a: { filter?: string | string[] }, name: string) =>
     ([] as string[]).concat(a.filter ?? []).some((f) => f.toLowerCase() === name);
-  // 12: hlavní článek + 2 vedle + řada 3 + 6 v Dalších článcích (a varianta New Yorker)
+  // 16: hlavní článek + 2 vedle + řada 3 + 6 v Dalších článcích + až 4 náhradní titulky,
+  // které TopVox doplní, když je pravý sloupec (newsletter + Slunečnice) delší (DoplneniDalsich)
   const articles = notSpecial(
     (await getArticles(1000)).filter(
       (a) => !a.tags?.includes("volby") && !inRubric(a, "kontext") && !inRubric(a, "podcast")
     ),
-    12
+    16
   );
   const articles_contexts = notSpecial(await getArticles(1000, "kontext"));
   const articles_podcasts = notSpecial(await getArticles(1000, "podcast"));
@@ -135,9 +136,10 @@ export default async function HomePage() {
         {/* 'datatimes': newsletter je kompaktní karta v pravém sloupci nahoře, ne široký pás */}
         {dt ? null : <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/>}
         {electionsArt}
-        <SectionArt title="Kontext" subtitle="Vysvětlení a souvislosti k aktuálním událostem" href="/kontext" color="brandOrange.6" moreLabel="Celý Kontext" articles={art(articles_contexts)} />
-        <SectionArt title="Podcasty" subtitle="Mahdalky a další podcasty" href="/podcasty" color="brandRoyalBlue.9" skipTag="podcast" moreLabel="Všechny díly" articles={art(articles_podcasts)} big={0} small={4} />
-        <TestimonialsArt />
+        {/* 'datatimes': všechna záhlaví jako Speciály – nadpis s kostičkou uprostřed linky, bez podnadpisu a bez tlačítka pod blokem */}
+        <SectionArt title="Kontext" subtitle="Vysvětlení a souvislosti k aktuálním událostem" href="/kontext" color="brandOrange.6" moreLabel="Celý Kontext" articles={art(articles_contexts)} stred={dt} />
+        <SectionArt title="Podcasty" subtitle="Mahdalky a další podcasty" href="/podcasty" color="brandRoyalBlue.9" skipTag="podcast" moreLabel="Všechny díly" articles={art(articles_podcasts)} big={0} small={4} stred={dt} />
+        <TestimonialsArt stred={dt} />
       </Container>
     );
   }

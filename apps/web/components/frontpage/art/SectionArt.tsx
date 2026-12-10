@@ -49,7 +49,8 @@ export default function SectionArt({ title, href, articles, color, big = 2, smal
             {title}
           </Link>
         </h2>
-        {subtitle ? <p className={styles.subtitle}>{fixCzechTypography(subtitle)}</p> : null}
+        {/* stred (facelift 'datatimes', Kateřina 10. 12. 2026): bez podnadpisu a bez tlačítka – do rubriky vede nadpis */}
+        {subtitle && !stred ? <p className={styles.subtitle}>{fixCzechTypography(subtitle)}</p> : null}
       </header>
 
       {bigOnes.length ? (
@@ -64,9 +65,11 @@ export default function SectionArt({ title, href, articles, color, big = 2, smal
         </div>
       ) : null}
 
-      <div className={styles.moreRow}>
-        <Link href={href} className={styles.moreBtn}>{moreLabel}</Link>
-      </div>
+      {stred ? null : (
+        <div className={styles.moreRow}>
+          <Link href={href} className={styles.moreBtn}>{moreLabel}</Link>
+        </div>
+      )}
     </section>
   );
 }

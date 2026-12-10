@@ -16,7 +16,7 @@ export default function NewsletterBox({ actionUrl }: { actionUrl: string }) {
       <div className={s.nlInner}>
         <BsFillPostageHeartFill className={s.nlStamp} aria-hidden="true" />
         <div className={s.nlTitle}>Newsletter</div>
-        <p className={s.nlText}>To hlavní z&nbsp;našich článků přímo do vašeho e-mailu.</p>
+        <p className={s.nlText}>To hlavní z&nbsp;našich článků přímo do <span style={{ whiteSpace: 'nowrap' }}>vašeho e-mailu</span>.</p>
         <form
           method="post"
           action={actionUrl}

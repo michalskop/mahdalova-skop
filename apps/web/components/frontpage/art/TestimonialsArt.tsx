@@ -16,12 +16,12 @@ import '@mantine/carousel/styles.css';
 // sebe: mobil 2, tablet 3, desktop 4. Výška karet podle textu (citace mají
 // max. ~200 znaků), ne pevných 300 px; jméno a funkce v patičce téže karty.
 
-export default function TestimonialsArt() {
+export default function TestimonialsArt({ stred }: { stred?: boolean }) {
   const autoplay = useRef(Autoplay({ delay: 8000, stopOnInteraction: true }));
 
   return (
     <section className={art.section} style={{ ['--rubrika' as string]: 'var(--mantine-color-brandDeepRed-5)' }}>
-      <header className={art.head}>
+      <header className={stred ? `${art.head} ${art.headStred}` : art.head}>
         <h2 className={art.heading}>
           <span style={{ display: 'inline-flex', alignItems: 'center', gap: 12, color: 'var(--mantine-color-brandNavy-9)' }}>
             <span className={art.mark} aria-hidden="true" />
