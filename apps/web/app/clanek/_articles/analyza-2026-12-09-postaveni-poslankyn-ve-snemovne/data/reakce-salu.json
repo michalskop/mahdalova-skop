@@ -1,7 +1,7 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
-    "text": "Poslankyně častěji mluví {do hluku v sále|#f76800}, smích při nich zní méně",
+    "text": "Při projevech poslankyň je častěji {hluk v sále|#f76800}, smích zní méně",
     "subtitle": "Kolikrát častěji stenografka zapsala reakci sálu do projevu poslankyně než do srovnatelného projevu poslance (stejné období, klub a délka projevu). Čára = 95% interval. Projevy poslanců a poslankyň od 100 slov, 2017–2026"
   },
   "width": "container",

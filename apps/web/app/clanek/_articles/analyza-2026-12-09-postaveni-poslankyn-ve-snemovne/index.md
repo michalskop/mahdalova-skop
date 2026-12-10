@@ -1,10 +1,10 @@
 ---
-title: "Poslankyně mluví ve Sněmovně častěji do hluku"
-coverTitulek: "Poslankyně mluví<br>ve Sněmovně častěji<br>do hluku"
-coverPodtitulek: "Stenozáznamy 2017–2026: o 41 % častěji<br>než poslanci. Výkřiků ale víc nedostávají"
+title: "Sněmovna poslankyním naslouchá méně než poslancům"
+coverTitulek: "Sněmovna poslankyním<br>naslouchá méně<br>než poslancům"
+coverPodtitulek: "Při jejich projevech zapsaly stenografky<br>o 41 % častěji hluk v sále,<br>nejvíc v letech 2017–2021"
 date: "2026-12-09"
 author: "Kateřina Mahdalová & Michal Škop"
-excerpt: "Prošli jsme 43 tisíc projevů poslanců a poslankyň ze stenozáznamů Sněmovny od roku 2017. Výkřiky z lavic zapsaly stenografky do projevů žen spíš méně často než do projevů mužů. Poslankyně ale o 40 % častěji mluvily do hluku v sále a smích při nich zazněl o polovinu méně často. Výrok o menopauze, kvůli kterému Michaela Šebelová žádá omluvu od Miroslava Ševčíka, ve stenozáznamu není."
+excerpt: "Prošli jsme 43 tisíc projevů poslanců a poslankyň ze stenozáznamů Sněmovny od roku 2017. Výkřiky z lavic zapsaly stenografky do projevů žen spíš méně často než do projevů mužů. Při projevech poslankyň ale o 41 % častěji zapsaly hluk v sále, tedy že se poslanci baví mezi sebou a řečnici neposlouchají. Smích při nich zazněl o polovinu méně často. Výrok o menopauze, kvůli kterému Michaela Šebelová žádá omluvu od Miroslava Ševčíka, ve stenozáznamu není."
 coverImage: "images/cover-homepage.png"
 homepageImage: "images/cover-homepage.png"
 ogImage: "images/cover-og.jpg"
@@ -38,11 +38,11 @@ Smích v sále zazněl při projevech žen o polovinu méně často než při pr
 
 ## Nejhlučněji poslankyně neposlouchal sál před rokem 2021
 
-Rozdíl v hluku není ve všech volebních obdobích stejný. Nejvýraznější byl v letech 2017 až 2021, kdy vládl Andrej Babiš. Poslankyně tehdy mluvily do hluku 1,8krát častěji než srovnatelní poslanci a předsedající u nich dvakrát častěji žádal o klid. V letech 2021–2025 a v současné Sněmovně jsou poměry blízko jedné a rozdíl už průkazný není.
+Rozdíl v hluku není ve všech volebních obdobích stejný. Nejvýraznější byl v letech 2017 až 2021, kdy vládl Andrej Babiš. Hluk v sále tehdy stenografky zapsaly při projevech poslankyň 1,8krát častěji než u srovnatelných poslanců a předsedající u nich dvakrát častěji žádal o klid. V letech 2021–2025 a v současné Sněmovně jsou poměry blízko jedné a rozdíl už průkazný není.
 
 Současná Sněmovna je přitom zatím nejhlučnější ze tří sledovaných. Do 9,9 % projevů poslanců a do 8,4 % projevů poslankyň tu stenografky zapsaly nějaké rušení, v letech 2017–2021 to bylo 6,0 % u mužů a 7,1 % u žen. Ostřejší atmosféra, o které mluví Soukeníková, je ve stenozáznamech vidět. Dopadá ale na obě pohlaví podobně.
 
-Ani tvrzení, že víc schytávají mladší poslankyně, data nepotvrzují. U poslankyň do čtyřiceti let je rušení celkem stejně časté jako u stejně starých mužů. Mladé poslankyně, stejně jako ty starší, častěji mluví do hluku, výkřiků do jejich projevů ale nepadá víc.
+Ani tvrzení, že víc schytávají mladší poslankyně, data nepotvrzují. U poslankyň do čtyřiceti let je rušení celkem stejně časté jako u stejně starých mužů. Při projevech mladých poslankyň je stejně jako u starších častěji hluk, výkřiků do nich ale nepadá víc.
 
 <VegaChart dataFile="data/hluk-podle-obdobi.json" />
 

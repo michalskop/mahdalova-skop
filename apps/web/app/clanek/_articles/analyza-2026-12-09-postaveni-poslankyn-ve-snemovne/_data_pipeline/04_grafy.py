@@ -49,7 +49,7 @@ tt = [{"field": "kat", "title": "Reakce"}, {"field": "t", "title": "Poslankyně 
       {"field": "ci", "title": "95% interval"}, {"field": "vyznam", "title": "Závěr"}]
 barva = {"field": "vyznam", "type": "nominal", "legend": None,
          "scale": {"domain": ["častěji než u poslanců", "rozdíl není průkazný", "méně často než u poslanců"], "range": [ZENY, "#8a8a80", MUZI]}}
-g1 = spec(f"Poslankyně častěji mluví {{do hluku v sále|{ZENY}}}, smích při nich zní méně",
+g1 = spec(f"Při projevech poslankyň je častěji {{hluk v sále|{ZENY}}}, smích zní méně",
           "Kolikrát častěji stenografka zapsala reakci sálu do projevu poslankyně než do srovnatelného projevu poslance "
           "(stejné období, klub a délka projevu). Čára = 95% interval. Projevy poslanců a poslankyň od 100 slov, 2017–2026",
           v1, [
@@ -75,7 +75,7 @@ tt2 = [{"field": "obd", "title": "Volební období"}, {"field": "kat", "title": 
 b2 = {"field": "pruk", "type": "nominal", "legend": None, "scale": {"domain": ["průkazně častěji", "rozdíl není průkazný"], "range": [ZENY, "#8a8a80"]}}
 for x in v2: x["rad"] = f"{x['kat']}, {x['obd']}"
 y2 = {"field": "rad", "type": "nominal", "sort": None, "axis": {"title": None, "domain": False, "ticks": False, "labelFontSize": 12, "labelLimit": 260}}
-g2 = spec(f"Do hluku mluvily poslankyně častěji hlavně {{v letech 2017–2021|{ZENY}}}",
+g2 = spec(f"Sál poslankyním nejméně naslouchal {{v letech 2017–2021|{ZENY}}}",
           "Poměr k poslancům ve stejném klubu a s podobně dlouhým projevem (1 = stejně často). Čára = 95% interval",
           v2, [
               {"mark": {"type": "rule", "color": INK, "strokeDash": [3, 3]}, "encoding": {"x": {"datum": 1, **{k: v for k, v in xs.items() if k != 'type'}, "type": "quantitative"}}},

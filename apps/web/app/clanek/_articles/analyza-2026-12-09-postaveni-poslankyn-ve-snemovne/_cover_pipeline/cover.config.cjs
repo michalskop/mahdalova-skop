@@ -18,6 +18,6 @@ module.exports = {
     instagram: [{ prvky: ['kicker', 'titulek', 'pod', 'legenda'], x: 70, y: 112 }, { prvky: ['logo'], x: 1010, y: 106, vpravo: true }],
     story: [{ prvky: ['kicker', 'titulek', 'pod', 'legenda'], x: 80, y: 262 }, { prvky: ['logo'], x: 1000, y: 256, vpravo: true }],
   },
-  format: { og: { t: 46 }, homepage: { t: 72 }, story: { t: 80 } },
+  format: { og: { t: 44 }, homepage: { t: 62 }, square: { t: 76 }, instagram: { t: 76 }, story: { t: 76 } },
   motiv: { typ: 'svg', opacityOg: 1, soubory: Object.fromEntries(['homepage', 'og', 'square', 'instagram', 'story'].map((k) => [k, soubor(k)])) },
 };

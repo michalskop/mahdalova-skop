@@ -69,7 +69,7 @@ module.exports = {
       zdroj: ZDROJ,
     },
     {
-      titulek: 'Nejhlučněji poslankyně<br>neposlouchal sál<br>v&#160;letech 2017–2021',
+      titulek: 'Nejméně sál poslankyním<br>naslouchal v&#160;letech<br>2017–2021',
       obsahOd: 560,
       html: `<div class="cislo">1,8×</div>
         <p class="popis">častěji zapsaly stenografky hluk v sále k projevu poslankyně než k projevu srovnatelného poslance</p>
