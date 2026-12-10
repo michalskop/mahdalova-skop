@@ -10,22 +10,19 @@ import classes from './SupportPopup.module.css';
  * po otevření se od středu k okraji rozvine, poslední tečka zůstane prázdná
  * a pulzuje – „zde bude další díl“. Tlačítko vede na stejný Stripe odkaz jako SupportBanner.
  *
- * Kdy se ukáže (nikdy ne hned, nikdy ne na stránce Podpořte nás; jako vysouvací newsletter až po scrollu,
- * a to na úvodní stránce i v článcích):
- *  - nejdřív po 10 s na stránce, a pak při prvním z: přečtení 60 % stránky,
- *    60 s na stránce, nebo (desktop) pohybu myši k hornímu okraji = odchod;
- *  - jednou za návštěvu: komponenta žije v layoutu, takže při přechodu na další článek se už neukáže;
- *    po reloadu nebo novém příchodu se ukáže znovu (zavření si nic neukládá);
- *  - po kliknutí na Podpořím 180 dní klid;
- *  - `?podpora=demo` ji ukáže hned (`&tema=tma` = tmavá varianta).
+ * Kdy se ukáže – jedno jednoduché pravidlo, žádné časovače, scroll ani odchod myší:
+ *  - na první stránce návštěvy 1,5 s po načtení (stránka se nejdřív ukáže, pak naběhne okno);
+ *  - během návštěvy (stejná karta prohlížeče) už ne, ani při otevření dalšího článku;
+ *  - po reloadu stránky nebo při nové návštěvě (nová karta, znovu otevřený prohlížeč) znovu;
+ *  - nikdy na stránce Podpořte nás; po kliknutí na Podpořím 180 dní klid;
+ *  - `?podpora=demo` ji ukáže vždy (`&tema=tma` = tmavá varianta).
  */
 
 const STRIPE_URL = 'https://buy.stripe.com/cNicN6damdlO7rY1x93ks0a';
 const STORAGE_KEY = 'dt-support-popup';
 const HIDE_AFTER_CLICK_DAYS = 180;
-const MIN_SECONDS = 10;
-const MAX_SECONDS = 60;
-const SCROLL_TRIGGER = 0.6;
+const SESSION_KEY = 'dt-support-popup-shown';
+const DELAY_MS = 1500;
 const SKIP_PATHS = ['/podporte-nas'];
 
 /* ---- slunečnice ---------------------------------------------------------- */
@@ -127,44 +124,36 @@ export default function SupportPopup() {
     if (params.get('tema') === 'tma') setDark(true);
     if (!demo && hiddenUntil() > Date.now()) return;
 
-    const show = () => {
-      if (shownRef.current) return;
-      shownRef.current = true;
-      lastFocus.current = document.activeElement as HTMLElement | null;
-      setOpen(true);
-      track('zobrazeno');
-    };
-
-    if (demo) {
-      const t = window.setTimeout(show, 400);
-      return () => window.clearTimeout(t);
+    // Návštěva = sessionStorage karty. Reload ji záměrně začne znovu.
+    const nav = performance.getEntriesByType?.('navigation')[0] as PerformanceNavigationTiming | undefined;
+    const reload = nav?.type === 'reload';
+    let seen = false;
+    try {
+      seen = window.sessionStorage.getItem(SESSION_KEY) === '1';
+    } catch {
+      // bez úložiště se okno ukáže na každé stránce s plným načtením
     }
+    if (!demo && seen && !reload) return;
 
-    const start = Date.now();
-    const elapsed = () => (Date.now() - start) / 1000;
-
-    const onScroll = () => {
-      if (elapsed() < MIN_SECONDS) return;
-      const max = document.documentElement.scrollHeight - window.innerHeight;
-      if (max > 0 && window.scrollY / max >= SCROLL_TRIGGER) show();
-    };
-    const onMouseOut = (e: MouseEvent) => {
-      if (elapsed() < MIN_SECONDS) return;
-      if (e.clientY <= 0 && !e.relatedTarget) show();
-    };
-    const timer = window.setTimeout(show, MAX_SECONDS * 1000);
-
-    window.addEventListener('scroll', onScroll, { passive: true });
-    document.addEventListener('mouseout', onMouseOut);
-    return () => {
-      window.clearTimeout(timer);
-      window.removeEventListener('scroll', onScroll);
-      document.removeEventListener('mouseout', onMouseOut);
-    };
+    const t = window.setTimeout(
+      () => {
+        if (shownRef.current) return;
+        shownRef.current = true;
+        try {
+          window.sessionStorage.setItem(SESSION_KEY, '1');
+        } catch {
+          // viz výše
+        }
+        lastFocus.current = document.activeElement as HTMLElement | null;
+        setOpen(true);
+        track('zobrazeno');
+      },
+      demo ? 400 : DELAY_MS,
+    );
+    return () => window.clearTimeout(t);
   }, [skipped]);
 
   const close = () => {
-    // Zavření si nic neukládá: shownRef drží „už bylo“ jen do reloadu nebo nové návštěvy.
     setOpen(false);
     track('zavreno');
     lastFocus.current?.focus?.();
