@@ -49,6 +49,19 @@
 .slunicko { fill: var(--mantine-color-background-9); stroke: var(--mantine-color-background-1); stroke-width: 2.5; }
 .mesic { fill: var(--mantine-color-background-9); }
 
+/* varianta „slunovrat“ (podle Solstice): křivka výšky slunce přes 24 h */
+.slunovrat { position: relative; width: 100%; }
+.obloha { display: block; width: 100%; height: 52px; overflow: visible; }
+.svetlo { fill: var(--bezPrazdna); }
+.obzor { stroke: var(--bezPlna); stroke-width: 1; }
+.krivka { fill: none; stroke: var(--mantine-color-background-8); stroke-width: 1.5; stroke-dasharray: 1.5 4; stroke-linecap: round; }
+.leto { fill: none; stroke: var(--bezPlna); stroke-width: 1; stroke-dasharray: 4 4; }
+.krivkaMinula { fill: none; stroke: var(--mantine-color-background-9); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.tecka { position: absolute; width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; border-radius: 50%;
+  background: var(--mantine-color-background-9); box-shadow: 0 0 0 2.5px var(--mantine-color-background-1); }
+.popis { margin: 6px 0 0; color: var(--muted); font-variant-numeric: tabular-nums; }
+.popis strong { color: var(--ink); font-weight: 600; }
+
 /* vpravo */
 /* údaje se při nedostatku místa zalomí na další řádek, nic se neořízne */
 .vpravo { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 4px 18px; white-space: nowrap; color: var(--muted); }

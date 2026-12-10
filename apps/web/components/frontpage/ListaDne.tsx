@@ -13,11 +13,15 @@ import s from './ListaDne.module.css';
 //   'pruh'    – tenký pruh přes celý den s jemnými ryskami 6 / 12 / 18
 //   'slunce'  – dráha slunce: oblouk od východu do západu, po kterém se
 //               posouvá slunce; v noci je oblouk prázdný a nad ním měsíc
+//   'slunovrat' – podle aplikace Solstice (Daniel Eden): výška slunce nad
+//               obzorem během 24 hodin jako křivka „oblohy“, nad obzorem
+//               vyplněná, tečka = teď; pod ní délka dne, rozdíl proti
+//               včerejšku a počet dní do slunovratu
 // vpravo minimalistické ikonky východ / západ slunce, počasí (Open-Meteo,
 // jen souřadnice Prahy) a svátek (data/jmeniny.ts).
 // Barvy jen béžové z řady pozadí: prázdné background.4, vyplněné background.7.
 
-export type VariantaListy = 'kolecka' | 'ctverce' | 'pruh' | 'slunce';
+export type VariantaListy = 'kolecka' | 'ctverce' | 'pruh' | 'slunce' | 'slunovrat';
 
 const TZ = 'Europe/Prague';
 const PRAHA = { lat: 50.0755, lon: 14.4378 };
@@ -47,7 +51,7 @@ function slunce(y: number, m: number, d: number) {
   const cosW = (Math.sin(-0.833 * rad) - Math.sin(PRAHA.lat * rad) * sinD) / (Math.cos(PRAHA.lat * rad) * cosD);
   const w = Math.acos(Math.min(1, Math.max(-1, cosW))) / rad;
   const toDate = (j: number) => new Date((j - 2440587.5) * 86400000);
-  return { vychod: toDate(jTransit - w / 360), zapad: toDate(jTransit + w / 360) };
+  return { vychod: toDate(jTransit - w / 360), zapad: toDate(jTransit + w / 360), poledne: toDate(jTransit), sinD };
 }
 
 const hhmm = (d: Date) => new Intl.DateTimeFormat('cs-CZ', { timeZone: TZ, hour: 'numeric', minute: '2-digit' }).format(d);
@@ -211,6 +215,70 @@ function DrahaSlunce({ tMin, vMin, zMin }: { tMin: number; vMin: number; zMin: n
   );
 }
 
+/** Délka dne v minutách (západ − východ). */
+const delkaDne = (y: number, m: number, d: number) => {
+  const { vychod, zapad } = slunce(y, m, d);
+  return (zapad.getTime() - vychod.getTime()) / 60000;
+};
+
+/** Nejbližší slunovrat: den, kdy se délka dne přestane zkracovat / prodlužovat. */
+function slunovrat(y: number, m: number, d: number) {
+  const den = (k: number) => { const x = new Date(Date.UTC(y, m - 1, d + k)); return [x.getUTCFullYear(), x.getUTCMonth() + 1, x.getUTCDate()] as const; };
+  const smer = Math.sign(delkaDne(...den(1)) - delkaDne(...den(0)));
+  let k = 0;
+  while (k < 200 && Math.sign(delkaDne(...den(k + 1)) - delkaDne(...den(k))) === smer) k++;
+  return { za: k, zimni: smer < 0 };
+}
+
+const hMin = (min: number) => `${Math.floor(min / 60)} h ${Math.round(min % 60)} min`;
+
+function Slunovrat({ tMin, y, m, d }: { tMin: number; y: number; m: number; d: number }) {
+  const rad = Math.PI / 180;
+  const { poledne, sinD } = slunce(y, m, d);
+  const nMin = minutyDne(poledne);
+  // výška slunce nad obzorem (°) v minutě dne
+  const vyskaPri = (sd: number) => (t: number) => Math.asin(Math.sin(PRAHA.lat * rad) * sd + Math.cos(PRAHA.lat * rad) * Math.cos(Math.asin(sd)) * Math.cos(((t - nMin) / 4) * rad)) / rad;
+  const vyska = vyskaPri(sinD);
+  // pro srovnání (jako v Solstice) i nejdelší den roku: sklon 23,44° → sinD letního slunovratu
+  const vyskaLeto = vyskaPri(Math.sin(23.44 * rad));
+  const W = 1000, H = 52, obzor = 28, k = 24 / 64; // 64° ≈ nejvýš v červnu → 24 px nad obzorem
+  const X = (t: number) => (t / 1440) * W;
+  const Y = (t: number) => obzor - vyska(t) * k;
+  const body = Array.from({ length: 97 }, (_, i) => i * 15);
+  const krivka = body.map((t, i) => `${i ? 'L' : 'M'}${X(t).toFixed(1)} ${Y(t).toFixed(2)}`).join(' ');
+  const leto = body.map((t, i) => `${i ? 'L' : 'M'}${X(t).toFixed(1)} ${(obzor - vyskaLeto(t) * k).toFixed(2)}`).join(' ');
+  const minule = body.filter((t) => t <= tMin).concat(tMin).map((t, i) => `${i ? 'L' : 'M'}${X(t).toFixed(1)} ${Y(t).toFixed(2)}`).join(' ');
+  const dnes = delkaDne(y, m, d);
+  const vcera = (() => { const x = new Date(Date.UTC(y, m - 1, d - 1)); return delkaDne(x.getUTCFullYear(), x.getUTCMonth() + 1, x.getUTCDate()); })();
+  const rozdil = Math.round(dnes - vcera);
+  const sv = slunovrat(y, m, d);
+  return (
+    <div className={s.slunovrat}>
+      <svg className={s.obloha} viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" role="img"
+        aria-label={`Výška slunce nad obzorem během dne, den trvá ${hMin(dnes)}`}>
+        <defs>
+          <clipPath id="nadObzorem"><rect x="0" y="0" width={W} height={obzor} /></clipPath>
+        </defs>
+        {/* světlo dne: plocha mezi křivkou a obzorem, jen nad obzorem */}
+        <path d={`${krivka} L${W} ${obzor} L0 ${obzor} Z`} className={s.svetlo} clipPath="url(#nadObzorem)" />
+        <line x1={0} y1={obzor} x2={W} y2={obzor} className={s.obzor} vectorEffect="non-scaling-stroke" />
+        {[6, 12, 18].map((h) => <line key={h} x1={X(h * 60)} x2={X(h * 60)} y1={obzor - 3} y2={obzor + 3} className={s.obzor} vectorEffect="non-scaling-stroke" />)}
+        <path d={leto} className={s.leto} clipPath="url(#nadObzorem)" vectorEffect="non-scaling-stroke"><title>Nejdelší den roku (letní slunovrat)</title></path>
+        <path d={krivka} className={s.krivka} vectorEffect="non-scaling-stroke" />
+        <path d={minule} className={s.krivkaMinula} vectorEffect="non-scaling-stroke" />
+      </svg>
+      {/* tečka zvlášť (HTML), aby se při roztažení SVG nedeformovala do elipsy */}
+      <span className={s.tecka} style={{ left: `${(tMin / 1440) * 100}%`, top: `${Y(tMin)}px` }} />
+      <p className={s.popis}>
+        Den trvá <strong>{hMin(dnes)}</strong>
+        {rozdil !== 0 ? <> · o {Math.abs(rozdil)}&nbsp;min {rozdil < 0 ? 'kratší' : 'delší'} než včera</> : <> · stejně jako včera</>}
+        {' · '}
+        {sv.za === 0 ? <>dnes je {sv.zimni ? 'zimní' : 'letní'} slunovrat</> : <>{sv.zimni ? 'zimní' : 'letní'} slunovrat za {sv.za}&nbsp;{sv.za === 1 ? 'den' : sv.za < 5 ? 'dny' : 'dní'}</>}
+      </p>
+    </div>
+  );
+}
+
 export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
   const [ted, setTed] = useState<Date | null>(null);
   const [v, setV] = useState<VariantaListy>(varianta ?? 'kolecka');
@@ -219,7 +287,7 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
   useEffect(() => {
     if (!varianta) {
       const q = new URLSearchParams(window.location.search).get('lista');
-      if (q === 'kolecka' || q === 'ctverce' || q === 'pruh' || q === 'slunce') setV(q);
+      if (q === 'kolecka' || q === 'ctverce' || q === 'pruh' || q === 'slunce' || q === 'slunovrat') setV(q);
     }
     setTed(new Date());
     // jednou za minutu (na začátku každé minuty), žádné vteřiny
@@ -259,6 +327,7 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
         {v === 'kolecka' ? <Kolecka h={p.h} min={p.min} /> : null}
         {v === 'ctverce' ? <Ctverce h={p.h} min={p.min} /> : null}
         {v === 'pruh' ? <Pruh tMin={tMin} /> : null}
+        {v === 'slunovrat' ? <Slunovrat tMin={tMin} y={p.y} m={p.m} d={p.d} /> : null}
         {v === 'slunce' ? <DrahaSlunce tMin={tMin} vMin={minutyDne(vychod)} zMin={minutyDne(zapad)} /> : null}
       </div>
 
