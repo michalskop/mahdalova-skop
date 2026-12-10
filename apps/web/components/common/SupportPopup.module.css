@@ -499,6 +499,9 @@
   .kotva .title { font-size: 17px; line-height: 1.18; }
   .kotva .cta { font-size: 14px; padding: 0.7em 1.15em; }
   .kotva .callout { transform: scale(0.78); }
+  /* větší slunečnice (poloměr 70 % šířky místo 58 %), střed zůstává u pravého dolního rohu;
+     prázdná tečka i popisek se tím posunou výš a doleva do volného místa pod titulkem */
+  .kotva .flower { right: -68cqw; bottom: -82cqw; width: 151cqw; }
   .kotva .emptyLabel { font-size: 14px; }
 }
 
