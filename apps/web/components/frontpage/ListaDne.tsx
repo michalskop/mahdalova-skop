@@ -63,20 +63,21 @@ function Ikona({ title, children }: { title: string; children: React.ReactNode }
     </svg>
   );
 }
-// Východ / západ: čistý půlkruh slunce se třemi paprsky a vedle šipka stejně vysoká jako sluníčko i s paprsky (y 2–13)
+// Východ / západ: čistý půlkruh slunce s pěti paprsky a vedle šipka stejně vysoká jako sluníčko i s paprsky (y 3.2–13)
 // na společné základně y = 13 (Kateřina 10. 12. 2026: paprsky se v malém ztrácely).
 const Slunce = ({ title }: { title: string }) => (
-  <svg className={s.slunce} viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5"
+  <svg className={s.slunce} viewBox="0 0 22 16" fill="none" stroke="currentColor" strokeWidth="1.5"
     strokeLinejoin="round" role="img" aria-label={title}>
     <title>{title}</title>
-    <path d="M2.5 13a5.5 5.5 0 0 1 11 0Z" />
-    <path d="M8 2v2.4M3.4 4.3l1.6 1.6M12.6 4.3 11 5.9" strokeLinecap="round" />
+    <path d="M5.6 13a5.4 5.4 0 0 1 10.8 0Z" />
+    {/* pět stejně dlouhých paprsků vějířovitě nad půlkruhem (0°, ±42°, ±82°) */}
+    <path d="M11.00 5.80L11.00 3.20 M6.18 7.65L4.44 5.72 M15.82 7.65L17.56 5.72 M3.87 12.00L1.30 11.64 M18.13 12.00L20.70 11.64" strokeLinecap="round" />
   </svg>
 );
 const Sipka = ({ nahoru }: { nahoru: boolean }) => (
   <svg className={s.sipka} viewBox="0 0 10 16" fill="none" stroke="currentColor" strokeWidth="1.5"
     strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    {nahoru ? <path d="M5 13V2M2.4 4.6 5 2l2.6 2.6" /> : <path d="M5 2v11M2.4 10.4 5 13l2.6-2.6" />}
+    {nahoru ? <path d="M5 13V3.2M2.4 5.8 5 3.2l2.6 2.6" /> : <path d="M5 3.2V13M2.4 10.4 5 13l2.6-2.6" />}
   </svg>
 );
 /** Jmeniny: kytička bez stonku (místo „Svátek má…“, ať nevzniká „Svátek má Nový rok“).
