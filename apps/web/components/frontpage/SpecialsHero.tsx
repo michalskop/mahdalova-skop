@@ -146,7 +146,8 @@ function SpecialTile({ href, title, bg, external, logoType, coverImage, roky, pr
     textDecoration: 'none',
     display: 'block',
     flexShrink: 0,
-    borderRadius: 12,
+    // facelift: rohy jen mírně zaoblené (Kateřina 10. 12. 2026, podle Voxpotu / ČT Art)
+    borderRadius: art ? 4 : 12,
     overflow: 'hidden',
     position: 'relative' as const,
     cursor: 'pointer',
@@ -547,7 +548,7 @@ export default function SpecialsHero({ sectionLink = '/specialy', variant = 'ban
 
       <Paper py={art ? undefined : 16} bg={art ? undefined : BG} radius={0}
         className={ny ? `${nyStyles.section} specials-art` : art ? `${artStyles.section} specials-art` : undefined}
-        style={art ? ({ ['--rubrika' as string]: BG } as React.CSSProperties) : undefined}>
+        style={art ? ({ ['--rubrika' as string]: BG, ...(ny ? { background: 'var(--mantine-color-background-1)', maxWidth: 'none', padding: '8px var(--mantine-spacing-md) 48px' } : {}) } as React.CSSProperties) : undefined}>
         {ny ? (
           <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
             <div className={nyStyles.sectionHead} style={{ flex: 1 }}>

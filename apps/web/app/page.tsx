@@ -13,6 +13,7 @@ import AboutK from '@/components/frontpage/kleanity/AboutK';
 import QuotesK from '@/components/frontpage/kleanity/QuotesK';
 import { Mast, TopNY, Row4NY, SplitNY } from '@/components/frontpage/newyorker/HomeNY';
 import QuotesNY from '@/components/frontpage/newyorker/QuotesNY';
+import TopVox from '@/components/frontpage/voxpot/TopVox';
 
 // NÁHLED faceliftu (12/2026), přepínač v lib/facelift.ts:
 //  'ct'       – bloky rubrik s nadpisem nahoře, karty bez rámečků (inspirace ČT Art)
@@ -92,6 +93,38 @@ export default async function HomePage() {
     : selectionFirst
       ? [selectionHero, electionsHero]
       : [electionsHero, selectionHero];
+
+  if (FACELIFT === 'voxpot') {
+    // Základ ČT Art; nahoře nejnovější bez nadpisu v členění podle Voxpotu, pod nimi Speciály
+    // ve stylu New Yorkeru (nadpis mezi linkami, šipky, tečky, odkaz). Béžové pozadí.
+    // Řádek témat = nejčastější hlavní témata článků, které jsou na titulce (Výběr, Volby, Kontext);
+    // bez obecných štítků „volby“ a „data“ (kapitoly speciálů by jinak řádek ovládly).
+    const recent = [...articles, ...articles_elections, ...articles_contexts];
+    const counts = new Map<string, number>();
+    // jen hlavní téma článku (první štítek, ten na kartě) – řádek je pestřejší
+    for (const a of recent) { const t = a.tags?.[0]; if (t) counts.set(t, (counts.get(t) ?? 0) + 1); }
+    // Bez zdvojení: „Izrael“ a „Palestina“ vypadnou, když už je vybraný „Izrael-Palestina“, a naopak.
+    const parts = (t: string) => t.toLowerCase().split(/[-\s]+/);
+    const topics: string[] = [];
+    for (const [t] of Array.from(counts.entries()).sort((x, y) => y[1] - x[1])) {
+      if (['volby', 'data'].includes(t.toLowerCase())) continue;
+      const p = parts(t);
+      if (topics.some((u) => parts(u).some((w) => p.includes(w)))) continue;
+      topics.push(t);
+      if (topics.length === 6) break;
+    }
+    return (
+      <Container size="lg" bg="background.2" maw="1200px" w="100%" p={0} m="0 auto">
+        <TopVox articles={art(articles)} topics={topics} />
+        <SpecialsHero sectionLink="/specialy" variant="ny" />
+        <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/>
+        {electionsArt}
+        <SectionArt title="Kontext" subtitle="Vysvětlení a souvislosti k aktuálním událostem" href="/kontext" color="brandOrange.6" moreLabel="Celý Kontext" articles={art(articles_contexts)} />
+        <SectionArt title="Podcasty" subtitle="Mahdalky a další podcasty" href="/podcasty" color="brandRoyalBlue.9" skipTag="podcast" moreLabel="Všechny díly" articles={art(articles_podcasts)} big={0} small={4} />
+        <TestimonialsArt />
+      </Container>
+    );
+  }
 
   if (FACELIFT === 'newyorker') {
     // Nejnovější článek z Výběru i Voleb je uprostřed úvodní mřížky; nikde se neopakuje.
