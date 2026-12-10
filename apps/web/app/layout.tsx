@@ -10,6 +10,7 @@ import { MatomoAnalytics } from '@/components/common/MatomoAnalytics';
 import { Suspense } from 'react';
 import { robotoCondensed, robotoSlab } from './fonts';
 import { EntityGraphJsonLd } from '@/components/seo/EntityGraphJsonLd';
+import SupportPopup from '@/components/common/SupportPopup';
 
 export const metadata: Metadata = {
   title: {
@@ -82,6 +83,7 @@ export default function RootLayout({
           <Layout>
             {children}
           </Layout>
+          <SupportPopup />
         </ThemeProvider>
       </body>
     </html>

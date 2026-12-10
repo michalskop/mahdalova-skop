@@ -5,6 +5,7 @@ import { fixCzechTypography } from '@/lib/remark-czech-typography';
 import { normalizeAuthor, splitAuthors } from '@/utils/authorUtils';
 import NewsletterBox from './NewsletterBox';
 import LicovaniSloupcu from './LicovaniSloupcu';
+import KampanPodpora from './KampanPodpora';
 import s from './vox.module.css';
 
 // NÁHLED faceliftu „Voxpot inspirace“ (Kateřina 10. 12. 2026): horní blok titulky
@@ -116,7 +117,13 @@ export default function TopVox({ articles, topics, newsletterUrl }: { articles: 
                 </div>
               ))}
             </div>
-            {newsletterUrl ? <NewsletterBox actionUrl={newsletterUrl} /> : null}
+            {newsletterUrl ? (
+              // newsletter a pod ním zakotvená výzva k podpoře (na tabletu vedle Dalších článků)
+              <div className={s.sidePravy}>
+                <NewsletterBox actionUrl={newsletterUrl} />
+                <KampanPodpora />
+              </div>
+            ) : null}
           </aside>
         ) : null}
       </div>
