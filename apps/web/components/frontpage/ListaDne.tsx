@@ -249,7 +249,8 @@ function popisDne(y: number, m: number, d: number) {
   ].join(', ');
 }
 
-function Slunovrat({ tMin, y, m, d, vychod, zapad, detail }: { tMin: number; y: number; m: number; d: number; vychod: Date; zapad: Date; detail?: React.ReactNode }) {
+// detail === null = varianta trajektorie (časy východu/západu pod linkou, štítek s časem v oválném rámečku)
+function Slunovrat({ tMin, y, m, d, vychod, zapad, detail }: { tMin: number; y: number; m: number; d: number; vychod: Date; zapad: Date; detail?: React.ReactNode | null }) {
   const rad = Math.PI / 180;
   const { poledne, sinD } = slunce(y, m, d);
   const nMin = minutyDne(poledne);
@@ -273,24 +274,29 @@ function Slunovrat({ tMin, y, m, d, vychod, zapad, detail }: { tMin: number; y: 
         </defs>
         {/* světlo dne: plocha mezi křivkou a obzorem, jen nad obzorem */}
         <path d={`${krivka} L${W} ${obzor} L0 ${obzor} Z`} className={s.svetlo} clipPath="url(#nadObzorem)" />
-        <line x1={0} y1={obzor} x2={W} y2={obzor} className={s.obzor} vectorEffect="non-scaling-stroke" />
+        {/* den a noc na obzoru: přes den plná linka, v noci (před východem a po západu) tečkovaná */}
+        <line x1={0} y1={obzor} x2={X(minutyDne(vychod))} y2={obzor} className={s.obzorNoc} vectorEffect="non-scaling-stroke" />
+        <line x1={X(minutyDne(vychod))} y1={obzor} x2={X(minutyDne(zapad))} y2={obzor} className={s.obzor} vectorEffect="non-scaling-stroke" />
+        <line x1={X(minutyDne(zapad))} y1={obzor} x2={W} y2={obzor} className={s.obzorNoc} vectorEffect="non-scaling-stroke" />
         <path d={minule} className={s.krivkaMinula} clipPath="url(#nadObzorem)" vectorEffect="non-scaling-stroke" />
       </svg>
       {/* tečka zvlášť (HTML), aby se při roztažení SVG nedeformovala do elipsy */}
       {/* tečka nese trvale aktuální čas (štítek v nejtmavší béžové) */}
-      <span className={s.tecka} style={{ left: `${(tMin / 1440) * 100}%`, top: `${Math.min(Y(tMin), obzor)}px` }}
+      {/* v noci (slunce pod obzorem) je tečka dutá: slunce „není vidět“ */}
+      <span className={`${s.tecka} ${tMin < minutyDne(vychod) || tMin > minutyDne(zapad) ? s.teckaNoc : ''}`}
+        style={{ left: `${(tMin / 1440) * 100}%`, top: `${Math.min(Y(tMin), obzor)}px` }}
         aria-label={`Teď je ${Math.floor(tMin / 60)}:${String(tMin % 60).padStart(2, '0')}`}>
         {/* trajektorie: štítek se po najetí myší na lištu rozbalí o datum, počasí a svátek;
             u kraje dne se kotví ke straně, aby nevyjel z obrazovky */}
-        <span className={`${s.teckaCas} ${detail ? (tMin < 480 ? s.kotvaVlevo : tMin > 960 ? s.kotvaVpravo : '') : ''}`}>
+        <span className={`${s.teckaCas} ${detail === null ? (tMin < 45 ? s.kotvaVlevo : tMin > 1395 ? s.kotvaVpravo : '') : ''}`}>
           {/* bublina roste nahoru: nad časem datum, pod ním počasí a svátek */}
           {detail ? <span className={s.detailObal}><span className={s.detail}>{detail}</span></span> : null}
           <span className={s.cas}>{Math.floor(tMin / 60)}:{String(tMin % 60).padStart(2, '0')}</span>
         </span>
       </span>
-      {/* východ a západ jako časy přímo u průsečíků křivky s obzorem */}
-      <span className={`${s.casObzor} ${s.casVychod}`} style={{ left: `${vX}%`, top: `${obzor - 18}px` }} title="Východ slunce v Praze">{hhmm(vychod)}</span>
-      <span className={s.casObzor} style={{ left: `${zX}%`, top: `${obzor - 18}px` }} title="Západ slunce v Praze">{hhmm(zapad)}</span>
+      {/* východ a západ jako časy u průsečíků křivky s obzorem; trajektorie: pod linkou, vycentrované */}
+      <span className={`${s.casObzor} ${s.casVychod}`} style={{ left: `${vX}%`, top: `${detail === null ? obzor + 5 : obzor - 18}px` }} title="Východ slunce v Praze">{hhmm(vychod)}</span>
+      <span className={`${s.casObzor} ${s.casZapad}`} style={{ left: `${zX}%`, top: `${detail === null ? obzor + 5 : obzor - 18}px` }} title="Západ slunce v Praze">{hhmm(zapad)}</span>
     </div>
   );
 }
@@ -369,7 +375,7 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
 
   return (
     <div className={`${s.lista} ${sl ? s.listaSlunovrat : ''} ${obzor ? s.listaObzor : ''} ${traj ? s.listaTraj : ''}`}
-      tabIndex={traj ? 0 : undefined} aria-label={traj ? 'Dnešní den: datum, počasí a svátek' : undefined}>
+      aria-label={traj ? 'Průběh dne: východ a západ slunce v Praze, teď' : undefined}>
       {/* slunovrat: vlevo nic – čas je u tečky na křivce, datum vpravo */}
       {sl ? null : <div className={s.datum}>
         <span className={s.den}>{datum.charAt(0).toUpperCase() + datum.slice(1)}</span>
@@ -380,7 +386,7 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
         {v === 'kolecka' ? <Kolecka h={p.h} min={p.min} /> : null}
         {v === 'ctverce' ? <Ctverce h={p.h} min={p.min} /> : null}
         {v === 'pruh' ? <Pruh tMin={tMin} /> : null}
-        {sl ? <Slunovrat tMin={tMin} y={p.y} m={p.m} d={p.d} vychod={vychod} zapad={zapad} detail={traj ? udaje : undefined} /> : null}
+        {sl ? <Slunovrat tMin={tMin} y={p.y} m={p.m} d={p.d} vychod={vychod} zapad={zapad} detail={traj ? null : undefined} /> : null}
         {v === 'slunce' ? <DrahaSlunce tMin={tMin} vMin={minutyDne(vychod)} zMin={minutyDne(zapad)} /> : null}
       </div>
 
