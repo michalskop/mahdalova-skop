@@ -59,6 +59,20 @@ Nejvíc ze všech mluví opoziční kluby. V šesti z osmi klubů ale poslankyn�
 
 <VegaChart dataFile="data/mandaty-a-slova.json" />
 
+## Rok po roku: hluk opadl, poslankyň přibylo
+
+Po jednotlivých letech je vidět, že rozdíl v hluku v posledních letech nenarůstá. V letech 2018 a 2019 zapsaly stenografky hluk v sále při projevech poslankyň o 50 až 70 % častěji než u srovnatelných poslanců. V roce 2020 to bylo 2,3krát a v roce 2021 2,6krát častěji. Od roku 2022 se poměr drží blízko jedné, letos je 1,1 a rozdíl může být náhodný.
+
+Tenhle poměr počítáme na jeden projev. Nezávisí proto na tom, kolik poslankyň ve Sněmovně sedí: srovnáváme, jak často je hluk při projevu ženy a při projevu muže.
+
+<VegaChart dataFile="data/hluk-po-letech.json" />
+
+U řeči u pultu na počtu žen záleží, proto podíl žen na slovech srovnáváme s jejich podílem na křeslech v daném roce. V roce 2018 měly poslankyně 22 % křesel a řekly 18 % slov, tedy zhruba o pětinu méně, než by odpovídalo jejich počtu. V letech 2020 až 2024 mluvily zhruba úměrně svému zastoupení. Letos mají 33 % křesel a 28 % slov, opět asi o sedminu méně. Za svým podílem v lavicích tak poslankyně zaostávaly v prvních letech po volbách 2017 i 2025. Po volbách 2021 to tak nebylo.
+
+<VegaChart dataFile="data/kresla-a-slova-po-letech.json" />
+
+Kolik žen ve Sněmovně sedí, přitom nezáleží jen na voličích. U komunálních voleb jsme ukázali, že [o počtu zvolených žen rozhodují hlavně strany](/clanek/volby-cr-2026-10-26-zeny-preferencni-hlasy), když sestavují kandidátky a ženy dávají na nižší místa. Preferenční hlasy voličů na tom skoro nic nezmění. [Čím výš v politice, tím méně žen](/clanek/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen). Ve Sněmovně je dnešní třetina křesel pro ženy historickým maximem.
+
 ## Co stenozáznam nezachytí
 
 Stenozáznam je přesný v tom, co se řekne do mikrofonu. U reakcí sálu zapisuje jen to, co stenografka zachytí, a často bez obsahu. Výrok o menopauze padl mimo mikrofon a v záznamu z něj zbyly dvě slova o komentářích z pléna. Druhý den o něm mluvila na plénu řada poslanců a poslankyň. Předsedkyně klubu ANO Taťána Malá se Šebelové [za Ševčíkův výrok omluvila](https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034306.htm) jménem největšího klubu a koalice. Premiér Andrej Babiš při interpelacích přivedl Ševčíka k řečnickému pultu a vyzval ho, ať se ženám omluví. Omluva podle [stenozáznamu](https://www.psp.cz/eknih/2025ps/stenprot/034schuz/s034329.htm) nezazněla.
@@ -74,7 +88,7 @@ Stáhli jsme [stenozáznamy všech schůzí Poslanecké sněmovny](https://www.p
 
 Poznámky stenografek v závorkách jsme roztřídili do skupin: hluk (sál se baví, neklid), výkřiky (výkřiky, komentáře a poznámky z lavic, reakce z pléna), bouchání do lavic, smích a potlesk. Vyřadili jsme stanoviska při hlasování, upozornění na čas a popis gest řečníka. Zásah předsedajícího počítáme, když předsedající přeruší projev výzvou ke klidu a řečník pak pokračuje.
 
-Každou poslankyni porovnáváme s poslanci ze stejného volebního období a klubu s podobně dlouhým projevem (do 300, 300–700, 700–1 500 a nad 1 500 slov). Spočítáme, v kolika projevech by stenografka zapsala reakci sálu, kdyby na ženy reagoval jako na muže, a výsledek vydělíme skutečným počtem. Interval spolehlivosti počítáme tak, že tisíckrát náhodně přelosujeme poslance a poslankyně i se všemi jejich projevy. Kontrolní výpočet srovnává ženy s muži, kteří mluvili tentýž jednací den.
+Každou poslankyni porovnáváme s poslanci ze stejného volebního období a klubu s podobně dlouhým projevem (do 300, 300–700, 700–1 500 a nad 1 500 slov). Spočítáme, v kolika projevech by stenografka zapsala reakci sálu, kdyby na ženy reagoval jako na muže, a výsledek vydělíme skutečným počtem. Interval spolehlivosti počítáme tak, že tisíckrát náhodně přelosujeme poslance a poslankyně i se všemi jejich projevy. Kontrolní výpočet srovnává ženy s muži, kteří mluvili tentýž jednací den. Vývoj po letech počítáme stejně, jen pro každý kalendářní rok zvlášť; listopad a prosinec 2017 přičítáme k roku 2018. Podíl žen na křeslech je průměr za jednací dny daného roku.
 
 Limity: stenografky nezapisují všechno a u výkřiků většinou neuvádějí, kdo křičel a na koho. Výpočet proto měří zapsané reakce sálu, ne všechny urážky. Skripty jsou u článku ve složce `_data_pipeline`.
 ```

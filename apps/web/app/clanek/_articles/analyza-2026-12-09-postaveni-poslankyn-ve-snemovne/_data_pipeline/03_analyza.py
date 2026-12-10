@@ -244,8 +244,32 @@ top_mluvci = sorted(((c, osoby[i]["jmeno"], z) for (i, z), c in per.items()), re
 say("medián slov na osobu od 2025:", median_slov)
 say("nejvíc slov od 2025:", top_mluvci)
 
+# ---------------------------------------------------------------- 8) vývoj po kalendářních letech (Kateřina 10. 12. 2026)
+# Listopad–prosinec 2017 (začátek období) přičítáme k roku 2018, samotný by byl příliš malý; rok 2026 do 4. 12.
+# Hluk: poměr poslankyně/poslanci je počítaný na projev, takže nezávisí na tom, kolik poslankyň ve Sněmovně sedí.
+# Řeč u pultu: podíl žen na slovech a na mandátech (průměr za jednací dny roku) a jejich poměr (1 = mluví úměrně křeslům).
+rok = lambda dt: max(dt.year, 2018)
+roky = {}
+say("\n8) Vývoj po letech (2017 přičten k 2018)")
+for y in range(2018, 2027):
+    sel = [r for r in R if rok(r["datum"]) == y]
+    p, obs, exp = pomer(sel, "hluk", VRSTVY["klub_delka"])
+    lo, hi = boot(sel, "hluk", VRSTVY["klub_delka"], 1000)
+    sed = []
+    for (oo, den), _ in dny.items():
+        if rok(den) != y: continue
+        ids = [i for od, do, i in mandat[ORG[oo]] if od <= den < do]
+        sed.append(sum(osoby[i]["zena"] for i in ids) / len(ids))
+    s = [r for r in rows if rok(r["datum"]) == y]
+    mp = 100 * sum(sed) / len(sed); sp = 100 * sum(r["slov"] for r in s if r["zena"]) / sum(r["slov"] for r in s)
+    roky[y] = {"hluk_pomer": round(p, 2), "lo": lo, "hi": hi, "pozorovano": obs, "ocekavano": round(exp, 1),
+               "vystoupeni_zen": sum(r["zena"] for r in sel), "hluk_z_pct": round(podil([r for r in sel if r["zena"]], "hluk"), 2),
+               "hluk_m_pct": round(podil([r for r in sel if not r["zena"]], "hluk"), 2),
+               "mandaty_pct": round(mp, 1), "slova_pct": round(sp, 1), "slova_na_mandat": round(sp / mp, 2), "jednacich_dnu": len(sed)}
+    say(y, roky[y])
+
 json.dump({"min_slov": MIN_SLOV, "pocet_vystoupeni": len(R), "pocet_vsech": len(rows), "popis": popis, "std": std,
-           "vek": vek, "vek_pomer": p_mlade, "mluvi": mluvi, "zeny_snemovna": zeny, "kluby_2025": kluby_2025, "median_slov": median_slov,
+           "vek": vek, "vek_pomer": p_mlade, "mluvi": mluvi, "zeny_snemovna": zeny, "kluby_2025": kluby_2025, "roky": roky, "median_slov": median_slov,
            "top_mluvci": [{"slov": c, "jmeno": j, "zena": z} for c, j, z in top_mluvci],
            "top_2025": [{"pct": round(a, 1), "n": n, "jmeno": j, "klub": k, "zena": z} for a, n, j, k, z in top[:12]]},
           open(HERE / "vysledky.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)

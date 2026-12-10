@@ -117,28 +117,16 @@ TOP09 {'poslancu': 9, 'zen': 2, 'mandaty_pct': 22.2, 'slova_pct': 5.5, 'slov': 5
 medián slov na osobu od 2025: {'z': {'osob': 66, 'median': 10587}, 'm': {'osob': 127, 'median': 5693}}
 nejvíc slov od 2025: [(285721, 'Marian Jurečka', False), (279953, 'Zdeněk Hřib', False), (184710, 'Olga Richterová', True), (147806, 'Jan Jakob', False), (139742, 'Martin Kupka', False), (134271, 'Vít Rakušan', False), (130190, 'Petr Hladík', False), (116116, 'Ivan Bartoš', False), (100982, 'Karel Haas', False), (98928, 'Marek Výborný', False)]
 
---- kontrola grafů ---
-G1 Hluk v sále: 1.41 [1.14–1.8]
-G1 Předsedající žádá o klid: 1.21 [0.98–1.6]
-G1 Rušení celkem: 1.03 [0.83–1.33]
-G1 Potlesk: 0.97 [0.73–1.34]
-G1 Výkřiky a poznámky z lavic: 0.75 [0.54–1.12]
-G1 Smích v sále: 0.49 [0.33–0.81]
-G2 2017–2021 Hluk v sále: 1.8 [1.39–2.63]
-G2 2021–2025 Hluk v sále: 1.14 [0.78–1.69]
-G2 od 2025 Hluk v sále: 1.16 [0.71–1.99]
-G2 2017–2021 Předsedající žádá o klid: 2.1 [1.52–3.25]
-G2 2021–2025 Předsedající žádá o klid: 0.87 [0.61–1.25]
-G2 od 2025 Předsedající žádá o klid: 0.96 [0.71–1.6]
-G3 Piráti: mandáty 77.8 %, slova 54.4 % (14 z 18)
-G3 STAN: mandáty 59.1 %, slova 47.6 % (13 z 22)
-G3 ANO: mandáty 27.5 %, slova 42.7 % (22 z 80)
-G3 SPD: mandáty 26.7 %, slova 13.8 % (4 z 15)
-G3 ODS: mandáty 22.2 %, slova 13.8 % (6 z 27)
-G3 TOP 09: mandáty 22.2 %, slova 5.5 % (2 z 9)
-G3 KDU-ČSL: mandáty 18.8 %, slova 4.0 % (3 z 16)
-G3 Motoristé: mandáty 15.4 %, slova 23.4 % (2 z 13)
-G3 celá Sněmovna: mandáty 33.1 %, slova 28.4 %
+8) Vývoj po letech (2017 přičten k 2018)
+2018 {'hluk_pomer': 1.53, 'lo': 1.06, 'hi': 2.29, 'pozorovano': 55.0, 'ocekavano': 36.0, 'vystoupeni_zen': 1059, 'hluk_z_pct': 5.19, 'hluk_m_pct': 3.54, 'mandaty_pct': 22.3, 'slova_pct': 18.4, 'slova_na_mandat': 0.82, 'jednacich_dnu': 86}
+2019 {'hluk_pomer': 1.66, 'lo': 1.11, 'hi': 2.58, 'pozorovano': 85.0, 'ocekavano': 51.1, 'vystoupeni_zen': 1115, 'hluk_z_pct': 7.71, 'hluk_m_pct': 5.05, 'mandaty_pct': 22.9, 'slova_pct': 19.0, 'slova_na_mandat': 0.83, 'jednacich_dnu': 79}
+2020 {'hluk_pomer': 2.27, 'lo': 1.46, 'hi': 4.07, 'pozorovano': 76.0, 'ocekavano': 33.5, 'vystoupeni_zen': 1196, 'hluk_z_pct': 6.35, 'hluk_m_pct': 3.09, 'mandaty_pct': 22.6, 'slova_pct': 21.8, 'slova_na_mandat': 0.97, 'jednacich_dnu': 80}
+2021 {'hluk_pomer': 2.55, 'lo': 1.31, 'hi': 5.35, 'pozorovano': 44.0, 'ocekavano': 17.3, 'vystoupeni_zen': 1120, 'hluk_z_pct': 4.02, 'hluk_m_pct': 1.91, 'mandaty_pct': 23.0, 'slova_pct': 23.8, 'slova_na_mandat': 1.04, 'jednacich_dnu': 79}
+2022 {'hluk_pomer': 1.2, 'lo': 0.71, 'hi': 2.03, 'pozorovano': 55.0, 'ocekavano': 45.8, 'vystoupeni_zen': 1435, 'hluk_z_pct': 3.83, 'hluk_m_pct': 3.4, 'mandaty_pct': 25.9, 'slova_pct': 26.4, 'slova_na_mandat': 1.02, 'jednacich_dnu': 91}
+2023 {'hluk_pomer': 0.92, 'lo': 0.47, 'hi': 1.58, 'pozorovano': 39.0, 'ocekavano': 42.4, 'vystoupeni_zen': 1776, 'hluk_z_pct': 2.2, 'hluk_m_pct': 2.63, 'mandaty_pct': 26.0, 'slova_pct': 25.3, 'slova_na_mandat': 0.97, 'jednacich_dnu': 93}
+2024 {'hluk_pomer': 1.28, 'lo': 0.74, 'hi': 2.22, 'pozorovano': 41.0, 'ocekavano': 32.0, 'vystoupeni_zen': 1418, 'hluk_z_pct': 2.89, 'hluk_m_pct': 2.49, 'mandaty_pct': 25.8, 'slova_pct': 25.1, 'slova_na_mandat': 0.97, 'jednacich_dnu': 72}
+2025 {'hluk_pomer': 1.42, 'lo': 0.5, 'hi': 3.21, 'pozorovano': 13.0, 'ocekavano': 9.2, 'vystoupeni_zen': 462, 'hluk_z_pct': 3.03, 'hluk_m_pct': 2.21, 'mandaty_pct': 26.8, 'slova_pct': 24.3, 'slova_na_mandat': 0.91, 'jednacich_dnu': 38}
+2026 {'hluk_pomer': 1.13, 'lo': 0.71, 'hi': 1.79, 'pozorovano': 106.0, 'ocekavano': 93.8, 'vystoupeni_zen': 2253, 'hluk_z_pct': 4.75, 'hluk_m_pct': 4.04, 'mandaty_pct': 33.1, 'slova_pct': 28.5, 'slova_na_mandat': 0.86, 'jednacich_dnu': 93}
 
 --- kontrola grafů ---
 G1 Hluk v sále: 1.41 [1.14–1.8]
@@ -162,6 +150,24 @@ G3 TOP 09: mandáty 22.2 %, slova 5.5 % (2 z 9)
 G3 KDU-ČSL: mandáty 18.8 %, slova 4.0 % (3 z 16)
 G3 Motoristé: mandáty 15.4 %, slova 23.4 % (2 z 13)
 G3 celá Sněmovna: mandáty 33.1 %, slova 28.4 %
+G4 2018: 1.53 [1.06–2.29] ženy 5.19 % muži 3.54 %
+G4 2019: 1.66 [1.11–2.58] ženy 7.71 % muži 5.05 %
+G4 2020: 2.27 [1.46–4.07] ženy 6.35 % muži 3.09 %
+G4 2021: 2.55 [1.31–5.35] ženy 4.02 % muži 1.91 %
+G4 2022: 1.2 [0.71–2.03] ženy 3.83 % muži 3.4 %
+G4 2023: 0.92 [0.47–1.58] ženy 2.2 % muži 2.63 %
+G4 2024: 1.28 [0.74–2.22] ženy 2.89 % muži 2.49 %
+G4 2025: 1.42 [0.5–3.21] ženy 3.03 % muži 2.21 %
+G4 2026: 1.13 [0.71–1.79] ženy 4.75 % muži 4.04 %
+G5 2018: křesla 22.3 % slova 18.4 % poměr 0.82
+G5 2019: křesla 22.9 % slova 19.0 % poměr 0.83
+G5 2020: křesla 22.6 % slova 21.8 % poměr 0.97
+G5 2021: křesla 23.0 % slova 23.8 % poměr 1.04
+G5 2022: křesla 25.9 % slova 26.4 % poměr 1.02
+G5 2023: křesla 26.0 % slova 25.3 % poměr 0.97
+G5 2024: křesla 25.8 % slova 25.1 % poměr 0.97
+G5 2025: křesla 26.8 % slova 24.3 % poměr 0.91
+G5 2026: křesla 33.1 % slova 28.5 % poměr 0.86
 
 --- kontrola grafů ---
 G1 Hluk v sále: 1.41 [1.14–1.8]
@@ -185,6 +191,24 @@ G3 TOP 09: mandáty 22.2 %, slova 5.5 % (2 z 9)
 G3 KDU-ČSL: mandáty 18.8 %, slova 4.0 % (3 z 16)
 G3 Motoristé: mandáty 15.4 %, slova 23.4 % (2 z 13)
 G3 celá Sněmovna: mandáty 33.1 %, slova 28.4 %
+G4 2018: 1.53 [1.06–2.29] ženy 5.19 % muži 3.54 %
+G4 2019: 1.66 [1.11–2.58] ženy 7.71 % muži 5.05 %
+G4 2020: 2.27 [1.46–4.07] ženy 6.35 % muži 3.09 %
+G4 2021: 2.55 [1.31–5.35] ženy 4.02 % muži 1.91 %
+G4 2022: 1.2 [0.71–2.03] ženy 3.83 % muži 3.4 %
+G4 2023: 0.92 [0.47–1.58] ženy 2.2 % muži 2.63 %
+G4 2024: 1.28 [0.74–2.22] ženy 2.89 % muži 2.49 %
+G4 2025: 1.42 [0.5–3.21] ženy 3.03 % muži 2.21 %
+G4 2026: 1.13 [0.71–1.79] ženy 4.75 % muži 4.04 %
+G5 2018: křesla 22.3 % slova 18.4 % poměr 0.82
+G5 2019: křesla 22.9 % slova 19.0 % poměr 0.83
+G5 2020: křesla 22.6 % slova 21.8 % poměr 0.97
+G5 2021: křesla 23.0 % slova 23.8 % poměr 1.04
+G5 2022: křesla 25.9 % slova 26.4 % poměr 1.02
+G5 2023: křesla 26.0 % slova 25.3 % poměr 0.97
+G5 2024: křesla 25.8 % slova 25.1 % poměr 0.97
+G5 2025: křesla 26.8 % slova 24.3 % poměr 0.91
+G5 2026: křesla 33.1 % slova 28.5 % poměr 0.86
 
 --- kontrola grafů ---
 G1 Hluk v sále: 1.41 [1.14–1.8]
@@ -208,49 +232,21 @@ G3 TOP 09: mandáty 22.2 %, slova 5.5 % (2 z 9)
 G3 KDU-ČSL: mandáty 18.8 %, slova 4.0 % (3 z 16)
 G3 Motoristé: mandáty 15.4 %, slova 23.4 % (2 z 13)
 G3 celá Sněmovna: mandáty 33.1 %, slova 28.4 %
-
---- kontrola grafů ---
-G1 Hluk v sále: 1.41 [1.14–1.8]
-G1 Předsedající žádá o klid: 1.21 [0.98–1.6]
-G1 Rušení celkem: 1.03 [0.83–1.33]
-G1 Potlesk: 0.97 [0.73–1.34]
-G1 Výkřiky a poznámky z lavic: 0.75 [0.54–1.12]
-G1 Smích v sále: 0.49 [0.33–0.81]
-G2 2017–2021 Hluk v sále: 1.8 [1.39–2.63]
-G2 2021–2025 Hluk v sále: 1.14 [0.78–1.69]
-G2 od 2025 Hluk v sále: 1.16 [0.71–1.99]
-G2 2017–2021 Předsedající žádá o klid: 2.1 [1.52–3.25]
-G2 2021–2025 Předsedající žádá o klid: 0.87 [0.61–1.25]
-G2 od 2025 Předsedající žádá o klid: 0.96 [0.71–1.6]
-G3 Piráti: mandáty 77.8 %, slova 54.4 % (14 z 18)
-G3 STAN: mandáty 59.1 %, slova 47.6 % (13 z 22)
-G3 ANO: mandáty 27.5 %, slova 42.7 % (22 z 80)
-G3 SPD: mandáty 26.7 %, slova 13.8 % (4 z 15)
-G3 ODS: mandáty 22.2 %, slova 13.8 % (6 z 27)
-G3 TOP 09: mandáty 22.2 %, slova 5.5 % (2 z 9)
-G3 KDU-ČSL: mandáty 18.8 %, slova 4.0 % (3 z 16)
-G3 Motoristé: mandáty 15.4 %, slova 23.4 % (2 z 13)
-G3 celá Sněmovna: mandáty 33.1 %, slova 28.4 %
-
---- kontrola grafů ---
-G1 Hluk v sále: 1.41 [1.14–1.8]
-G1 Předsedající žádá o klid: 1.21 [0.98–1.6]
-G1 Rušení celkem: 1.03 [0.83–1.33]
-G1 Potlesk: 0.97 [0.73–1.34]
-G1 Výkřiky a poznámky z lavic: 0.75 [0.54–1.12]
-G1 Smích v sále: 0.49 [0.33–0.81]
-G2 2017–2021 Hluk v sále: 1.8 [1.39–2.63]
-G2 2021–2025 Hluk v sále: 1.14 [0.78–1.69]
-G2 od 2025 Hluk v sále: 1.16 [0.71–1.99]
-G2 2017–2021 Předsedající žádá o klid: 2.1 [1.52–3.25]
-G2 2021–2025 Předsedající žádá o klid: 0.87 [0.61–1.25]
-G2 od 2025 Předsedající žádá o klid: 0.96 [0.71–1.6]
-G3 Piráti: mandáty 77.8 %, slova 54.4 % (14 z 18)
-G3 STAN: mandáty 59.1 %, slova 47.6 % (13 z 22)
-G3 ANO: mandáty 27.5 %, slova 42.7 % (22 z 80)
-G3 SPD: mandáty 26.7 %, slova 13.8 % (4 z 15)
-G3 ODS: mandáty 22.2 %, slova 13.8 % (6 z 27)
-G3 TOP 09: mandáty 22.2 %, slova 5.5 % (2 z 9)
-G3 KDU-ČSL: mandáty 18.8 %, slova 4.0 % (3 z 16)
-G3 Motoristé: mandáty 15.4 %, slova 23.4 % (2 z 13)
-G3 celá Sněmovna: mandáty 33.1 %, slova 28.4 %
+G4 2018: 1.53 [1.06–2.29] ženy 5.19 % muži 3.54 %
+G4 2019: 1.66 [1.11–2.58] ženy 7.71 % muži 5.05 %
+G4 2020: 2.27 [1.46–4.07] ženy 6.35 % muži 3.09 %
+G4 2021: 2.55 [1.31–5.35] ženy 4.02 % muži 1.91 %
+G4 2022: 1.2 [0.71–2.03] ženy 3.83 % muži 3.4 %
+G4 2023: 0.92 [0.47–1.58] ženy 2.2 % muži 2.63 %
+G4 2024: 1.28 [0.74–2.22] ženy 2.89 % muži 2.49 %
+G4 2025: 1.42 [0.5–3.21] ženy 3.03 % muži 2.21 %
+G4 2026: 1.13 [0.71–1.79] ženy 4.75 % muži 4.04 %
+G5 2018: křesla 22.3 % slova 18.4 % poměr 0.82
+G5 2019: křesla 22.9 % slova 19.0 % poměr 0.83
+G5 2020: křesla 22.6 % slova 21.8 % poměr 0.97
+G5 2021: křesla 23.0 % slova 23.8 % poměr 1.04
+G5 2022: křesla 25.9 % slova 26.4 % poměr 1.02
+G5 2023: křesla 26.0 % slova 25.3 % poměr 0.97
+G5 2024: křesla 25.8 % slova 25.1 % poměr 0.97
+G5 2025: křesla 26.8 % slova 24.3 % poměr 0.91
+G5 2026: křesla 33.1 % slova 28.5 % poměr 0.86

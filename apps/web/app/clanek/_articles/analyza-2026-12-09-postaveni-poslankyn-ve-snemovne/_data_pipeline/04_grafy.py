@@ -49,7 +49,7 @@ tt = [{"field": "kat", "title": "Reakce"}, {"field": "t", "title": "Poslankyně 
       {"field": "ci", "title": "95% interval"}, {"field": "vyznam", "title": "Závěr"}]
 barva = {"field": "vyznam", "type": "nominal", "legend": None,
          "scale": {"domain": ["častěji než u poslanců", "rozdíl není průkazný", "méně často než u poslanců"], "range": [ZENY, "#8a8a80", MUZI]}}
-g1 = spec(f"Při projevech poslankyň je častěji {{hluk v sále|{ZENY}}}",
+g1 = spec(f"Při projevech poslankyň je hluk v sále {{téměř o polovinu častěji|{ZENY}}} než u poslanců",
           "Sněmovna 2017–2026: kolikrát častěji stenografka zapsala reakci sálu do projevu poslankyně než do srovnatelného "
           "projevu poslance (stejné období, klub a délka projevu). Čára = 95% interval, šedě rozdíl není průkazný. Projevy od 100 slov",
           v1, [
@@ -123,6 +123,58 @@ g3 = spec(f"V šesti z osmi klubů mluví poslankyně {{méně, než kolik mají
               for co, barva_t in (("podíl žen na mandátech", "#6b6b63"), ("podíl poslankyň na slovech u pultu", ZENY))
           ], height={"step": 44})
 save("mandaty-a-slova.json", g3)
+
+# ---------------------------------------------------------------- Graf 4: hluk po letech
+RK = V["roky"]
+lab_r = lambda y: "2017/18" if y == "2018" else ("2026*" if y == "2026" else y)
+v4 = []
+for y, x in RK.items():
+    v4.append(dict(rok=lab_r(y), pomer=x["hluk_pomer"], lo=x["lo"], hi=x["hi"], t=f"{cz(x['hluk_pomer'])}×", ci=f"{cz(x['lo'])}–{cz(x['hi'])}",
+                   pruk="průkazně častěji" if x["lo"] > 1 else "rozdíl není průkazný",
+                   zeny=f"{cz(x['hluk_z_pct'], 1)} %", muzi=f"{cz(x['hluk_m_pct'], 1)} %"))
+    log.append(f"G4 {y}: {x['hluk_pomer']} [{x['lo']}–{x['hi']}] ženy {x['hluk_z_pct']} % muži {x['hluk_m_pct']} %")
+xr = {"field": "rok", "type": "ordinal", "sort": None, "axis": {"title": None, "labelAngle": 0, "domain": False, "ticks": False, "labelFontSize": 12}}
+yr = {"type": "quantitative", "scale": {"type": "log", "domain": [0.4, 6]},
+      "axis": {"title": "poměr k poslancům (1 = stejně často)", "grid": False, "domain": False, "ticks": False,
+               "values": [0.5, 1, 2, 4], "labelExpr": "replace(format(datum.value, '.2~f'), '.', ',') + '×'"}}
+tt4 = [{"field": "rok", "title": "Rok"}, {"field": "t", "title": "Poslankyně oproti poslancům"}, {"field": "ci", "title": "95% interval"},
+       {"field": "zeny", "title": "Projevy poslankyň s hlukem"}, {"field": "muzi", "title": "Projevy poslanců s hlukem"}, {"field": "pruk", "title": "Závěr"}]
+g4 = spec(f"Hluk při projevech poslankyň byl nejčastější {{v letech 2020 a 2021|{ZENY}}}",
+          "Kolikrát častěji stenografka zapsala hluk v sále do projevu poslankyně než do srovnatelného projevu poslance (1 = stejně často). "
+          "Poměr je počítaný na projev, nezávisí na počtu poslankyň. Čára = 95% interval, šedě rozdíl není průkazný. "
+          "2017/18 = listopad 2017 až prosinec 2018, *2026 do 4. 12.",
+          v4, [
+              {"mark": {"type": "rule", "color": INK, "strokeDash": [3, 3]}, "encoding": {"y": {"datum": 1, **{k: v for k, v in yr.items() if k != 'type'}, "type": "quantitative"}}},
+              {"mark": {"type": "rule", "strokeWidth": 2}, "encoding": {"x": xr, "y": {"field": "lo", **yr}, "y2": {"field": "hi"}, "color": b2, "tooltip": tt4}},
+              {"mark": {"type": "circle", "size": 130, "opacity": 1}, "encoding": {"x": xr, "y": {"field": "pomer", **yr}, "color": b2, "tooltip": tt4}},
+              {"mark": {"type": "text", "dx": 22, "fontSize": 11, "fontWeight": 700, "color": INK},
+               "encoding": {"x": xr, "y": {"field": "pomer", **yr}, "text": {"field": "t"}, "tooltip": tt4}},
+          ], height=300)
+save("hluk-po-letech.json", g4)
+
+# ---------------------------------------------------------------- Graf 5: podíl na křeslech vs. na slovech po letech
+v5 = []
+for y, x in RK.items():
+    for co, val in (("podíl žen na křeslech", x["mandaty_pct"]), ("podíl poslankyň na slovech u pultu", x["slova_pct"])):
+        v5.append(dict(rok=lab_r(y), co=co, pct=val, t=f"{cz(val, 0)}{NB}%", pomer=f"{cz(x['slova_na_mandat'])}"))
+    log.append(f"G5 {y}: křesla {x['mandaty_pct']} % slova {x['slova_pct']} % poměr {x['slova_na_mandat']}")
+c5 = {"field": "co", "type": "nominal", "scale": {"domain": ["podíl žen na křeslech", "podíl poslankyň na slovech u pultu"], "range": ["#8a8a80", ZENY]},
+      "legend": {"title": None, "orient": "top", "direction": "horizontal", "labelFontSize": 12, "labelLimit": 320, "symbolType": "circle"}}
+y5 = {"field": "pct", "type": "quantitative", "scale": {"domain": [0, 40]},
+      "axis": {"title": None, "grid": False, "domain": False, "ticks": False, "values": [0, 10, 20, 30, 40], "labelExpr": "datum.value + ' %'"}}
+tt5 = [{"field": "rok", "title": "Rok"}, {"field": "co", "title": "Ukazatel"}, {"field": "t", "title": "Hodnota"},
+       {"field": "pomer", "title": "Slova na křeslo (1 = úměrně)"}]
+g5 = spec(f"V současné Sněmovně mluví poslankyně u pultu {{méně, než kolik mají křesel|{ZENY}}}",
+          "Podíl žen na mandátech (průměr za jednací dny roku) a na slovech, která poslanci a poslankyně řekli u pultu jako poslanci "
+          "(ne jako ministři ani předsedající). 2017/18 = listopad 2017 až prosinec 2018, *2026 do 4. 12.",
+          v5, [
+              {"mark": {"type": "line", "strokeWidth": 3, "point": {"size": 70, "filled": True}}, "encoding": {"x": xr, "y": y5, "color": c5, "tooltip": tt5}},
+              {"transform": [{"filter": "datum.co == 'podíl poslankyň na slovech u pultu'"}],
+               "mark": {"type": "text", "dy": 16, "fontSize": 11, "fontWeight": 700, "color": ZENY}, "encoding": {"x": xr, "y": y5, "text": {"field": "t"}, "tooltip": tt5}},
+              {"transform": [{"filter": "datum.co == 'podíl žen na křeslech'"}],
+               "mark": {"type": "text", "dy": -12, "fontSize": 11, "fontWeight": 700, "color": "#6b6b63"}, "encoding": {"x": xr, "y": y5, "text": {"field": "t"}, "tooltip": tt5}},
+          ], height=280)
+save("kresla-a-slova-po-letech.json", g5)
 
 with open(HERE / "vystup.txt", "a", encoding="utf-8") as f:
     f.write("\n--- kontrola grafů ---\n" + "\n".join(log) + "\n")
