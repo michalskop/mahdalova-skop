@@ -17,11 +17,14 @@ import s from './ListaDne.module.css';
 //               obzorem během 24 hodin jako křivka „oblohy“, nad obzorem
 //               vyplněná, tečka = teď; pod ní délka dne, rozdíl proti
 //               včerejšku a počet dní do slunovratu
+//   'obzor'   – jako slunovrat, ale linka obzoru jde přes celou lištu jako osa,
+//               údaje jsou na ní vystředěné (jako nadpis Speciály mezi linkami)
+//               a pás je podmalovaný béžovou jako Další články
 // vpravo minimalistické ikonky východ / západ slunce, počasí (Open-Meteo,
 // jen souřadnice Prahy) a svátek (data/jmeniny.ts).
 // Barvy jen béžové z řady pozadí: prázdné background.4, vyplněné background.7.
 
-export type VariantaListy = 'kolecka' | 'ctverce' | 'pruh' | 'slunce' | 'slunovrat';
+export type VariantaListy = 'kolecka' | 'ctverce' | 'pruh' | 'slunce' | 'slunovrat' | 'obzor';
 
 const TZ = 'Europe/Prague';
 const PRAHA = { lat: 50.0755, lon: 14.4378 };
@@ -294,7 +297,7 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
   useEffect(() => {
     if (!varianta) {
       const q = new URLSearchParams(window.location.search).get('lista');
-      if (q === 'kolecka' || q === 'ctverce' || q === 'pruh' || q === 'slunce' || q === 'slunovrat') setV(q);
+      if (q === 'kolecka' || q === 'ctverce' || q === 'pruh' || q === 'slunce' || q === 'slunovrat' || q === 'obzor') setV(q);
     }
     setTed(new Date());
     // jednou za minutu (na začátku každé minuty), žádné vteřiny
@@ -322,11 +325,13 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
   const datum = new Intl.DateTimeFormat('cs-CZ', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' }).format(ted);
   const { vychod, zapad } = slunce(p.y, p.m, p.d);
   const tMin = p.h * 60 + p.min;
+  const obzor = v === 'obzor';
+  const sl = v === 'slunovrat' || obzor; // obzor = slunovrat s jinou úpravou
 
   return (
-    <div className={`${s.lista} ${v === 'slunovrat' ? s.listaSlunovrat : ''}`}>
+    <div className={`${s.lista} ${sl ? s.listaSlunovrat : ''} ${obzor ? s.listaObzor : ''}`}>
       {/* slunovrat: vlevo nic – čas je u tečky na křivce, datum vpravo */}
-      {v === 'slunovrat' ? null : <div className={s.datum}>
+      {sl ? null : <div className={s.datum}>
         <span className={s.den}>{datum.charAt(0).toUpperCase() + datum.slice(1)}</span>
         <span className={s.cas}>{String(p.h).padStart(2, '0')}:{String(p.min).padStart(2, '0')}</span>
       </div>}
@@ -335,12 +340,12 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
         {v === 'kolecka' ? <Kolecka h={p.h} min={p.min} /> : null}
         {v === 'ctverce' ? <Ctverce h={p.h} min={p.min} /> : null}
         {v === 'pruh' ? <Pruh tMin={tMin} /> : null}
-        {v === 'slunovrat' ? <Slunovrat tMin={tMin} y={p.y} m={p.m} d={p.d} vychod={vychod} zapad={zapad} /> : null}
+        {sl ? <Slunovrat tMin={tMin} y={p.y} m={p.m} d={p.d} vychod={vychod} zapad={zapad} /> : null}
         {v === 'slunce' ? <DrahaSlunce tMin={tMin} vMin={minutyDne(vychod)} zMin={minutyDne(zapad)} /> : null}
       </div>
 
       <div className={s.vpravo}>
-        {v === 'slunovrat' ? (
+        {sl ? (
           // slunovrat: vpravo datum, počasí, teplota, svátek (délka dne je v popisku křivky)
           <span className={`${s.udaj} ${s.datumVpravo}`}>{datum.charAt(0).toUpperCase() + datum.slice(1)}</span>
         ) : (
