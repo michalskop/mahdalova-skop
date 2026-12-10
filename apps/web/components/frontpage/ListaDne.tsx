@@ -63,22 +63,19 @@ function Ikona({ title, children }: { title: string; children: React.ReactNode }
     </svg>
   );
 }
-// Kresba je ve čtverci 24×24 vycentrovaná na y ≈ 12, aby ikonka seděla ve stejné
-// rovině jako text vedle ní (Kateřina 10. 12. 2026).
-// posunuto o 3,5 dolů: bez šipky kresba (paprsky → obzor, y 4–13) jinak sedí nad středem
-const slunceNaObzoru = (
-  <g transform="translate(0 3.5)">
-    <path d="M3.5 13h17" />
-    <path d="M7.5 13a4.5 4.5 0 0 1 9 0" />
-    <path d="M12 4v1.6M6.4 6.4l1.1 1.1M17.6 6.4l-1.1 1.1" />
-  </g>
+// Východ / západ: čistý půlkruh slunce a vedle šipka, oba stejně vysoké (6,5)
+// na společné základně y = 13 (Kateřina 10. 12. 2026: paprsky se v malém ztrácely).
+const Slunce = ({ title }: { title: string }) => (
+  <svg className={s.slunce} viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5"
+    strokeLinejoin="round" role="img" aria-label={title}>
+    <title>{title}</title>
+    <path d="M1.5 13a6.5 6.5 0 0 1 13 0Z" />
+  </svg>
 );
-const Slunce = ({ title }: { title: string }) => <Ikona title={title}>{slunceNaObzoru}</Ikona>;
-/** Samostatná šipka vedle sluníčka (Kateřina: sluníčko, šipka, čas). */
 const Sipka = ({ nahoru }: { nahoru: boolean }) => (
   <svg className={s.sipka} viewBox="0 0 10 16" fill="none" stroke="currentColor" strokeWidth="1.5"
     strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    {nahoru ? <path d="M5 14V2.5M1.8 5.7 5 2.5l3.2 3.2" /> : <path d="M5 2v11.5M1.8 10.3 5 13.5l3.2-3.2" />}
+    {nahoru ? <path d="M5 13V6.5M2.7 8.8 5 6.5l2.3 2.3" /> : <path d="M5 6.5V13M2.7 10.7 5 13l2.3-2.3" />}
   </svg>
 );
 /** Jmeniny: kytička bez stonku (místo „Svátek má…“, ať nevzniká „Svátek má Nový rok“).
@@ -135,26 +132,25 @@ function IkonaPocasi({ kod, den }: { kod: number; den: boolean }) {
 /** 24 koleček = 24 hodin; uplynulé plné, budoucí duté (jen kružnice), v aktuální od středu přibývá výseč podle minut. */
 function Kolecka({ h, min }: { h: number; min: number }) {
   const R = 5.5;
-  const vysec = (cx: number, cy: number, podil: number) => {
+  const vysec = (podil: number) => {
     if (podil <= 0) return '';
     const a = podil * 2 * Math.PI;
-    const x = cx + R * Math.sin(a);
-    const y = cy - R * Math.cos(a);
-    return `M ${cx} ${cy} L ${cx} ${cy - R} A ${R} ${R} 0 ${podil > 0.5 ? 1 : 0} 1 ${x.toFixed(2)} ${y.toFixed(2)} Z`;
+    const x = 6 + R * Math.sin(a);
+    const y = 6 - R * Math.cos(a);
+    return `M 6 6 L 6 ${6 - R} A ${R} ${R} 0 ${podil > 0.5 ? 1 : 0} 1 ${x.toFixed(2)} ${y.toFixed(2)} Z`;
   };
+  // 24 samostatných koleček v pružném řádku: na širokém displeji se rozestupy
+  // roztáhnou přes celou šíři (tečkovaná časová osa), kolečka zůstanou stejně malá.
   return (
-    <svg className={s.prubeh} viewBox="0 0 334 12" role="img" aria-label={`Uplynulo ${h} h ${min} min z 24 hodin`}>
-      {Array.from({ length: 24 }, (_, i) => {
-        const cx = 6 + i * 14;
-        return (
-          <g key={i}>
-            {/* uplynulé hodiny plné, aktuální a budoucí jen kružnice; v aktuální přibývá výseč */}
-            <circle cx={cx} cy={6} r={i < h ? R : R - 0.6} className={i < h ? s.plne : s.obrys} />
-            {i === h ? <path d={vysec(cx, 6, min / 60)} className={s.plne} /> : null}
-          </g>
-        );
-      })}
-    </svg>
+    <div className={s.kolecka} role="img" aria-label={`Uplynulo ${h} h ${min} min z 24 hodin`}>
+      {Array.from({ length: 24 }, (_, i) => (
+        <svg key={i} viewBox="0 0 12 12" className={s.kolecko} aria-hidden="true">
+          {/* uplynulé hodiny plné, aktuální a budoucí jen kružnice; v aktuální přibývá výseč */}
+          <circle cx={6} cy={6} r={i < h ? R : R - 0.6} className={i < h ? s.plne : s.obrys} />
+          {i === h ? <path d={vysec(min / 60)} className={s.plne} /> : null}
+        </svg>
+      ))}
+    </div>
   );
 }
 
