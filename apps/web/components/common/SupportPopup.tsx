@@ -276,7 +276,7 @@ export function SlunecniceKarta({
             <span className={classes.titleLine}>Za každým číslem je příběh</span>
             <span className={`${classes.titleLine} ${classes.titleAccent}`}>Pomozte nám ho vyprávět</span>
           </TitleTag>
-          <p className={classes.text}>
+          <p className={`${classes.text} ${classes.textPrvni}`}>
             {/* řádkování v okně podle Kateřiny (10. 12. 2026); v zakotvené kartě se zlomy schovají (.zlom) */}
             V DataTimes propojujeme data a souvislosti,{' '}
             <br className={classes.zlom} />
