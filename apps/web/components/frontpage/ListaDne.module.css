@@ -58,7 +58,7 @@
 .leto { fill: none; stroke: var(--bezPlna); stroke-width: 1; stroke-dasharray: 4 4; }
 .krivkaMinula { fill: none; stroke: var(--mantine-color-background-9); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .tecka { position: absolute; width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; border-radius: 50%;
-  background: var(--mantine-color-background-9); box-shadow: 0 0 0 2.5px var(--mantine-color-background-1); }
+  background: var(--mantine-color-brandYellow-6); /* sytá žlutá = slunce */ box-shadow: 0 0 0 2.5px var(--mantine-color-background-1); }
 /* větší neviditelná plocha pro myš i prst */
 .teckaCas { position: absolute; left: 50%; bottom: calc(100% + 5px); transform: translateX(-50%); padding: 1px 6px;
   border-radius: 4px; background: var(--mantine-color-background-9); color: var(--mantine-color-background-1);
