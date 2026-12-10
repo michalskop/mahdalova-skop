@@ -120,9 +120,11 @@ export default async function HomePage() {
       <Container size="lg" bg="background.2" maw="1200px" w="100%" p={0} m="0 auto">
         {dt ? <HeroTitle /> : null}
         {dt ? <ListaDne /> : null}
-        <TopVox articles={art(articles)} topics={dt ? [] : topics} />
+        <TopVox articles={art(articles)} topics={dt ? [] : topics}
+          newsletterUrl={dt ? 'https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088' : undefined} />
         <SpecialsHero sectionLink="/specialy" variant="ny" />
-        <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/>
+        {/* 'datatimes': newsletter je kompaktní karta v pravém sloupci nahoře, ne široký pás */}
+        {dt ? null : <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/>}
         {electionsArt}
         <SectionArt title="Kontext" subtitle="Vysvětlení a souvislosti k aktuálním událostem" href="/kontext" color="brandOrange.6" moreLabel="Celý Kontext" articles={art(articles_contexts)} />
         <SectionArt title="Podcasty" subtitle="Mahdalky a další podcasty" href="/podcasty" color="brandRoyalBlue.9" skipTag="podcast" moreLabel="Všechny díly" articles={art(articles_podcasts)} big={0} small={4} />

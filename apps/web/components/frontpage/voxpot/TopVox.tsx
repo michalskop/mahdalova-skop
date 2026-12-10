@@ -3,6 +3,7 @@ import { normalizeTag } from '@repo/ui/lib/tagNormalizer';
 import type { Article } from '@/components/common/getArticles';
 import { fixCzechTypography } from '@/lib/remark-czech-typography';
 import { normalizeAuthor, splitAuthors } from '@/utils/authorUtils';
+import NewsletterBox from './NewsletterBox';
 import s from './vox.module.css';
 
 // NÁHLED faceliftu „Voxpot inspirace“ (Kateřina 10. 12. 2026): horní blok titulky
@@ -57,7 +58,7 @@ const Title = ({ a }: { a: Article }) => (
   <h3 className={s.title}><Link href={href(a)}>{fixCzechTypography(a.title)}</Link></h3>
 );
 
-export default function TopVox({ articles, topics }: { articles: Article[]; topics: string[] }) {
+export default function TopVox({ articles, topics, newsletterUrl }: { articles: Article[]; topics: string[]; newsletterUrl?: string }) {
   if (!articles.length) return null;
   const [lead, ...rest] = articles;
   const mid = rest.slice(0, 2);
@@ -121,6 +122,7 @@ export default function TopVox({ articles, topics }: { articles: Article[]; topi
                 </div>
               ))}
             </div>
+            {newsletterUrl ? <NewsletterBox actionUrl={newsletterUrl} /> : null}
           </aside>
         ) : null}
       </div>
