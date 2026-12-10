@@ -4,7 +4,7 @@
   --ink: var(--mantine-color-brandNavy-9);
   --muted: #5a564d;
   padding: 40px var(--mantine-spacing-md) 48px;
-  border-top: 1px solid #d9d4c7;
+  /* bez linky nahoře (Kateřina 10. 12. 2026): sekce odděluje jen nadpis, linka zůstává jen nad patičkou */
   background: var(--mantine-color-background-1);
 }
 
