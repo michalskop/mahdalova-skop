@@ -1,0 +1,83 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-homepage.jpg",
+      "otisk": "66018d212b37164b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "motiv zabírá 12 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-og.jpg",
+      "otisk": "b691238a79e6caac",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-square.jpg",
+      "otisk": "cfb3df49963ea849",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-instagram.jpg",
+      "otisk": "732258275a187288",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-story.jpg",
+      "otisk": "34047edc92267fba",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-07T07:34:32.277Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-karol-nawrocki/index.md",
+  "titulekClanku": "Prezidentem se stal bez stranické knížky a jediné volené funkce. Za první rok vetoval víc zákonů než kterýkoli polský prezident za celé působení",
+  "texty": {
+    "stitek": "Profily • Polsko",
+    "nadtitulek": "",
+    "titulek": "Karol Nawrocki",
+    "podtitulek": "Prezidentem se stal bez stranické knížky a jediné volené funkce. Za první rok vetoval víc zákonů než kterýkoli polský prezident za celé působení"
+  }
+}

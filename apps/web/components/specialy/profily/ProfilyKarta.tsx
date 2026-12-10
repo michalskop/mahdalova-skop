@@ -124,7 +124,7 @@ export default function ProfilyKarta({ ariaLabel = 'Profily: archiv profilů. Na
   if (kdo) {
     const NH = 22 * k;
     const LH = 14 * k;
-    const H = NH + kdo.funkce.length * LH + 8 * k;
+    const H = NH + LH + 8 * k; // funkce na jednom řádku, záložka má vždy stejnou výšku
     const x0 = ZALOZKA_X;
     const y0 = ZALOZKA_Y;
     const w = sirkaZalozky || 160 * k;
@@ -140,11 +140,9 @@ export default function ProfilyKarta({ ariaLabel = 'Profily: archiv profilů. Na
           <text x={x0 + w / 2} y={y0 + 15.5 * k} fontSize={13 * k} fontWeight={700} fill={C.tabTxt}>
             {kdo.jmeno}, {kdo.zeme}
           </text>
-          {kdo.funkce.map((f, j) => (
-            <text key={f} x={x0 + w / 2} y={y0 + NH + 15 * k + j * LH} fontSize={11.5 * k} fill={C.tabSub}>
-              {f}
-            </text>
-          ))}
+          <text x={x0 + w / 2} y={y0 + NH + 15 * k} fontSize={11.5 * k} fill={C.tabSub}>
+            {kdo.funkce.join(', ')}
+          </text>
         </g>
       </g>
     );

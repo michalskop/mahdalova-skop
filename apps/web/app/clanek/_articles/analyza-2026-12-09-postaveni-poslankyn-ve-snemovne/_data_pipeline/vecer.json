@@ -1,0 +1,62 @@
+{
+ "2017ps": {
+  "do 18 h": {
+   "slov": 6874206,
+   "zeny_slova_pct": 21.0,
+   "mluvilo_zen": 54,
+   "mluvilo_muzu": 167
+  },
+  "18–21 h": {
+   "slov": 960081,
+   "zeny_slova_pct": 20.2,
+   "mluvilo_zen": 44,
+   "mluvilo_muzu": 140
+  },
+  "po 21 h": {
+   "slov": 168135,
+   "zeny_slova_pct": 21.0,
+   "mluvilo_zen": 23,
+   "mluvilo_muzu": 86
+  }
+ },
+ "2021ps": {
+  "do 18 h": {
+   "slov": 6571871,
+   "zeny_slova_pct": 25.9,
+   "mluvilo_zen": 56,
+   "mluvilo_muzu": 152
+  },
+  "18–21 h": {
+   "slov": 1306222,
+   "zeny_slova_pct": 26.3,
+   "mluvilo_zen": 47,
+   "mluvilo_muzu": 134
+  },
+  "po 21 h": {
+   "slov": 808454,
+   "zeny_slova_pct": 26.4,
+   "mluvilo_zen": 40,
+   "mluvilo_muzu": 126
+  }
+ },
+ "2025ps": {
+  "do 18 h": {
+   "slov": 2951090,
+   "zeny_slova_pct": 27.8,
+   "mluvilo_zen": 70,
+   "mluvilo_muzu": 119
+  },
+  "18–21 h": {
+   "slov": 742620,
+   "zeny_slova_pct": 33.0,
+   "mluvilo_zen": 59,
+   "mluvilo_muzu": 99
+  },
+  "po 21 h": {
+   "slov": 399511,
+   "zeny_slova_pct": 27.0,
+   "mluvilo_zen": 56,
+   "mluvilo_muzu": 90
+  }
+ }
+}

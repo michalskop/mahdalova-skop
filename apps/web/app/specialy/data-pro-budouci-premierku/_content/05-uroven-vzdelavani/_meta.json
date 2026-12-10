@@ -16,19 +16,21 @@
   },
   "introChart": "GRAF_01_PISA_TRENDS",
   "intro": {
-    "title": "České školství není v troskách. Jen od roku 2003 ztratilo třicet bodů náskoku",
-    "textBefore": "O českém školství se v posledních letech mluví hlavně jako o krizi – inkluze, přetížení učitelé, propad výsledků v mezinárodních testech. Realita je míň dramatická a zároveň znepokojivější: nejsme v troskách, ale pomalu a nenápadně ztrácíme náskok, který jsme měli.",
-    "textAfter": "Česko je v matematice stále nad průměrem OECD, jenže od roku 2003 jsme ztratili skoro třicet bodů. A hlavní motor té kvality stárne: třetina učitelů odejde do deseti let do důchodu. Udržet, co školství ještě umí, proto znamená vyřešit jednu otázku dřív než všechny ostatní – kdo bude učit.",
-    "textClosing": "Estonsko ukazuje, že odložení rozřazování dětí do pozdějšího věku zvyšuje průměr celého systému i bez vyšších výdajů. Singapur naopak ukazuje, jak vypadá kariérní struktura, která učitele v profesi udrží – přesně to, co Česku před blížícím se odchodem třetiny sboru chybí."
+    "title": "České školství není v troskách, ale matematiku umějí žáci hůř než před dvaceti lety a hodně záleží na rodině",
+    "textBefore": "O českém školství se mluví hlavně jako o krizi. Mezinárodní test PISA 2025, který OECD, klub převážně bohatých zemí, zadává patnáctiletým, ukazuje složitější obraz: čeští žáci jsou v přírodních vědách, matematice i čtení stále nad průměrem zemí OECD. Výsledek z matematiky v roce 2003 by ale dnes nepředstihla žádná evropská země.",
+    "textAfter": "Zhoršilo se hlavně čtení: základ nezvládá zhruba každý čtvrtý patnáctiletý (27 %), před třemi lety každý pátý (21 %). O výsledku rozhoduje rodina víc než v průměru zemí OECD a víceletá gymnázia mají nejlepší výsledky i proto, že si žáky vybírají. Devět z deseti obcí zřizuje jedinou školu a ředitelé často zůstávají s administrativou sami. Šest tisíc chybějících učitelů jsou úvazky pro kvalifikované a do roku 2035 jich podle odhadu může chybět kolem 23 tisíc. Co pokles způsobilo, z dat nevyplývá.",
+    "textClosing": "Estonsko je bývalá komunistická země jako Česko, je chudší a má nejlepší výsledky v Evropě i menší vliv rodiny. Polsko se po reformě zlepšilo a po jejím zrušení propadlo, Finsko z čela spadlo samo. Co si z toho Česko může vzít a co ne, rozebírají texty níže. Každý má oddíl Co z toho plyne s návrhy."
   },
   "tiles": [
-    { "slug": "explainer-pisa", "topic": "Explainer" },
-    { "slug": "svet-polsko-vs-finsko", "topic": "Svět" },
-    { "slug": "04-estonsko-rovnost", "topic": "Evropa" },
-    { "slug": "01-pisa", "topic": "Analýza" },
-    { "slug": "02-nerovnost", "topic": "Analýza" },
-    { "slug": "03-zrizovatele", "topic": "Analýza" },
-    { "slug": "05-overili-116-bodu", "topic": "Investigace" },
-    { "slug": "06-singapur-ucitele", "topic": "Komparace" }
+    { "slug": "explainer-pisa", "topic": "Explainer", "image": "/specialy/dpbp/og/05-uroven-vzdelavani/explainer-pisa/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "svet-polsko-vs-finsko", "topic": "Svět", "image": "/specialy/dpbp/og/05-uroven-vzdelavani/svet-polsko-vs-finsko/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "01-pisa", "topic": "Analýza", "image": "/specialy/dpbp/og/05-uroven-vzdelavani/01-pisa/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "07-propad-ve-cteni", "topic": "Analýza", "image": "/specialy/dpbp/og/05-uroven-vzdelavani/07-propad-ve-cteni/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "02-nerovnost", "topic": "Analýza", "image": "/specialy/dpbp/og/05-uroven-vzdelavani/02-nerovnost/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "08-vicelete-gymnazia", "topic": "Analýza", "image": "/specialy/dpbp/og/05-uroven-vzdelavani/08-vicelete-gymnazia/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "09-podpora-od-ucitelu", "topic": "Analýza", "image": "/specialy/dpbp/og/05-uroven-vzdelavani/09-podpora-od-ucitelu/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "03-zrizovatele", "topic": "Analýza", "image": "/specialy/dpbp/og/05-uroven-vzdelavani/03-zrizovatele/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "10-overili-chybejici-ucitele", "topic": "Investigace", "image": "/specialy/dpbp/og/05-uroven-vzdelavani/10-overili-chybejici-ucitele/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "04-estonsko-rovnost", "topic": "Komparace", "image": "/specialy/dpbp/og/05-uroven-vzdelavani/04-estonsko-rovnost/cover-og.jpg", "imageAspect": "1200 / 630" }
   ]
 }

@@ -1,0 +1,81 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-homepage.jpg",
+      "otisk": "c4850e255a4a7eac",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "motiv zabírá 10 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-og.jpg",
+      "otisk": "0addd0ae70c1cb41",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-square.jpg",
+      "otisk": "f4fd02e7471e80e3",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-instagram.jpg",
+      "otisk": "679777a090dacfe3",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-story.jpg",
+      "otisk": "ce95fc18db08c1d3",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-07T07:37:33.299Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-robert-fico/index.md",
+  "titulekClanku": "Po vraždě novináře musel z vlády odejít. Po návratu zrušil úřad, který dozoroval jeho obvinění",
+  "texty": {
+    "stitek": "Profily • Slovensko",
+    "nadtitulek": "",
+    "titulek": "Robert Fico",
+    "podtitulek": "Po vraždě novináře musel z vlády odejít. Po návratu zrušil úřad, který dozoroval jeho obvinění"
+  }
+}

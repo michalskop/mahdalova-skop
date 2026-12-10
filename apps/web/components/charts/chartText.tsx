@@ -33,7 +33,8 @@ export function renderTitle(title: string) {
         background: bg,
         color: contrastTextColor(bg),
         borderRadius: 0,
-        padding: '1px 6px',
+        // přesah jen o kousek za písmena (Kateřina 10. 12. 2026: 6 px do stran bylo moc); výška = výška písma
+        padding: '0 0.14em',
         whiteSpace: 'nowrap',
       }}>
         {m[1]}

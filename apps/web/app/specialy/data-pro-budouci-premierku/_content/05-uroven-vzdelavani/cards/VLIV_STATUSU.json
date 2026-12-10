@@ -1,11 +1,11 @@
 {
   "id": "VLIV_STATUSU",
-  "number": "4",
-  "unit": "roky",
+  "number": "30",
+  "unit": "%",
   "perUnit": "",
-  "label": "Náskok dětí z bohatších rodin",
-  "sublabel": "Náskok dětí z bohatších rodin",
-  "context": "Rozdíl mezi socioekonomicky zvýhodněnými a znevýhodněnými žáky v matematice je 116 bodů PISA, tedy téměř čtyři roky školní docházky. Česká škola talent často nevyrovnává, ale dědí.",
-  "source": "OECD PISA 2022 - Equity Database",
+  "label": "Učitelských úvazků, téměř třetina, patří lidem od 55 let",
+  "sublabel": "Učitelských úvazků, téměř třetina, patří lidem od 55 let",
+  "context": "Podle ministerstva školství patří asi 30 % úvazků učitelů základních a středních škol lidem od 55 let. Kolik učitelů odejde, se dá jen odhadovat, a věk sám podle ministerstva potřebu škol nevysvětluje. Do roku 2035 může kvalifikovaných učitelů chybět kolem 23 tisíc.",
+  "source": "MŠMT 2025 (náš součet z tabulky)",
   "accent": "#de1743"
 }

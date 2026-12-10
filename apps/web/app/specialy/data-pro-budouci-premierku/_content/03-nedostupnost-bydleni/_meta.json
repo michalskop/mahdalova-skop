@@ -16,19 +16,19 @@
   },
   "introChart": "CHART_AFFORDABILITY_INDEX",
   "intro": {
-    "title": "Byt v Praze stojí patnáct ročních mezd. Za cenou stojí hlavně to, kolik se staví",
-    "textBefore": "Když se řekne drahá Praha, jako viník se nabídnou spekulanti a investiční fondy. Skupování bytů na investici ale vysvětluje jen část ceny. Většina se odvíjí od nabídky – od toho, kolik nových bytů ve městě vznikne. A ta v Praze dlouhodobě zaostává za vlastními plány.",
-    "textAfter": "Dráž než v Praze bydlí z evropských metropolí jen hrstka v čele s Amsterdamem; ve Vídni, Berlíně, Varšavě i Bratislavě domácnosti na byt dosáhnou snáz. Praha přitom roky nepostaví ani tolik bytů, kolik si sama určí jako cíl, a cesta od pozemku ke kolaudaci trvá skoro deset let. Zdejší data jsou zatím jen za Prahu – tam je problém nejostřejší; nájmy a nedostatek bytů ale doléhají i na zbytek země.",
-    "textClosing": "Polsko ukazuje, že samotné zrychlení povolování cenu nesrazí, když poptávka zůstane nahrnutá do jedné metropole. Tokio jde opačnou cestou, kde nabídka na poptávku rychle reaguje – za cenu institucionálních změn, z nichž se do Česka dá přenést jen část. Co přesně, rozebírají texty níže."
+    "title": "Nový byt v Praze stojí sedmnáct ročních mezd. Staví se přitom méně, než město samo chce",
+    "textBefore": "Když se řekne drahá Praha, jako viník se nabídnou spekulanti, investiční fondy nebo Airbnb. Kolik z ceny jde na jejich vrub, z veřejných dat nezjistíme. Jedno číslo ale změřit umíme: kolik bytů se ve městě skutečně dokončí. A to zaostává za plánem, který si Praha sama napsala.",
+    "textAfter": "Podle Deloitte Property Indexu 2026 stojí nový byt v Praze 16,9 průměrných hrubých ročních mezd. Ze 49 evropských měst je to horší jen v albánské Vlorë. V Berlíně vychází 9,8 a ve Varšavě 9,4. Praha přitom v roce 2025 dokončila 5 303 bytů, o 41 % méně, než kolik počítá její strategie z roku 2021. Pražská data jsou nejúplnější, bydlení ale tíží i zbytek země, nejvíc chudší domácnosti: v Česku jim náklady na bydlení spolknou víc než 40 % příjmu v 43 % případů, v EU ve 29 %.",
+    "textClosing": "Polsko v roce 2024 vydalo nejvíc povolení na byty v EU a nové byty tam přesto zdražily o 19 %. Tokio zahajuje na obyvatele víc staveb než Praha, ceny bytů tam ale od roku 2010 také vzrostly. Co z těchto zkušeností lze přenést do Česka a co ne, rozebírají texty níže."
   },
   "tiles": [
-    { "slug": "explainer-bytovy-deficit", "topic": "Explainer" },
-    { "slug": "svet-viden-socialni-bydleni", "topic": "Svět" },
-    { "slug": "04-polsky-paradox", "topic": "Evropa" },
-    { "slug": "01-platy", "topic": "Analýza" },
-    { "slug": "02-deficit", "topic": "Analýza" },
-    { "slug": "03-rent", "topic": "Analýza" },
-    { "slug": "05-overili-159-mezd", "topic": "Investigace" },
-    { "slug": "06-japonsko-zoning", "topic": "Komparace" }
+    { "slug": "01-platy", "topic": "Analýza", "image": "/specialy/dpbp/og/03-nedostupnost-bydleni/01-platy/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "svet-viden-socialni-bydleni", "topic": "Svět", "image": "/specialy/dpbp/og/03-nedostupnost-bydleni/svet-viden-socialni-bydleni/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "02-deficit", "topic": "Analýza", "image": "/specialy/dpbp/og/03-nedostupnost-bydleni/02-deficit/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "04-polsko-a-tokio", "topic": "Komparace", "image": "/specialy/dpbp/og/03-nedostupnost-bydleni/04-polsko-a-tokio/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "03-rent", "topic": "Analýza", "image": "/specialy/dpbp/og/03-nedostupnost-bydleni/03-rent/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "07-najmy-a-bytova-nouze", "topic": "Analýza", "image": "/specialy/dpbp/og/03-nedostupnost-bydleni/07-najmy-a-bytova-nouze/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "05-overili-159-mezd", "topic": "Investigace", "image": "/specialy/dpbp/og/03-nedostupnost-bydleni/05-overili-159-mezd/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "06-obecni-a-neziskove-bydleni", "topic": "Analýza", "image": "/specialy/dpbp/og/03-nedostupnost-bydleni/06-obecni-a-neziskove-bydleni/cover-og.jpg", "imageAspect": "1200 / 630" }
   ]
 }

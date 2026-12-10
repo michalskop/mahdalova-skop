@@ -94,6 +94,21 @@ const ARTICLE_HREF_OVERRIDES: Record<string, string> = {
   ...JACI_JSME_HREF,
 };
 
+/**
+ * Obsah speciálů (Data pro budoucí premiérku, Jací jsme byli…, řada Profily
+ * aj.) se na homepage nemíchá do volných pásů (Volby, Výběr, Kontext,
+ * Podcasty) – ukazuje ho jen pás Speciály. Poznávací znamení: odkaz pod
+ * /specialy/ (DPBP, kapitoly speciálů) nebo tag „profily“ (díly řady Profily
+ * žijí pod /clanek/, ale patří do speciálu /specialy/profily).
+ * Pravidlo: docs/redakcni-styl/REDAKCNI_MANUAL.md → Speciály na homepage.
+ */
+export function isSpecialContent(article: Pick<Article, 'href' | 'tags'>): boolean {
+  return (
+    (article.href?.startsWith('/specialy/') ?? false) ||
+    (article.tags ?? []).some((t) => t.toLowerCase() === 'profily')
+  );
+}
+
 export async function getArticles(
   limit: number = 9,
   filter?: string | string[],

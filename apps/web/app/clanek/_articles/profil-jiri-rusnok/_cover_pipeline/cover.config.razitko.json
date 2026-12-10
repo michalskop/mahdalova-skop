@@ -1,0 +1,81 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-homepage.jpg",
+      "otisk": "586df537bd9bc701",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-og.jpg",
+      "otisk": "b3f1a273741def11",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-square.jpg",
+      "otisk": "469883facde722b8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-instagram.jpg",
+      "otisk": "012e862821b499e1",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-story.jpg",
+      "otisk": "bc2bd304678013e0",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-07T07:33:25.384Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-jiri-rusnok/index.md",
+  "titulekClanku": "Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vládnout. Jako guvernér pak zvedl sazby na 7 %",
+  "texty": {
+    "stitek": "Profily • Česko",
+    "nadtitulek": "",
+    "titulek": "Jiří Rusnok",
+    "podtitulek": "Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vládnout. Jako guvernér pak zvedl sazby na 7 %"
+  }
+}

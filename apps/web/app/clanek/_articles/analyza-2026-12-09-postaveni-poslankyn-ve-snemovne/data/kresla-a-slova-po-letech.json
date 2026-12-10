@@ -1,0 +1,381 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Poslankyně mluví u pultu {méně, než jaké mají zastoupení|#f76800} ve Sněmovně",
+    "subtitle": "Podíl žen na mandátech (průměr za jednací dny roku) a na slovech, která poslanci a poslankyně řekli u pultu jako poslanci (ne jako ministři ani předsedající). 2017/18 = listopad 2017 až prosinec 2018, *2026 do 4. 12."
+  },
+  "width": "container",
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "rok": "2017/18",
+        "co": "podíl žen na křeslech",
+        "pct": 22.3,
+        "t": "22 %",
+        "pomer": "0,82"
+      },
+      {
+        "rok": "2017/18",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 18.4,
+        "t": "18 %",
+        "pomer": "0,82"
+      },
+      {
+        "rok": "2019",
+        "co": "podíl žen na křeslech",
+        "pct": 22.9,
+        "t": "23 %",
+        "pomer": "0,83"
+      },
+      {
+        "rok": "2019",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 19.0,
+        "t": "19 %",
+        "pomer": "0,83"
+      },
+      {
+        "rok": "2020",
+        "co": "podíl žen na křeslech",
+        "pct": 22.6,
+        "t": "23 %",
+        "pomer": "0,97"
+      },
+      {
+        "rok": "2020",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 21.8,
+        "t": "22 %",
+        "pomer": "0,97"
+      },
+      {
+        "rok": "2021",
+        "co": "podíl žen na křeslech",
+        "pct": 23.0,
+        "t": "23 %",
+        "pomer": "1,04"
+      },
+      {
+        "rok": "2021",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 23.8,
+        "t": "24 %",
+        "pomer": "1,04"
+      },
+      {
+        "rok": "2022",
+        "co": "podíl žen na křeslech",
+        "pct": 25.9,
+        "t": "26 %",
+        "pomer": "1,02"
+      },
+      {
+        "rok": "2022",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 26.4,
+        "t": "26 %",
+        "pomer": "1,02"
+      },
+      {
+        "rok": "2023",
+        "co": "podíl žen na křeslech",
+        "pct": 26.0,
+        "t": "26 %",
+        "pomer": "0,97"
+      },
+      {
+        "rok": "2023",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 25.3,
+        "t": "25 %",
+        "pomer": "0,97"
+      },
+      {
+        "rok": "2024",
+        "co": "podíl žen na křeslech",
+        "pct": 25.8,
+        "t": "26 %",
+        "pomer": "0,97"
+      },
+      {
+        "rok": "2024",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 25.1,
+        "t": "25 %",
+        "pomer": "0,97"
+      },
+      {
+        "rok": "2025",
+        "co": "podíl žen na křeslech",
+        "pct": 26.8,
+        "t": "27 %",
+        "pomer": "0,91"
+      },
+      {
+        "rok": "2025",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 24.3,
+        "t": "24 %",
+        "pomer": "0,91"
+      },
+      {
+        "rok": "2026*",
+        "co": "podíl žen na křeslech",
+        "pct": 33.1,
+        "t": "33 %",
+        "pomer": "0,86"
+      },
+      {
+        "rok": "2026*",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 28.5,
+        "t": "28 %",
+        "pomer": "0,86"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 3,
+        "point": {
+          "size": 70,
+          "filled": true
+        }
+      },
+      "encoding": {
+        "x": {
+          "field": "rok",
+          "type": "ordinal",
+          "sort": null,
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12
+          }
+        },
+        "y": {
+          "field": "pct",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              40
+            ]
+          },
+          "axis": {
+            "title": null,
+            "grid": false,
+            "domain": false,
+            "ticks": false,
+            "values": [
+              0,
+              10,
+              20,
+              30,
+              40
+            ],
+            "labelExpr": "datum.value + ' %'"
+          }
+        },
+        "color": {
+          "field": "co",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "podíl žen na křeslech",
+              "podíl poslankyň na slovech u pultu"
+            ],
+            "range": [
+              "#8a8a80",
+              "#f76800"
+            ]
+          },
+          "legend": {
+            "title": null,
+            "orient": "top",
+            "direction": "horizontal",
+            "labelFontSize": 12,
+            "labelLimit": 320,
+            "symbolType": "circle"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "rok",
+            "title": "Rok"
+          },
+          {
+            "field": "co",
+            "title": "Ukazatel"
+          },
+          {
+            "field": "t",
+            "title": "Hodnota"
+          },
+          {
+            "field": "pomer",
+            "title": "Slova na křeslo (1 = úměrně)"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.co == 'podíl poslankyň na slovech u pultu'"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "dy": 16,
+        "fontSize": 11,
+        "fontWeight": 700,
+        "color": "#f76800"
+      },
+      "encoding": {
+        "x": {
+          "field": "rok",
+          "type": "ordinal",
+          "sort": null,
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12
+          }
+        },
+        "y": {
+          "field": "pct",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              40
+            ]
+          },
+          "axis": {
+            "title": null,
+            "grid": false,
+            "domain": false,
+            "ticks": false,
+            "values": [
+              0,
+              10,
+              20,
+              30,
+              40
+            ],
+            "labelExpr": "datum.value + ' %'"
+          }
+        },
+        "text": {
+          "field": "t"
+        },
+        "tooltip": [
+          {
+            "field": "rok",
+            "title": "Rok"
+          },
+          {
+            "field": "co",
+            "title": "Ukazatel"
+          },
+          {
+            "field": "t",
+            "title": "Hodnota"
+          },
+          {
+            "field": "pomer",
+            "title": "Slova na křeslo (1 = úměrně)"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.co == 'podíl žen na křeslech'"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "dy": -12,
+        "fontSize": 11,
+        "fontWeight": 700,
+        "color": "#6b6b63"
+      },
+      "encoding": {
+        "x": {
+          "field": "rok",
+          "type": "ordinal",
+          "sort": null,
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12
+          }
+        },
+        "y": {
+          "field": "pct",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              40
+            ]
+          },
+          "axis": {
+            "title": null,
+            "grid": false,
+            "domain": false,
+            "ticks": false,
+            "values": [
+              0,
+              10,
+              20,
+              30,
+              40
+            ],
+            "labelExpr": "datum.value + ' %'"
+          }
+        },
+        "text": {
+          "field": "t"
+        },
+        "tooltip": [
+          {
+            "field": "rok",
+            "title": "Rok"
+          },
+          {
+            "field": "co",
+            "title": "Ukazatel"
+          },
+          {
+            "field": "t",
+            "title": "Hodnota"
+          },
+          {
+            "field": "pomer",
+            "title": "Slova na křeslo (1 = úměrně)"
+          }
+        ]
+      }
+    }
+  ],
+  "_source": "Stenozáznamy schůzí Poslanecké sněmovny 2017–2026 a otevřená data [psp.cz](https://www.psp.cz/sqw/hp.sqw?k=1300), výpočet DataTimes.cz",
+  "height": 280
+}

@@ -1,0 +1,46 @@
+title: "Od Trump Tower po válku s Íránem"
+events:
+  - date: "1946-06-14"
+    title: "Syn developera z Queensu"
+    summary: "Narodí se v rodině newyorského realitního podnikatele Freda Trumpa. Otcovu firmu později převezme a přejmenuje na Trump Organization."
+
+  - date: "2004-01-08"
+    title: "Celebrita z The Apprentice"
+    summary: "Televize NBC začne vysílat reality show, ve které Trump vystupuje jako úspěšný šéf. Celostátní slávu mu přinese víc než stavby."
+
+  - date: "2016-11-08"
+    title: "Prezidentem s menšinou hlasů"
+    summary: "Získá 304 volitelů, i když Hillary Clinton dostane o 2,87 milionu hlasů víc. Ruská vláda podle Muellerovy zprávy do voleb zasahovala, spiknutí s kampaní vyšetřování neprokázalo."
+
+  - date: "2019-12-18"
+    title: "První impeachment"
+    summary: "Sněmovna ho obviní ze zneužití moci a maření vyšetřování Kongresu kvůli nátlaku na Ukrajinu. Senát ho v únoru 2020 zprostí."
+
+  - date: "2021-01-06"
+    title: "Útok na Kapitol"
+    summary: "Po prohraných volbách odmítá uznat výsledek, jeho příznivci vtrhnou do Kongresu. Za týden přijde druhý impeachment, Senátu chybí k odsouzení deset hlasů."
+
+  - date: "2024-05-30"
+    title: "Vinen ve 34 bodech"
+    summary: "Newyorská porota ho uzná vinným z falšování obchodních záznamů kvůli platbě Stormy Daniels. Trump se odvolává, rozsudek není konečný."
+
+  - date: "2024-07-01"
+    title: "Imunita od Nejvyššího soudu"
+    summary: "Soud, ve kterém sedí tři jím jmenovaní soudci, rozhodne, že prezident má za úřední kroky přinejmenším předpokládanou imunitu. Federální trestní stíhání se zastaví."
+
+  - date: "2024-11-05"
+    title: "Návrat do Bílého domu"
+    summary: "Vyhraje s 312 voliteli. Je prvním prezidentem, který se vrátil po volbách, jejichž výsledek odmítl uznat."
+
+  - date: "2025-01-20"
+    title: "Milosti pro útočníky na Kapitol"
+    summary: "První den mandátu udělí milost všem odsouzeným za 6. leden kromě čtrnácti, jimž zkrátí tresty na odpykanou dobu."
+
+  - date: "2026-02-20"
+    title: "Nejvyšší soud ruší cla"
+    summary: "Šest soudců ze devíti rozhodne, že zákon o mimořádných ekonomických pravomocích prezidentovi nedovoluje zavádět cla."
+
+  - date: "2026-02-28"
+    title: "Válka s Íránem"
+    summary: "Spojené státy a Izrael zaútočí na Írán. Kongres k válce nedá zvláštní zmocnění a zákonodárci se přou o lhůty zákona o válečných pravomocích."
+

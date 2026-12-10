@@ -1,0 +1,81 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-homepage.jpg",
+      "otisk": "7db7ae6c7e5254d5",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-og.jpg",
+      "otisk": "eda5e8f88257c22b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-square.jpg",
+      "otisk": "08d8ab09c868d914",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-instagram.jpg",
+      "otisk": "377366ab33975e53",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-story.jpg",
+      "otisk": "6ed3b83ad33b1960",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-07T07:38:25.615Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-vaclav-klaus/index.md",
+  "titulekClanku": "Postavil vlastní stranu a vedl první vládu samostatného Česka. Z Hradu odcházel s ústavní žalobou pro velezradu",
+  "texty": {
+    "stitek": "Profily • Česko",
+    "nadtitulek": "",
+    "titulek": "Václav Klaus",
+    "podtitulek": "Postavil vlastní stranu a vedl první vládu samostatného Česka. Z Hradu odcházel s ústavní žalobou pro velezradu"
+  }
+}

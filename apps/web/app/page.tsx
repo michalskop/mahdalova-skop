@@ -2,7 +2,7 @@
 // 'use client';
 
 import { Container } from '@mantine/core';
-import { getArticles, getPublishedAt, comparePublishedAt, withLeadText, withReadingTime } from '@/components/common/getArticles';
+import { getArticles, getPublishedAt, comparePublishedAt, withLeadText, withReadingTime, isSpecialContent } from '@/components/common/getArticles';
 import SectionArt from '@/components/frontpage/art/SectionArt';
 import TestimonialsArt from '@/components/frontpage/art/TestimonialsArt';
 
@@ -29,6 +29,7 @@ import SpecialsHero from '@/components/frontpage/SpecialsHero';
 // import Citation from '@/components/frontpage/Citation';
 // import SubscribeHH from '@/components/frontpage/SubscribeHH';
 import SubscribeNewsletter from '@/components/common/SubscribeNewsletter';
+import NewsletterSlideIn from '@/components/common/NewsletterSlideIn';
 import { ArticlesSection } from '@/components/common/ArticlesSection';
 import { FeaturedHero } from '@/components/frontpage/FeaturedHero';
 import type { Metadata } from 'next';
@@ -44,18 +45,26 @@ export default async function HomePage() {
   // Zásobník článků na sekci – adaptivní mřížka z nich zobrazí tolik,
   // aby vyplnily celé řádky podle šířky displeje (3 na běžném desktopu, více na širokém).
   // Volby: červený pás na homepage (styl The Nerve) – vše s tagem „volby".
-  const articles_elections = await getArticles(8, undefined, false, "volby");
+  // Obsah speciálů (DPBP, kapitoly speciálů, řada Profily) se na homepage
+  // nemíchá do žádného volného pásu – ukazuje ho jen pás Speciály nahoře
+  // (isSpecialContent, pravidlo v REDAKCNI_MANUAL → Speciály na homepage).
+  // Proto se bere větší zásobník a speciály se odfiltrují až potom.
+  const notSpecial = <T extends Parameters<typeof isSpecialContent>[0]>(list: T[], n = 8) =>
+    list.filter((a) => !isSpecialContent(a)).slice(0, n);
+  const articles_elections = notSpecial(await getArticles(1000, undefined, false, "volby"));
   // Modrý „Výběr" pás = vše, co nepatří do Voleb (tag „volby"), Kontextu ani
   // Podcastů, čistě podle data od nejnovějšího (bez ručního `promoted`).
-  // Články speciálů (href pod /specialy/) do Výběru nepatří, mají vlastní pás Speciály.
-  const inSpecial = (a: { href?: string }) => a.href?.startsWith('/specialy/') ?? false;
   const inRubric = (a: { filter?: string | string[] }, name: string) =>
     ([] as string[]).concat(a.filter ?? []).some((f) => f.toLowerCase() === name);
-  const articles = (await getArticles(1000))
-    .filter((a) => !a.tags?.includes("volby") && !inRubric(a, "kontext") && !inRubric(a, "podcast") && !inSpecial(a))
-    .slice(0, 12); // 12: varianta New Yorker ukazuje 5 v seznamu + 4 v „Další analýzy“ + hlavní článek
-  const articles_contexts = await getArticles(8, "kontext");
-  const articles_podcasts = await getArticles(8, "podcast");
+  // 12: hlavní článek + 2 vedle + řada 3 + 6 v Dalších článcích (a varianta New Yorker)
+  const articles = notSpecial(
+    (await getArticles(1000)).filter(
+      (a) => !a.tags?.includes("volby") && !inRubric(a, "kontext") && !inRubric(a, "podcast")
+    ),
+    12
+  );
+  const articles_contexts = notSpecial(await getArticles(1000, "kontext"));
+  const articles_podcasts = notSpecial(await getArticles(1000, "podcast"));
 
   // Volby 🔴 × Výběr 🔵 se automaticky prohazují: pás s aktuálnějším nejnovějším
   // článkem jde hned pod Speciály, druhý pod newsletter. Rozhoduje den, při
@@ -238,6 +247,9 @@ export default async function HomePage() {
       {ART_PREVIEW ? <TestimonialsArt /> : <Testimonials />}
 
       {/* <ContactsBlock /> */}
+
+      {/* Vysouvací newsletter jako v článku: ukáže se po scrollu, schová se u velkého boxu v textu. */}
+      <NewsletterSlideIn actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088' />
     </Container>
   );
 }

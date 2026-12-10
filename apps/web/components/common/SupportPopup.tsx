@@ -23,7 +23,7 @@ export const STRIPE_URL = 'https://buy.stripe.com/cNicN6damdlO7rY1x93ks0a';
 /*
  * NÁHLED faceliftu „DataTimes“ (Kateřina 10. 12. 2026): po zavření okna nebo po
  * kliknutí na Podpořím výzva „zakotví“ natrvalo na homepage pod newsletterem
- * (PodporaZakotvena) a okno se už samo neotevře – dokud nezměníme KAMPAN_PODPORY.
+ * (KampanPodpora) a na homepage se okno už samo neotevře – dokud nezměníme KAMPAN_PODPORY.
  * Nová kampaň = nové ID = okno se zase ukáže a zakotvená karta zmizí.
  */
 export const KAMPAN_PODPORY = 'slunecnice-2026-12';
@@ -150,7 +150,9 @@ export default function SupportPopup() {
     const demo = params.get('podpora') === 'demo';
     if (params.get('tema') === 'tma') setDark(true);
     if (!demo && hiddenUntil() > Date.now()) return;
-    if (!demo && jeZakotveno()) return;
+    // na homepage je zakotvená karta pod newsletterem – okno tam už znovu nevyskakuje;
+    // na ostatních stránkách se chová jako dřív (jednou za návštěvu)
+    if (!demo && jeZakotveno() && pathname === '/') return;
 
     // Návštěva = sessionStorage karty. Reload ji záměrně začne znovu.
     const nav = performance.getEntriesByType?.('navigation')[0] as PerformanceNavigationTiming | undefined;

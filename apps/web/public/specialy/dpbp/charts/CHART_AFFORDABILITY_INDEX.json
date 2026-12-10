@@ -1,49 +1,55 @@
 {
- "_source": "[Deloitte Property Index 2025](https://www.deloitte.com/cz-sk/en/Industries/real-estate/research/property-index.html)",
+ "_source": "[Deloitte Property Index 2026, 15. vydání](https://www.deloitte.com/content/dam/assets-zone2/at/de/docs/studien/2026/deloitte-property-index-2026.pdf)",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
  "description": "Dostupnost nového bytu 70 m² ve vybraných evropských metropolích",
  "title": {
-  "text": "Praha je mimo měřítko i proti blízkým metropolím",
-  "subtitle": "Počet hrubých ročních mezd na nový byt 70 m², vybraná evropská města (2025)"
+  "text": "Praha je v Evropě druhá nejméně dostupná",
+  "subtitle": "Počet hrubých ročních mezd na nový byt 70 m², vybraná evropská města z 49 sledovaných (2026)"
  },
  "width": 450,
  "height": 300,
  "data": {
   "values": [
    {
-    "city": "Amsterdam",
-    "value": 15.4,
-    "label": "15,4",
+    "city": "Vlorë",
+    "value": 21.3,
+    "label": "21,3",
     "group": "Evropská špička"
    },
    {
     "city": "Praha",
-    "value": 15.0,
-    "label": "15,0",
+    "value": 16.9,
+    "label": "16,9",
     "group": "Praha"
    },
    {
-    "city": "Bratislava",
-    "value": 13.9,
-    "label": "13,9",
-    "group": "Blízké metropole"
+    "city": "Atény",
+    "value": 16.0,
+    "label": "16,0",
+    "group": "Evropská špička"
    },
    {
-    "city": "Varšava",
-    "value": 9.2,
-    "label": "9,2",
+    "city": "Amsterdam",
+    "value": 14.8,
+    "label": "14,8",
+    "group": "Evropská špička"
+   },
+   {
+    "city": "Bratislava",
+    "value": 13.7,
+    "label": "13,7",
     "group": "Blízké metropole"
    },
    {
     "city": "Berlín",
-    "value": 8.4,
-    "label": "8,4",
+    "value": 9.8,
+    "label": "9,8",
     "group": "Blízké metropole"
    },
    {
-    "city": "Vídeň",
-    "value": 8.1,
-    "label": "8,1",
+    "city": "Varšava",
+    "value": 9.4,
+    "label": "9,4",
     "group": "Blízké metropole"
    }
   ]
@@ -72,12 +78,13 @@
      "type": "nominal",
      "title": null,
      "sort": [
-      "Amsterdam",
+      "Vlorë",
       "Praha",
+      "Atény",
+      "Amsterdam",
       "Bratislava",
-      "Varšava",
       "Berlín",
-      "Vídeň"
+      "Varšava"
      ],
      "axis": {
       "domain": false,
@@ -92,14 +99,16 @@
      "scale": {
       "domain": [
        0,
-       19.5
+       24
       ]
      },
      "axis": {
       "values": [
        0,
        5,
-       10
+       10,
+       15,
+       20
       ],
       "grid": true,
       "gridColor": "#e8e8dc",
@@ -165,12 +174,13 @@
      "field": "city",
      "type": "nominal",
      "sort": [
-      "Amsterdam",
+      "Vlorë",
       "Praha",
+      "Atény",
+      "Amsterdam",
       "Bratislava",
-      "Varšava",
       "Berlín",
-      "Vídeň"
+      "Varšava"
      ]
     },
     "x": {
@@ -179,7 +189,7 @@
      "scale": {
       "domain": [
        0,
-       19.5
+       24
       ]
      }
     },

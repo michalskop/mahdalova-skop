@@ -1,11 +1,11 @@
 {
   "id": "P_ZRIZOVATELU",
-  "number": "2 635",
-  "unit": "",
+  "number": "9",
+  "unit": "z 10",
   "perUnit": "",
-  "label": "Samostatných zřizovatelů škol",
-  "sublabel": "Samostatných zřizovatelů škol",
-  "context": "Extrémní rozdrobenost je brzdou systému. 90 % obcí zřizuje jen jednu školu. Ředitelé jsou přetíženi administrativou místo pedagogického vedení, protože systém postrádá střední článek řízení.",
-  "source": "PAQ Research / MŠMT",
+  "label": "Obcí, které zřizují základní školu, má jedinou",
+  "sublabel": "Obcí, které zřizují základní školu, má jedinou",
+  "context": "Z 2 635 obcí zřizujících základní školu jich 2 356 spravuje jedinou. Malé obce často nemají odborníka na školství a ředitelé zůstávají s administrativou sami. Údaje jsou za školní rok 2022/23.",
+  "source": "PAQ Research, 2022/23",
   "accent": "#de1743"
 }

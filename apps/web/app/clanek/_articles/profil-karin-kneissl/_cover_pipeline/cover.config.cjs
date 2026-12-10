@@ -11,6 +11,6 @@ const STRANA = 'vlevo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se do
 module.exports = kresba(__dirname, {
   strana: STRANA,
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/karin-kneissl.png',
-  barva: 'ametyst',
+  barva: 'purpur',
   zeme: 'Rakousko',
 });

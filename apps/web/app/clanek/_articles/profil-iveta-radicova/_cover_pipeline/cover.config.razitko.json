@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-homepage.jpg",
-      "otisk": "07fa41ec9af9cc17",
+      "otisk": "2479e9307c1c981f",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "a1b0cb93264ca138"
+        "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "7f208e256c0d2cf1"
       },
       "kontrola": {
         "chyby": [],
@@ -17,9 +17,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-og.jpg",
-      "otisk": "ed74367490809d54",
+      "otisk": "69daedea6f7747fb",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "a1b0cb93264ca138"
+        "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "7f208e256c0d2cf1"
       },
       "kontrola": {
         "chyby": [],
@@ -30,9 +30,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-square.jpg",
-      "otisk": "c2d5e81c01f50c7b",
+      "otisk": "dfda4a55624e465e",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "a1b0cb93264ca138"
+        "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "7f208e256c0d2cf1"
       },
       "kontrola": {
         "chyby": [],
@@ -43,9 +43,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-instagram.jpg",
-      "otisk": "c1c6eece3f68b314",
+      "otisk": "e71dc2b5aec134fe",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "a1b0cb93264ca138"
+        "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "7f208e256c0d2cf1"
       },
       "kontrola": {
         "chyby": [],
@@ -56,20 +56,22 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-story.jpg",
-      "otisk": "26c1416d6e6e2277",
+      "otisk": "f29537dd7cbcb81d",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "a1b0cb93264ca138"
+        "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "7f208e256c0d2cf1"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-01T18:13:23.035Z",
+  "vyrenderovano": "2026-12-07T07:32:47.775Z",
   "clanek": "apps/web/app/clanek/_articles/profil-iveta-radicova/index.md",
   "titulekClanku": "Spojila pomoc eurozóně s důvěrou své vládě. Vlastní koalice ji nechala padnout",
   "texty": {
