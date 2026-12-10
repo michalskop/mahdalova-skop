@@ -7,7 +7,7 @@ import s from './ListaDne.module.css';
 // NÁHLED faceliftu „DataTimes“ – lišta dne v3 (Kateřina 10. 12. 2026):
 // klidná, bez vteřin. Vlevo datum a čas (HH:MM, mění se jednou za minutu),
 // uprostřed průběh dne v návrzích k výběru (varianta / ?lista=):
-//   'kolecka' – 24 koleček, v aktuální hodině od středu přibývá výseč (výchozí)
+//   'kolecka' – 24 koleček, v aktuální hodině od středu přibývá výseč
 //   'ctverce' – 24 čtverečků se zaoblenými rohy, uplynulé hodiny vyplněné,
 //               aktuální se plní zdola podle minut
 //   'pruh'    – tenký pruh přes celý den s jemnými ryskami 6 / 12 / 18
@@ -17,7 +17,7 @@ import s from './ListaDne.module.css';
 //               obzorem během 24 hodin jako křivka „oblohy“, nad obzorem
 //               vyplněná, tečka = teď; pod ní délka dne, rozdíl proti
 //               včerejšku a počet dní do slunovratu
-//   'trajektorie' – jen dráha slunce; datum, počasí a svátek se ukážou až po
+//   'trajektorie' (výchozí) – jen dráha slunce; datum, počasí a svátek se ukážou až po
 //               najetí myší (na mobilu po ťuknutí) jako rozšíření štítku s časem
 //   'obzor'   – jako slunovrat, ale údaje sedí účařím na myšleném prodloužení
 //               linky obzoru a pás je podmalovaný béžovou jako Další články
@@ -297,7 +297,7 @@ function Slunovrat({ tMin, y, m, d, vychod, zapad, detail }: { tMin: number; y: 
 
 export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
   const [ted, setTed] = useState<Date | null>(null);
-  const [v, setV] = useState<VariantaListy>(varianta ?? 'kolecka');
+  const [v, setV] = useState<VariantaListy>(varianta ?? 'trajektorie');
   const [pocasi, setPocasi] = useState<{ t: number; kod: number; den: boolean } | null>(null);
 
   useEffect(() => {
