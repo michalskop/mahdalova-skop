@@ -120,7 +120,7 @@ export default async function HomePage() {
       <Container size="lg" bg="background.2" maw="1200px" w="100%" p={0} m="0 auto">
         {dt ? <HeroTitle /> : null}
         {dt ? <ListaDne /> : null}
-        <TopVox articles={art(articles)} topics={dt ? [] : topics}
+        <TopVox articles={withLead(art(articles))} topics={dt ? [] : topics}
           newsletterUrl={dt ? 'https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088' : undefined} />
         <SpecialsHero sectionLink="/specialy" variant="ny" />
         {/* 'datatimes': newsletter je kompaktní karta v pravém sloupci nahoře, ne široký pás */}

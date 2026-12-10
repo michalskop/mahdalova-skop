@@ -4,25 +4,15 @@ import type { Article } from '@/components/common/getArticles';
 import { fixCzechTypography } from '@/lib/remark-czech-typography';
 import { normalizeAuthor, splitAuthors } from '@/utils/authorUtils';
 import NewsletterBox from './NewsletterBox';
+import LicovaniSloupcu from './LicovaniSloupcu';
 import s from './vox.module.css';
 
 // NÁHLED faceliftu „Voxpot inspirace“ (Kateřina 10. 12. 2026): horní blok titulky
-// bez nadpisu. Řádek nejčastějších témat, hlavní článek (titulek a perex nad
-// obrázkem), dva menší vedle, béžový sloupec s dalšími texty a řada tří karet.
-// Na coverech žádné štítky; téma je obrysový štítek nad titulkem, vpravo datum.
+// bez nadpisu. Hlavní článek, dva menší vedle, béžový sloupec s dalšími texty
+// a řada tří karet. Každá karta: obrázek → titulek → téma, autor/ka, doba čtení → perex.
+// Na coverech žádné štítky.
 
-const datum = (d: string) => new Date(d).toLocaleDateString('cs-CZ');
 const href = (a: Article) => a.href || `/clanek/${a.slug}`;
-
-function Meta({ a }: { a: Article }) {
-  const t = a.tags?.[0];
-  return (
-    <div className={s.meta}>
-      {t ? <Link href={`/tag/${normalizeTag(t)}`} className={s.chip}>{t}</Link> : <span />}
-      <span className={s.date}>{datum(a.date)}</span>
-    </div>
-  );
-}
 
 /** Štítek tématu v zaobleném rámečku. */
 function Tema({ a }: { a: Article }) {
@@ -58,7 +48,25 @@ const Title = ({ a }: { a: Article }) => (
   <h3 className={s.title}><Link href={href(a)}>{fixCzechTypography(a.title)}</Link></h3>
 );
 
-export default function TopVox({ articles, topics, newsletterUrl }: { articles: Article[]; topics: string[]; newsletterUrl?: string }) {
+function Karta({ a, className, hlavni }: { a: Article & { leadText?: string }; className: string; hlavni?: boolean }) {
+  // hlavní karta: za perex navazující text z těla, LicovaniSloupcu ho zkrátí na výšku sloupce vedle
+  const perex = hlavni && a.leadText ? `${a.excerpt ?? ''} ${a.leadText}` : a.excerpt;
+  return (
+    <article className={className}>
+      <Img a={a} />
+      {hlavni
+        ? <h2 className={s.title}><Link href={href(a)}>{fixCzechTypography(a.title)}</Link></h2>
+        : <Title a={a} />}
+      <div className={s.metaPod}>
+        <Tema a={a} />
+        <span className={s.by}><Autori author={a.author} />{a.readingTime ? ` · ${a.readingTime} min čtení` : ''}</span>
+      </div>
+      {perex ? <p className={s.excerpt} data-lead-excerpt={hlavni ? '' : undefined}>{fixCzechTypography(perex)}</p> : null}
+    </article>
+  );
+}
+
+export default function TopVox({ articles, topics, newsletterUrl }: { articles: (Article & { leadText?: string })[]; topics: string[]; newsletterUrl?: string }) {
   if (!articles.length) return null;
   const [lead, ...rest] = articles;
   const mid = rest.slice(0, 2);
@@ -74,40 +82,19 @@ export default function TopVox({ articles, topics, newsletterUrl }: { articles: 
       ) : null}
 
       <div className={s.grid}>
-        {/* hlavní článek: titulek → perex → štítek tématu, autoři (odkaz) a doba čtení → obrázek */}
-        <article className={s.lead}>
-          <h2 className={s.title}><Link href={href(lead)}>{fixCzechTypography(lead.title)}</Link></h2>
-          {lead.excerpt ? <p className={s.excerpt}>{fixCzechTypography(lead.excerpt)}</p> : null}
-          <div className={s.metaPod}>
-            <Tema a={lead} />
-            <span className={s.by}><Autori author={lead.author} />{lead.readingTime ? ` · ${lead.readingTime} min čtení` : ''}</span>
-          </div>
-          <Img a={lead} />
-        </article>
+        {/* všechny karty stejně (Kateřina 10. 12. 2026): obrázek → titulek → štítek tématu,
+            autor/ka (odkaz) a doba čtení → perex; perex různě dlouhý podle velikosti karty,
+            aby sloupce dole lícovaly (hlavní nejdelší, menší kratší) */}
+        <Karta a={lead} className={s.lead} hlavni />
 
-        <div className={s.mid}>
-          {mid.map((a) => (
-            // vedlejší: titulek → obrázek → štítek tématu a datum
-            <article key={a.slug} className={s.item}>
-              <Title a={a} />
-              <Img a={a} />
-              <div className={s.metaPod}>
-                <Tema a={a} />
-                <span className={s.date}>{datum(a.date)}</span>
-              </div>
-            </article>
-          ))}
+        <LicovaniSloupcu />
+        <div className={s.mid} data-mid-col="">
+          {mid.map((a) => <Karta key={a.slug} a={a} className={s.item} />)}
         </div>
 
         {row.length ? (
           <div className={s.row}>
-            {row.map((a) => (
-              <article key={a.slug} className={s.item}>
-                <Img a={a} />
-                <Meta a={a} />
-                <Title a={a} />
-              </article>
-            ))}
+            {row.map((a) => <Karta key={a.slug} a={a} className={s.item} />)}
           </div>
         ) : null}
 
