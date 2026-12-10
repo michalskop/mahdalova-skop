@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type Ref } from 'react';
 import { usePathname } from 'next/navigation';
 import classes from './SupportPopup.module.css';
 
@@ -90,7 +90,7 @@ export function buildFlower(compact: boolean, emptyAtDeg?: number) {
     return { i, f: p.f, x: p.x, y: p.y, size: 2.7 + 1.4 * Math.sqrt(p.f) };
   });
   const empty = place(DOTS);
-  return { dots, empty: { x: empty.x, y: empty.y, size: 4.2 } };
+  return { dots, empty: { x: empty.x, y: empty.y, size: 3.4 } };
 }
 
 /* ---- ukládání ------------------------------------------------------------ */
@@ -127,7 +127,6 @@ export default function SupportPopup() {
   const [dark, setDark] = useState(false);
   const shownRef = useRef(false);
   const dialogRef = useRef<HTMLElement>(null);
-  const ctaRef = useRef<HTMLAnchorElement>(null);
   const lastFocus = useRef<HTMLElement | null>(null);
 
   const [compact, setCompact] = useState(
@@ -205,9 +204,6 @@ export default function SupportPopup() {
 
   if (skipped || !open) return null;
 
-  const emptyLeft = ((flower.empty.x + HALF) / (2 * HALF)) * 100;
-  const emptyTop = ((flower.empty.y + HALF) / (2 * HALF)) * 100;
-
   return (
     <div
       className={classes.backdrop}
@@ -217,54 +213,88 @@ export default function SupportPopup() {
         close();
       }}
     >
-      <section
-        className={`${classes.card} ${dark ? classes.dark : ''}`}
-        role="dialog"
-        ref={dialogRef}
-        tabIndex={-1}
-        aria-modal="true"
-        aria-labelledby="dt-support-title"
+      <SlunecniceKarta
+        flower={flower}
+        dark={dark}
+        cardRef={dialogRef}
+        onCta={() => {
+          hideFor(HIDE_AFTER_CLICK_DAYS);
+          track('kliknuto');
+          setOpen(false);
+          zakotvit();
+        }}
+      />
+    </div>
+  );
+}
+
+/* ---- karta: jedna pro vyskakovací okno i pro zakotvenou verzi pod newsletterem ---- */
+
+type Flower = ReturnType<typeof buildFlower>;
+
+export function SlunecniceKarta({
+  flower,
+  dark = false,
+  kotva = false,
+  cardRef,
+  onCta,
+}: {
+  flower: Flower;
+  dark?: boolean;
+  /** zakotvená karta pod newsletterem: stejný obsah i rozložení, jen roztažené do čtverce (bez křížku, není to dialog) */
+  kotva?: boolean;
+  cardRef?: Ref<HTMLElement>;
+  onCta?: () => void;
+}) {
+  const emptyLeft = ((flower.empty.x + HALF) / (2 * HALF)) * 100;
+  const emptyTop = ((flower.empty.y + HALF) / (2 * HALF)) * 100;
+  const titleId = kotva ? 'dt-support-title-kotva' : 'dt-support-title';
+  const Tag = kotva ? 'aside' : 'section';
+  const TitleTag = kotva ? 'p' : 'h2';
+
+  return (
+      <Tag
+        className={`${classes.card} ${dark ? classes.dark : ''} ${kotva ? classes.kotva : ''}`}
+        ref={cardRef as Ref<HTMLElement & HTMLDivElement>}
+        {...(kotva
+          ? { 'aria-label': 'Podpořte DataTimes' }
+          : { role: 'dialog', tabIndex: -1, 'aria-modal': true, 'aria-labelledby': titleId })}
       >
-        <button type="button" className={classes.close} aria-label="Zavřít">
-          <svg viewBox="0 0 14 14" width="14" height="14" className={classes.closeIcon} aria-hidden="true">
-            <path d="M1.5 1.5l11 11M12.5 1.5l-11 11" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
-          </svg>
-        </button>
+        {kotva ? null : (
+          <button type="button" className={classes.close} aria-label="Zavřít">
+            <svg viewBox="0 0 14 14" width="14" height="14" className={classes.closeIcon} aria-hidden="true">
+              <path d="M1.5 1.5l11 11M12.5 1.5l-11 11" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
+            </svg>
+          </button>
+        )}
 
         <div className={classes.copy}>
           <p className={classes.kicker} aria-label="DataTimes.cz">
             <span className={classes.kickerCap}>D</span>ata<span className={classes.kickerCap}>T</span>imes.cz
           </p>
-          <h2 id="dt-support-title" className={classes.title}>
+          <TitleTag id={titleId} className={classes.title}>
             <span className={classes.titleLine}>Za každým číslem je příběh</span>
             <span className={`${classes.titleLine} ${classes.titleAccent}`}>Pomozte nám ho vyprávět</span>
-          </h2>
+          </TitleTag>
           <p className={classes.text}>
-            V DataTimes propojujeme data a souvislosti. Aby bylo jasnější a srozumitelnější, co se kolem nás
-            děje <span style={{ whiteSpace: 'nowrap' }}>– a co</span> to znamená pro životy nás všech.
+            {/* řádkování v okně podle Kateřiny (10. 12. 2026); v zakotvené kartě se zlomy schovají (.zlom) */}
+            V DataTimes propojujeme data a souvislosti.{' '}
+            <br className={classes.zlom} />
+            Aby bylo jasnější a srozumitelnější,{' '}
+            <br className={classes.zlom} />
+            co se kolem nás děje a co to znamená{' '}
+            <br className={classes.zlom} />
+            pro životy nás všech.
           </p>
           <p className={classes.text}>
-            Vaše podpora nám dává čas ověřovat, hledat souvislosti a zpracovávat témata do hloubky.
+            Vaše podpora nám dává čas ověřovat, hledat souvislosti a zpracovávat témata do hloubky.
           </p>
           <div className={classes.actions}>
-            <a
-              ref={ctaRef}
-              className={classes.cta}
-              href={STRIPE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => {
-                hideFor(HIDE_AFTER_CLICK_DAYS);
-                track('kliknuto');
-                setOpen(false);
-                zakotvit();
-              }}
-            >
+            <a className={classes.cta} href={STRIPE_URL} target="_blank" rel="noopener noreferrer" onClick={onCta}>
               Podpořím DataTimes
             </a>
           </div>
         </div>
-
         <div className={classes.flowerWrap} aria-hidden="true">
           <div className={classes.flower}>
             <svg viewBox={`${-HALF} ${-HALF} ${2 * HALF} ${2 * HALF}`} className={classes.svg}>
@@ -285,7 +315,7 @@ export default function SupportPopup() {
                 cy={flower.empty.y.toFixed(2)}
                 r={flower.empty.size}
                 fill="none"
-                strokeWidth="2"
+                strokeWidth="1.8"
               />
             </svg>
             <span className={classes.callout} style={{ left: `${emptyLeft}%`, top: `${emptyTop}%` }}>
@@ -331,6 +361,27 @@ export default function SupportPopup() {
                   strokeLinejoin="round"
                 />
               </svg>
+              {/* Zakotvená karta: popisek vlevo od tečky, šipka z něj obloučkem nahoru a shora dopadá na tečku (hrot souměrný, ±32°). */}
+              <svg viewBox="-66 -34 58 48" className={`${classes.arrow} ${classes.arrowKotva}`}>
+                <path
+                  className={classes.arrowLine}
+                  pathLength={1}
+                  d="M-62 8 C -60 -22, -28 -28, -17 -17 L -11.3 -11.3"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                />
+                <path
+                  className={classes.arrowHead}
+                  d="M-13.1 -19.1 L-11.3 -11.3 L-19.1 -13.1"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
               <span className={classes.emptyLabel}>
                 Zde bude
                 <br />
@@ -339,7 +390,6 @@ export default function SupportPopup() {
             </span>
           </div>
         </div>
-      </section>
-    </div>
+      </Tag>
   );
 }

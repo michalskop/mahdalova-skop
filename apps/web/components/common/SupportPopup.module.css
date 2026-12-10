@@ -22,7 +22,7 @@
   --accent: var(--mantine-color-brand-6);
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
   width: min(780px, 100%);
   min-height: 520px;
   overflow: hidden;
@@ -92,7 +92,7 @@
 .text {
   margin: 0 0 10px;
   font-family: var(--mantine-font-family);
-  font-size: 20px;
+  font-size: 19px;
   line-height: 1.5;
 }
 
@@ -172,7 +172,7 @@
 
 .flower {
   position: absolute;
-  right: -30%;
+  right: -40%;
   bottom: -42%;
   width: 165%;
   aspect-ratio: 1;
@@ -227,7 +227,8 @@
   height: 72px;
 }
 
-.arrowNarrow {
+.arrowNarrow,
+.arrowKotva {
   display: none;
 }
 
@@ -268,7 +269,7 @@
 
 @keyframes pulse {
   0%, 100% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.28); opacity: 0.55; }
+  50% { transform: scale(1.22); opacity: 0.55; }
 }
 
 @keyframes fadeIn {
@@ -339,6 +340,11 @@
     font-size: 17.5px;
   }
 
+  /* na úzkém displeji by se řádky z desktopu lámaly ještě jednou – text teče volně */
+  .zlom {
+    display: none;
+  }
+
   .cta {
     padding: 16px 26px;
     font-size: 19px;
@@ -379,4 +385,99 @@
   .emptyRing {
     animation: none;
   }
+}
+
+/* ---- zakotvená karta pod newsletterem (KampanPodpora) ---------------------
+   Táž karta jako okno, jen „popotažená“ do formátu na výšku (4 : 5, držák .kp ve vox.module.css):
+   text přes celou šíři nahoře, tlačítko dole vlevo, slunečnice vykukuje z pravého dolního rohu
+   (vlevo ztlumená maskou jako v okně), popisek „Zde bude další díl“ vlevo od prázdné tečky.
+   Velikosti rostou s šířkou karty (cqw), takže sedí i na tabletu nebo v jiném formátu.
+   Pravidla stojí za mobilním blokem a mají dvě třídy, takže vždy přebijí mobilní „spodní list“ okna. */
+.card.kotva {
+  display: block;
+  width: 100%;
+  max-width: none;
+  min-height: 0;
+  height: 100%;
+  margin: 0;
+  container-type: inline-size;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.kotva .copy {
+  height: 100%;
+  justify-content: flex-start;
+  padding: clamp(18px, 6.4cqw, 34px);
+}
+
+.kotva .kicker {
+  margin-bottom: 1.4em;
+  font-size: clamp(12px, 3.8cqw, 18px);
+}
+
+.kotva .title {
+  margin-bottom: 0.6em;
+  font-size: clamp(18px, 6.1cqw, 34px);
+}
+
+.kotva .text {
+  margin-bottom: 0.45em;
+  max-width: 34em;
+  font-size: clamp(13px, 4.1cqw, 19px);
+  line-height: 1.42;
+}
+
+.kotva .zlom {
+  display: none;
+}
+
+.kotva .actions {
+  margin-top: auto;
+}
+
+.kotva .cta {
+  padding: 0.75em 1.3em;
+  font-size: clamp(14px, 4.3cqw, 20px);
+}
+
+.kotva .flowerWrap {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  height: auto;
+  min-height: 0;
+  pointer-events: none;
+}
+
+/* střed květu u pravého dolního rohu; prázdná tečka (úhel -125°) vlevo nahoře na jeho okraji */
+.kotva .flower {
+  top: auto;
+  right: -50%;
+  bottom: -50%;
+  width: 100%;
+}
+
+.kotva .svg {
+  -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.22) 0%, #000 32%);
+  mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.22) 0%, #000 32%);
+}
+
+.kotva .arrowWide,
+.kotva .arrowNarrow {
+  display: none;
+}
+
+.kotva .arrowKotva {
+  display: block;
+  left: -66px;
+  top: -34px;
+  width: 58px;
+  height: 48px;
+}
+
+.kotva .emptyLabel {
+  transform: translate(calc(-100% - 68px), calc(12px - 50%));
+  font-size: clamp(14px, 4.3cqw, 20px);
+  text-align: right;
 }
