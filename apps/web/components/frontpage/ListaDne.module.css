@@ -3,7 +3,7 @@
   --ink: var(--mantine-color-brandNavy-9);
   --muted: #6b665c;
   --bezPrazdna: var(--mantine-color-background-4);   /* #eeeae2 */
-  --bezPlna: var(--mantine-color-brandChocolate-2);  /* #d4b89e */
+  --bezPlna: var(--mantine-color-background-7);      /* #d4d4c8 – béžová z řady pozadí */
   display: grid;
   grid-template-columns: auto minmax(160px, 334px) minmax(0, 1fr);
   align-items: center;
@@ -17,7 +17,7 @@
   color: var(--ink);
 }
 
-.datum { display: flex; align-items: baseline; gap: 12px; white-space: nowrap; }
+.datum { display: flex; align-items: center; gap: 12px; white-space: nowrap; line-height: 20px; }
 .den { font-weight: 500; }
 .cas { font-variant-numeric: tabular-nums; color: var(--muted); }
 
@@ -39,14 +39,15 @@
 .obloukPrazdny { fill: none; stroke: var(--mantine-color-background-7); stroke-width: 1.6; stroke-dasharray: 0.5 5; stroke-linecap: round; }
 .obloukPlny { fill: none; stroke: var(--bezPlna); stroke-width: 2; stroke-linecap: round; }
 .obzorLinka { stroke: #e2ddd0; stroke-width: 1; }
-.slunicko { fill: var(--mantine-color-brandChocolate-3); stroke: var(--mantine-color-background-1); stroke-width: 2; }
-.mesic { fill: var(--mantine-color-brandChocolate-3); }
+.slunicko { fill: var(--mantine-color-background-9); stroke: var(--mantine-color-background-1); stroke-width: 2.5; }
+.mesic { fill: var(--mantine-color-background-9); }
 
 /* vpravo */
 .vpravo { display: flex; align-items: center; justify-content: flex-end; gap: 18px; white-space: nowrap; color: var(--muted); }
-.udaj { display: inline-flex; align-items: center; gap: 5px; font-variant-numeric: tabular-nums; }
-.ikona { width: 20px; height: 20px; color: var(--ink); opacity: 0.7; }
-.svatek { padding-left: 18px; border-left: 1px solid #e2ddd0; overflow: hidden; text-overflow: ellipsis; }
+/* text, časy i ikonky v jedné rovině: řádek 20 px, ikonka 20 px vycentrovaná */
+.udaj { display: inline-flex; align-items: center; gap: 4px; height: 22px; line-height: 22px; font-variant-numeric: tabular-nums; }
+.ikona { width: 22px; height: 22px; flex: none; display: block; color: var(--ink); opacity: 0.85; }
+.svatek { line-height: 20px; padding-left: 18px; border-left: 1px solid #e2ddd0; overflow: hidden; text-overflow: ellipsis; }
 .svatek strong { color: var(--ink); font-weight: 600; }
 
 /* tablet: průběh dne na vlastní řádek přes celou šíři */
