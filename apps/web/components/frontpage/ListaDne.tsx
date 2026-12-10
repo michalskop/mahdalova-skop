@@ -267,6 +267,7 @@ function Slunovrat({ tMin, y, m, d, vychod, zapad }: { tMin: number; y: number; 
     <div className={s.slunovrat}>
       <svg className={s.obloha} viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" role="img"
         aria-label={`Výška slunce nad obzorem během dne, den trvá ${hMin(dnes)}`}>
+        <title>{`Den trvá ${hMin(dnes)}, ${popisDne(y, m, d)}`}</title>
         <defs>
           <clipPath id="nadObzorem"><rect x="0" y="0" width={W} height={obzor} /></clipPath>
         </defs>
@@ -279,8 +280,8 @@ function Slunovrat({ tMin, y, m, d, vychod, zapad }: { tMin: number; y: number; 
         <path d={minule} className={s.krivkaMinula} vectorEffect="non-scaling-stroke" />
       </svg>
       {/* tečka zvlášť (HTML), aby se při roztažení SVG nedeformovala do elipsy */}
-      {/* po najetí myši (na mobilu po ťuknutí) ukáže nad sebou aktuální čas */}
-      <span className={s.tecka} style={{ left: `${(tMin / 1440) * 100}%`, top: `${Y(tMin)}px` }} tabIndex={0}
+      {/* tečka nese trvale aktuální čas (štítek v nejtmavší béžové) */}
+      <span className={s.tecka} style={{ left: `${(tMin / 1440) * 100}%`, top: `${Y(tMin)}px` }}
         aria-label={`Teď je ${Math.floor(tMin / 60)}:${String(tMin % 60).padStart(2, '0')}`}>
         <span className={s.teckaCas}>{Math.floor(tMin / 60)}:{String(tMin % 60).padStart(2, '0')}</span>
       </span>
@@ -329,11 +330,12 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
   const tMin = p.h * 60 + p.min;
 
   return (
-    <div className={s.lista}>
-      <div className={s.datum}>
+    <div className={`${s.lista} ${v === 'slunovrat' ? s.listaSlunovrat : ''}`}>
+      {/* slunovrat: vlevo nic – čas je u tečky na křivce, datum vpravo */}
+      {v === 'slunovrat' ? null : <div className={s.datum}>
         <span className={s.den}>{datum.charAt(0).toUpperCase() + datum.slice(1)}</span>
         <span className={s.cas}>{String(p.h).padStart(2, '0')}:{String(p.min).padStart(2, '0')}</span>
-      </div>
+      </div>}
 
       <div className={s.stred}>
         {v === 'kolecka' ? <Kolecka h={p.h} min={p.min} /> : null}
@@ -345,10 +347,8 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
 
       <div className={s.vpravo}>
         {v === 'slunovrat' ? (
-          // slunovrat: východ/západ jsou u křivky, tady jen délka dne (detail v popisku)
-          <span className={`${s.udaj} ${s.delka}`} title={`Den ${popisDne(p.y, p.m, p.d)}`}>
-            <span className={s.delkaText}>Den trvá&nbsp;</span><strong>{hMin(delkaDne(p.y, p.m, p.d))}</strong>
-          </span>
+          // slunovrat: vpravo datum, počasí, teplota, svátek (délka dne je v popisku křivky)
+          <span className={`${s.udaj} ${s.datumVpravo}`}>{datum.charAt(0).toUpperCase() + datum.slice(1)}</span>
         ) : (
           <>
             <span className={s.udaj} title="Východ slunce v Praze"><Slunce title="Východ slunce" /><Sipka nahoru />{hhmm(vychod)}</span>
