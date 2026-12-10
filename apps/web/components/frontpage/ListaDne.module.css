@@ -51,11 +51,9 @@
 
 /* varianta „slunovrat“ (podle Solstice): křivka výšky slunce přes 24 h */
 .slunovrat { position: relative; width: 100%; }
-.obloha { display: block; width: 100%; height: 52px; overflow: visible; }
+.obloha { display: block; width: 100%; height: 26px; overflow: visible; }
 .svetlo { fill: var(--bezPrazdna); }
 .obzor { stroke: var(--bezPlna); stroke-width: 1; }
-.krivka { fill: none; stroke: var(--mantine-color-background-8); stroke-width: 1.5; stroke-dasharray: 1.5 4; stroke-linecap: round; }
-.leto { fill: none; stroke: var(--bezPlna); stroke-width: 1; stroke-dasharray: 4 4; }
 .krivkaMinula { fill: none; stroke: var(--mantine-color-background-9); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .tecka { position: absolute; width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; border-radius: 50%;
   background: var(--mantine-color-brandYellow-6); /* sytá žlutá = slunce */ box-shadow: 0 0 0 2.5px var(--mantine-color-background-1); }
@@ -66,8 +64,9 @@
 /* slunovrat: vlevo nic, nahoře vpravo datum · počasí · teplota · svátek, pod tím křivka;
    nahoře místo pro štítek s časem, když je slunce vysoko (léto) */
 .listaSlunovrat .vpravo { grid-column: 1 / -1; grid-row: 1; }
-.listaSlunovrat .stred { grid-row: 2; padding-top: 14px; }
-.datumVpravo { color: var(--ink); font-weight: 500; }
+.listaSlunovrat { row-gap: 2px; }
+.listaSlunovrat .stred { grid-row: 2; padding: 12px 0 2px; }
+.datumVpravo { color: var(--ink); font-weight: 500; padding-right: 18px; border-right: 1px solid #e2ddd0; } /* oddělovník jako před svátkem */
 .casObzor { position: absolute; margin-left: 6px; font-size: 11.5px; line-height: 14px; color: var(--muted);
   font-variant-numeric: tabular-nums; white-space: nowrap; pointer-events: auto; }
 .casVychod { margin-left: -6px; transform: translateX(-100%); }
@@ -92,4 +91,5 @@
   .stred { grid-row: auto; }
   .vpravo { justify-content: space-between; gap: 10px; }
   .svatek { padding-left: 10px; }
+  .datumVpravo { padding-right: 10px; }
 }

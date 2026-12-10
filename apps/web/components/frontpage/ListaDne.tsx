@@ -252,14 +252,11 @@ function Slunovrat({ tMin, y, m, d, vychod, zapad }: { tMin: number; y: number; 
   // výška slunce nad obzorem (°) v minutě dne
   const vyskaPri = (sd: number) => (t: number) => Math.asin(Math.sin(PRAHA.lat * rad) * sd + Math.cos(PRAHA.lat * rad) * Math.cos(Math.asin(sd)) * Math.cos(((t - nMin) / 4) * rad)) / rad;
   const vyska = vyskaPri(sinD);
-  // pro srovnání (jako v Solstice) i nejdelší den roku: sklon 23,44° → sinD letního slunovratu
-  const vyskaLeto = vyskaPri(Math.sin(23.44 * rad));
-  const W = 1000, H = 52, obzor = 28, k = 24 / 64; // 64° ≈ nejvýš v červnu → 24 px nad obzorem
+  const W = 1000, H = 26, obzor = 24, k = 22 / 64; // kompaktně: jen část nad obzorem, 64° ≈ nejvýš v červnu → 22 px
   const X = (t: number) => (t / 1440) * W;
   const Y = (t: number) => obzor - vyska(t) * k;
   const body = Array.from({ length: 97 }, (_, i) => i * 15);
   const krivka = body.map((t, i) => `${i ? 'L' : 'M'}${X(t).toFixed(1)} ${Y(t).toFixed(2)}`).join(' ');
-  const leto = body.map((t, i) => `${i ? 'L' : 'M'}${X(t).toFixed(1)} ${(obzor - vyskaLeto(t) * k).toFixed(2)}`).join(' ');
   const minule = body.filter((t) => t <= tMin).concat(tMin).map((t, i) => `${i ? 'L' : 'M'}${X(t).toFixed(1)} ${Y(t).toFixed(2)}`).join(' ');
   const dnes = delkaDne(y, m, d);
   const vX = (minutyDne(vychod) / 1440) * 100, zX = (minutyDne(zapad) / 1440) * 100;
@@ -274,14 +271,11 @@ function Slunovrat({ tMin, y, m, d, vychod, zapad }: { tMin: number; y: number; 
         {/* světlo dne: plocha mezi křivkou a obzorem, jen nad obzorem */}
         <path d={`${krivka} L${W} ${obzor} L0 ${obzor} Z`} className={s.svetlo} clipPath="url(#nadObzorem)" />
         <line x1={0} y1={obzor} x2={W} y2={obzor} className={s.obzor} vectorEffect="non-scaling-stroke" />
-        {[6, 12, 18].map((h) => <line key={h} x1={X(h * 60)} x2={X(h * 60)} y1={obzor - 3} y2={obzor + 3} className={s.obzor} vectorEffect="non-scaling-stroke" />)}
-        <path d={leto} className={s.leto} clipPath="url(#nadObzorem)" vectorEffect="non-scaling-stroke"><title>Nejdelší den roku (letní slunovrat)</title></path>
-        <path d={krivka} className={s.krivka} vectorEffect="non-scaling-stroke" />
-        <path d={minule} className={s.krivkaMinula} vectorEffect="non-scaling-stroke" />
+        <path d={minule} className={s.krivkaMinula} clipPath="url(#nadObzorem)" vectorEffect="non-scaling-stroke" />
       </svg>
       {/* tečka zvlášť (HTML), aby se při roztažení SVG nedeformovala do elipsy */}
       {/* tečka nese trvale aktuální čas (štítek v nejtmavší béžové) */}
-      <span className={s.tecka} style={{ left: `${(tMin / 1440) * 100}%`, top: `${Y(tMin)}px` }}
+      <span className={s.tecka} style={{ left: `${(tMin / 1440) * 100}%`, top: `${Math.min(Y(tMin), obzor)}px` }}
         aria-label={`Teď je ${Math.floor(tMin / 60)}:${String(tMin % 60).padStart(2, '0')}`}>
         <span className={s.teckaCas}>{Math.floor(tMin / 60)}:{String(tMin % 60).padStart(2, '0')}</span>
       </span>
