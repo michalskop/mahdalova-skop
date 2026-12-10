@@ -63,19 +63,20 @@ function Ikona({ title, children }: { title: string; children: React.ReactNode }
     </svg>
   );
 }
-// Východ / západ: čistý půlkruh slunce a vedle šipka, oba stejně vysoké (6,5)
+// Východ / západ: čistý půlkruh slunce se třemi paprsky a vedle šipka stejně vysoká jako sluníčko i s paprsky (y 2–13)
 // na společné základně y = 13 (Kateřina 10. 12. 2026: paprsky se v malém ztrácely).
 const Slunce = ({ title }: { title: string }) => (
   <svg className={s.slunce} viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5"
     strokeLinejoin="round" role="img" aria-label={title}>
     <title>{title}</title>
-    <path d="M1.5 13a6.5 6.5 0 0 1 13 0Z" />
+    <path d="M2.5 13a5.5 5.5 0 0 1 11 0Z" />
+    <path d="M8 2v2.4M3.4 4.3l1.6 1.6M12.6 4.3 11 5.9" strokeLinecap="round" />
   </svg>
 );
 const Sipka = ({ nahoru }: { nahoru: boolean }) => (
   <svg className={s.sipka} viewBox="0 0 10 16" fill="none" stroke="currentColor" strokeWidth="1.5"
     strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    {nahoru ? <path d="M5 13V6.5M2.7 8.8 5 6.5l2.3 2.3" /> : <path d="M5 6.5V13M2.7 10.7 5 13l2.3-2.3" />}
+    {nahoru ? <path d="M5 13V2M2.4 4.6 5 2l2.6 2.6" /> : <path d="M5 2v11M2.4 10.4 5 13l2.6-2.6" />}
   </svg>
 );
 /** Jmeniny: kytička bez stonku (místo „Svátek má…“, ať nevzniká „Svátek má Nový rok“).
