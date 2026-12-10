@@ -91,5 +91,8 @@
   .stred { grid-row: auto; }
   .vpravo { justify-content: space-between; gap: 10px; }
   .svatek { padding-left: 10px; }
-  .datumVpravo { padding-right: 10px; }
+  /* slunovrat na užších šířkách: datum vlevo, počasí a svátek pohromadě vpravo
+     (space-between by počasí odsunulo doprostřed); za datem čára netřeba, dělí to volné místo */
+  .listaSlunovrat .vpravo { justify-content: flex-end; column-gap: 14px; }
+  .datumVpravo { margin-right: auto; padding-right: 0; border-right: 0; }
 }
