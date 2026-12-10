@@ -450,12 +450,14 @@
   pointer-events: none;
 }
 
-/* střed květu u pravého dolního rohu; prázdná tečka (úhel -125°) vlevo nahoře na jeho okraji */
+/* Střed květu v pravém dolním rohu, poloměr teček 58 % šířky karty: květ vyplní celý volný
+   kout pod textem. Prázdná tečka (úhel -125°) leží těsně pod posledním odstavcem, popisek vlevo
+   od ní. Vše v cqw (šířka karty), takže při jiné šířce se kompozice jen zvětší/zmenší. */
 .kotva .flower {
   top: auto;
-  right: -50%;
-  bottom: -50%;
-  width: 100%;
+  right: -55cqw;
+  bottom: -69cqw;
+  width: 124.5cqw;
 }
 
 .kotva .svg {

@@ -278,9 +278,9 @@ export function SlunecniceKarta({
           </TitleTag>
           <p className={classes.text}>
             {/* řádkování v okně podle Kateřiny (10. 12. 2026); v zakotvené kartě se zlomy schovají (.zlom) */}
-            V DataTimes propojujeme data a souvislosti.{' '}
+            V DataTimes propojujeme data a souvislosti,{' '}
             <br className={classes.zlom} />
-            Aby bylo jasnější a srozumitelnější,{' '}
+            aby bylo jasnější a srozumitelnější,{' '}
             <br className={classes.zlom} />
             co se kolem nás děje a co to znamená{' '}
             <br className={classes.zlom} />
