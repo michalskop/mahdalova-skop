@@ -5,7 +5,7 @@ import ProfilyKarta from '@/components/specialy/profily/ProfilyKarta';
 import { Box, Group, Stack, Title, Paper } from '@mantine/core';
 import { useState, useRef, useEffect, useLayoutEffect, useCallback } from 'react';
 import { Arrow } from '@repo/ui/components/Arrow';
-import { IconChevronLeft, IconChevronRight } from '@tabler/icons-react';
+import { IconArrowRight, IconChevronLeft, IconChevronRight } from '@tabler/icons-react';
 import artStyles from './art/art.module.css';
 import nyStyles from './newyorker/ny.module.css';
 
@@ -550,8 +550,9 @@ export default function SpecialsHero({ sectionLink = '/specialy', variant = 'ban
         className={ny ? `${nyStyles.section} specials-art` : art ? `${artStyles.section} specials-art` : undefined}
         style={art ? ({ ['--rubrika' as string]: BG, ...(ny ? { background: 'var(--mantine-color-background-1)', maxWidth: 'none', padding: '8px var(--mantine-spacing-md) 48px' } : {}) } as React.CSSProperties) : undefined}>
         {ny ? (
-          <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-            <div className={nyStyles.sectionHead} style={{ flex: 1 }}>
+          // šipky ve stejné výšce jako linie a nadpis (linie je protíná v půlce): okraje nese obal, ne nadpis
+          <div style={{ display: 'flex', alignItems: 'center', gap: 16, margin: '8px 0 28px' }}>
+            <div className={nyStyles.sectionHead} style={{ flex: 1, margin: 0 }}>
               <h2 className={nyStyles.sectionTitle}><a href={sectionLink}>Speciály</a></h2>
             </div>
             <div className={artStyles.arrows} style={{ paddingTop: 0 }}>
@@ -656,7 +657,12 @@ export default function SpecialsHero({ sectionLink = '/specialy', variant = 'ban
 
         </Group>
         {ny ? (
-          <div className={nyStyles.more}><a href={sectionLink}>Všechny speciály</a></div>
+          <div className={nyStyles.more}>
+            <a href={sectionLink} className={nyStyles.moreNormal}>
+              Všechny speciály
+              <IconArrowRight size={15} stroke={1.6} aria-hidden="true" />
+            </a>
+          </div>
         ) : art ? (
           <div className={artStyles.moreRow}>
             <a href={sectionLink} className={artStyles.moreBtn}>Všechny speciály</a>

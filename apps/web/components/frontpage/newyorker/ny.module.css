@@ -190,6 +190,22 @@
   padding-bottom: 3px;
 }
 .more a:hover { color: var(--accent); border-color: var(--accent); }
+/* „Všechny speciály“: normální písmo, bez verzálek a prostrkání, šipka napovídá proklik */
+.more a.moreNormal {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--mantine-font-family-headings);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.more a.moreNormal svg { transition: transform 0.2s ease; }
+.more a.moreNormal:hover { text-decoration: underline; text-underline-offset: 4px; }
+.more a.moreNormal:hover svg { transform: translateX(3px); }
 
 /* ── ohlasy: jedna citace uprostřed ── */
 .quote { max-width: 760px; margin: 0 auto; text-align: center; }
