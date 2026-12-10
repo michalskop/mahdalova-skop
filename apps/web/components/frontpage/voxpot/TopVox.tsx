@@ -91,7 +91,7 @@ function Karta({ a, className, hlavni }: { a: Article & { leadText?: string }; c
       {odstavce.length ? (
         <p className={s.excerpt} data-lead-excerpt={hlavni ? '' : undefined}>
           {odstavce.map((o, i) => (
-            <span key={i}>{i ? <br /> : null}<span className={s.odsazeni} />{fixCzechTypography(o)}</span>
+            <span key={i}>{i ? <><br /><span className={s.odsazeni} /></> : null}{fixCzechTypography(o)}</span>
           ))}
         </p>
       ) : null}

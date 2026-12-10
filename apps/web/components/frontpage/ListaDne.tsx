@@ -268,7 +268,6 @@ function Slunovrat({ tMin, y, m, d, vychod, zapad, detail }: { tMin: number; y: 
     <div className={s.slunovrat}>
       <svg className={s.obloha} viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" role="img"
         aria-label={`Výška slunce nad obzorem během dne, den trvá ${hMin(dnes)}`}>
-        <title>{`Den trvá ${hMin(dnes)}, ${popisDne(y, m, d)}`}</title>
         <defs>
           <clipPath id="nadObzorem"><rect x="0" y="0" width={W} height={obzor} /></clipPath>
         </defs>
@@ -284,8 +283,9 @@ function Slunovrat({ tMin, y, m, d, vychod, zapad, detail }: { tMin: number; y: 
         {/* trajektorie: štítek se po najetí myší na lištu rozbalí o datum, počasí a svátek;
             u kraje dne se kotví ke straně, aby nevyjel z obrazovky */}
         <span className={`${s.teckaCas} ${detail ? (tMin < 480 ? s.kotvaVlevo : tMin > 960 ? s.kotvaVpravo : '') : ''}`}>
-          {Math.floor(tMin / 60)}:{String(tMin % 60).padStart(2, '0')}
-          {detail ? <span className={s.detail}>{detail}</span> : null}
+          {/* bublina roste nahoru: nad časem datum, pod ním počasí a svátek */}
+          {detail ? <span className={s.detailObal}><span className={s.detail}>{detail}</span></span> : null}
+          <span className={s.cas}>{Math.floor(tMin / 60)}:{String(tMin % 60).padStart(2, '0')}</span>
         </span>
       </span>
       {/* východ a západ jako časy přímo u průsečíků křivky s obzorem */}

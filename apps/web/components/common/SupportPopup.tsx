@@ -77,8 +77,8 @@ export function dotColor(f: number, dark: boolean): string {
   return '#f76800'; // brandOrange.6
 }
 
-export function buildFlower(compact: boolean) {
-  const rot = (compact ? EMPTY_AT_DEG_COMPACT : EMPTY_AT_DEG) - ((DOTS * GOLDEN) % 360);
+export function buildFlower(compact: boolean, emptyAtDeg?: number) {
+  const rot = (emptyAtDeg ?? (compact ? EMPTY_AT_DEG_COMPACT : EMPTY_AT_DEG)) - ((DOTS * GOLDEN) % 360);
   const place = (i: number) => {
     const f = i / DOTS;
     const r = 100 * Math.sqrt(f);
@@ -126,6 +126,7 @@ export default function SupportPopup() {
   const [open, setOpen] = useState(false);
   const [dark, setDark] = useState(false);
   const shownRef = useRef(false);
+  const dialogRef = useRef<HTMLElement>(null);
   const ctaRef = useRef<HTMLAnchorElement>(null);
   const lastFocus = useRef<HTMLElement | null>(null);
 
@@ -192,7 +193,8 @@ export default function SupportPopup() {
 
   useEffect(() => {
     if (!open) return;
-    ctaRef.current?.focus();
+    // fokus na celé okno, ne na tlačítko – jinak kolem něj prohlížeč hned kreslí červený rámeček
+    dialogRef.current?.focus();
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') close();
     };
@@ -218,6 +220,8 @@ export default function SupportPopup() {
       <section
         className={`${classes.card} ${dark ? classes.dark : ''}`}
         role="dialog"
+        ref={dialogRef}
+        tabIndex={-1}
         aria-modal="true"
         aria-labelledby="dt-support-title"
       >

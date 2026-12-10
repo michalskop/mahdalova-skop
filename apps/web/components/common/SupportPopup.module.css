@@ -119,6 +119,10 @@
   /* plochá, bez stínu a efektů */
 }
 
+.card:focus {
+  outline: none;
+}
+
 .cta:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 3px;
