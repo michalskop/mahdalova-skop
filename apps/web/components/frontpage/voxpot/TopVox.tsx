@@ -2,11 +2,11 @@ import Link from 'next/link';
 import { normalizeTag } from '@repo/ui/lib/tagNormalizer';
 import type { Article } from '@/components/common/getArticles';
 import { fixCzechTypography } from '@/lib/remark-czech-typography';
-import { normalizeAuthor, splitAuthors } from '@/utils/authorUtils';
 import NewsletterBox from './NewsletterBox';
 import LicovaniSloupcu from './LicovaniSloupcu';
 import DoplneniDalsich from './DoplneniDalsich';
 import CoverNahled from './CoverNahled';
+import MetaRadek from '@/components/frontpage/art/MetaRadek';
 import KampanPodpora from './KampanPodpora';
 import s from './vox.module.css';
 
@@ -24,21 +24,6 @@ const href = (a: Article) => a.href || `/clanek/${a.slug}`;
 function Tema({ a }: { a: Article }) {
   const t = a.tags?.[0];
   return t ? <Link href={`/tag/${normalizeTag(t)}`} className={s.chip}>{t}</Link> : null;
-}
-
-/** Autoři jako odkazy na jejich stránku se všemi články. */
-function Autori({ author }: { author?: string }) {
-  const jmena = splitAuthors(author);
-  return (
-    <>
-      {jmena.map((j, i) => (
-        <span key={j}>
-          <Link href={`/autor/${normalizeAuthor(j)}`} className={s.autor}>{j}</Link>
-          {i < jmena.length - 1 ? ' & ' : ''}
-        </span>
-      ))}
-    </>
-  );
 }
 
 /**
@@ -90,7 +75,7 @@ function Karta({ a, className, hlavni }: { a: Article & { leadText?: string }; c
         : <Title a={a} />}
       <div className={s.metaPod}>
         <Tema a={a} />
-        <span className={s.by}><Autori author={a.author} />{a.readingTime ? ` · ${a.readingTime} min čtení` : ''}</span>
+        <MetaRadek a={a} />
       </div>
       {odstavce.length ? (
         <p className={s.excerpt} data-lead-excerpt={hlavni ? '' : undefined}>

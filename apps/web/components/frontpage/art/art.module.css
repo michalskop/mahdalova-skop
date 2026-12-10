@@ -135,6 +135,8 @@
   display: flex;
   flex-direction: column;
   min-width: 0;
+  /* MetaRadek: datum jen na dost široké kartě */
+  container: karta / inline-size;
 }
 
 .img {
@@ -198,6 +200,13 @@
 .metaSmall { margin-top: 8px; }
 
 .time { display: inline-flex; align-items: center; gap: 4px; }
+.autor { position: relative; z-index: 2; color: inherit; text-decoration: none; }
+.autor:hover,
+.autor:focus-visible { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+/* datum jen tam, kde je místo (hlavní a velké karty); karta = container „karta“ (CardArt, TopVox) */
+@container karta (max-width: 359px) {
+  .datum { display: none; }
+}
 .clock { width: 13px; height: 13px; }
 
 .title {
@@ -263,7 +272,8 @@
   .small .meta { margin-top: 0; }
   .small .title { margin-top: 6px; font-size: 1rem; }
   /* údaje na jeden řádek – zalomená svislá čárka by visela na začátku řádku */
-  .small .metaSmall { flex-wrap: nowrap; white-space: nowrap; font-size: 12px; overflow: hidden; }
-  .small .metaSmall > span + span::before { margin: 0 6px; }
+  /* s autory se údaje mohou zalomit – bez svislých čárek, ať žádná nevisí na začátku řádku */
+  .small .metaSmall { font-size: 12px; column-gap: 10px; }
+  .small .metaSmall > span + span::before { display: none; }
   .moreTop { font-size: 14px; }
 }
