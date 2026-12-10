@@ -37,9 +37,16 @@ function Autori({ author }: { author?: string }) {
   );
 }
 
-/** Cover jako náhled (bez vlastního odkazu – odkazem je celá karta přes titulek). */
+/**
+ * Cover s vlastním odkazem na článek, položený NAD odkazem celé karty: pravým
+ * tlačítkem jde obrázek uložit nebo zkopírovat (sdílení), klik vede na článek.
+ */
 function Img({ a }: { a: Article }) {
-  return <CoverNahled src={a.coverImage} coverFit={a.coverFit} coverBg={a.coverBg} />;
+  return (
+    <Link href={href(a)} className={s.imgOdkaz} tabIndex={-1} aria-hidden="true">
+      <CoverNahled src={a.coverImage} coverFit={a.coverFit} coverBg={a.coverBg} />
+    </Link>
+  );
 }
 
 /**
@@ -69,7 +76,7 @@ const Title = ({ a }: { a: Article }) => (
 
 function Karta({ a, className, hlavni }: { a: Article & { leadText?: string }; className: string; hlavni?: boolean }) {
   // hlavní karta: za perex navazující text z těla, LicovaniSloupcu ho zkrátí na výšku sloupce vedle
-  // každý odstavec z těla na novém řádku s odsazením (jeden blok kvůli zkrácení na celé řádky)
+  // každý odstavec (i první) odsazený, odstavce z těla na novém řádku (jeden blok kvůli zkrácení na celé řádky)
   const odstavce = [a.excerpt ?? '', ...(hlavni && a.leadText ? a.leadText.split(/\n\n+/) : [])].filter(Boolean);
   return (
     <article className={className}>
@@ -84,7 +91,7 @@ function Karta({ a, className, hlavni }: { a: Article & { leadText?: string }; c
       {odstavce.length ? (
         <p className={s.excerpt} data-lead-excerpt={hlavni ? '' : undefined}>
           {odstavce.map((o, i) => (
-            <span key={i}>{i ? <><br /><span className={s.odsazeni} /></> : null}{fixCzechTypography(o)}</span>
+            <span key={i}>{i ? <br /> : null}<span className={s.odsazeni} />{fixCzechTypography(o)}</span>
           ))}
         </p>
       ) : null}
