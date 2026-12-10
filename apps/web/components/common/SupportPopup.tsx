@@ -241,7 +241,7 @@ export default function SupportPopup() {
           </h2>
           <p className={classes.text}>
             V DataTimes propojujeme data a souvislosti. Aby bylo jasnější a srozumitelnější, co se kolem nás
-            děje – a co to znamená pro životy nás všech.
+            děje <span style={{ whiteSpace: 'nowrap' }}>– a co</span> to znamená pro životy nás všech.
           </p>
           <p className={classes.text}>
             Vaše podpora nám dává čas ověřovat, hledat souvislosti a zpracovávat témata do hloubky.
