@@ -154,7 +154,13 @@
 }
 
 /* ── karta ────────────────────────────────────── */
+/* celá karta je odkaz na článek (jako horní blok): titulek se natáhne přes celou kartu,
+   obrázek, štítek a autoři zůstávají nad ním (obrázek jde uložit pravým tlačítkem) */
+.card .title a::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.card .img, .card .chip { position: relative; z-index: 2; }
 .card {
+  position: relative;
+  cursor: pointer;
   display: flex;
   flex-direction: column;
   min-width: 0;
