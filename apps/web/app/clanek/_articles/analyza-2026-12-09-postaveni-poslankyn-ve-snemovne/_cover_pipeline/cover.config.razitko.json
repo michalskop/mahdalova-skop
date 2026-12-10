@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/images/cover-homepage.png",
-      "otisk": "21a5c2b50eb07033",
+      "otisk": "09946963cc74a410",
       "vstupy": {
         "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs": "7f12780099c26277",
         "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/motiv-homepage.svg": "de52e463140c296a"
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/images/cover-og.jpg",
-      "otisk": "4dea08ca269a10f3",
+      "otisk": "6772ae77ca3999f1",
       "vstupy": {
         "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs": "7f12780099c26277",
         "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/motiv-og.svg": "b9f50505a739f2fc"
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/images/cover-square.png",
-      "otisk": "08d5f16b675876f1",
+      "otisk": "01a62df230d98558",
       "vstupy": {
         "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs": "7f12780099c26277",
         "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/motiv-square.svg": "765099b0b6a18526"
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/images/cover-instagram.png",
-      "otisk": "3716ca8e687dd3fc",
+      "otisk": "00c051e94aae5680",
       "vstupy": {
         "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs": "7f12780099c26277",
         "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/motiv-instagram.svg": "76f7a678d7ee9e8c"
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/images/cover-story.png",
-      "otisk": "dc90dff54e770e92",
+      "otisk": "a9e19e4a56ffe0fd",
       "vstupy": {
         "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs": "7f12780099c26277",
         "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/motiv-story.svg": "da33af43aa20c15e"
@@ -67,13 +67,13 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-10T04:48:23.790Z",
+  "vyrenderovano": "2026-12-10T04:52:12.440Z",
   "clanek": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/index.md",
   "titulekClanku": "Sněmovna poslankyním naslouchá méně než poslancům",
   "texty": {
     "stitek": "Analýza • Sněmovna",
     "nadtitulek": "",
     "titulek": "Sněmovna poslankyním naslouchá méně než poslancům",
-    "podtitulek": "Při jejich projevech zapsaly stenografky o 41 % častěji hluk v sále, nejvíc v letech 2017–2021"
+    "podtitulek": "Ve stenozáznamech se při projevech žen zmiňuje hluk v sále téměř o polovinu častěji"
   }
 }
