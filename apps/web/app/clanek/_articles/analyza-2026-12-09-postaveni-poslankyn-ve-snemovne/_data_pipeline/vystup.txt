@@ -185,3 +185,72 @@ G3 TOP 09: mandáty 22.2 %, slova 5.5 % (2 z 9)
 G3 KDU-ČSL: mandáty 18.8 %, slova 4.0 % (3 z 16)
 G3 Motoristé: mandáty 15.4 %, slova 23.4 % (2 z 13)
 G3 celá Sněmovna: mandáty 33.1 %, slova 28.4 %
+
+--- kontrola grafů ---
+G1 Hluk v sále: 1.41 [1.14–1.8]
+G1 Předsedající žádá o klid: 1.21 [0.98–1.6]
+G1 Rušení celkem: 1.03 [0.83–1.33]
+G1 Potlesk: 0.97 [0.73–1.34]
+G1 Výkřiky a poznámky z lavic: 0.75 [0.54–1.12]
+G1 Smích v sále: 0.49 [0.33–0.81]
+G2 2017–2021 Hluk v sále: 1.8 [1.39–2.63]
+G2 2021–2025 Hluk v sále: 1.14 [0.78–1.69]
+G2 od 2025 Hluk v sále: 1.16 [0.71–1.99]
+G2 2017–2021 Předsedající žádá o klid: 2.1 [1.52–3.25]
+G2 2021–2025 Předsedající žádá o klid: 0.87 [0.61–1.25]
+G2 od 2025 Předsedající žádá o klid: 0.96 [0.71–1.6]
+G3 Piráti: mandáty 77.8 %, slova 54.4 % (14 z 18)
+G3 STAN: mandáty 59.1 %, slova 47.6 % (13 z 22)
+G3 ANO: mandáty 27.5 %, slova 42.7 % (22 z 80)
+G3 SPD: mandáty 26.7 %, slova 13.8 % (4 z 15)
+G3 ODS: mandáty 22.2 %, slova 13.8 % (6 z 27)
+G3 TOP 09: mandáty 22.2 %, slova 5.5 % (2 z 9)
+G3 KDU-ČSL: mandáty 18.8 %, slova 4.0 % (3 z 16)
+G3 Motoristé: mandáty 15.4 %, slova 23.4 % (2 z 13)
+G3 celá Sněmovna: mandáty 33.1 %, slova 28.4 %
+
+--- kontrola grafů ---
+G1 Hluk v sále: 1.41 [1.14–1.8]
+G1 Předsedající žádá o klid: 1.21 [0.98–1.6]
+G1 Rušení celkem: 1.03 [0.83–1.33]
+G1 Potlesk: 0.97 [0.73–1.34]
+G1 Výkřiky a poznámky z lavic: 0.75 [0.54–1.12]
+G1 Smích v sále: 0.49 [0.33–0.81]
+G2 2017–2021 Hluk v sále: 1.8 [1.39–2.63]
+G2 2021–2025 Hluk v sále: 1.14 [0.78–1.69]
+G2 od 2025 Hluk v sále: 1.16 [0.71–1.99]
+G2 2017–2021 Předsedající žádá o klid: 2.1 [1.52–3.25]
+G2 2021–2025 Předsedající žádá o klid: 0.87 [0.61–1.25]
+G2 od 2025 Předsedající žádá o klid: 0.96 [0.71–1.6]
+G3 Piráti: mandáty 77.8 %, slova 54.4 % (14 z 18)
+G3 STAN: mandáty 59.1 %, slova 47.6 % (13 z 22)
+G3 ANO: mandáty 27.5 %, slova 42.7 % (22 z 80)
+G3 SPD: mandáty 26.7 %, slova 13.8 % (4 z 15)
+G3 ODS: mandáty 22.2 %, slova 13.8 % (6 z 27)
+G3 TOP 09: mandáty 22.2 %, slova 5.5 % (2 z 9)
+G3 KDU-ČSL: mandáty 18.8 %, slova 4.0 % (3 z 16)
+G3 Motoristé: mandáty 15.4 %, slova 23.4 % (2 z 13)
+G3 celá Sněmovna: mandáty 33.1 %, slova 28.4 %
+
+--- kontrola grafů ---
+G1 Hluk v sále: 1.41 [1.14–1.8]
+G1 Předsedající žádá o klid: 1.21 [0.98–1.6]
+G1 Rušení celkem: 1.03 [0.83–1.33]
+G1 Potlesk: 0.97 [0.73–1.34]
+G1 Výkřiky a poznámky z lavic: 0.75 [0.54–1.12]
+G1 Smích v sále: 0.49 [0.33–0.81]
+G2 2017–2021 Hluk v sále: 1.8 [1.39–2.63]
+G2 2021–2025 Hluk v sále: 1.14 [0.78–1.69]
+G2 od 2025 Hluk v sále: 1.16 [0.71–1.99]
+G2 2017–2021 Předsedající žádá o klid: 2.1 [1.52–3.25]
+G2 2021–2025 Předsedající žádá o klid: 0.87 [0.61–1.25]
+G2 od 2025 Předsedající žádá o klid: 0.96 [0.71–1.6]
+G3 Piráti: mandáty 77.8 %, slova 54.4 % (14 z 18)
+G3 STAN: mandáty 59.1 %, slova 47.6 % (13 z 22)
+G3 ANO: mandáty 27.5 %, slova 42.7 % (22 z 80)
+G3 SPD: mandáty 26.7 %, slova 13.8 % (4 z 15)
+G3 ODS: mandáty 22.2 %, slova 13.8 % (6 z 27)
+G3 TOP 09: mandáty 22.2 %, slova 5.5 % (2 z 9)
+G3 KDU-ČSL: mandáty 18.8 %, slova 4.0 % (3 z 16)
+G3 Motoristé: mandáty 15.4 %, slova 23.4 % (2 z 13)
+G3 celá Sněmovna: mandáty 33.1 %, slova 28.4 %

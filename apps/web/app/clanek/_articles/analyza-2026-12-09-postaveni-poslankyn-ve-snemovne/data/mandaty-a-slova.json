@@ -17,126 +17,144 @@
         "co": "podíl žen na mandátech",
         "pct": 77.8,
         "t": "78 %",
-        "detail": "14 žen z 18"
+        "detail": "14 žen z 18",
+        "kraj": "max"
       },
       {
         "klub": "Piráti",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 54.4,
         "t": "54 %",
-        "detail": "14 žen z 18"
+        "detail": "14 žen z 18",
+        "kraj": "min"
       },
       {
         "klub": "STAN",
         "co": "podíl žen na mandátech",
         "pct": 59.1,
         "t": "59 %",
-        "detail": "13 žen z 22"
+        "detail": "13 žen z 22",
+        "kraj": "max"
       },
       {
         "klub": "STAN",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 47.6,
         "t": "48 %",
-        "detail": "13 žen z 22"
+        "detail": "13 žen z 22",
+        "kraj": "min"
       },
       {
         "klub": "ANO",
         "co": "podíl žen na mandátech",
         "pct": 27.5,
         "t": "28 %",
-        "detail": "22 žen z 80"
+        "detail": "22 žen z 80",
+        "kraj": "min"
       },
       {
         "klub": "ANO",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 42.7,
         "t": "43 %",
-        "detail": "22 žen z 80"
+        "detail": "22 žen z 80",
+        "kraj": "max"
       },
       {
         "klub": "SPD",
         "co": "podíl žen na mandátech",
         "pct": 26.7,
         "t": "27 %",
-        "detail": "4 žen z 15"
+        "detail": "4 žen z 15",
+        "kraj": "max"
       },
       {
         "klub": "SPD",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 13.8,
         "t": "14 %",
-        "detail": "4 žen z 15"
+        "detail": "4 žen z 15",
+        "kraj": "min"
       },
       {
         "klub": "ODS",
         "co": "podíl žen na mandátech",
         "pct": 22.2,
         "t": "22 %",
-        "detail": "6 žen z 27"
+        "detail": "6 žen z 27",
+        "kraj": "max"
       },
       {
         "klub": "ODS",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 13.8,
         "t": "14 %",
-        "detail": "6 žen z 27"
+        "detail": "6 žen z 27",
+        "kraj": "min"
       },
       {
         "klub": "TOP 09",
         "co": "podíl žen na mandátech",
         "pct": 22.2,
         "t": "22 %",
-        "detail": "2 žen z 9"
+        "detail": "2 žen z 9",
+        "kraj": "max"
       },
       {
         "klub": "TOP 09",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 5.5,
         "t": "6 %",
-        "detail": "2 žen z 9"
+        "detail": "2 žen z 9",
+        "kraj": "min"
       },
       {
         "klub": "KDU-ČSL",
         "co": "podíl žen na mandátech",
         "pct": 18.8,
         "t": "19 %",
-        "detail": "3 žen z 16"
+        "detail": "3 žen z 16",
+        "kraj": "max"
       },
       {
         "klub": "KDU-ČSL",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 4.0,
         "t": "4 %",
-        "detail": "3 žen z 16"
+        "detail": "3 žen z 16",
+        "kraj": "min"
       },
       {
         "klub": "Motoristé",
         "co": "podíl žen na mandátech",
         "pct": 15.4,
         "t": "15 %",
-        "detail": "2 žen z 13"
+        "detail": "2 žen z 13",
+        "kraj": "min"
       },
       {
         "klub": "Motoristé",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 23.4,
         "t": "23 %",
-        "detail": "2 žen z 13"
+        "detail": "2 žen z 13",
+        "kraj": "max"
       },
       {
         "klub": "Celá Sněmovna",
         "co": "podíl žen na mandátech",
         "pct": 33.1,
         "t": "33 %",
-        "detail": "průměr za jednací dny"
+        "detail": "průměr za jednací dny",
+        "kraj": "max"
       },
       {
         "klub": "Celá Sněmovna",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 28.4,
         "t": "28 %",
-        "detail": "průměr za jednací dny"
+        "detail": "průměr za jednací dny",
+        "kraj": "min"
       }
     ]
   },
@@ -259,12 +277,89 @@
     {
       "transform": [
         {
-          "filter": "datum.co == 'podíl poslankyň na slovech u pultu'"
+          "filter": "datum.kraj == 'min' && datum.co == 'podíl žen na mandátech'"
         }
       ],
       "mark": {
         "type": "text",
-        "dy": -12,
+        "dy": -13,
+        "dx": 6,
+        "align": "right",
+        "fontSize": 11,
+        "fontWeight": 700,
+        "color": "#6b6b63"
+      },
+      "encoding": {
+        "y": {
+          "field": "klub",
+          "type": "nominal",
+          "sort": null,
+          "axis": {
+            "title": null,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12,
+            "labelFontWeight": 600
+          }
+        },
+        "x": {
+          "field": "pct",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ]
+          },
+          "axis": {
+            "title": null,
+            "grid": false,
+            "domain": false,
+            "ticks": false,
+            "values": [
+              0,
+              25,
+              50,
+              75,
+              100
+            ],
+            "labelExpr": "datum.value + ' %'"
+          }
+        },
+        "text": {
+          "field": "t"
+        },
+        "tooltip": [
+          {
+            "field": "klub",
+            "title": "Klub"
+          },
+          {
+            "field": "co",
+            "title": "Ukazatel"
+          },
+          {
+            "field": "t",
+            "title": "Hodnota"
+          },
+          {
+            "field": "detail",
+            "title": "Mandáty"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.kraj == 'min' && datum.co == 'podíl poslankyň na slovech u pultu'"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "dy": -13,
+        "dx": 6,
+        "align": "right",
         "fontSize": 11,
         "fontWeight": 700,
         "color": "#f76800"
@@ -332,14 +427,92 @@
     {
       "transform": [
         {
-          "filter": "datum.co == 'podíl žen na mandátech'"
+          "filter": "datum.kraj == 'max' && datum.co == 'podíl žen na mandátech'"
         }
       ],
       "mark": {
         "type": "text",
-        "dy": 14,
+        "dy": -13,
+        "dx": -6,
+        "align": "left",
         "fontSize": 11,
+        "fontWeight": 700,
         "color": "#6b6b63"
+      },
+      "encoding": {
+        "y": {
+          "field": "klub",
+          "type": "nominal",
+          "sort": null,
+          "axis": {
+            "title": null,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12,
+            "labelFontWeight": 600
+          }
+        },
+        "x": {
+          "field": "pct",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ]
+          },
+          "axis": {
+            "title": null,
+            "grid": false,
+            "domain": false,
+            "ticks": false,
+            "values": [
+              0,
+              25,
+              50,
+              75,
+              100
+            ],
+            "labelExpr": "datum.value + ' %'"
+          }
+        },
+        "text": {
+          "field": "t"
+        },
+        "tooltip": [
+          {
+            "field": "klub",
+            "title": "Klub"
+          },
+          {
+            "field": "co",
+            "title": "Ukazatel"
+          },
+          {
+            "field": "t",
+            "title": "Hodnota"
+          },
+          {
+            "field": "detail",
+            "title": "Mandáty"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.kraj == 'max' && datum.co == 'podíl poslankyň na slovech u pultu'"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "dy": -13,
+        "dx": -6,
+        "align": "left",
+        "fontSize": 11,
+        "fontWeight": 700,
+        "color": "#f76800"
       },
       "encoding": {
         "y": {

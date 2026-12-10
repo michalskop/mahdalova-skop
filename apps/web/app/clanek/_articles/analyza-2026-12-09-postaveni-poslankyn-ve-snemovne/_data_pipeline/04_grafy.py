@@ -98,6 +98,10 @@ m = V["mluvi"]["2025ps"]
 v3.append(dict(klub="Celá Sněmovna", co="podíl žen na mandátech", pct=m["mandaty_pct"], t=f"{cz(m['mandaty_pct'], 0)}{NB}%", detail="průměr za jednací dny"))
 v3.append(dict(klub="Celá Sněmovna", co="podíl poslankyň na slovech u pultu", pct=m["slova_pct"], t=f"{cz(m['slova_pct'], 0)}{NB}%", detail="průměr za jednací dny"))
 log.append(f"G3 celá Sněmovna: mandáty {m['mandaty_pct']} %, slova {m['slova_pct']} %")
+for kl in {r["klub"] for r in v3}:
+    dv = [r for r in v3 if r["klub"] == kl]
+    lo = min(dv, key=lambda r: r["pct"])
+    for r in dv: r["kraj"] = "min" if r is lo else "max"
 y3 = {"field": "klub", "type": "nominal", "sort": None, "axis": {"title": None, "domain": False, "ticks": False, "labelFontSize": 12, "labelFontWeight": 600}}
 x3 = {"field": "pct", "type": "quantitative", "scale": {"domain": [0, 100]},
       "axis": {"title": None, "grid": False, "domain": False, "ticks": False, "values": [0, 25, 50, 75, 100], "labelExpr": "datum.value + ' %'"}}
@@ -110,12 +114,13 @@ g3 = spec(f"V šesti z osmi klubů mluví poslankyně {{méně, než kolik mají
           v3, [
               {"mark": {"type": "rule", "color": MUTED, "strokeWidth": 2}, "encoding": {"y": y3, "x": {"aggregate": "min", "field": "pct", "type": "quantitative"}, "x2": {"aggregate": "max", "field": "pct"}}},
               {"mark": {"type": "circle", "size": 150, "opacity": 1}, "encoding": {"y": y3, "x": x3, "color": c3, "tooltip": tt3}},
-              {"transform": [{"filter": "datum.co == 'podíl poslankyň na slovech u pultu'"}],
-               "mark": {"type": "text", "dy": -12, "fontSize": 11, "fontWeight": 700, "color": ZENY},
-               "encoding": {"y": y3, "x": x3, "text": {"field": "t"}, "tooltip": tt3}},
-              {"transform": [{"filter": "datum.co == 'podíl žen na mandátech'"}],
-               "mark": {"type": "text", "dy": 14, "fontSize": 11, "color": "#6b6b63"},
-               "encoding": {"y": y3, "x": x3, "text": {"field": "t"}, "tooltip": tt3}},
+              # obě hodnoty vždy nad puntíkem (Kateřina 10. 12. 2026); menší zarovnaná doprava, větší doleva, ať se nepřekrývají
+          ] + [
+              {"transform": [{"filter": f"datum.kraj == '{kraj}' && datum.co == '{co}'"}],
+               "mark": {"type": "text", "dy": -13, "dx": dx, "align": al, "fontSize": 11, "fontWeight": 700, "color": barva_t},
+               "encoding": {"y": y3, "x": x3, "text": {"field": "t"}, "tooltip": tt3}}
+              for kraj, dx, al in (("min", 6, "right"), ("max", -6, "left"))
+              for co, barva_t in (("podíl žen na mandátech", "#6b6b63"), ("podíl poslankyň na slovech u pultu", ZENY))
           ], height={"step": 44})
 save("mandaty-a-slova.json", g3)
 
