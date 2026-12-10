@@ -49,9 +49,9 @@ tt = [{"field": "kat", "title": "Reakce"}, {"field": "t", "title": "Poslankyně 
       {"field": "ci", "title": "95% interval"}, {"field": "vyznam", "title": "Závěr"}]
 barva = {"field": "vyznam", "type": "nominal", "legend": None,
          "scale": {"domain": ["častěji než u poslanců", "rozdíl není průkazný", "méně často než u poslanců"], "range": [ZENY, "#8a8a80", MUZI]}}
-g1 = spec(f"Při projevech poslankyň je častěji {{hluk v sále|{ZENY}}}, smích zní méně",
-          "Kolikrát častěji stenografka zapsala reakci sálu do projevu poslankyně než do srovnatelného projevu poslance "
-          "(stejné období, klub a délka projevu). Čára = 95% interval. Projevy poslanců a poslankyň od 100 slov, 2017–2026",
+g1 = spec(f"Při projevech poslankyň je častěji {{hluk v sále|{ZENY}}}",
+          "Sněmovna 2017–2026: kolikrát častěji stenografka zapsala reakci sálu do projevu poslankyně než do srovnatelného "
+          "projevu poslance (stejné období, klub a délka projevu). Čára = 95% interval, šedě rozdíl není průkazný. Projevy od 100 slov",
           v1, [
               {"mark": {"type": "rule", "color": INK, "strokeDash": [3, 3]}, "encoding": {"x": {"datum": 1, **{k: v for k, v in xs.items() if k != 'type'}, "type": "quantitative"}}},
               {"mark": {"type": "rule", "strokeWidth": 2}, "encoding": {"y": y, "x": {"field": "lo", **xs}, "x2": {"field": "hi"}, "color": barva, "tooltip": tt}},
@@ -75,8 +75,8 @@ tt2 = [{"field": "obd", "title": "Volební období"}, {"field": "kat", "title": 
 b2 = {"field": "pruk", "type": "nominal", "legend": None, "scale": {"domain": ["průkazně častěji", "rozdíl není průkazný"], "range": [ZENY, "#8a8a80"]}}
 for x in v2: x["rad"] = f"{x['kat']}, {x['obd']}"
 y2 = {"field": "rad", "type": "nominal", "sort": None, "axis": {"title": None, "domain": False, "ticks": False, "labelFontSize": 12, "labelLimit": 260}}
-g2 = spec(f"Sál poslankyním nejméně naslouchal {{v letech 2017–2021|{ZENY}}}",
-          "Poměr k poslancům ve stejném klubu a s podobně dlouhým projevem (1 = stejně často). Čára = 95% interval",
+g2 = spec("Hluk v sále a výzvy ke klidu podle volebních období",
+          "Poslankyně oproti poslancům ve stejném klubu a s podobně dlouhým projevem (1 = stejně často). Čára = 95% interval, šedě rozdíl není průkazný",
           v2, [
               {"mark": {"type": "rule", "color": INK, "strokeDash": [3, 3]}, "encoding": {"x": {"datum": 1, **{k: v for k, v in xs.items() if k != 'type'}, "type": "quantitative"}}},
               {"mark": {"type": "rule", "strokeWidth": 2}, "encoding": {"y": y2, "x": {"field": "lo", **xs}, "x2": {"field": "hi"}, "color": b2, "tooltip": tt2}},

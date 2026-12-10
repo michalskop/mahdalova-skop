@@ -1,8 +1,8 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
-    "text": "Sál poslankyním nejméně naslouchal {v letech 2017–2021|#f76800}",
-    "subtitle": "Poměr k poslancům ve stejném klubu a s podobně dlouhým projevem (1 = stejně často). Čára = 95% interval"
+    "text": "Hluk v sále a výzvy ke klidu podle volebních období",
+    "subtitle": "Poslankyně oproti poslancům ve stejném klubu a s podobně dlouhým projevem (1 = stejně často). Čára = 95% interval, šedě rozdíl není průkazný"
   },
   "width": "container",
   "config": {
