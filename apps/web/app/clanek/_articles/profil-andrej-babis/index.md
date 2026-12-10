@@ -3,7 +3,6 @@ title: "Do politiky vstoupil jako kritik politiků. Poslanecká imunita ho teď 
 coverTitulek: "Andrej Babiš"
 coverPodtitulek: "Do politiky vstoupil jako kritik politiků. Poslanecká imunita ho teď drží mimo soudní síň"
 date: "2026-11-26"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Andrej Babiš vládne potřetí. Jeho bývalou poradkyni Janu Nagyovou soud pravomocně odsoudil za dotační podvod na Čapím hnízdě, o premiérovi ve stejné věci rozhodnout nemůže, protože ho Sněmovna k trestnímu stíhání nevydala. Evropská komise kvůli střetu zájmů pozastavila část plateb Agrofertu a svěřenský fond, do kterého Babiš holding vložil, za dostatečné řešení nepovažuje."
 filter: ["kontext"]

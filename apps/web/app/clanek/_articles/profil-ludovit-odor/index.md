@@ -3,7 +3,6 @@ title: "Jeho úřednické vládě poslanci nedali důvěru. O rok později dosta
 coverTitulek: "Ľudovít Ódor"
 coverPodtitulek: "Jeho úřednické vládě poslanci nedali důvěru. O rok později dostal v eurovolbách nejvíc kroužků ze všech kandidátů"
 date: "2026-09-10"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Ľudovít Ódor vedl úřednickou vládu od května do října 2023 a za její program v parlamentu hlasovalo jen 34 poslanců ze 136 přítomných. V eurovolbách 2024 získal jako lídr Progresivního Slovenska 294 944 preferenčních hlasů, víc než kterýkoli jiný kandidát. Ekonom, který psal pravidla pro nezávislé rozpočtové instituce, dnes zastupuje opoziční stranu v Evropském parlamentu."
 filter: ["kontext"]

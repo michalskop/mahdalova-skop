@@ -3,7 +3,6 @@ title: "Jako první slovenská prezidentka brzdila Fica přes Ústavní soud. Zr
 coverTitulek: "Zuzana Čaputová"
 coverPodtitulek: "Jako první slovenská prezidentka brzdila Fica přes Ústavní soud. Zrušení speciální prokuratury ale nezastavila"
 date: "2026-06-24"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Zuzana Čaputová byla v letech 2019–2024 první slovenskou prezidentkou. Její nejsilnější nástroje byly podání k Ústavnímu soudu a odmítnutí jmenovat ministra. Proti Ficově trestní novele uspěla jen napůl: soud zrušil čtyři její části, speciální prokuratura ale skončila. Mandát neobhajovala, mezitím čelila výhrůžkám a urážkám z pódií Smeru."
 filter: ["kontext"]

@@ -3,7 +3,6 @@ title: "Premiérem se stal jako nestranný statistik, na kterém se shodli Topol
 coverTitulek: "Jan Fischer"
 coverPodtitulek: "Premiérem se stal jako nestranný statistik, na kterém se shodli Topolánek s Paroubkem. Po odchodu z politiky radil Korejcům, kteří chtěli stavět Dukovany"
 date: "2026-01-16"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Jan Fischer se stal premiérem v dubnu 2009, protože se na něm jako na nestranném šéfovi statistického úřadu shodli Mirek Topolánek a Jiří Paroubek. Úřednická vláda měla vydržet pět měsíců, vládla patnáct. Po neúspěšné prezidentské kandidatuře se vrátil do Evropské banky pro obnovu a rozvoj na místo od vlády a později podle Deníku N radil jihokorejské KHNP, která se ucházela o dostavbu Dukovan."
 filter: ["kontext"]

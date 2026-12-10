@@ -3,7 +3,6 @@ title: "Dovedl sociální demokraty k vítězství ve volbách. Po letech se pos
 coverTitulek: "Jiří Paroubek"
 coverPodtitulek: "Dovedl sociální demokraty k vítězství ve volbách. Po letech se postavil do čela malé strany, která si vzala jejich zkratku"
 date: "2026-02-23"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Jiří Paroubek byl premiérem 16 měsíců a jako předseda ČSSD vyhrál sněmovní volby 2010. Policejní zprávu o vlivu organizovaného zločinu na stát nazval spiknutím a soudy jeho žalobu proti jejímu autorovi zamítly. V roce 2024 se postavil do čela malé strany, která převzala zkratku ČSSD, a v eurovolbách s ní získal 0,25 % hlasů."
 filter: ["kontext"]

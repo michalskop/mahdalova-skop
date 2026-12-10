@@ -3,7 +3,6 @@ title: "Premiérem se stal díky dohodě s největším soupeřem. Jako preziden
 coverTitulek: "Miloš Zeman"
 coverPodtitulek: "Premiérem se stal díky dohodě s největším soupeřem. Jako prezident natahoval pravomoci až k hraně ústavy"
 date: "2026-06-15"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Miloš Zeman vládl díky dohodě s největším soupeřem, jako prezident jmenoval vládu bez důvěry Sněmovny, držel kancléře bez bezpečnostní prověrky a omilostnil šéfa lánské obory dva dny po pravomocném rozsudku. Po odchodu z Hradu úřaduje v budově, kde pracuje jeho poradce a bývalý jednatel české dcery Lukoilu."
 filter: ["kontext"]

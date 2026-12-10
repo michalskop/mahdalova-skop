@@ -3,7 +3,6 @@ title: "Do prezidentského úřadu přišel z disentu. Spory o moc se stranami v
 coverTitulek: "Václav Havel"
 coverPodtitulek: "Do prezidentského úřadu přišel z disentu. Spory o moc se stranami vyhrával u Ústavního soudu"
 date: "2026-10-07"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Václava Havla poprvé zvolili prezidentem poslanci, kteří se do parlamentu dostali ještě za komunistů. Podruhé jako český prezident prošel ve Sněmovně s nejmenším možným počtem hlasů. Nejtvrdší spory o pravomoci vedl s ODS a ČSSD v době opoziční smlouvy a vyhrál je u Ústavního soudu, jehož nálezy dodnes vymezují, co smí hlava státu."
 filter: ["kontext"]

@@ -3,7 +3,6 @@ title: "Její vláda patří k nejdelším v dějinách Itálie. Reformu justice
 coverTitulek: "Giorgia Meloni"
 coverPodtitulek: "Její vláda patří k nejdelším v dějinách Itálie. Reformu justice i albánské tábory jí ale zastavili voliči a soudy"
 date: "2026-06-30"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Giorgia Meloni, první italská premiérka, vede od 2. května 2026 druhou nejdéle sloužící vládu v dějinách republiky. V březnu 2026 ale prohrála referendum o reformě justice, soudy jí vyprázdnily tábory pro migranty v Albánii a Mezinárodní trestní soud předal Itálii shromáždění členských států kvůli propuštění libyjského velitele Almasriho. Profil političky, která vyrostla v mládeži postfašistického MSI."
 filter: ["kontext"]

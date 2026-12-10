@@ -3,7 +3,6 @@ title: "Prezidentem se stal bez stranické knížky a jediné volené funkce. Za
 coverTitulek: "Karol Nawrocki"
 coverPodtitulek: "Prezidentem se stal bez stranické knížky a jediné volené funkce. Za první rok vetoval víc zákonů než kterýkoli polský prezident za celé působení"
 date: "2026-08-28"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Karol Nawrocki vetoval za první rok v úřadu 41 zákonů, které schválila koalice Donalda Tuska. Aleksander Kwaśniewski jich za deset let vetoval 35. Do funkce se dostal jako „občanský“ kandidát s podporou PiS, po kampani, ve které čelil otázkám kvůli bytu od staršího muže, chuligánské rvačce a pseudonymu, pod kterým chválil sám sebe. Profil historika, který z prezidentského úřadu udělal druhé mocenské centrum Polska."
 filter: ["kontext"]

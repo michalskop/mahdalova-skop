@@ -3,7 +3,6 @@ title: "Dohodl s Klausem rozdělení Československa. Jako zastupující prezide
 coverTitulek: "Vladimír Mečiar"
 coverPodtitulek: "Dohodl s Klausem rozdělení Československa. Jako zastupující prezident pak amnestoval únos prezidentova syna"
 date: "2026-02-13"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Vladimír Mečiar byl třikrát slovenským premiérem a v březnu 1998 jako zastupující prezident amnestoval únos syna prezidenta Michala Kováče. Evropská komise v roce 1997 napsala, že Slovensko pod jeho vládou neplní politické podmínky členství v EU. Amnestie parlament zrušil až v roce 2017, soudní proces s obžalovanými dodnes nezačal."
 filter: ["kontext"]

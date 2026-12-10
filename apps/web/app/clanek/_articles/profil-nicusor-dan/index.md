@@ -3,7 +3,6 @@ title: "Vyhrál opakované prezidentské volby v Rumunsku. Slíbené vysvětlen�
 coverTitulek: "Nicușor Dan"
 coverPodtitulek: "Vyhrál opakované prezidentské volby v Rumunsku. Slíbené vysvětlení, proč se ty první rušily, zatím nedodal"
 date: "2026-03-30"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Nicușor Dan se stal rumunským prezidentem v květnu 2025, půl roku poté, co Ústavní soud zrušil předchozí prezidentské volby. Slíbil, že stát vysvětlí, proč k tomu došlo, a že nezvýší DPH. Daň vzrostla v srpnu 2025, úplná zpráva o zrušených volbách do konce března 2026 nevyšla a hlasování soudců, které ohlásil v prosinci 2025, se nekonalo."
 filter: ["kontext"]

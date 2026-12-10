@@ -3,7 +3,6 @@ title: "Premiérské křeslo dostal od Matoviče a padl s ním. Dodnes ho dohán
 coverTitulek: "Eduard Heger"
 coverPodtitulek: "Premiérské křeslo dostal od Matoviče a padl s ním. Dodnes ho dohánějí stíhačky pro Ukrajinu"
 date: "2026-10-31"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Eduard Heger vedl Slovensko od dubna 2021 do května 2023, nejdřív jako nástupce Igora Matoviče, od prosince 2022 jako šéf vlády, které parlament vyslovil nedůvěru. Tahle vláda na jaře 2023 předala Ukrajině 13 stíhaček MiG-29. Generální prokurátor Maroš Žilinka v říjnu 2026 zrušil zastavení stíhání v téhle věci a případ se znovu prověřuje."
 filter: ["kontext"]

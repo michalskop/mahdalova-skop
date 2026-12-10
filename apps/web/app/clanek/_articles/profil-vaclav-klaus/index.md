@@ -3,7 +3,6 @@ title: "Postavil vlastní stranu a vedl první vládu samostatného Česka. Z Hr
 coverTitulek: "Václav Klaus"
 coverPodtitulek: "Postavil vlastní stranu a vedl první vládu samostatného Česka. Z Hradu odcházel s ústavní žalobou pro velezradu"
 date: "2026-07-03"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Václav Klaus vedl první vládu samostatného Česka, s Milošem Zemanem si opoziční smlouvou rozdělil moc a z Hradu odešel s amnestií, která zastavila trestní stíhání trvající přes osm let. Žalobu Senátu pro velezradu Ústavní soud věcně neprojednal. V červnu 2026 mu medaili za zásluhy o diplomacii předal ministr zahraničí Petr Macinka, jeho spolupracovník z let 2008–2025."
 filter: ["kontext"]

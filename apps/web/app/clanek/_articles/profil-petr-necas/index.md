@@ -3,7 +3,6 @@ title: "Do vlády šel se slibem boje proti korupci. Nakonec se stal prvním pra
 coverTitulek: "Petr Nečas"
 coverPodtitulek: "Do vlády šel se slibem boje proti korupci. Nakonec se stal prvním pravomocně odsouzeným českým expremiérem"
 date: "2026-04-29"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Petr Nečas vedl v letech 2010–2013 vládu, jejíž koalice se nazvala koalicí boje proti korupci. Soudy ho pravomocně odsoudily za podplacení tří poslanců ODS a za křivou výpověď ve prospěch Jany Nagyové, své pozdější manželky. Po odchodu z politiky radil finanční skupině Pavla Sehnala a zkoušel obchodovat s Čínou."
 filter: ["kontext"]

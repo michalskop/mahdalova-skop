@@ -3,7 +3,6 @@ title: "Řídil Mečiarův parlament, pak Mečiara porazil v prezidentské volb�
 coverTitulek: "Ivan Gašparovič"
 coverPodtitulek: "Řídil Mečiarův parlament, pak Mečiara porazil v prezidentské volbě. Zvoleného generálního prokurátora odmítl jmenovat"
 date: "2026-03-13"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Ivan Gašparovič řídil slovenský parlament v letech, kdy Mečiarova vláda vedla spor s prezidentem Michalem Kováčem. V roce 2004 Mečiara porazil v prezidentské volbě a jako jediný slovenský prezident byl v úřadu dvě období. Ústavní soud rozhodl, že porušil práva generálního prokurátora, kterého odmítl jmenovat."
 filter: ["kontext"]

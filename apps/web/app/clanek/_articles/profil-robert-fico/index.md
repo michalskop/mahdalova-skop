@@ -3,7 +3,6 @@ title: "Po vraždě novináře musel z vlády odejít. Po návratu zrušil úřa
 coverTitulek: "Robert Fico"
 coverPodtitulek: "Po vraždě novináře musel z vlády odejít. Po návratu zrušil úřad, který dozoroval jeho obvinění"
 date: "2026-10-15"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Robert Fico vede slovenskou vládu počtvrté. V roce 2018 odstoupil po vraždě novináře Jána Kuciaka, v roce 2022 ho policie obvinila ze založení zločinecké skupiny a generální prokuratura obvinění zrušila. Po návratu k moci jeho vláda zrušila Úrad špeciálnej prokuratúry, nahradila veřejnoprávní RTVS novou institucí a změnila ústavu."
 filter: ["kontext"]

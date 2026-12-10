@@ -3,7 +3,6 @@ title: "V prezidentské volbě porazil Fica a pět let mu dělal protiváhu. Pak
 coverTitulek: "Andrej Kiska"
 coverPodtitulek: "V prezidentské volbě porazil Fica a pět let mu dělal protiváhu. Pak ho soud pravomocně odsoudil za daňový podvod s vlastní kampaní"
 date: "2026-05-27"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Andrej Kiska porazil v roce 2014 Roberta Fica v prezidentské volbě a pět let mu jako prezident dělal protiváhu. Krajský soud v Prešově ho v říjnu 2024 pravomocně odsoudil za daňový podvod: rodinná firma KTAG chtěla od státu vrátit DPH z faktur za jeho kampaň. Kiska vinu odmítá a mluví o Ficově pomstě."
 filter: ["kontext"]

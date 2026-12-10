@@ -3,7 +3,6 @@ title: "Dovedl Slovensko do NATO i Evropské unie. Otázky po penězích své st
 coverTitulek: "Mikuláš Dzurinda"
 coverPodtitulek: "Dovedl Slovensko do NATO i Evropské unie. Otázky po penězích své strany nikdy úplně nezodpověděl"
 date: "2026-04-10"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Mikuláš Dzurinda vedl slovenskou vládu v letech 1998–2006 a dovedl zemi do NATO a Evropské unie. Za jeho druhé vlády natáčela tajná služba byt, kde se podle spisu Gorila jednalo o provizích z privatizací. Soud o spisu nikdy nerozhodl, vlastní financování SDKÚ Dzurinda nikdy úplně nevysvětlil. Jeho poslední strana zanikla v roce 2025 v konkurzu."
 filter: ["kontext"]

@@ -3,7 +3,6 @@ title: "Do Bílého domu ho vynesl slib, že spojí rozdělenou Ameriku. Odcház
 coverTitulek: "Barack Obama"
 coverPodtitulek: "Do Bílého domu ho vynesl slib, že spojí rozdělenou Ameriku. Odcházel oblíbený, ale po něm přišel muž, který zpochybňoval jeho rodný list"
 date: "2026-01-20"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Barack Obama prosadil zdravotní reformu, po které ubylo 20 milionů Američanů bez pojištění, a z úřadu odcházel s podporou 59 % lidí. Za jeho vlády ale americké drony mimo válečné zóny zaútočily nejméně 473krát, úřady formálně vyhostily přes tři miliony lidí a Guantánamo zůstalo otevřené. Profil prezidenta, který se po osmi letech mimo úřad vrátil do politických bojů a stal se terčem Trumpovy vlády."
 filter: ["kontext"]

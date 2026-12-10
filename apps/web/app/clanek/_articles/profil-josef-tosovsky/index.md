@@ -3,7 +3,6 @@ title: "Jako premiér dokončil prodej IPB japonské Nomuře. Jeho centrální b
 coverTitulek: "Josef Tošovský"
 coverPodtitulek: "Jako premiér dokončil prodej IPB japonské Nomuře. Jeho centrální banka pak tutéž banku poslala do nucené správy"
 date: "2026-01-07"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Josef Tošovský vedl centrální banku od prosince 1989 do listopadu 2000, s půlroční přestávkou na úřednickou vládu. Jako premiér dokončil prodej státního podílu v Investiční a Poštovní bance japonské Nomuře, o dva roky později stál v čele centrální banky, která na tutéž banku uvalila nucenou správu. V roce 2007 ho do čela Mezinárodního měnového fondu navrhlo Rusko."
 filter: ["kontext"]

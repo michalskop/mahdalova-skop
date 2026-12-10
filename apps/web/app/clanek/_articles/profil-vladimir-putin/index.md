@@ -3,7 +3,6 @@ title: "Vládne Rusku od roku 1999. Ústavu si přepisoval a soupeře k volbám 
 coverTitulek: "Vladimir Putin"
 coverPodtitulek: "Vládne Rusku od roku 1999. Ústavu si přepisoval a soupeře k volbám nepouštěl"
 date: "2026-07-31"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Vladimir Putin stojí v čele Ruska jako premiér nebo prezident od srpna 1999. Limit mandátů obešel výměnou funkcí s Medveděvem a v roce 2020 si nechal mandáty „vynulovat“, pozorovatelé OBSE jeho volby popisují jako soutěž bez skutečných soupeřů a Mezinárodní trestní soud na něj vydal zatykač kvůli odvlékání ukrajinských dětí. Profil bývalého důstojníka KGB, který z tajné služby, státních firem a loajálních přátel postavil systém bez náhradníka."
 filter: ["kontext"]

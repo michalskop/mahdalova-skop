@@ -3,7 +3,6 @@ title: "Do prezidentské volby šel s podporou vlády a porazil Mečiara. Jako p
 coverTitulek: "Rudolf Schuster"
 coverPodtitulek: "Do prezidentské volby šel s podporou vlády a porazil Mečiara. Jako prezident se pak s vládou rozešel"
 date: "2026-10-23"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Rudolf Schuster byl komunistickým funkcionářem v Košicích až do konce listopadu 1989. V roce 1999 vyhrál první přímou volbu slovenského prezidenta jako kandidát vládní koalice proti Vladimíru Mečiarovi. S vládou Mikuláše Dzurindy se pak rozešel a o pět let později dostal 7,42 % hlasů."
 filter: ["kontext"]

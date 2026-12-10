@@ -3,7 +3,6 @@ title: "Dvakrát udržel Smer Roberta Fica u moci. Jako prezident ho brzdí jen 
 coverTitulek: "Peter Pellegrini"
 coverPodtitulek: "Dvakrát udržel Smer Roberta Fica u moci. Jako prezident ho brzdí jen občas"
 date: "2026-11-09"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Peter Pellegrini nahradil v roce 2018 Roberta Fica v čele vlády a v roce 2023 mu svou stranou Hlas vrátil moc. Jako slovenský prezident podepsal zánik RTVS, změnu ústavy i tresty za zpochybňování Benešových dekretů, vetoval covidovou amnestii a zrušení úřadu pro oznamovatele. Jeho kampaň z roku 2024 financovala i půjčka od firmy jeho sestry, kterou strana Hlas zveřejnila o půldruhého roku později."
 filter: ["kontext"]

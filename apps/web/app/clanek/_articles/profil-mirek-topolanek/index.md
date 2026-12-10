@@ -3,7 +3,6 @@ title: "Vládl díky dvěma přeběhlíkům. Po odchodu z politiky skončil ve s
 coverTitulek: "Mirek Topolánek"
 coverPodtitulek: "Vládl díky dvěma přeběhlíkům. Po odchodu z politiky skončil ve službách Křetínského"
 date: "2026-09-19"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Mirek Topolánek získal pro svou druhou vládu důvěru v lednu 2007 jen proto, že se dva poslanci zvolení za ČSSD hlasování neúčastnili. Jeho blízký spolupracovník Marek Dalík byl pravomocně odsouzen za podvod kolem zakázky na transportéry Pandur. Po odchodu z politiky vedl dozorčí radu uhelné elektrárny skupiny EPH a dnes komentuje politiku na serveru ze skupiny kolem Daniela Křetínského."
 filter: ["kontext"]

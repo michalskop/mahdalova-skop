@@ -3,7 +3,6 @@ title: "K moci se dostal dvěma obraty, které dřív odmítal. Po roce s ním b
 coverTitulek: "Friedrich Merz"
 coverPodtitulek: "K moci se dostal dvěma obraty, které dřív odmítal. Po roce s ním byla spokojená jen šestina Němců"
 date: "2026-05-12"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Friedrich Merz v lednu 2025 prosadil v Bundestagu usnesení o migraci hlasy AfD, ačkoli o dva měsíce dřív sliboval opak. Po volbách nechal ještě starý parlament uvolnit dluhovou brzdu, kterou v opozici hájil. Rok po zvolení je s ním podle průzkumu ARD spokojeno 16 % Němců, nejméně u kancléře od roku 1997."
 filter: ["kontext"]

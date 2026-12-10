@@ -3,7 +3,6 @@ title: "Vládl s většinou jediného hlasu a dovedl Česko do Evropské unie. K
 coverTitulek: "Vladimír Špidla"
 coverPodtitulek: "Vládl s většinou jediného hlasu a dovedl Česko do Evropské unie. Když se sociální demokraté spojili s komunisty, začal zakládat novou stranu"
 date: "2026-04-20"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Vladimír Špidla podepsal opoziční smlouvu, pak jako premiér vládl s většinou 101 poslanců a za jeho vlády vstoupilo Česko do Evropské unie. Po debaklu ČSSD v eurovolbách 2004 odešel do Bruselu. Když se sociální demokraté spojili s hnutím Stačilo! vedeným komunisty, postavil se proti a na jaře 2026 začal zakládat novou stranu."
 filter: ["kontext"]

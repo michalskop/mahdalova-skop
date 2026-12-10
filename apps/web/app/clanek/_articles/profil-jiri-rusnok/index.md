@@ -3,7 +3,6 @@ title: "Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vl�
 coverTitulek: "Jiří Rusnok"
 coverPodtitulek: "Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vládnout. Jako guvernér pak zvedl sazby na 7 %"
 date: "2026-04-01"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Jiří Rusnok vedl v letech 2013–2014 vládu, kterou jmenoval prezident Miloš Zeman a které Sněmovna nevyslovila důvěru. Zeman ho pak poslal do bankovní rady ČNB a jmenoval guvernérem. Celou dobu v centrální bance zároveň seděl ve správní radě Zemanova nadačního fondu."
 filter: ["kontext"]

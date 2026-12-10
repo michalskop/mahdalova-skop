@@ -3,7 +3,6 @@ title: "Volby vyhrál jako bojovník s korupcí. Premiérem přestal být po taj
 coverTitulek: "Igor Matovič"
 coverPodtitulek: "Volby vyhrál jako bojovník s korupcí. Premiérem přestal být po tajném nákupu Sputniku"
 date: "2026-06-05"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Igor Matovič přivedl v roce 2020 hnutí OĽaNO k vítězství s 25,02 % hlasů, koalici s ústavní většinou ale vedl jen rok. Funkci premiéra ztratil po tajně dojednaném nákupu ruské vakcíny Sputnik V, z ministerstva financí odešel výměnou za schválení rozpočtu. Dnes vede opoziční hnutí Slovensko a s Robertem Ficem se dál přetahuje v parlamentu i u soudu."
 filter: ["kontext"]

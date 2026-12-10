@@ -3,7 +3,6 @@ title: "Nahrál nejprodávanější album historie. Porota ho zprostila obviněn
 coverTitulek: "Michael Jackson"
 coverPodtitulek: "Nahrál nejprodávanější album historie. Porota ho zprostila obvinění ze zneužívání dětí, jeho dědicové dnes spory o ně vedou přes smlouvy a arbitráže"
 date: "2026-03-23"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Michael Jackson nebyl nikdy usvědčen: porota ho v roce 2005 zprostila všech deseti bodů obžaloby a vyrovnání z roku 1994 výslovně nebylo přiznáním viny. Po jeho smrti ho ze sexuálního zneužívání v době, kdy byli dětmi, obvinili další lidé, naposledy v únoru 2026 čtyři sourozenci Casciovi. Profil zpěváka, jehož sláva a peníze dodnes určují, kde a jak se o obviněních rozhoduje."
 filter: ["kontext"]

@@ -3,7 +3,6 @@ title: "Prezidentem ho zvolili Mečiarovi poslanci, on se pak Mečiarovi postavi
 coverTitulek: "Michal Kováč"
 coverPodtitulek: "Prezidentem ho zvolili Mečiarovi poslanci, on se pak Mečiarovi postavil. Jeho syna unesli a rozsudek dodnes nepadl"
 date: "2026-03-04"
-time: "14:14"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Michal Kováč pomohl Vladimíru Mečiarovi k moci a jako první prezident samostatného Slovenska se mu pak postavil. V srpnu 1995 neznámí muži unesli jeho syna do Rakouska, vyšetřovatelé za tím viděli tajnou službu. Hlavní líčení se kvůli Mečiarovým amnestiím a pak kvůli prověrkám přísedících podle dostupných zpráv dosud nezačalo."
 filter: ["kontext"]
