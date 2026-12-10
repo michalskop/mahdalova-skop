@@ -1,0 +1,409 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "V šesti z osmi klubů mluví poslankyně {méně, než kolik mají křesel|#f76800}",
+    "subtitle": "Klub podle stavu k 1. 6. 2026; slova = co řekli poslanci a poslankyně u pultu jako poslanci (ne jako ministři ani předsedající), listopad 2025 – 4. 12. 2026"
+  },
+  "width": "container",
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "klub": "Piráti",
+        "co": "podíl žen na mandátech",
+        "pct": 77.8,
+        "t": "78 %",
+        "detail": "14 žen z 18"
+      },
+      {
+        "klub": "Piráti",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 54.4,
+        "t": "54 %",
+        "detail": "14 žen z 18"
+      },
+      {
+        "klub": "STAN",
+        "co": "podíl žen na mandátech",
+        "pct": 59.1,
+        "t": "59 %",
+        "detail": "13 žen z 22"
+      },
+      {
+        "klub": "STAN",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 47.6,
+        "t": "48 %",
+        "detail": "13 žen z 22"
+      },
+      {
+        "klub": "ANO",
+        "co": "podíl žen na mandátech",
+        "pct": 27.5,
+        "t": "28 %",
+        "detail": "22 žen z 80"
+      },
+      {
+        "klub": "ANO",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 42.7,
+        "t": "43 %",
+        "detail": "22 žen z 80"
+      },
+      {
+        "klub": "SPD",
+        "co": "podíl žen na mandátech",
+        "pct": 26.7,
+        "t": "27 %",
+        "detail": "4 žen z 15"
+      },
+      {
+        "klub": "SPD",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 13.8,
+        "t": "14 %",
+        "detail": "4 žen z 15"
+      },
+      {
+        "klub": "ODS",
+        "co": "podíl žen na mandátech",
+        "pct": 22.2,
+        "t": "22 %",
+        "detail": "6 žen z 27"
+      },
+      {
+        "klub": "ODS",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 13.8,
+        "t": "14 %",
+        "detail": "6 žen z 27"
+      },
+      {
+        "klub": "TOP 09",
+        "co": "podíl žen na mandátech",
+        "pct": 22.2,
+        "t": "22 %",
+        "detail": "2 žen z 9"
+      },
+      {
+        "klub": "TOP 09",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 5.5,
+        "t": "6 %",
+        "detail": "2 žen z 9"
+      },
+      {
+        "klub": "KDU-ČSL",
+        "co": "podíl žen na mandátech",
+        "pct": 18.8,
+        "t": "19 %",
+        "detail": "3 žen z 16"
+      },
+      {
+        "klub": "KDU-ČSL",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 4.0,
+        "t": "4 %",
+        "detail": "3 žen z 16"
+      },
+      {
+        "klub": "Motoristé",
+        "co": "podíl žen na mandátech",
+        "pct": 15.4,
+        "t": "15 %",
+        "detail": "2 žen z 13"
+      },
+      {
+        "klub": "Motoristé",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 23.4,
+        "t": "23 %",
+        "detail": "2 žen z 13"
+      },
+      {
+        "klub": "Celá Sněmovna",
+        "co": "podíl žen na mandátech",
+        "pct": 33.1,
+        "t": "33 %",
+        "detail": "průměr za jednací dny"
+      },
+      {
+        "klub": "Celá Sněmovna",
+        "co": "podíl poslankyň na slovech u pultu",
+        "pct": 28.4,
+        "t": "28 %",
+        "detail": "průměr za jednací dny"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#d4d4c8",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "y": {
+          "field": "klub",
+          "type": "nominal",
+          "sort": null,
+          "axis": {
+            "title": null,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12,
+            "labelFontWeight": 600
+          }
+        },
+        "x": {
+          "aggregate": "min",
+          "field": "pct",
+          "type": "quantitative"
+        },
+        "x2": {
+          "aggregate": "max",
+          "field": "pct"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "size": 150,
+        "opacity": 1
+      },
+      "encoding": {
+        "y": {
+          "field": "klub",
+          "type": "nominal",
+          "sort": null,
+          "axis": {
+            "title": null,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12,
+            "labelFontWeight": 600
+          }
+        },
+        "x": {
+          "field": "pct",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ]
+          },
+          "axis": {
+            "title": null,
+            "grid": false,
+            "domain": false,
+            "ticks": false,
+            "values": [
+              0,
+              25,
+              50,
+              75,
+              100
+            ],
+            "labelExpr": "datum.value + ' %'"
+          }
+        },
+        "color": {
+          "field": "co",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "podíl žen na mandátech",
+              "podíl poslankyň na slovech u pultu"
+            ],
+            "range": [
+              "#d4d4c8",
+              "#f76800"
+            ]
+          },
+          "legend": {
+            "title": null,
+            "orient": "top",
+            "direction": "horizontal",
+            "labelFontSize": 12,
+            "labelLimit": 320,
+            "symbolType": "circle"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "klub",
+            "title": "Klub"
+          },
+          {
+            "field": "co",
+            "title": "Ukazatel"
+          },
+          {
+            "field": "t",
+            "title": "Hodnota"
+          },
+          {
+            "field": "detail",
+            "title": "Mandáty"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.co == 'podíl poslankyň na slovech u pultu'"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "dy": -12,
+        "fontSize": 11,
+        "fontWeight": 700,
+        "color": "#f76800"
+      },
+      "encoding": {
+        "y": {
+          "field": "klub",
+          "type": "nominal",
+          "sort": null,
+          "axis": {
+            "title": null,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12,
+            "labelFontWeight": 600
+          }
+        },
+        "x": {
+          "field": "pct",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ]
+          },
+          "axis": {
+            "title": null,
+            "grid": false,
+            "domain": false,
+            "ticks": false,
+            "values": [
+              0,
+              25,
+              50,
+              75,
+              100
+            ],
+            "labelExpr": "datum.value + ' %'"
+          }
+        },
+        "text": {
+          "field": "t"
+        },
+        "tooltip": [
+          {
+            "field": "klub",
+            "title": "Klub"
+          },
+          {
+            "field": "co",
+            "title": "Ukazatel"
+          },
+          {
+            "field": "t",
+            "title": "Hodnota"
+          },
+          {
+            "field": "detail",
+            "title": "Mandáty"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.co == 'podíl žen na mandátech'"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "dy": 14,
+        "fontSize": 11,
+        "color": "#6b6b63"
+      },
+      "encoding": {
+        "y": {
+          "field": "klub",
+          "type": "nominal",
+          "sort": null,
+          "axis": {
+            "title": null,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12,
+            "labelFontWeight": 600
+          }
+        },
+        "x": {
+          "field": "pct",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ]
+          },
+          "axis": {
+            "title": null,
+            "grid": false,
+            "domain": false,
+            "ticks": false,
+            "values": [
+              0,
+              25,
+              50,
+              75,
+              100
+            ],
+            "labelExpr": "datum.value + ' %'"
+          }
+        },
+        "text": {
+          "field": "t"
+        },
+        "tooltip": [
+          {
+            "field": "klub",
+            "title": "Klub"
+          },
+          {
+            "field": "co",
+            "title": "Ukazatel"
+          },
+          {
+            "field": "t",
+            "title": "Hodnota"
+          },
+          {
+            "field": "detail",
+            "title": "Mandáty"
+          }
+        ]
+      }
+    }
+  ],
+  "_source": "Stenozáznamy schůzí Poslanecké sněmovny 2017–2026 a otevřená data [psp.cz](https://www.psp.cz/sqw/hp.sqw?k=1300), výpočet DataTimes.cz",
+  "height": {
+    "step": 44
+  }
+}

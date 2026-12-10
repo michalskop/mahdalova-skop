@@ -1,0 +1,79 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/images/cover-homepage.png",
+      "otisk": "6796241dae4d1e63",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs": "2c2474f0d016e9cb",
+        "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/motiv-homepage.svg": "de52e463140c296a"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/images/cover-og.jpg",
+      "otisk": "dc4c12fcc81f23d8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs": "2c2474f0d016e9cb",
+        "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/motiv-og.svg": "b9f50505a739f2fc"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/images/cover-square.png",
+      "otisk": "9bd97a737ab14e15",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs": "2c2474f0d016e9cb",
+        "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/motiv-square.svg": "765099b0b6a18526"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/images/cover-instagram.png",
+      "otisk": "266c3338bdcf6eef",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs": "2c2474f0d016e9cb",
+        "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/motiv-instagram.svg": "76f7a678d7ee9e8c"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/images/cover-story.png",
+      "otisk": "0b35d9ee90dbf160",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs": "2c2474f0d016e9cb",
+        "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/motiv-story.svg": "da33af43aa20c15e"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-10T04:27:46.065Z",
+  "clanek": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/index.md",
+  "titulekClanku": "Poslankyně mluví ve Sněmovně častěji do hluku",
+  "texty": {
+    "stitek": "Analýza • Sněmovna",
+    "nadtitulek": "",
+    "titulek": "Poslankyně mluví ve Sněmovně častěji do hluku",
+    "podtitulek": "Stenozáznamy 2017–2026: o 41 % častěji než poslanci. Výkřiků ale víc nedostávají"
+  }
+}

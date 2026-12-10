@@ -1,0 +1,141 @@
+vystoupení poslanců a poslankyň: 68252, z toho s aspoň 100 slovy: 42975; vyřazeno: {'nespárovaný řečník': 362}
+období od–do: {'2017ps': ('2017-11-20', '2021-10-05'), '2021ps': ('2021-11-08', '2025-09-10'), '2025ps': ('2025-11-03', '2026-12-04')}
+
+1) Podíl vystoupení s reakcí sálu (%), bez očištění
+2017ps ženy {'n': 4469, 'osob': 51, 'slov': 1616931, 'medián_slov': 234, 'ruseni': 7.14, 'hluk': 5.84, 'vykrik': 1.61, 'bouchani': 0.0, 'smich': 1.03, 'potlesk': 5.77, 'zasah': 4.3}
+2017ps muži {'n': 15934, 'osob': 161, 'slov': 6206060, 'medián_slov': 236, 'ruseni': 5.99, 'hluk': 3.52, 'vykrik': 2.76, 'bouchani': 0.12, 'smich': 2.16, 'potlesk': 8.53, 'zasah': 2.23}
+2021ps ženy {'n': 5029, 'osob': 51, 'slov': 2227356, 'medián_slov': 249, 'ruseni': 6.03, 'hluk': 2.9, 'vykrik': 3.22, 'bouchani': 0.2, 'smich': 1.43, 'potlesk': 16.03, 'zasah': 2.47}
+2021ps muži {'n': 10712, 'osob': 150, 'slov': 6598483, 'medián_slov': 263, 'ruseni': 6.99, 'hluk': 2.76, 'vykrik': 4.29, 'bouchani': 0.42, 'smich': 3.78, 'potlesk': 14.27, 'zasah': 3.09}
+2025ps ženy {'n': 2336, 'osob': 66, 'slov': 1146858, 'medián_slov': 267, 'ruseni': 8.43, 'hluk': 4.75, 'vykrik': 3.94, 'bouchani': 0.43, 'smich': 1.97, 'potlesk': 21.06, 'zasah': 5.18}
+2025ps muži {'n': 4495, 'osob': 123, 'slov': 2922321, 'medián_slov': 284, 'ruseni': 9.9, 'hluk': 4.0, 'vykrik': 6.05, 'bouchani': 0.42, 'smich': 2.16, 'potlesk': 20.49, 'zasah': 4.54}
+
+2) Poměr pozorovaných a očekávaných vystoupení s reakcí u poslankyň (1 = jako u mužů)
+klub_delka 2017ps ruseni {'pomer': 1.29, 'lo': 0.99, 'hi': 1.7, 'pozorovano': 319, 'ocekavano': 248.2}
+klub_delka 2017ps hluk {'pomer': 1.8, 'lo': 1.39, 'hi': 2.63, 'pozorovano': 261, 'ocekavano': 144.7}
+klub_delka 2017ps vykrik {'pomer': 0.63, 'lo': 0.35, 'hi': 1.0, 'pozorovano': 72, 'ocekavano': 113.6}
+klub_delka 2017ps bouchani {'pomer': 0.0, 'lo': 0.0, 'hi': 0.0, 'pozorovano': 0, 'ocekavano': 6.6}
+klub_delka 2017ps smich {'pomer': 0.46, 'lo': 0.28, 'hi': 0.74, 'pozorovano': 46, 'ocekavano': 99.5}
+klub_delka 2017ps potlesk {'pomer': 0.67, 'lo': 0.45, 'hi': 1.01, 'pozorovano': 258, 'ocekavano': 385.1}
+klub_delka 2017ps zasah {'pomer': 2.1, 'lo': 1.52, 'hi': 3.25, 'pozorovano': 192, 'ocekavano': 91.3}
+klub_delka 2021ps ruseni {'pomer': 0.94, 'lo': 0.63, 'hi': 1.4, 'pozorovano': 303, 'ocekavano': 323.8}
+klub_delka 2021ps hluk {'pomer': 1.14, 'lo': 0.78, 'hi': 1.69, 'pozorovano': 146, 'ocekavano': 128.1}
+klub_delka 2021ps vykrik {'pomer': 0.82, 'lo': 0.43, 'hi': 1.4, 'pozorovano': 162, 'ocekavano': 197.3}
+klub_delka 2021ps bouchani {'pomer': 0.59, 'lo': 0.0, 'hi': 3.15, 'pozorovano': 10, 'ocekavano': 17.0}
+klub_delka 2021ps smich {'pomer': 0.39, 'lo': 0.17, 'hi': 0.77, 'pozorovano': 72, 'ocekavano': 186.9}
+klub_delka 2021ps potlesk {'pomer': 1.09, 'lo': 0.63, 'hi': 1.75, 'pozorovano': 806, 'ocekavano': 738.3}
+klub_delka 2021ps zasah {'pomer': 0.87, 'lo': 0.61, 'hi': 1.25, 'pozorovano': 124, 'ocekavano': 142.9}
+klub_delka 2025ps ruseni {'pomer': 0.87, 'lo': 0.65, 'hi': 1.43, 'pozorovano': 196, 'ocekavano': 224.1}
+klub_delka 2025ps hluk {'pomer': 1.16, 'lo': 0.71, 'hi': 1.99, 'pozorovano': 110, 'ocekavano': 94.6}
+klub_delka 2025ps vykrik {'pomer': 0.74, 'lo': 0.45, 'hi': 1.65, 'pozorovano': 92, 'ocekavano': 124.5}
+klub_delka 2025ps bouchani {'pomer': 0.59, 'lo': 0.22, 'hi': 5.29, 'pozorovano': 10, 'ocekavano': 17.0}
+klub_delka 2025ps smich {'pomer': 0.95, 'lo': 0.55, 'hi': 2.93, 'pozorovano': 46, 'ocekavano': 48.2}
+klub_delka 2025ps potlesk {'pomer': 1.03, 'lo': 0.85, 'hi': 1.34, 'pozorovano': 488, 'ocekavano': 471.6}
+klub_delka 2025ps zasah {'pomer': 0.96, 'lo': 0.71, 'hi': 1.6, 'pozorovano': 120, 'ocekavano': 125.1}
+klub_delka vse ruseni {'pomer': 1.03, 'lo': 0.83, 'hi': 1.33, 'pozorovano': 818, 'ocekavano': 796.2}
+klub_delka vse hluk {'pomer': 1.41, 'lo': 1.14, 'hi': 1.8, 'pozorovano': 517, 'ocekavano': 367.4}
+klub_delka vse vykrik {'pomer': 0.75, 'lo': 0.54, 'hi': 1.12, 'pozorovano': 326, 'ocekavano': 435.4}
+klub_delka vse bouchani {'pomer': 0.49, 'lo': 0.17, 'hi': 1.83, 'pozorovano': 20, 'ocekavano': 40.6}
+klub_delka vse smich {'pomer': 0.49, 'lo': 0.33, 'hi': 0.81, 'pozorovano': 164, 'ocekavano': 334.6}
+klub_delka vse potlesk {'pomer': 0.97, 'lo': 0.73, 'hi': 1.34, 'pozorovano': 1552, 'ocekavano': 1595.0}
+klub_delka vse zasah {'pomer': 1.21, 'lo': 0.98, 'hi': 1.6, 'pozorovano': 436, 'ocekavano': 359.2}
+den_delka 2017ps ruseni {'pomer': 1.55, 'lo': 1.13, 'hi': 2.01, 'pozorovano': 238, 'ocekavano': 153.4}
+den_delka 2017ps hluk {'pomer': 2.15, 'lo': 1.51, 'hi': 2.85, 'pozorovano': 199, 'ocekavano': 92.7}
+den_delka 2017ps vykrik {'pomer': 0.72, 'lo': 0.42, 'hi': 1.21, 'pozorovano': 48, 'ocekavano': 67.1}
+den_delka 2017ps bouchani {'pomer': 0.0, 'lo': 0.0, 'hi': 0.0, 'pozorovano': 0, 'ocekavano': 2.6}
+den_delka 2017ps smich {'pomer': 0.6, 'lo': 0.33, 'hi': 0.99, 'pozorovano': 36, 'ocekavano': 60.3}
+den_delka 2017ps potlesk {'pomer': 0.76, 'lo': 0.58, 'hi': 1.03, 'pozorovano': 185, 'ocekavano': 243.7}
+den_delka 2017ps zasah {'pomer': 2.59, 'lo': 1.75, 'hi': 3.58, 'pozorovano': 160, 'ocekavano': 61.8}
+den_delka 2021ps ruseni {'pomer': 1.05, 'lo': 0.72, 'hi': 1.44, 'pozorovano': 178, 'ocekavano': 169.8}
+den_delka 2021ps hluk {'pomer': 1.2, 'lo': 0.74, 'hi': 1.85, 'pozorovano': 80, 'ocekavano': 66.6}
+den_delka 2021ps vykrik {'pomer': 1.0, 'lo': 0.47, 'hi': 1.54, 'pozorovano': 100, 'ocekavano': 99.9}
+den_delka 2021ps bouchani {'pomer': 0.44, 'lo': 0.0, 'hi': 1.71, 'pozorovano': 6, 'ocekavano': 13.8}
+den_delka 2021ps smich {'pomer': 0.52, 'lo': 0.18, 'hi': 0.9, 'pozorovano': 46, 'ocekavano': 87.7}
+den_delka 2021ps potlesk {'pomer': 1.2, 'lo': 0.79, 'hi': 1.73, 'pozorovano': 490, 'ocekavano': 407.2}
+den_delka 2021ps zasah {'pomer': 0.99, 'lo': 0.63, 'hi': 1.63, 'pozorovano': 69, 'ocekavano': 69.4}
+den_delka 2025ps ruseni {'pomer': 0.99, 'lo': 0.67, 'hi': 1.43, 'pozorovano': 140, 'ocekavano': 141.4}
+den_delka 2025ps hluk {'pomer': 1.21, 'lo': 0.74, 'hi': 1.87, 'pozorovano': 75, 'ocekavano': 61.8}
+den_delka 2025ps vykrik {'pomer': 0.79, 'lo': 0.49, 'hi': 1.32, 'pozorovano': 65, 'ocekavano': 82.1}
+den_delka 2025ps bouchani {'pomer': 1.29, 'lo': 0.3, 'hi': 6.25, 'pozorovano': 8, 'ocekavano': 6.2}
+den_delka 2025ps smich {'pomer': 1.0, 'lo': 0.54, 'hi': 1.73, 'pozorovano': 34, 'ocekavano': 34.1}
+den_delka 2025ps potlesk {'pomer': 1.15, 'lo': 0.93, 'hi': 1.38, 'pozorovano': 343, 'ocekavano': 298.8}
+den_delka 2025ps zasah {'pomer': 1.22, 'lo': 0.77, 'hi': 1.92, 'pozorovano': 87, 'ocekavano': 71.1}
+den_delka vse ruseni {'pomer': 1.2, 'lo': 0.95, 'hi': 1.46, 'pozorovano': 556, 'ocekavano': 464.5}
+den_delka vse hluk {'pomer': 1.6, 'lo': 1.18, 'hi': 2.02, 'pozorovano': 354, 'ocekavano': 221.1}
+den_delka vse vykrik {'pomer': 0.86, 'lo': 0.6, 'hi': 1.15, 'pozorovano': 213, 'ocekavano': 249.0}
+den_delka vse bouchani {'pomer': 0.62, 'lo': 0.21, 'hi': 1.37, 'pozorovano': 14, 'ocekavano': 22.5}
+den_delka vse smich {'pomer': 0.64, 'lo': 0.41, 'hi': 0.9, 'pozorovano': 116, 'ocekavano': 182.1}
+den_delka vse potlesk {'pomer': 1.07, 'lo': 0.85, 'hi': 1.37, 'pozorovano': 1018, 'ocekavano': 949.8}
+den_delka vse zasah {'pomer': 1.56, 'lo': 1.13, 'hi': 2.03, 'pozorovano': 316, 'ocekavano': 202.3}
+
+3) Hluk a rušení podle věku a pohlaví, všechna období (podíl vystoupení v %)
+0-40 ženy {'n': 2315, 'ruseni': 6.9, 'hluk': 5.5, 'vykrik': 1.8}
+0-40 muži {'n': 5606, 'ruseni': 5.6, 'hluk': 3.3, 'vykrik': 2.6}
+40-50 ženy {'n': 2756, 'ruseni': 7.4, 'hluk': 4.8, 'vykrik': 2.9}
+40-50 muži {'n': 10894, 'ruseni': 7.3, 'hluk': 3.4, 'vykrik': 4.1}
+50-60 ženy {'n': 5096, 'ruseni': 6.7, 'hluk': 3.6, 'vykrik': 3.3}
+50-60 muži {'n': 10330, 'ruseni': 7.1, 'hluk': 3.5, 'vykrik': 3.8}
+60-120 ženy {'n': 1667, 'ruseni': 6.8, 'hluk': 4.6, 'vykrik': 2.2}
+60-120 muži {'n': 4309, 'ruseni': 7.1, 'hluk': 2.7, 'vykrik': 4.5}
+věk do40 ruseni {'pomer': 1.02, 'ci': (0.76, 3.82)}
+věk do40 hluk {'pomer': 1.53, 'ci': (1.16, 10.11)}
+věk do40 vykrik {'pomer': 0.54, 'ci': (0.34, 1.53)}
+věk od40 ruseni {'pomer': 1.03, 'ci': (0.83, 1.36)}
+věk od40 hluk {'pomer': 1.41, 'ci': (1.07, 1.8)}
+věk od40 vykrik {'pomer': 0.78, 'ci': (0.56, 1.16)}
+
+4) Podíl poslankyň na mandátech a na řeči u pultu (vystoupení jako poslanec/poslankyně, všechna délka)
+2017–2021 {'mandaty_pct': 22.6, 'slova_pct': 20.8, 'vystoupeni_pct': 22.6}
+2021–2025 {'mandaty_pct': 25.9, 'slova_pct': 25.4, 'vystoupeni_pct': 30.1}
+od 2025 {'mandaty_pct': 33.1, 'slova_pct': 28.4, 'vystoupeni_pct': 34.4}
+
+5) Ženy ve Sněmovně měsíc po začátku období: {'PSP7': {'rok': 2013, 'zen': 39, 'poslancu': 200}, 'PSP1': {'rok': 1992, 'zen': 20, 'poslancu': 200}, 'PSP2': {'rok': 1996, 'zen': 30, 'poslancu': 200}, 'PSP3': {'rok': 1998, 'zen': 30, 'poslancu': 200}, 'PSP4': {'rok': 2002, 'zen': 34, 'poslancu': 200}, 'PSP5': {'rok': 2006, 'zen': 31, 'poslancu': 200}, 'PSP6': {'rok': 2010, 'zen': 44, 'poslancu': 200}, 'PSP8': {'rok': 2017, 'zen': 44, 'poslancu': 200}, 'PSP9': {'rok': 2021, 'zen': 50, 'poslancu': 200}, 'PSP10': {'rok': 2025, 'zen': 68, 'poslancu': 200}, 'dnes_2026_12_09': {'zen': 66, 'poslancu': 200}}
+
+6) Od 2025: osoby s aspoň 15 vystoupeními, podíl vystoupení s rušením (%)
+29.9 (67, 'Irena Ferčíková Konečná', 'Piráti', True)
+25.0 (16, 'Eva Decroix', 'ODS', True)
+23.8 (84, 'Vendula Svobodová', 'Piráti', True)
+19.5 (133, 'Jan Jakob', 'TOP09', False)
+19.0 (79, 'Jiří Havránek', 'ODS', False)
+18.4 (49, 'Marek Benda', 'ODS', False)
+18.2 (22, 'Radim Fiala', 'SPD', False)
+17.9 (318, 'Zdeněk Hřib', 'Piráti', False)
+17.4 (161, 'Marek Výborný', 'KDU-ČSL', False)
+16.9 (71, 'Věra Kovářová', 'STAN', True)
+16.7 (42, 'Vítězslav Schrek', 'ODS', False)
+16.7 (24, 'Zdena Kašparová', 'STAN', True)
+medián osob: ženy 5.9 42 muži 7.4 63
+
+7) Od 2025 podle klubu (mandáty k 1. 6. 2026): podíl žen na mandátech a na slovech u pultu
+ANO2011 {'poslancu': 80, 'zen': 22, 'mandaty_pct': 27.5, 'slova_pct': 42.7, 'slov': 331353}
+KDU-ČSL {'poslancu': 16, 'zen': 3, 'mandaty_pct': 18.8, 'slova_pct': 4.0, 'slov': 744190}
+MS {'poslancu': 13, 'zen': 2, 'mandaty_pct': 15.4, 'slova_pct': 23.4, 'slov': 65367}
+ODS {'poslancu': 27, 'zen': 6, 'mandaty_pct': 22.2, 'slova_pct': 13.8, 'slov': 811158}
+Piráti {'poslancu': 18, 'zen': 14, 'mandaty_pct': 77.8, 'slova_pct': 54.4, 'slov': 974661}
+SPD {'poslancu': 15, 'zen': 4, 'mandaty_pct': 26.7, 'slova_pct': 13.8, 'slov': 82895}
+STAN {'poslancu': 22, 'zen': 13, 'mandaty_pct': 59.1, 'slova_pct': 47.6, 'slov': 676816}
+TOP09 {'poslancu': 9, 'zen': 2, 'mandaty_pct': 22.2, 'slova_pct': 5.5, 'slov': 502315}
+medián slov na osobu od 2025: {'z': {'osob': 66, 'median': 10587}, 'm': {'osob': 127, 'median': 5693}}
+nejvíc slov od 2025: [(285721, 'Marian Jurečka', False), (279953, 'Zdeněk Hřib', False), (184710, 'Olga Richterová', True), (147806, 'Jan Jakob', False), (139742, 'Martin Kupka', False), (134271, 'Vít Rakušan', False), (130190, 'Petr Hladík', False), (116116, 'Ivan Bartoš', False), (100982, 'Karel Haas', False), (98928, 'Marek Výborný', False)]
+
+--- kontrola grafů ---
+G1 Hluk v sále: 1.41 [1.14–1.8]
+G1 Předsedající žádá o klid: 1.21 [0.98–1.6]
+G1 Rušení celkem: 1.03 [0.83–1.33]
+G1 Potlesk: 0.97 [0.73–1.34]
+G1 Výkřiky a poznámky z lavic: 0.75 [0.54–1.12]
+G1 Smích v sále: 0.49 [0.33–0.81]
+G2 2017–2021 Hluk v sále: 1.8 [1.39–2.63]
+G2 2021–2025 Hluk v sále: 1.14 [0.78–1.69]
+G2 od 2025 Hluk v sále: 1.16 [0.71–1.99]
+G2 2017–2021 Předsedající žádá o klid: 2.1 [1.52–3.25]
+G2 2021–2025 Předsedající žádá o klid: 0.87 [0.61–1.25]
+G2 od 2025 Předsedající žádá o klid: 0.96 [0.71–1.6]
+G3 Piráti: mandáty 77.8 %, slova 54.4 % (14 z 18)
+G3 STAN: mandáty 59.1 %, slova 47.6 % (13 z 22)
+G3 ANO: mandáty 27.5 %, slova 42.7 % (22 z 80)
+G3 SPD: mandáty 26.7 %, slova 13.8 % (4 z 15)
+G3 ODS: mandáty 22.2 %, slova 13.8 % (6 z 27)
+G3 TOP 09: mandáty 22.2 %, slova 5.5 % (2 z 9)
+G3 KDU-ČSL: mandáty 18.8 %, slova 4.0 % (3 z 16)
+G3 Motoristé: mandáty 15.4 %, slova 23.4 % (2 z 13)
+G3 celá Sněmovna: mandáty 33.1 %, slova 28.4 %
