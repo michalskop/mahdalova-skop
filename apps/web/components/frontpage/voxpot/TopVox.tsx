@@ -44,7 +44,7 @@ function Autori({ author }: { author?: string }) {
 function Img({ a }: { a: Article }) {
   return (
     <Link href={href(a)} className={s.imgOdkaz} tabIndex={-1} aria-hidden="true">
-      <CoverNahled src={a.coverImage} coverFit={a.coverFit} coverBg={a.coverBg} />
+      <CoverNahled src={a.coverImage ?? undefined} coverFit={a.coverFit ?? undefined} coverBg={a.coverBg ?? undefined} />
     </Link>
   );
 }
