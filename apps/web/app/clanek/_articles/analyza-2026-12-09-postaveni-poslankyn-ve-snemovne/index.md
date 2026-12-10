@@ -5,11 +5,12 @@ coverPodtitulek: "Při jejich projevech zapsaly stenografky<br>o 41 % častěji 
 date: "2026-12-09"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Prošli jsme 43 tisíc projevů poslanců a poslankyň ze stenozáznamů Sněmovny od roku 2017. Výkřiky z lavic zapsaly stenografky do projevů žen spíš méně často než do projevů mužů. Při projevech poslankyň ale o 41 % častěji zapsaly hluk v sále, tedy že se poslanci baví mezi sebou a řečnici neposlouchají. Smích při nich zazněl o polovinu méně často. Výrok o menopauze, kvůli kterému Michaela Šebelová žádá omluvu od Miroslava Ševčíka, ve stenozáznamu není."
-coverImage: "images/cover-homepage.png"
-homepageImage: "images/cover-homepage.png"
-ogImage: "images/cover-og.jpg"
-squareImage: "images/cover-square.png"
-instagramImage: "images/cover-instagram.png"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-homepage.png"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-homepage.png"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-og.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-square.png"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-instagram.png"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-story.png"
 filter: ["analýza"]
 tags: ["ženy v politice", "ženy", "Poslanecká sněmovna", "parlament", "politika", "data"]
 ---
