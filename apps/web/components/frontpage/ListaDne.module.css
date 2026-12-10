@@ -1,11 +1,12 @@
-/* NÁHLED faceliftu „DataTimes“: lišta dne pod hero hlavičkou – nenápadná, jeden řádek. */
+/* NÁHLED faceliftu „DataTimes“: lišta dne v2 – nenápadná, jeden řádek. */
 .lista {
   --ink: var(--mantine-color-brandNavy-9);
   --muted: #6b665c;
+  --akcent: var(--mantine-color-brand-6);
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(200px, 1.4fr) minmax(0, 1fr);
+  grid-template-columns: auto minmax(180px, 336px) minmax(0, 1fr);
   align-items: center;
-  gap: 28px;
+  gap: 32px;
   min-height: 46px;
   padding: 8px var(--mantine-spacing-md);
   background: var(--mantine-color-background-1);
@@ -15,65 +16,48 @@
   color: var(--ink);
 }
 
-.datum { display: flex; align-items: baseline; gap: 10px; white-space: nowrap; }
+.datum { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
 .den { font-weight: 500; }
-.cas { font-variant-numeric: tabular-nums; color: var(--muted); }
+.cas { display: inline-flex; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; color: var(--muted); }
 
-/* osa dne 0–24 h */
-.osa { position: relative; height: 22px; }
-.draha {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 7px;
-  height: 2px;
-  border-radius: 2px;
-  background: #e2ddd0;
+/* kroužek minuty: obvod 2π·6 ≈ 37,7 se vybarví za 60 s */
+.minuta { width: 14px; height: 14px; }
+.mStopa { fill: none; stroke: #e2ddd0; stroke-width: 1.6; }
+.mBeh {
+  fill: none;
+  stroke: var(--akcent);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-dasharray: 37.7;
+  stroke-dashoffset: 37.7;
+  animation: minuta 60s linear infinite;
 }
-/* denní světlo v Praze – palety brandYellow.4 */
-.svetlo {
-  position: absolute;
-  top: 6px;
-  height: 4px;
-  border-radius: 4px;
-  background: #ffdc33;
-}
-.popisek {
-  position: absolute;
-  top: 12px;
-  transform: translateX(-50%);
-  font-size: 10.5px;
-  line-height: 1;
-  color: var(--muted);
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-}
-/* teď: tečka; ve dne karmínová, v noci tmavě modrá */
-.ted {
-  position: absolute;
-  top: 3px;
-  width: 10px;
-  height: 10px;
-  margin-left: -5px;
-  border-radius: 50%;
-  border: 2px solid var(--mantine-color-background-1);
-  box-shadow: 0 0 0 1px rgba(16, 20, 50, 0.15);
-}
-.tedDen { background: var(--mantine-color-brand-6); }
-.tedNoc { background: var(--ink); }
+@keyframes minuta { to { stroke-dashoffset: 0; } }
 
-.svatek { text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--muted); }
+/* 24 hodin */
+.hodiny { width: 100%; height: 14px; display: block; }
+.hPlna { fill: var(--ink); opacity: 0.85; }
+.hPrazdna { fill: none; stroke: #cfc8b6; stroke-width: 1.2; }
+.hTed { fill: none; stroke: var(--akcent); stroke-width: 2; stroke-linecap: round; }
+
+.vpravo { display: flex; align-items: center; justify-content: flex-end; gap: 16px; white-space: nowrap; color: var(--muted); }
+.udaj { display: inline-flex; align-items: center; gap: 4px; font-variant-numeric: tabular-nums; }
+.ikona { width: 18px; height: 18px; color: var(--ink); opacity: 0.8; }
+.svatek { padding-left: 16px; border-left: 1px solid #e2ddd0; overflow: hidden; text-overflow: ellipsis; }
 .svatek strong { color: var(--ink); font-weight: 600; }
 
+@media (prefers-reduced-motion: reduce) {
+  .mBeh { animation: none; stroke-dashoffset: 0; opacity: 0.4; }
+}
+
+@media (max-width: 991.98px) {
+  .lista { grid-template-columns: auto minmax(0, 1fr); gap: 8px 20px; }
+  .hodiny { grid-column: 1 / -1; grid-row: 2; max-width: 420px; }
+}
 @media (max-width: 767.98px) {
-  .lista {
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas: 'datum svatek' 'osa osa';
-    gap: 6px 12px;
-    padding: 8px 16px 10px;
-    font-size: 12.5px;
-  }
-  .datum { grid-area: datum; }
-  .svatek { grid-area: svatek; }
-  .osa { grid-area: osa; }
+  .lista { grid-template-columns: 1fr; gap: 8px; padding: 10px 16px; font-size: 12.5px; }
+  .datum { justify-content: space-between; }
+  .hodiny { grid-row: auto; max-width: none; }
+  .vpravo { justify-content: space-between; gap: 10px; }
+  .svatek { padding-left: 10px; }
 }
