@@ -160,6 +160,9 @@
       'row  row'
       'side side';
   }
+  /* tablet: Další články a newsletter vedle sebe, ne pod sebou */
+  .side { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+  .side .nlBox { margin-top: 0; }
 }
 @media (max-width: 767.98px) {
   .block { padding: 20px 16px 32px; }
@@ -167,6 +170,8 @@
   .lead .title { font-size: 1.5rem; }
   .mid { flex-direction: column; }
   .row { grid-template-columns: 1fr; }
+  .side { grid-template-columns: 1fr; gap: 0; }
+  .side .nlBox { margin-top: 16px; }
 }
 
 /* ── newsletter pod „Další články“: kompaktní karta v původním vínovém stylu ── */
