@@ -4,15 +4,19 @@ import { useEffect, useState } from 'react';
 import { JMENINY, SVATKY_DNE } from '@/data/jmeniny';
 import s from './ListaDne.module.css';
 
-// NÁHLED faceliftu „DataTimes“ – lišta dne v2 (Kateřina 10. 12. 2026):
-// - datum a čas (pražský); u času kroužek, jehož obvod se za 60 s jednou vybarví
-// - den jako 24 koleček (hodiny): uplynulé vyplněné, aktuální se po obvodu
-//   vybarvuje podle minut
-// - ikonky východ / západ slunce v Praze (vlastní výpočet, ~1 min přesnost)
-// - teplota a počasí v Praze (Open-Meteo, bez klíče, jen souřadnice Prahy;
-//   když nedorazí, jen se nezobrazí)
-// - kdo má svátek (data/jmeniny.ts)
-// Vše se počítá v prohlížeči; statický export by jinak ukázal den buildu.
+// NÁHLED faceliftu „DataTimes“ – lišta dne v3 (Kateřina 10. 12. 2026):
+// klidná, bez vteřin. Vlevo datum a čas (HH:MM, mění se jednou za minutu),
+// uprostřed průběh dne ve třech návrzích k výběru (varianta / ?lista=):
+//   'ctverce' – 24 čtverečků se zaoblenými rohy, uplynulé hodiny vyplněné,
+//               aktuální se plní zdola podle minut
+//   'pruh'    – tenký pruh přes celý den s jemnými ryskami 6 / 12 / 18
+//   'slunce'  – dráha slunce: oblouk od východu do západu, po kterém se
+//               posouvá slunce; v noci je oblouk prázdný a nad ním měsíc
+// vpravo minimalistické ikonky východ / západ slunce, počasí (Open-Meteo,
+// jen souřadnice Prahy) a svátek (data/jmeniny.ts).
+// Barvy jen béžové z palety: prázdné background.4, vyplněné brandChocolate.2.
+
+export type VariantaListy = 'ctverce' | 'pruh' | 'slunce';
 
 const TZ = 'Europe/Prague';
 const PRAHA = { lat: 50.0755, lon: 14.4378 };
@@ -21,14 +25,13 @@ const POCASI_URL =
 
 function prazsky(d: Date) {
   const p = new Intl.DateTimeFormat('cs-CZ', {
-    timeZone: TZ, year: 'numeric', month: 'numeric', day: 'numeric',
-    hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23',
+    timeZone: TZ, year: 'numeric', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
   }).formatToParts(d);
   const g = (t: string) => Number(p.find((x) => x.type === t)?.value);
-  return { y: g('year'), m: g('month'), d: g('day'), h: g('hour'), min: g('minute'), sec: g('second') };
+  return { y: g('year'), m: g('month'), d: g('day'), h: g('hour'), min: g('minute') };
 }
 
-/** Východ a západ slunce (rovnice východu slunce) jako okamžiky v čase. */
+/** Východ a západ slunce v Praze (rovnice východu slunce, přesnost ~1 min). */
 function slunce(y: number, m: number, d: number) {
   const rad = Math.PI / 180;
   const jd = Date.UTC(y, m - 1, d, 12) / 86400000 + 2440587.5;
@@ -47,57 +50,53 @@ function slunce(y: number, m: number, d: number) {
 }
 
 const hhmm = (d: Date) => new Intl.DateTimeFormat('cs-CZ', { timeZone: TZ, hour: 'numeric', minute: '2-digit' }).format(d);
+const minutyDne = (d: Date) => { const p = prazsky(d); return p.h * 60 + p.min; };
 
-/* ── ikonky (tenké linky, barva textu) ── */
-const Ikona = ({ children, title }: { children: React.ReactNode; title: string }) => (
-  <svg className={s.ikona} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" role="img" aria-label={title}>
-    <title>{title}</title>
-    {children}
-  </svg>
-);
-const Vychod = () => (
-  <Ikona title="Východ slunce">
-    <path d="M4 18h16M7 18a5 5 0 0 1 10 0" /><path d="M12 4v5M9.5 6.5 12 4l2.5 2.5" /><path d="M4.5 13.5l1.4.8M19.5 13.5l-1.4.8" />
-  </Ikona>
-);
-const Zapad = () => (
-  <Ikona title="Západ slunce">
-    <path d="M4 18h16M7 18a5 5 0 0 1 10 0" /><path d="M12 9V4M9.5 6.5 12 9l2.5-2.5" /><path d="M4.5 13.5l1.4.8M19.5 13.5l-1.4.8" />
-  </Ikona>
-);
+/* ── minimalistické ikonky: tenká linka, barva textu ── */
+function Ikona({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <svg className={s.ikona} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2"
+      strokeLinecap="round" strokeLinejoin="round" role="img" aria-label={title}>
+      <title>{title}</title>
+      {children}
+    </svg>
+  );
+}
+const obzor = <path d="M3 15.5h18" />;
+const pulslunce = <path d="M8 15.5a4 4 0 0 1 8 0" />;
+const paprsky = <path d="M12 7.5v1.3M6.8 9.6l.9.9M17.2 9.6l-.9.9" />;
+const Vychod = () => <Ikona title="Východ slunce">{obzor}{pulslunce}{paprsky}<path d="M12 21v-3.2M10.6 19.2 12 17.8l1.4 1.4" /></Ikona>;
+const Zapad = () => <Ikona title="Západ slunce">{obzor}{pulslunce}{paprsky}<path d="M12 17.8V21M10.6 19.6 12 21l1.4-1.4" /></Ikona>;
+const mrak = <path d="M7.5 17h9a3 3 0 0 0 .2-6 4.6 4.6 0 0 0-8.8 1.1A2.5 2.5 0 0 0 7.5 17Z" />;
 function IkonaPocasi({ kod, den }: { kod: number; den: boolean }) {
-  const mrak = <path d="M7 18h9.5a3.5 3.5 0 0 0 .3-7 5 5 0 0 0-9.6 1.2A3 3 0 0 0 7 18Z" />;
-  if (kod === 0 || kod === 1) {
+  if (kod <= 1) {
     return den ? (
-      <Ikona title={kod === 0 ? 'Jasno' : 'Skoro jasno'}><circle cx="12" cy="12" r="4" /><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4" /></Ikona>
+      <Ikona title="Jasno"><circle cx="12" cy="12" r="3.5" /><path d="M12 4.5v1.5M12 18v1.5M4.5 12H6M18 12h1.5M6.7 6.7l1 1M16.3 16.3l1 1M6.7 17.3l1-1M16.3 7.7l1-1" /></Ikona>
     ) : (
-      <Ikona title="Jasno"><path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5Z" /></Ikona>
+      <Ikona title="Jasno"><path d="M17.5 14.5A6 6 0 0 1 9.5 6.5a6 6 0 1 0 8 8Z" /></Ikona>
     );
   }
-  if (kod === 2) return <Ikona title="Polojasno"><path d="M9 6.5V5M4.6 8.6 3.5 7.5M3.5 12H2M14.4 7.5l-1 1" /><path d="M6.5 13.5a3 3 0 0 1 4.6-3.7" />{mrak}</Ikona>;
-  if (kod === 45 || kod === 48) return <Ikona title="Mlha"><path d="M4 9h16M3 13h18M5 17h14" /></Ikona>;
-  if ((kod >= 71 && kod <= 77) || kod === 85 || kod === 86) return <Ikona title="Sněžení">{mrak}<path d="M9 21v.01M12 20.5v.01M15 21v.01" /></Ikona>;
-  if (kod >= 95) return <Ikona title="Bouřka">{mrak}<path d="m12 18-1.5 3h3L12 23" /></Ikona>;
-  if (kod >= 51) return <Ikona title="Déšť">{mrak}<path d="m9 20-.8 1.5M12.5 20l-.8 1.5M16 20l-.8 1.5" /></Ikona>;
+  if (kod === 2) return <Ikona title="Polojasno"><path d="M9.5 5v1M5.3 6.8l.7.7M4 11h1M10.4 8.6a2.8 2.8 0 0 0-3.9 3" />{mrak}</Ikona>;
+  if (kod === 45 || kod === 48) return <Ikona title="Mlha"><path d="M5 10h14M4 13.5h16M6 17h12" /></Ikona>;
+  if ((kod >= 71 && kod <= 77) || kod === 85 || kod === 86) {
+    return <Ikona title="Sněžení">{mrak}<path d="M9 20.2v.01M12 21v.01M15 20.2v.01" strokeWidth="1.8" /></Ikona>;
+  }
+  if (kod >= 95) return <Ikona title="Bouřka">{mrak}<path d="m12.5 17.5-1.5 2.3h2l-1.4 2.2" /></Ikona>;
+  if (kod >= 51) return <Ikona title="Déšť">{mrak}<path d="m9.5 19.3-.6 1.4M12.5 19.3l-.6 1.4M15.5 19.3l-.6 1.4" /></Ikona>;
   return <Ikona title="Oblačno">{mrak}</Ikona>;
 }
 
-/** 24 koleček = 24 hodin; uplynulé vyplněné, aktuální se po obvodu vybarvuje podle minut. */
-function Hodiny({ h, min }: { h: number; min: number }) {
-  const R = 4.2;
-  const O = 2 * Math.PI * R;
+/* ── průběh dne: tři návrhy ── */
+function Ctverce({ h, min }: { h: number; min: number }) {
   return (
-    <svg className={s.hodiny} viewBox="0 0 336 14" role="img" aria-label={`${h}. hodina z 24, uplynulo ${min} minut`}>
+    <svg className={s.prubeh} viewBox="0 0 334 12" role="img" aria-label={`Uplynulo ${h} h ${min} min z 24 hodin`}>
       {Array.from({ length: 24 }, (_, i) => {
-        const cx = 7 + i * 14;
-        if (i < h) return <circle key={i} cx={cx} cy={7} r={R + 0.6} className={s.hPlna} />;
-        if (i > h) return <circle key={i} cx={cx} cy={7} r={R} className={s.hPrazdna} />;
+        const x = i * 14;
+        const plne = i < h ? 1 : i === h ? min / 60 : 0;
         return (
           <g key={i}>
-            <circle cx={cx} cy={7} r={R} className={s.hPrazdna} />
-            <circle cx={cx} cy={7} r={R} className={s.hTed}
-              strokeDasharray={O} strokeDashoffset={O * (1 - min / 60)}
-              transform={`rotate(-90 ${cx} 7)`} />
+            <rect x={x} y={0} width={12} height={12} rx={3} className={s.prazdne} />
+            {plne > 0 ? <rect x={x} y={12 - 12 * plne} width={12} height={12 * plne} rx={plne < 0.25 ? 1 : 3} className={s.plne} /> : null}
           </g>
         );
       })}
@@ -105,13 +104,60 @@ function Hodiny({ h, min }: { h: number; min: number }) {
   );
 }
 
-export default function ListaDne() {
+function Pruh({ tMin }: { tMin: number }) {
+  return (
+    <div className={s.pruh} role="img" aria-label={`Uplynulo ${Math.round((tMin / 1440) * 100)} % dne`}>
+      <div className={s.pruhPlny} style={{ width: `${(tMin / 1440) * 100}%` }} />
+      {[6, 12, 18].map((h) => <span key={h} className={s.ryska} style={{ left: `${(h / 24) * 100}%` }} />)}
+    </div>
+  );
+}
+
+function DrahaSlunce({ tMin, vMin, zMin }: { tMin: number; vMin: number; zMin: number }) {
+  // oblouk = polovina elipsy nad obzorem; x podle času mezi východem a západem
+  const W = 320, Hh = 26, x0 = 10, x1 = W - 10, y0 = 30;
+  const den = tMin >= vMin && tMin <= zMin;
+  const f = den ? (tMin - vMin) / (zMin - vMin) : 0;
+  const bod = (t: number) => {
+    const a = Math.PI * (1 - t);
+    return { x: (x0 + x1) / 2 + ((x1 - x0) / 2) * Math.cos(a), y: y0 - Hh * Math.sin(a) };
+  };
+  const p = bod(f);
+  const arc = `M ${x0} ${y0} A ${(x1 - x0) / 2} ${Hh} 0 0 1 ${x1} ${y0}`;
+  const usek = den ? `M ${x0} ${y0} A ${(x1 - x0) / 2} ${Hh} 0 0 1 ${p.x} ${p.y}` : '';
+  return (
+    <svg className={s.draha} viewBox={`0 0 ${W} 34`} role="img"
+      aria-label={den ? 'Slunce je nad obzorem' : 'Slunce je pod obzorem'}>
+      <path d={arc} className={s.obloukPrazdny} />
+      {den ? <path d={usek} className={s.obloukPlny} /> : null}
+      <line x1={0} y1={y0} x2={W} y2={y0} className={s.obzorLinka} />
+      {den ? (
+        <circle cx={p.x} cy={p.y} r={4} className={s.slunicko} />
+      ) : (
+        // v noci: srpek měsíce nad prázdným obloukem
+        <path d={`M ${W / 2 + 2} 20 a 5 5 0 1 0 0 10 a 3.8 3.8 0 1 1 0 -10 Z`} className={s.mesic} />
+      )}
+    </svg>
+  );
+}
+
+export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
   const [ted, setTed] = useState<Date | null>(null);
+  const [v, setV] = useState<VariantaListy>(varianta ?? 'ctverce');
   const [pocasi, setPocasi] = useState<{ t: number; kod: number; den: boolean } | null>(null);
 
   useEffect(() => {
+    if (!varianta) {
+      const q = new URLSearchParams(window.location.search).get('lista');
+      if (q === 'ctverce' || q === 'pruh' || q === 'slunce') setV(q);
+    }
     setTed(new Date());
-    const t = setInterval(() => setTed(new Date()), 15000);
+    // jednou za minutu (na začátku každé minuty), žádné vteřiny
+    let t: ReturnType<typeof setInterval> | undefined;
+    const start = setTimeout(() => {
+      setTed(new Date());
+      t = setInterval(() => setTed(new Date()), 60000);
+    }, (60 - new Date().getSeconds()) * 1000 + 50);
     fetch(POCASI_URL)
       .then((r) => (r.ok ? r.json() : null))
       .then((j) => {
@@ -119,8 +165,8 @@ export default function ListaDne() {
         if (c && typeof c.temperature_2m === 'number') setPocasi({ t: c.temperature_2m, kod: c.weather_code, den: c.is_day === 1 });
       })
       .catch(() => {});
-    return () => clearInterval(t);
-  }, []);
+    return () => { clearTimeout(start); if (t) clearInterval(t); };
+  }, [varianta]);
 
   if (!ted) return <div className={s.lista} aria-hidden="true" />;
 
@@ -130,23 +176,20 @@ export default function ListaDne() {
   const svatekDne = SVATKY_DNE[klic];
   const datum = new Intl.DateTimeFormat('cs-CZ', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' }).format(ted);
   const { vychod, zapad } = slunce(p.y, p.m, p.d);
+  const tMin = p.h * 60 + p.min;
 
   return (
     <div className={s.lista}>
       <div className={s.datum}>
         <span className={s.den}>{datum.charAt(0).toUpperCase() + datum.slice(1)}</span>
-        <span className={s.cas}>
-          {String(p.h).padStart(2, '0')}:{String(p.min).padStart(2, '0')}
-          {/* kroužek minuty: obvod se vybarví za 60 s; animace začíná v aktuální vteřině */}
-          <svg className={s.minuta} viewBox="0 0 16 16" aria-hidden="true">
-            <circle cx="8" cy="8" r="6" className={s.mStopa} />
-            <circle cx="8" cy="8" r="6" className={s.mBeh} transform="rotate(-90 8 8)"
-              style={{ animationDelay: `-${p.sec}s` }} />
-          </svg>
-        </span>
+        <span className={s.cas}>{String(p.h).padStart(2, '0')}:{String(p.min).padStart(2, '0')}</span>
       </div>
 
-      <Hodiny h={p.h} min={p.min} />
+      <div className={s.stred}>
+        {v === 'ctverce' ? <Ctverce h={p.h} min={p.min} /> : null}
+        {v === 'pruh' ? <Pruh tMin={tMin} /> : null}
+        {v === 'slunce' ? <DrahaSlunce tMin={tMin} vMin={minutyDne(vychod)} zMin={minutyDne(zapad)} /> : null}
+      </div>
 
       <div className={s.vpravo}>
         <span className={s.udaj} title="Východ slunce v Praze"><Vychod />{hhmm(vychod)}</span>
