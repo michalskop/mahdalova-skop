@@ -1,0 +1,79 @@
+/* NÁHLED faceliftu „DataTimes“: lišta dne pod hero hlavičkou – nenápadná, jeden řádek. */
+.lista {
+  --ink: var(--mantine-color-brandNavy-9);
+  --muted: #6b665c;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(200px, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 28px;
+  min-height: 46px;
+  padding: 8px var(--mantine-spacing-md);
+  background: var(--mantine-color-background-1);
+  border-bottom: 1px solid #e8e3d6;
+  font-family: var(--mantine-font-family-headings);
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.datum { display: flex; align-items: baseline; gap: 10px; white-space: nowrap; }
+.den { font-weight: 500; }
+.cas { font-variant-numeric: tabular-nums; color: var(--muted); }
+
+/* osa dne 0–24 h */
+.osa { position: relative; height: 22px; }
+.draha {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 7px;
+  height: 2px;
+  border-radius: 2px;
+  background: #e2ddd0;
+}
+/* denní světlo v Praze – palety brandYellow.4 */
+.svetlo {
+  position: absolute;
+  top: 6px;
+  height: 4px;
+  border-radius: 4px;
+  background: #ffdc33;
+}
+.popisek {
+  position: absolute;
+  top: 12px;
+  transform: translateX(-50%);
+  font-size: 10.5px;
+  line-height: 1;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+/* teď: tečka; ve dne karmínová, v noci tmavě modrá */
+.ted {
+  position: absolute;
+  top: 3px;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  border-radius: 50%;
+  border: 2px solid var(--mantine-color-background-1);
+  box-shadow: 0 0 0 1px rgba(16, 20, 50, 0.15);
+}
+.tedDen { background: var(--mantine-color-brand-6); }
+.tedNoc { background: var(--ink); }
+
+.svatek { text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--muted); }
+.svatek strong { color: var(--ink); font-weight: 600; }
+
+@media (max-width: 767.98px) {
+  .lista {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: 'datum svatek' 'osa osa';
+    gap: 6px 12px;
+    padding: 8px 16px 10px;
+    font-size: 12.5px;
+  }
+  .datum { grid-area: datum; }
+  .svatek { grid-area: svatek; }
+  .osa { grid-area: osa; }
+}

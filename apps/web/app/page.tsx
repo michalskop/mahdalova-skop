@@ -14,6 +14,7 @@ import QuotesK from '@/components/frontpage/kleanity/QuotesK';
 import { Mast, TopNY, Row4NY, SplitNY } from '@/components/frontpage/newyorker/HomeNY';
 import QuotesNY from '@/components/frontpage/newyorker/QuotesNY';
 import TopVox from '@/components/frontpage/voxpot/TopVox';
+import ListaDne from '@/components/frontpage/ListaDne';
 
 // NÁHLED faceliftu (12/2026), přepínač v lib/facelift.ts:
 //  'ct'       – bloky rubrik s nadpisem nahoře, karty bez rámečků (inspirace ČT Art)
@@ -94,7 +95,9 @@ export default async function HomePage() {
       ? [selectionHero, electionsHero]
       : [electionsHero, selectionHero];
 
-  if (FACELIFT === 'voxpot') {
+  if (FACELIFT === 'voxpot' || FACELIFT === 'datatimes') {
+    // 'datatimes' = společný návrh: navíc celá hero hlavička a lišta dne, bez řádku témat.
+    const dt = FACELIFT === 'datatimes';
     // Základ ČT Art; nahoře nejnovější bez nadpisu v členění podle Voxpotu, pod nimi Speciály
     // ve stylu New Yorkeru (nadpis mezi linkami, šipky, tečky, odkaz). Béžové pozadí.
     // Řádek témat = nejčastější hlavní témata článků, které jsou na titulce (Výběr, Volby, Kontext);
@@ -115,7 +118,9 @@ export default async function HomePage() {
     }
     return (
       <Container size="lg" bg="background.2" maw="1200px" w="100%" p={0} m="0 auto">
-        <TopVox articles={art(articles)} topics={topics} />
+        {dt ? <HeroTitle /> : null}
+        {dt ? <ListaDne /> : null}
+        <TopVox articles={art(articles)} topics={dt ? [] : topics} />
         <SpecialsHero sectionLink="/specialy" variant="ny" />
         <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/>
         {electionsArt}
