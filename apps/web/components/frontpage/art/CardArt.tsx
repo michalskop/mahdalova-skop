@@ -67,7 +67,7 @@ export default function CardArt({ article: a, size = 'small', skipTag }: Props) 
 
       {size === 'big' && a.excerpt ? <p className={styles.excerpt}>{fixCzechTypography(a.excerpt)}</p> : null}
 
-      {size === 'small' ? <MetaRadek a={a} className={styles.metaSmall} /> : null}
+      {/* malé karty (čtveřice pod velkými): jen štítek a titulek, bez autora, data a doby čtení (Kateřina 10. 12. 2026) */}
     </article>
   );
 }
