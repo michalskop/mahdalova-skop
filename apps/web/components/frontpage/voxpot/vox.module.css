@@ -129,6 +129,7 @@
 
 /* ── béžový sloupec s dalšími texty ── */
 .sideBox {
+  container: dalsi / inline-size; /* široký box (tablet): u titulků i autoři, datum, doba čtení */
   background: var(--mantine-color-background-3);
   border-radius: 4px;
   padding: 16px 16px 6px;
@@ -168,6 +169,11 @@
 .sideItem + .sideItem { border-top: 1px dashed #cfc8b6; }
 /* štítek tématu ve stejném rámečku jako u karet vlevo, bez puntíku */
 .sideItem .chip { display: inline-block; max-width: 100%; }
+.sideRadek { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+.sideMeta { display: none !important; }
+@container dalsi (min-width: 440px) {
+  .sideMeta { display: inline-flex !important; }
+}
 .sideItem .title { font-size: 0.95rem; line-height: 1.32; margin-top: 8px; }
 
 /* ── tablet / mobil ── */

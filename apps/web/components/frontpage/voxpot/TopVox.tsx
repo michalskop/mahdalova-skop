@@ -131,7 +131,11 @@ export default function TopVox({ articles, topics, newsletterUrl }: { articles: 
               </div>
               {side.map((a, i) => (
                 <div key={a.slug} className={`${s.sideItem} ${s.item}`} data-polozka="" hidden={i >= ZAKLAD_DALSICH} data-navic={i >= ZAKLAD_DALSICH ? '' : undefined}>
-                  <Tema a={a} />
+                  {/* štítek; v širokém boxu (tablet) vedle něj i autoři | datum | ⏱ min */}
+                  <div className={s.sideRadek}>
+                    <Tema a={a} />
+                    <MetaRadek a={a} className={s.sideMeta} />
+                  </div>
                   <Title a={a} />
                 </div>
               ))}
