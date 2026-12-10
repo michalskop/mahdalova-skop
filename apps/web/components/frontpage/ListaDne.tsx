@@ -279,7 +279,11 @@ function Slunovrat({ tMin, y, m, d, vychod, zapad }: { tMin: number; y: number; 
         <path d={minule} className={s.krivkaMinula} vectorEffect="non-scaling-stroke" />
       </svg>
       {/* tečka zvlášť (HTML), aby se při roztažení SVG nedeformovala do elipsy */}
-      <span className={s.tecka} style={{ left: `${(tMin / 1440) * 100}%`, top: `${Y(tMin)}px` }} />
+      {/* po najetí myši (na mobilu po ťuknutí) ukáže nad sebou aktuální čas */}
+      <span className={s.tecka} style={{ left: `${(tMin / 1440) * 100}%`, top: `${Y(tMin)}px` }} tabIndex={0}
+        aria-label={`Teď je ${Math.floor(tMin / 60)}:${String(tMin % 60).padStart(2, '0')}`}>
+        <span className={s.teckaCas}>{Math.floor(tMin / 60)}:{String(tMin % 60).padStart(2, '0')}</span>
+      </span>
       {/* východ a západ jako časy přímo u průsečíků křivky s obzorem */}
       <span className={`${s.casObzor} ${s.casVychod}`} style={{ left: `${vX}%`, top: `${obzor - 18}px` }} title="Východ slunce v Praze">{hhmm(vychod)}</span>
       <span className={s.casObzor} style={{ left: `${zX}%`, top: `${obzor - 18}px` }} title="Západ slunce v Praze">{hhmm(zapad)}</span>

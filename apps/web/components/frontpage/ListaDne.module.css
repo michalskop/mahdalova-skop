@@ -58,7 +58,14 @@
 .leto { fill: none; stroke: var(--bezPlna); stroke-width: 1; stroke-dasharray: 4 4; }
 .krivkaMinula { fill: none; stroke: var(--mantine-color-background-9); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .tecka { position: absolute; width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; border-radius: 50%;
-  background: var(--mantine-color-background-9); box-shadow: 0 0 0 2.5px var(--mantine-color-background-1); }
+  background: var(--mantine-color-background-9); box-shadow: 0 0 0 2.5px var(--mantine-color-background-1); cursor: default; outline: none; }
+/* větší neviditelná plocha pro myš i prst */
+.tecka::before { content: ''; position: absolute; inset: -10px; border-radius: 50%; }
+.teckaCas { position: absolute; left: 50%; bottom: calc(100% + 6px); transform: translate(-50%, 3px); padding: 1px 6px;
+  border-radius: 4px; background: var(--ink); color: var(--mantine-color-background-1); font-size: 11.5px; line-height: 16px;
+  font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; opacity: 0; pointer-events: none;
+  transition: opacity 0.15s ease, transform 0.15s ease; }
+.tecka:hover .teckaCas, .tecka:focus-visible .teckaCas, .tecka:focus .teckaCas { opacity: 1; transform: translate(-50%, 0); }
 .casObzor { position: absolute; margin-left: 6px; font-size: 11.5px; line-height: 14px; color: var(--muted);
   font-variant-numeric: tabular-nums; white-space: nowrap; pointer-events: auto; }
 .casVychod { margin-left: -6px; transform: translateX(-100%); }
