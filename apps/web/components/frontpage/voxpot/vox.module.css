@@ -272,10 +272,10 @@
 }
 .kpPrazdna { stroke: var(--mantine-color-brandNavy-9); }
 .kpCallout { position: absolute; width: 0; height: 0; }
-.kpSipka { position: absolute; left: -66px; top: -2px; width: 56px; height: 22px; overflow: visible; }
+.kpSipka { position: absolute; left: -66px; top: -34px; width: 58px; height: 48px; overflow: visible; }
 .kpPopisek {
   position: absolute; left: 0; top: 0;
-  transform: translate(calc(-100% - 68px), calc(14px - 50%));
+  transform: translate(calc(-100% - 68px), calc(12px - 50%));
   font-family: var(--mantine-font-family-headings);
   font-size: 15px; font-weight: 700; line-height: 1.12;
   text-align: right; white-space: nowrap;

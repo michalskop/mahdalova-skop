@@ -54,14 +54,14 @@ export default function KampanPodpora() {
                 fill={dotColor(d.f, false)} style={{ ['--i' as string]: d.i }} />
             ))}
             <circle className={`${pc.emptyRing} ${s.kpPrazdna}`} cx={kvet.empty.x.toFixed(1)} cy={kvet.empty.y.toFixed(1)}
-              r={kvet.empty.size} fill="none" strokeWidth="2" />
+              r={3.3} fill="none" strokeWidth="1.7" />
           </svg>
-          {/* počátek = střed prázdné tečky; popisek vlevo, šipka z něj stoupá k tečce */}
+          {/* počátek = střed prázdné tečky; popisek vlevo, šipka z něj obloučkem nahoru a shora dopadá na tečku (hrot souměrný, ±32°) */}
           <span className={s.kpCallout} style={{ left: `${pLeft}%`, top: `${pTop}%` }}>
-            <svg viewBox="-66 -2 56 22" className={s.kpSipka}>
-              <path className={pc.arrowLine} pathLength={1} d="M-62 14 C -44 20, -27 15, -17 6"
+            <svg viewBox="-66 -34 58 48" className={s.kpSipka}>
+              <path className={pc.arrowLine} pathLength={1} d="M-62 8 C -60 -22, -28 -28, -17 -17 L -11.3 -11.3"
                 fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
-              <path className={pc.arrowHead} d="M-25.4 7.9 L-17 6 L-18.6 14.5"
+              <path className={pc.arrowHead} d="M-13.1 -19.1 L-11.3 -11.3 L-19.1 -13.1"
                 fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
             <span className={s.kpPopisek}>Zde bude<br />další díl</span>
