@@ -65,15 +65,22 @@ function Ikona({ title, children }: { title: string; children: React.ReactNode }
 }
 // Kresba je ve čtverci 24×24 vycentrovaná na y ≈ 12, aby ikonka seděla ve stejné
 // rovině jako text vedle ní (Kateřina 10. 12. 2026).
+// posunuto o 3,5 dolů: bez šipky kresba (paprsky → obzor, y 4–13) jinak sedí nad středem
 const slunceNaObzoru = (
-  <>
+  <g transform="translate(0 3.5)">
     <path d="M3.5 13h17" />
     <path d="M7.5 13a4.5 4.5 0 0 1 9 0" />
     <path d="M12 4v1.6M6.4 6.4l1.1 1.1M17.6 6.4l-1.1 1.1" />
-  </>
+  </g>
 );
-const Vychod = () => <Ikona title="Východ slunce">{slunceNaObzoru}<path d="M12 20.5v-5M9.6 17.9 12 15.5l2.4 2.4" /></Ikona>;
-const Zapad = () => <Ikona title="Západ slunce">{slunceNaObzoru}<path d="M12 15.5v5M9.6 18.1 12 20.5l2.4-2.4" /></Ikona>;
+const Slunce = ({ title }: { title: string }) => <Ikona title={title}>{slunceNaObzoru}</Ikona>;
+/** Samostatná šipka vedle sluníčka (Kateřina: sluníčko, šipka, čas). */
+const Sipka = ({ nahoru }: { nahoru: boolean }) => (
+  <svg className={s.sipka} viewBox="0 0 10 16" fill="none" stroke="currentColor" strokeWidth="1.5"
+    strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    {nahoru ? <path d="M5 14V2.5M1.8 5.7 5 2.5l3.2 3.2" /> : <path d="M5 2v11.5M1.8 10.3 5 13.5l3.2-3.2" />}
+  </svg>
+);
 const mrak = <path d="M7.5 16.5h9a3 3 0 0 0 .2-6 4.6 4.6 0 0 0-8.8 1.1 2.5 2.5 0 0 0-.4 4.9Z" />;
 function IkonaPocasi({ kod, den }: { kod: number; den: boolean }) {
   if (kod <= 1) {
@@ -95,7 +102,7 @@ function IkonaPocasi({ kod, den }: { kod: number; den: boolean }) {
 
 /* ── průběh dne: návrhy ── */
 
-/** 24 koleček = 24 hodin; uplynulé plné, v aktuální hodině od středu přibývá výseč podle minut. */
+/** 24 koleček = 24 hodin; uplynulé plné, budoucí duté (jen kružnice), v aktuální od středu přibývá výseč podle minut. */
 function Kolecka({ h, min }: { h: number; min: number }) {
   const R = 5.5;
   const vysec = (cx: number, cy: number, podil: number) => {
@@ -111,7 +118,8 @@ function Kolecka({ h, min }: { h: number; min: number }) {
         const cx = 6 + i * 14;
         return (
           <g key={i}>
-            <circle cx={cx} cy={6} r={R} className={i < h ? s.plne : s.prazdne} />
+            {/* uplynulé hodiny plné, aktuální a budoucí jen kružnice; v aktuální přibývá výseč */}
+            <circle cx={cx} cy={6} r={i < h ? R : R - 0.6} className={i < h ? s.plne : s.obrys} />
             {i === h ? <path d={vysec(cx, 6, min / 60)} className={s.plne} /> : null}
           </g>
         );
@@ -226,8 +234,8 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
       </div>
 
       <div className={s.vpravo}>
-        <span className={s.udaj} title="Východ slunce v Praze"><Vychod />{hhmm(vychod)}</span>
-        <span className={s.udaj} title="Západ slunce v Praze"><Zapad />{hhmm(zapad)}</span>
+        <span className={s.udaj} title="Východ slunce v Praze"><Slunce title="Východ slunce" /><Sipka nahoru />{hhmm(vychod)}</span>
+        <span className={s.udaj} title="Západ slunce v Praze"><Slunce title="Západ slunce" /><Sipka nahoru={false} />{hhmm(zapad)}</span>
         {pocasi ? (
           <span className={s.udaj} title="Teď v Praze">
             <IkonaPocasi kod={pocasi.kod} den={pocasi.den} />

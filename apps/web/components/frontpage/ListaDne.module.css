@@ -27,6 +27,8 @@
 .prubeh { width: 100%; max-width: 334px; height: auto; display: block; }
 .prazdne { fill: var(--bezPrazdna); }
 .plne { fill: var(--bezPlna); }
+/* dutá kolečka: jen kružnice */
+.obrys { fill: none; stroke: var(--bezPlna); stroke-width: 1.2; }
 
 /* návrh 2: tenký pruh */
 .pruh { position: relative; width: 100%; max-width: 334px; height: 4px; border-radius: 4px; background: var(--bezPrazdna); }
@@ -47,6 +49,7 @@
 /* text, časy i ikonky v jedné rovině: řádek 20 px, ikonka 20 px vycentrovaná */
 .udaj { display: inline-flex; align-items: center; gap: 4px; height: 22px; line-height: 22px; font-variant-numeric: tabular-nums; }
 .ikona { width: 22px; height: 22px; flex: none; display: block; color: var(--ink); opacity: 0.85; }
+.sipka { width: 9px; height: 15px; flex: none; display: block; color: var(--ink); opacity: 0.85; margin: 0 2px 0 -3px; }
 .svatek { line-height: 20px; padding-left: 18px; border-left: 1px solid #e2ddd0; overflow: hidden; text-overflow: ellipsis; }
 .svatek strong { color: var(--ink); font-weight: 600; }
 
