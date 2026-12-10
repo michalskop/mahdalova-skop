@@ -71,8 +71,7 @@
 .listaSlunovrat .vpravo { flex: 0 1 auto; max-width: 100%; margin-left: auto; padding-bottom: 6px; }
 .listaSlunovrat .stred { padding: 12px 0 2px; }
 /* varianta „obzor“: pás podmalovaný béžovou jako Další články, údaje nevýrazně v nejtmavší béžové;
-   od 800 px vždy jeden řádek a linka obzoru jde přes celou lištu jako osa, údaje na ní
-   vystředěné a „přerušují“ ji jako nadpis Speciály mezi linkami */
+   od 800 px vždy jeden řádek a údaje sedí na myšleném prodloužení linky obzoru */
 .listaObzor { --pas: var(--mantine-color-background-3); position: relative; background: var(--pas); }
 .listaObzor .vpravo, .listaObzor .svatek strong, .listaObzor .datumVpravo, .listaObzor .ikona { color: var(--mantine-color-background-9); }
 .listaObzor .svatek strong, .listaObzor .datumVpravo { font-weight: 500; }
@@ -80,11 +79,9 @@
 .listaObzor .tecka { box-shadow: 0 0 0 2.5px var(--pas); }
 @media (min-width: 800px) {
   .listaObzor { flex-wrap: nowrap; }
-  /* osa: na úrovni obzoru (4 px nad spodkem obsahu = 8 px odsazení + 4 px) */
-  .listaObzor::before { content: ''; position: absolute; left: var(--mantine-spacing-md); right: var(--mantine-spacing-md);
-    bottom: 11.5px; height: 1px; background: var(--bezPlna); }
-  /* údaje (22 px vysoké) vystředěné na ose, s podkladem pásu, aby linku přerušily */
-  .listaObzor .vpravo { position: relative; z-index: 1; margin-bottom: -7px; padding: 0 0 0 16px; background: var(--pas); }
+  /* údaje „sedí“ účařím na myšleném prodloužení obzoru (linka sama dál nevede):
+     posun změřený v prohlížeči (účaří data přesně na úrovni linky) */
+  .listaObzor .vpravo { margin-bottom: -7px; padding-bottom: 0; } /* změřeno: účaří = linka obzoru */
   .listaObzor .datumVpravo, .listaObzor .svatek { border-color: var(--bezPlna); }
 }
 .datumVpravo { color: var(--ink); font-weight: 500; padding-right: 18px; border-right: 1px solid #e2ddd0; } /* oddělovník jako před svátkem */

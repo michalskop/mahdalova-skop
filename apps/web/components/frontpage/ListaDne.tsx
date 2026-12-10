@@ -17,9 +17,8 @@ import s from './ListaDne.module.css';
 //               obzorem během 24 hodin jako křivka „oblohy“, nad obzorem
 //               vyplněná, tečka = teď; pod ní délka dne, rozdíl proti
 //               včerejšku a počet dní do slunovratu
-//   'obzor'   – jako slunovrat, ale linka obzoru jde přes celou lištu jako osa,
-//               údaje jsou na ní vystředěné (jako nadpis Speciály mezi linkami)
-//               a pás je podmalovaný béžovou jako Další články
+//   'obzor'   – jako slunovrat, ale údaje sedí účařím na myšleném prodloužení
+//               linky obzoru a pás je podmalovaný béžovou jako Další články
 // vpravo minimalistické ikonky východ / západ slunce, počasí (Open-Meteo,
 // jen souřadnice Prahy) a svátek (data/jmeniny.ts).
 // Barvy jen béžové z řady pozadí: prázdné background.4, vyplněné background.7.
