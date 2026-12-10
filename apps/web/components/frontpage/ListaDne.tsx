@@ -69,7 +69,8 @@ const Slunce = ({ title }: { title: string }) => (
   <svg className={s.slunce} viewBox="0 0 22 16" fill="none" stroke="currentColor" strokeWidth="1.5"
     strokeLinejoin="round" role="img" aria-label={title}>
     <title>{title}</title>
-    <path d="M5.6 13a5.4 5.4 0 0 1 10.8 0Z" />
+    {/* jen oblouk, bez spodní čáry (průměru) – Kateřina 10. 12. 2026 */}
+    <path d="M5.6 13a5.4 5.4 0 0 1 10.8 0" strokeLinecap="round" />
     {/* pět stejně dlouhých paprsků vějířovitě nad půlkruhem (0°, ±42°, ±82°) */}
     <path d="M11.00 5.80L11.00 3.20 M6.18 7.65L4.44 5.72 M15.82 7.65L17.56 5.72 M3.87 12.00L1.30 11.64 M18.13 12.00L20.70 11.64" strokeLinecap="round" />
   </svg>
