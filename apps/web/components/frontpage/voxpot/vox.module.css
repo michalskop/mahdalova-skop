@@ -253,6 +253,7 @@
   border-radius: 4px;
   background: var(--mantine-color-brandYellow-6);
   color: var(--mantine-color-brandNavy-9);
+  --fg: var(--mantine-color-brandNavy-9); /* barva prázdného kroužku a šipky ze stylů okna (SupportPopup) */
   opacity: 0;
 }
 /* stejné vyjetí jako okno (rise s lehkým přehoupnutím), až karta vjede do obrazu */
