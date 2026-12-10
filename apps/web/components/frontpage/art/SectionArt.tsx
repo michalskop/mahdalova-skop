@@ -26,6 +26,8 @@ interface Props {
   moreLabel?: string;
   /** Téma bloku – na kartách se jako štítek neopakuje. */
   skipTag?: string;
+  /** Nadpis uprostřed, vsazený do linky (jako Speciály) – DataTimes 12/2026. */
+  stred?: boolean;
 }
 
 function cssColor(spec: string): string {
@@ -33,14 +35,14 @@ function cssColor(spec: string): string {
   return m ? `var(--mantine-color-${m[1]}-${m[2]})` : spec;
 }
 
-export default function SectionArt({ title, href, articles, color, big = 2, small = 4, skipTag, moreLabel = 'Další články', subtitle }: Props) {
+export default function SectionArt({ title, href, articles, color, big = 2, small = 4, skipTag, moreLabel = 'Další články', subtitle, stred }: Props) {
   if (!articles.length) return null;
   const bigOnes = articles.slice(0, big);
   const smallOnes = articles.slice(big, big + small);
 
   return (
     <section className={styles.section} style={{ ['--rubrika' as string]: cssColor(color) }}>
-      <header className={styles.head}>
+      <header className={stred ? `${styles.head} ${styles.headStred}` : styles.head}>
         <h2 className={styles.heading}>
           <Link href={href}>
             <span className={styles.mark} aria-hidden="true" />

@@ -555,7 +555,10 @@ export default function SpecialsHero({ sectionLink = '/specialy', variant = 'ban
           // šipky ve stejné výšce jako linie a nadpis (linie je protíná v půlce): okraje nese obal, ne nadpis
           <div style={{ display: 'flex', alignItems: 'center', gap: 16, margin: '8px 0 28px' }}>
             <div className={nyStyles.sectionHead} style={{ flex: 1, margin: 0 }}>
-              <h2 className={nyStyles.sectionTitle}><a href={sectionLink}>Speciály</a></h2>
+              {/* stejné písmo a kostička jako nadpis Voleb (SectionArt), kostička v tmavé teal */}
+              <h2 className={artStyles.heading} style={{ ['--rubrika' as string]: 'var(--mantine-color-brandTeal-7)', ['--ink' as string]: 'var(--mantine-color-brandNavy-9)' }}>
+                <a href={sectionLink}><span className={artStyles.mark} aria-hidden="true" />Speciály</a>
+              </h2>
             </div>
             <div className={artStyles.arrows} style={{ paddingTop: 0 }}>
               <button type="button" className={nyStyles.quoteBtn} aria-label="Předchozí speciál"

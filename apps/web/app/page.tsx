@@ -93,7 +93,7 @@ export default async function HomePage() {
       comparePublishedAt(getPublishedAt(articles[0]), getPublishedAt(articles_elections[0])) > 0);
   const art = (list: typeof articles) => list.map(withReadingTime);
   const electionsArt = (
-    <SectionArt title="Volby" subtitle="Predikce, výsledky a mapy českých i zahraničních voleb" href="/tag/volby" color="brand.6" skipTag="volby" moreLabel="Všechno o volbách" articles={art(articles_elections)} />
+    <SectionArt title="Volby" subtitle="Predikce, výsledky a mapy českých i zahraničních voleb" href="/tag/volby" color="brand.6" skipTag="volby" moreLabel="Všechno o volbách" articles={art(articles_elections)} stred={FACELIFT === 'datatimes'} />
   );
   const selectionArt = (
     <SectionArt title="Nejnovější" subtitle="Analýzy a vysvětlení postavená na datech" href="/vyber" color="brandRoyalBlue.5" moreLabel="Všechny články" articles={art(articles)} />

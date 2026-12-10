@@ -43,6 +43,13 @@
   text-underline-offset: 5px;
 }
 
+/* nadpis uprostřed vsazený do linky (Volby i Speciály stejně, DataTimes 12/2026) */
+.headStred { text-align: center; margin-bottom: 28px; }
+.headStred .heading { display: flex; align-items: center; gap: 18px; }
+.headStred .heading::before,
+.headStred .heading::after { content: ''; flex: 1; border-top: 1px solid #111111; }
+.headStred .subtitle { margin: 8px 0 0; }
+
 /* nadpis se šipkami karuselu vpravo (Speciály) */
 .headRow {
   display: flex;
