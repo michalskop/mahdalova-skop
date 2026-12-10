@@ -128,6 +128,16 @@ nejvíc slov od 2025: [(285721, 'Marian Jurečka', False), (279953, 'Zdeněk Hř
 2025 {'hluk_pomer': 1.42, 'lo': 0.5, 'hi': 3.21, 'pozorovano': 13.0, 'ocekavano': 9.2, 'vystoupeni_zen': 462, 'hluk_z_pct': 3.03, 'hluk_m_pct': 2.21, 'mandaty_pct': 26.8, 'slova_pct': 24.3, 'slova_na_mandat': 0.91, 'jednacich_dnu': 38}
 2026 {'hluk_pomer': 1.13, 'lo': 0.71, 'hi': 1.79, 'pozorovano': 106.0, 'ocekavano': 93.8, 'vystoupeni_zen': 2253, 'hluk_z_pct': 4.75, 'hluk_m_pct': 4.04, 'mandaty_pct': 33.1, 'slova_pct': 28.5, 'slova_na_mandat': 0.86, 'jednacich_dnu': 93}
 
+9) Proč mluví méně: nováčci a nejvýřečnější
+2017–2021 {'z': {'osob': 51, 'novacku': 35, 'novacku_pct': 68.6, 'median_slov_novacek': 11171, 'median_slov_zkuseni': 36134}, 'm': {'osob': 170, 'novacku': 104, 'novacku_pct': 61.2, 'median_slov_novacek': 14391, 'median_slov_zkuseni': 19952}, 'top10_zen': 2, 'top10_podil_slov_pct': 27.9, 'zeny_slova_bez_top10_pct': 22.5}
+2021–2025 {'z': {'osob': 54, 'novacku': 30, 'novacku_pct': 55.6, 'median_slov_novacek': 8831, 'median_slov_zkuseni': 46449}, 'm': {'osob': 157, 'novacku': 69, 'novacku_pct': 43.9, 'median_slov_novacek': 8776, 'median_slov_zkuseni': 20759}, 'top10_zen': 2, 'top10_podil_slov_pct': 45.6, 'zeny_slova_bez_top10_pct': 33.4}
+od 2025 {'z': {'osob': 68, 'novacku': 37, 'novacku_pct': 54.4, 'median_slov_novacek': 9994, 'median_slov_zkuseni': 10677}, 'm': {'osob': 139, 'novacku': 55, 'novacku_pct': 39.6, 'median_slov_novacek': 3577, 'median_slov_zkuseni': 4910}, 'top10_zen': 1, 'top10_podil_slov_pct': 38.6, 'zeny_slova_bez_top10_pct': 39.1}
+
+--- 5) Podíl poslankyň na slovech podle denní doby (čas začátku stránky stenozáznamu) ---
+2017–2021: do 18 h: 21.0 % slov (6,874,206 slov, mluvilo 54 žen a 167 mužů); 18–21 h: 20.2 % slov (960,081 slov, mluvilo 44 žen a 140 mužů); po 21 h: 21.0 % slov (168,135 slov, mluvilo 23 žen a 86 mužů); vystoupení bez času: 1980
+2021–2025: do 18 h: 25.9 % slov (6,571,871 slov, mluvilo 56 žen a 152 mužů); 18–21 h: 26.3 % slov (1,306,222 slov, mluvilo 47 žen a 134 mužů); po 21 h: 26.4 % slov (808,454 slov, mluvilo 40 žen a 126 mužů); vystoupení bez času: 976
+od 2025: do 18 h: 27.8 % slov (2,951,090 slov, mluvilo 70 žen a 119 mužů); 18–21 h: 33.0 % slov (742,620 slov, mluvilo 59 žen a 99 mužů); po 21 h: 27.0 % slov (399,511 slov, mluvilo 56 žen a 90 mužů); vystoupení bez času: 379
+
 --- kontrola grafů ---
 G1 Hluk v sále: 1.41 [1.14–1.8]
 G1 Předsedající žádá o klid: 1.21 [0.98–1.6]

@@ -9,7 +9,7 @@ HERE = Path(__file__).resolve().parent
 DATA = HERE.parent / "data"
 ZENY, MUZI, MUTED, INK = "#f76800", "#06677d", "#d4d4c8", "#101432"  # ženy brandOrange.6, muži brandTeal.7
 V = json.loads((HERE / "vysledky.json").read_text(encoding="utf-8"))
-NB = " "
+NB = "\u00a0"  # pevná mezera
 log = []
 SRC = ("Stenozáznamy schůzí Poslanecké sněmovny 2017–2026 a otevřená data "
        "[psp.cz](https://www.psp.cz/sqw/hp.sqw?k=1300), výpočet DataTimes.cz")
@@ -164,7 +164,7 @@ y5 = {"field": "pct", "type": "quantitative", "scale": {"domain": [0, 40]},
       "axis": {"title": None, "grid": False, "domain": False, "ticks": False, "values": [0, 10, 20, 30, 40], "labelExpr": "datum.value + ' %'"}}
 tt5 = [{"field": "rok", "title": "Rok"}, {"field": "co", "title": "Ukazatel"}, {"field": "t", "title": "Hodnota"},
        {"field": "pomer", "title": "Slova na křeslo (1 = úměrně)"}]
-g5 = spec(f"V současné Sněmovně mluví poslankyně u pultu {{méně, než kolik mají křesel|{ZENY}}}",
+g5 = spec(f"Poslankyně mluví u pultu {{méně, než jaké mají zastoupení|{ZENY}}} ve{NB}Sněmovně",
           "Podíl žen na mandátech (průměr za jednací dny roku) a na slovech, která poslanci a poslankyně řekli u pultu jako poslanci "
           "(ne jako ministři ani předsedající). 2017/18 = listopad 2017 až prosinec 2018, *2026 do 4. 12.",
           v5, [

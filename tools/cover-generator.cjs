@@ -374,6 +374,8 @@ function html(c0, klic, { ucha = false } = {}) {
   h1:has(.pruh){line-height:1.34} /* pruh dalšího řádku nesmí překrýt dolní tahy písmen (y, p) */
   h1 .pruh{padding:0 .22em}
   .sub{font-family:'IBM Plex Sans',Arial,sans-serif;font-weight:500;font-size:${f.sub}px;line-height:1.3;color:${b.sub}}
+  /* decentní zvýraznění slov v podtitulku: frontmatter <span class="podtrzeni">…</span>, barva --zvyr (výchozí oranžová) */
+  .sub .podtrzeni{text-decoration:underline;text-decoration-color:var(--zvyr,#f76800);text-decoration-thickness:.1em;text-underline-offset:.2em;text-decoration-skip-ink:none}
   .leg{position:absolute;text-shadow:0 0 8px ${NAVY},0 0 3px ${NAVY},0 1px 2px ${NAVY};font-family:'IBM Plex Sans',Arial,sans-serif;font-weight:500;font-size:${f.leg ?? 26}px;line-height:1.6}
   /* Mapa smí běžet pod textem; drobné texty dostanou rozmazaný podklad v barvě pozadí, ať vždy vyhrají. */
   /* podtitulek: jemný stín jen kolem písmen (Kateřina 29. 10.: rozpitý ovál pod podtitulkem byl „humpolácký“);

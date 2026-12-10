@@ -1,7 +1,7 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
-    "text": "V současné Sněmovně mluví poslankyně u pultu {méně, než kolik mají křesel|#f76800}",
+    "text": "Poslankyně mluví u pultu {méně, než jaké mají zastoupení|#f76800} ve Sněmovně",
     "subtitle": "Podíl žen na mandátech (průměr za jednací dny roku) a na slovech, která poslanci a poslankyně řekli u pultu jako poslanci (ne jako ministři ani předsedající). 2017/18 = listopad 2017 až prosinec 2018, *2026 do 4. 12."
   },
   "width": "container",
@@ -16,126 +16,126 @@
         "rok": "2017/18",
         "co": "podíl žen na křeslech",
         "pct": 22.3,
-        "t": "22 %",
+        "t": "22 %",
         "pomer": "0,82"
       },
       {
         "rok": "2017/18",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 18.4,
-        "t": "18 %",
+        "t": "18 %",
         "pomer": "0,82"
       },
       {
         "rok": "2019",
         "co": "podíl žen na křeslech",
         "pct": 22.9,
-        "t": "23 %",
+        "t": "23 %",
         "pomer": "0,83"
       },
       {
         "rok": "2019",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 19.0,
-        "t": "19 %",
+        "t": "19 %",
         "pomer": "0,83"
       },
       {
         "rok": "2020",
         "co": "podíl žen na křeslech",
         "pct": 22.6,
-        "t": "23 %",
+        "t": "23 %",
         "pomer": "0,97"
       },
       {
         "rok": "2020",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 21.8,
-        "t": "22 %",
+        "t": "22 %",
         "pomer": "0,97"
       },
       {
         "rok": "2021",
         "co": "podíl žen na křeslech",
         "pct": 23.0,
-        "t": "23 %",
+        "t": "23 %",
         "pomer": "1,04"
       },
       {
         "rok": "2021",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 23.8,
-        "t": "24 %",
+        "t": "24 %",
         "pomer": "1,04"
       },
       {
         "rok": "2022",
         "co": "podíl žen na křeslech",
         "pct": 25.9,
-        "t": "26 %",
+        "t": "26 %",
         "pomer": "1,02"
       },
       {
         "rok": "2022",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 26.4,
-        "t": "26 %",
+        "t": "26 %",
         "pomer": "1,02"
       },
       {
         "rok": "2023",
         "co": "podíl žen na křeslech",
         "pct": 26.0,
-        "t": "26 %",
+        "t": "26 %",
         "pomer": "0,97"
       },
       {
         "rok": "2023",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 25.3,
-        "t": "25 %",
+        "t": "25 %",
         "pomer": "0,97"
       },
       {
         "rok": "2024",
         "co": "podíl žen na křeslech",
         "pct": 25.8,
-        "t": "26 %",
+        "t": "26 %",
         "pomer": "0,97"
       },
       {
         "rok": "2024",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 25.1,
-        "t": "25 %",
+        "t": "25 %",
         "pomer": "0,97"
       },
       {
         "rok": "2025",
         "co": "podíl žen na křeslech",
         "pct": 26.8,
-        "t": "27 %",
+        "t": "27 %",
         "pomer": "0,91"
       },
       {
         "rok": "2025",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 24.3,
-        "t": "24 %",
+        "t": "24 %",
         "pomer": "0,91"
       },
       {
         "rok": "2026*",
         "co": "podíl žen na křeslech",
         "pct": 33.1,
-        "t": "33 %",
+        "t": "33 %",
         "pomer": "0,86"
       },
       {
         "rok": "2026*",
         "co": "podíl poslankyň na slovech u pultu",
         "pct": 28.5,
-        "t": "28 %",
+        "t": "28 %",
         "pomer": "0,86"
       }
     ]

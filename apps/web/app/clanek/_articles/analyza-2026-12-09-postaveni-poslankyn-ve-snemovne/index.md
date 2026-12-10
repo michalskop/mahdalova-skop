@@ -71,6 +71,10 @@ U řeči u pultu na počtu žen záleží, proto podíl žen na slovech srovnáv
 
 <VegaChart dataFile="data/kresla-a-slova-po-letech.json" />
 
+Neznamená to, že by poslankyně nechtěly mluvit. Prostřední poslankyně mluví víc než prostřední poslanec, a to i mezi nováčky. Poslankyně, které jsou ve Sněmovně poprvé, řekly od voleb 2025 typicky kolem 10 tisíc slov, noví poslanci kolem 3 600. Celkový podíl určuje hrstka nejvýřečnějších. Deset lidí, kteří u pultu mluví nejvíc, proneslo od voleb 39 % všech slov poslanců a poslankyň a je mezi nimi jediná žena. Bez nich by poslankyně měly 39 % slov, tedy víc, než kolik mají křesel. V letech 2017–2021 to vycházelo podobně: bez desítky nejvýřečnějších, mezi nimiž byly dvě ženy, mluvily poslankyně zhruba úměrně svému zastoupení.
+
+Ověřovali jsme i to, jestli poslankyně nemizí od pultu při dlouhých večerních a nočních jednáních. Data to nepotvrzují. Od voleb 2025 řekly poslankyně do 18. hodiny 28 % slov, mezi 18. a 21. hodinou 33 % a po 21. hodině 27 %. Ani v minulých dvou obdobích se jejich podíl večer výrazně nelišil od toho přes den.
+
 Kolik žen ve Sněmovně sedí, přitom nezáleží jen na voličích. U komunálních voleb jsme ukázali, že [o počtu zvolených žen rozhodují hlavně strany](/clanek/volby-cr-2026-10-26-zeny-preferencni-hlasy), když sestavují kandidátky a ženy dávají na nižší místa. Preferenční hlasy voličů na tom skoro nic nezmění. [Čím výš v politice, tím méně žen](/clanek/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen). Ve Sněmovně je dnešní třetina křesel pro ženy historickým maximem.
 
 ## Co stenozáznam nezachytí
@@ -88,9 +92,9 @@ Stáhli jsme [stenozáznamy všech schůzí Poslanecké sněmovny](https://www.p
 
 Poznámky stenografek v závorkách jsme roztřídili do skupin: hluk (sál se baví, neklid), výkřiky (výkřiky, komentáře a poznámky z lavic, reakce z pléna), bouchání do lavic, smích a potlesk. Vyřadili jsme stanoviska při hlasování, upozornění na čas a popis gest řečníka. Zásah předsedajícího počítáme, když předsedající přeruší projev výzvou ke klidu a řečník pak pokračuje.
 
-Každou poslankyni porovnáváme s poslanci ze stejného volebního období a klubu s podobně dlouhým projevem (do 300, 300–700, 700–1 500 a nad 1 500 slov). Spočítáme, v kolika projevech by stenografka zapsala reakci sálu, kdyby na ženy reagoval jako na muže, a výsledek vydělíme skutečným počtem. Interval spolehlivosti počítáme tak, že tisíckrát náhodně přelosujeme poslance a poslankyně i se všemi jejich projevy. Kontrolní výpočet srovnává ženy s muži, kteří mluvili tentýž jednací den. Vývoj po letech počítáme stejně, jen pro každý kalendářní rok zvlášť; listopad a prosinec 2017 přičítáme k roku 2018. Podíl žen na křeslech je průměr za jednací dny daného roku.
+Každou poslankyni porovnáváme s poslanci ze stejného volebního období a klubu s podobně dlouhým projevem (do 300, 300–700, 700–1 500 a nad 1 500 slov). Spočítáme, v kolika projevech by stenografka zapsala reakci sálu, kdyby na ženy reagoval jako na muže, a výsledek vydělíme skutečným počtem. Interval spolehlivosti počítáme tak, že tisíckrát náhodně přelosujeme poslance a poslankyně i se všemi jejich projevy. Kontrolní výpočet srovnává ženy s muži, kteří mluvili tentýž jednací den. Vývoj po letech počítáme stejně, jen pro každý kalendářní rok zvlášť; listopad a prosinec 2017 přičítáme k roku 2018. Podíl žen na křeslech je průměr za jednací dny daného roku. Denní dobu určujeme podle času, kterým začíná stránka stenozáznamu (zhruba desetiminutový úsek). Nováček je ten, kdo v žádném předchozím volebním období v Poslanecké sněmovně neseděl.
 
-Limity: stenografky nezapisují všechno a u výkřiků většinou neuvádějí, kdo křičel a na koho. Výpočet proto měří zapsané reakce sálu, ne všechny urážky. Skripty jsou u článku ve složce `_data_pipeline`.
+Limity: stenografky nezapisují všechno a u výkřiků většinou neuvádějí, kdo křičel a na koho. Výpočet proto měří zapsané reakce sálu, ne všechny urážky.
 ```
 
 <RelatedArticles heading="🔻🔻🔻" slugs={["volby-cr-2026-10-26-zeny-preferencni-hlasy", "analyza-2026-11-17-jaci-jsme-politika", "analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen", "analyza-2026-06-29-ucast-na-snemovnich-vyborech", "volby-cr-2026-10-02-zeny-na-radnicich", "volby-cr-2025-10-01-volebni-kalkulacka-zenska-rodinna-prava"]} />

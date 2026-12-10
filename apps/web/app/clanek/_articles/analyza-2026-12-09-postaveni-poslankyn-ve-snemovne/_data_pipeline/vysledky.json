@@ -829,6 +829,65 @@
    "jednacich_dnu": 93
   }
  },
+ "proc": {
+  "2017ps": {
+   "z": {
+    "osob": 51,
+    "novacku": 35,
+    "novacku_pct": 68.6,
+    "median_slov_novacek": 11171,
+    "median_slov_zkuseni": 36134
+   },
+   "m": {
+    "osob": 170,
+    "novacku": 104,
+    "novacku_pct": 61.2,
+    "median_slov_novacek": 14391,
+    "median_slov_zkuseni": 19952
+   },
+   "top10_zen": 2,
+   "top10_podil_slov_pct": 27.9,
+   "zeny_slova_bez_top10_pct": 22.5
+  },
+  "2021ps": {
+   "z": {
+    "osob": 54,
+    "novacku": 30,
+    "novacku_pct": 55.6,
+    "median_slov_novacek": 8831,
+    "median_slov_zkuseni": 46449
+   },
+   "m": {
+    "osob": 157,
+    "novacku": 69,
+    "novacku_pct": 43.9,
+    "median_slov_novacek": 8776,
+    "median_slov_zkuseni": 20759
+   },
+   "top10_zen": 2,
+   "top10_podil_slov_pct": 45.6,
+   "zeny_slova_bez_top10_pct": 33.4
+  },
+  "2025ps": {
+   "z": {
+    "osob": 68,
+    "novacku": 37,
+    "novacku_pct": 54.4,
+    "median_slov_novacek": 9994,
+    "median_slov_zkuseni": 10677
+   },
+   "m": {
+    "osob": 139,
+    "novacku": 55,
+    "novacku_pct": 39.6,
+    "median_slov_novacek": 3577,
+    "median_slov_zkuseni": 4910
+   },
+   "top10_zen": 1,
+   "top10_podil_slov_pct": 38.6,
+   "zeny_slova_bez_top10_pct": 39.1
+  }
+ },
  "median_slov": {
   "z": {
    "osob": 66,

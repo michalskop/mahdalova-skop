@@ -268,8 +268,40 @@ for y in range(2018, 2027):
                "mandaty_pct": round(mp, 1), "slova_pct": round(sp, 1), "slova_na_mandat": round(sp / mp, 2), "jednacich_dnu": len(sed)}
     say(y, roky[y])
 
+# ---------------------------------------------------------------- 9) proč mluví méně: nováčci a nejvýřečnější (Kateřina 10. 12. 2026)
+# Nováček = osoba, která v žádném dřívějším volebním období Sněmovny (od 1993) nebyla poslancem/poslankyní.
+psp = sorted(((d(v[6]), k) for k, v in organy.items() if v[2] == "11" and v[3].startswith("PSP")))
+clen = collections.defaultdict(set)
+for r in rd("zarazeni.unl"):
+    if r[2] == "0" and r[1] in {k for _, k in psp}: clen[r[0]].add(r[1])
+poradi = {k: i for i, (_, k) in enumerate(psp)}
+proc = {}
+say("\n9) Proč mluví méně: nováčci a nejvýřečnější")
+for o in ORG:
+    s = [r for r in rows if r["obd"] == o]
+    ido = {i for od, do, i in mandat[ORG[o]]}
+    nov = {i for i in ido if not any(poradi[k] < poradi[ORG[o]] for k in clen[i])}
+    slova = collections.Counter()
+    for r in s: slova[r["id"]] += r["slov"]
+    celk = sum(slova.values())
+    vysl = {}
+    for z, zn in ((True, "z"), (False, "m")):
+        lid = [i for i in ido if osoby[i]["zena"] == z]
+        n_nov = sum(i in nov for i in lid)
+        med = lambda xs: sorted(xs)[len(xs) // 2] if xs else None
+        vysl[zn] = {"osob": len(lid), "novacku": n_nov, "novacku_pct": round(100 * n_nov / len(lid), 1),
+                    "median_slov_novacek": med([slova[i] for i in lid if i in nov]),
+                    "median_slov_zkuseni": med([slova[i] for i in lid if i not in nov])}
+    t10 = [i for i, _ in slova.most_common(10)]
+    bez = sum(c for i, c in slova.items() if i not in t10)
+    vysl["top10_zen"] = sum(osoby[i]["zena"] for i in t10)
+    vysl["top10_podil_slov_pct"] = round(100 * sum(slova[i] for i in t10) / celk, 1)
+    vysl["zeny_slova_bez_top10_pct"] = round(100 * sum(c for i, c in slova.items() if i not in t10 and osoby[i]["zena"]) / bez, 1)
+    proc[o] = vysl
+    say(NAZEV[o], vysl)
+
 json.dump({"min_slov": MIN_SLOV, "pocet_vystoupeni": len(R), "pocet_vsech": len(rows), "popis": popis, "std": std,
-           "vek": vek, "vek_pomer": p_mlade, "mluvi": mluvi, "zeny_snemovna": zeny, "kluby_2025": kluby_2025, "roky": roky, "median_slov": median_slov,
+           "vek": vek, "vek_pomer": p_mlade, "mluvi": mluvi, "zeny_snemovna": zeny, "kluby_2025": kluby_2025, "roky": roky, "proc": proc, "median_slov": median_slov,
            "top_mluvci": [{"slov": c, "jmeno": j, "zena": z} for c, j, z in top_mluvci],
            "top_2025": [{"pct": round(a, 1), "n": n, "jmeno": j, "klub": k, "zena": z} for a, n, j, k, z in top[:12]]},
           open(HERE / "vysledky.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
