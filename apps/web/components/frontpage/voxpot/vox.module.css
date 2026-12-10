@@ -133,6 +133,16 @@
   border-radius: 4px;
   padding: 16px 16px 6px;
 }
+.sideVse {
+  display: inline-flex; align-items: center; gap: 6px;
+  margin: 12px 0 10px;
+  font-family: var(--mantine-font-family-headings);
+  font-size: 15px; font-weight: 500;
+  color: #111111; text-decoration: none;
+}
+.sideVse svg { transition: transform 0.2s ease; }
+.sideVse:hover { text-decoration: underline; text-underline-offset: 4px; }
+.sideVse:hover svg { transform: translateX(3px); }
 .sideLabel {
   font-family: var(--mantine-font-family-headings);
   font-size: 12px;

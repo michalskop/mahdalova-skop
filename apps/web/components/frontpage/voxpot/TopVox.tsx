@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { IconArrowRight } from '@tabler/icons-react';
 import { normalizeTag } from '@repo/ui/lib/tagNormalizer';
 import type { Article } from '@/components/common/getArticles';
 import { fixCzechTypography } from '@/lib/remark-czech-typography';
@@ -143,6 +144,12 @@ export default function TopVox({ articles, topics, newsletterUrl }: { articles: 
                   <Title a={a} />
                 </div>
               ))}
+              {/* proklik na kompletní archiv (stránka Výběr = vše, co jsme kdy publikovali),
+                  stejné písmo a šipka jako „Všechny speciály“ */}
+              <Link href="/vyber" className={s.sideVse}>
+                Všechny články
+                <IconArrowRight size={15} stroke={1.6} aria-hidden="true" />
+              </Link>
             </div>
             {newsletterUrl ? (
               // newsletter a pod ním zakotvená výzva k podpoře (na tabletu vedle Dalších článků)
