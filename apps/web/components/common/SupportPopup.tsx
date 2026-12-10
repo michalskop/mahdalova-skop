@@ -289,12 +289,12 @@ export default function SupportPopup() {
               />
             </svg>
             <span className={classes.callout} style={{ left: `${emptyLeft}%`, top: `${emptyTop}%` }}>
-              {/* Desktop: šipka klesá shora zleva k tečce, špička 34 px od jejího středu, aby ji nezasáhlo pulzování. */}
+              {/* Desktop: šipka klesá shora zleva k tečce, špička 34 px od jejího středu, aby ji nezasáhlo pulzování; posledních ~10 px čáry vede rovně na střed tečky a hrot je souměrný podle té rovné osy (±32°). */}
               <svg viewBox="-52 -86 56 72" className={`${classes.arrow} ${classes.arrowWide}`}>
                 <path
                   className={classes.arrowLine}
                   pathLength={1}
-                  d="M-6 -80 C -40 -64, -42.8 -36.2, -26 -22"
+                  d="M-6 -80 C -40 -64, -46 -40, -34 -28.8 L -26 -22"
                   fill="none"
                   stroke="currentColor"
                   strokeWidth="2.6"
@@ -302,7 +302,7 @@ export default function SupportPopup() {
                 />
                 <path
                   className={classes.arrowHead}
-                  d="M-29.7 -32.4 L-26 -22 L-36.8 -24"
+                  d="M-29.05 -31.52 L-26 -22 L-35.89 -23.44"
                   fill="none"
                   stroke="currentColor"
                   strokeWidth="2.6"
@@ -310,12 +310,12 @@ export default function SupportPopup() {
                   strokeLinejoin="round"
                 />
               </svg>
-              {/* Úzký displej: popisek leží vlevo dole, šipka z něj stoupá k tečce. Hrot je souměrný podle tečny konce čáry. */}
+              {/* Úzký displej: popisek leží vlevo dole, šipka z něj stoupá k tečce. Konec čáry je rovný úsek mířící na střed tečky, hrot souměrný podle něj (±32°). */}
               <svg viewBox="-70 10 48 46" className={`${classes.arrow} ${classes.arrowNarrow}`}>
                 <path
                   className={classes.arrowLine}
                   pathLength={1}
-                  d="M-56 50 C -64 36, -37.5 26, -26 18"
+                  d="M-56 50 C -64 36, -44 30.5, -34.2 23.7 L -26 18"
                   fill="none"
                   stroke="currentColor"
                   strokeWidth="2.4"
@@ -323,7 +323,7 @@ export default function SupportPopup() {
                 />
                 <path
                   className={classes.arrowHead}
-                  d="M-36 18.8 L-26 18 L-30.3 27"
+                  d="M-35.99 18.47 L-26 18 L-29.95 27.19"
                   fill="none"
                   stroke="currentColor"
                   strokeWidth="2.4"

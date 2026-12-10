@@ -59,9 +59,9 @@ export default function KampanPodpora() {
           {/* počátek = střed prázdné tečky; popisek vlevo, šipka z něj stoupá k tečce */}
           <span className={s.kpCallout} style={{ left: `${pLeft}%`, top: `${pTop}%` }}>
             <svg viewBox="-66 -2 56 22" className={s.kpSipka}>
-              <path className={pc.arrowLine} pathLength={1} d="M-62 14 C -44 20, -27 15, -17 6"
+              <path className={pc.arrowLine} pathLength={1} d="M-62 14 C -48 17, -36 12, -22.6 7.5 L -15 5"
                 fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
-              <path className={pc.arrowHead} d="M-25.4 7.9 L-17 6 L-18.6 14.5"
+              <path className={pc.arrowHead} d="M-23.75 2.88 L-15 5 L-20.74 11.94"
                 fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
             <span className={s.kpPopisek}>Zde bude<br />další díl</span>
