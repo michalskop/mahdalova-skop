@@ -22,8 +22,8 @@ export default function TestimonialsArt({ stred }: { stred?: boolean }) {
   return (
     <section className={art.section} style={{ ['--rubrika' as string]: 'var(--mantine-color-brandDeepRed-5)' }}>
       <header className={stred ? `${art.head} ${art.headStred}` : art.head}>
-        <h2 className={art.heading}>
-          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 12, color: 'var(--mantine-color-brandNavy-9)' }}>
+        <h2 className={stred ? `${art.heading} ${art.verzalky}` : art.heading}>
+          <span style={stred ? undefined : { display: 'inline-flex', alignItems: 'center', gap: 12, color: 'var(--mantine-color-brandNavy-9)' }}>
             <span className={art.mark} aria-hidden="true" />
             Co o nás říkají
           </span>

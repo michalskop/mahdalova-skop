@@ -43,7 +43,7 @@ export default function SectionArt({ title, href, articles, color, big = 2, smal
   return (
     <section className={styles.section} style={{ ['--rubrika' as string]: cssColor(color) }}>
       <header className={stred ? `${styles.head} ${styles.headStred}` : styles.head}>
-        <h2 className={styles.heading}>
+        <h2 className={stred ? `${styles.heading} ${styles.verzalky}` : styles.heading}>
           <Link href={href}>
             <span className={styles.mark} aria-hidden="true" />
             {title}

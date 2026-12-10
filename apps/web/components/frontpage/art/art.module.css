@@ -50,6 +50,29 @@
 .headStred .heading::after { content: ''; flex: 1; border-top: 1px solid #111111; }
 .headStred .subtitle { margin: 8px 0 0; }
 
+/* nadpisy rubrik verzálkami jako „Další články“ (Kateřina 10. 12. 2026): text i kostička v barvě
+   rubriky; po najetí se převrátí – podklad v barvě rubriky jen kolem nápisu, text a kostička béžové.
+   Tlačítko „víc článků“ pod blokem tím odpadá: že se na nadpis dá kliknout, ukazuje právě převrácení. */
+.verzalky { font-size: 20px; font-weight: 600; letter-spacing: 0.08em; line-height: 1; text-transform: uppercase; }
+.verzalky > a,
+.verzalky > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  color: var(--rubrika);
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.verzalky .mark { width: 11px; height: 11px; border-radius: 2px; background: currentColor; transform: none; }
+.verzalky > a:hover,
+.verzalky > a:focus-visible {
+  background: var(--rubrika);
+  color: var(--mantine-color-background-1);
+  text-decoration: none;
+}
+
 /* nadpis se šipkami karuselu vpravo (Speciály) */
 .headRow {
   display: flex;
