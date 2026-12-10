@@ -20,7 +20,7 @@ const hlava = fs.readFileSync(path.join(__dirname, 'logo-dpbp-hlava.svg'), 'utf8
   .replace('viewBox="-8 -8 716 716"', 'viewBox="-4 -4 548 701"')
   .replace('<svg ', '<svg style="height:100%;width:100%;transform:scaleX(-1)" ');
 
-const zvyrazni = (t, w) => (w && t.includes(w) ? t.replace(w, `<span style="background:${CORAL};color:#101432;padding:0 .2em;border-radius:.14em;-webkit-box-decoration-break:clone;box-decoration-break:clone">${w.replace(/ /g, '&nbsp;')}</span>`) : t);
+const zvyrazni = (t, w, c) => (w && t.includes(w) ? t.replace(w, `<span style="background:${c || ZLU};color:#101432;padding:0 .2em;border-radius:.14em;text-shadow:none;-webkit-box-decoration-break:clone;box-decoration-break:clone">${w.replace(/ /g, '&nbsp;')}</span>`) : t);
 const typo = (s) => s
   .replace(/(^|[\s>])([vkszouaiVKSZOUAI]) /g, '$1$2&nbsp;')
   .replace(/([A-Za-zÁ-ž]) (\d)/g, '$1&nbsp;$2')
@@ -75,7 +75,7 @@ function mapa(w, h, s) {
 // ---------- mřížky 10×10: s.mrizky = [{ text, nazev, popis, casti: [[kolik, barva], …] }] ----------
 function tecky100(w, h, s) {
   const f = fOf(w), n = s.mrizky.length, gap = f * 1.6, capH = f * 5.0;
-  if (n === 1 && w > 1250) {
+  if (n === 1 && w > h * 1.6) {
     const m0 = s.mrizky[0], side1 = Math.min(h * 0.98, w * 0.42), step1 = side1 / 10, tw = w * 0.4, gx1 = (w - side1 - f * 2 - tw) / 2, gy1 = (h - side1) / 2;
     let o = '';
     for (let i = 0; i < 100; i++) {
@@ -84,7 +84,8 @@ function tecky100(w, h, s) {
       o += `<circle cx="${(gx1 + (col + 0.5) * step1).toFixed(1)}" cy="${(gy1 + (row + 0.5) * step1).toFixed(1)}" r="${(step1 * 0.37).toFixed(1)}" fill="${c}"/>`;
     }
     const tx1 = gx1 + side1 + f * 2;
-    return svg(w, h, o + T(tx1, h / 2 - f * 0.3, m0.text, 'start', m0.barva, f * 5) + T(tx1, h / 2 + f * 1.3, m0.nazev, 'start', BILA, f * 1.05, 700) + T(tx1, h / 2 + f * 2.5, m0.popis, 'start', BILA, f * 0.9, 500));
+    const fit = (t, fs) => Math.min(fs, (w - tx1 - f * 0.4) / (t.length * 0.53));
+    return svg(w, h, o + T(tx1, h / 2 - f * 0.3, m0.text, 'start', m0.barva, f * 5) + T(tx1, h / 2 + f * 1.3, m0.nazev, 'start', BILA, fit(m0.nazev, f * 1.05), 700) + T(tx1, h / 2 + f * 2.5, m0.popis, 'start', BILA, fit(m0.popis, f * 0.9), 500));
   }
   const side = Math.min((w - gap * (n - 1)) / n, h - capH), step = side / 10, r = step * 0.37, x0 = (w - (side * n + gap * (n - 1))) / 2;
   let out = '';
@@ -117,13 +118,13 @@ function rady(w, h, s) {
     out += T(L - f * 0.7, cy + f * 0.38 - (r.pozn ? f * 0.2 : 0), r.nazev, 'end', BILA, f * 1.1, 700);
     if (r.text) out += T(L + r.hodnota * d + f * 0.5, cy + f * 0.55, r.text, 'start', r.barva, f * 1.7);
   });
-  if (s.jednotka) out += `<text x="${L}" y="${h - f * 0.3}" font-family="IBM Plex Sans" font-weight="500" font-size="${f * 0.8}" fill="${BILA}" fill-opacity=".85">${s.jednotka}</text>`;
+  if (s.jednotka) out += `<text x="${L}" y="${h - f * 0.3}" font-family="IBM Plex Sans" font-weight="500" font-size="${Math.min(f * 0.8, (w - L - f * 0.3) / (s.jednotka.length * 0.52))}" fill="${BILA}" fill-opacity=".85">${s.jednotka}</text>`;
   return svg(w, h, out);
 }
 
 // ---------- mřížka teček o daném počtu: s.celkem, s.zvyrazneno, s.cols, s.text, s.nazev, s.popis, s.barva ----------
 function pocet(w, h, s) {
-  const f = fOf(w), rows = Math.ceil(s.celkem / s.cols), side = w > 1250, capH = side ? 0 : f * 5.0;
+  const f = fOf(w), rows = Math.ceil(s.celkem / s.cols), side = w > h * 1.6, capH = side ? 0 : f * 5.0;
   const step = Math.min((side ? w * 0.42 : w * 0.9) / s.cols, (side ? h * 0.98 : h - capH) / rows), gw = step * s.cols, gh = step * rows;
   const tw = side ? w * 0.4 : 0, gx = side ? (w - gw - f * 2 - tw) / 2 : (w - gw) / 2, gy = side ? (h - gh) / 2 : capH;
   let o = '';
@@ -131,7 +132,7 @@ function pocet(w, h, s) {
     const row = Math.floor(i / s.cols), col = i % s.cols, idx = (rows - 1 - row) * s.cols + col;
     o += `<circle cx="${(gx + (col + 0.5) * step).toFixed(1)}" cy="${(gy + (row + 0.5) * step).toFixed(1)}" r="${(step * 0.38).toFixed(1)}" fill="${idx < s.zvyrazneno ? s.barva : DIM}"/>`;
   }
-  if (side) { const tx = gx + gw + f * 2; return svg(w, h, o + T(tx, h / 2 - f * 0.3, s.text, 'start', s.barva, f * 5) + T(tx, h / 2 + f * 1.3, s.nazev, 'start', BILA, f * 1.05, 700) + T(tx, h / 2 + f * 2.5, s.popis, 'start', BILA, f * 0.9, 500)); }
+  if (side) { const tx = gx + gw + f * 2, fit = (t, fs) => Math.min(fs, (w - tx - f * 0.4) / (t.length * 0.53)); return svg(w, h, o + T(tx, h / 2 - f * 0.3, s.text, 'start', s.barva, f * 5) + T(tx, h / 2 + f * 1.3, s.nazev, 'start', BILA, fit(s.nazev, f * 1.05), 700) + T(tx, h / 2 + f * 2.5, s.popis, 'start', BILA, fit(s.popis, f * 0.9), 500)); }
   return svg(w, h, o + T(gx, f * 2.1, s.text, 'start', s.barva, f * 2.4) + T(gx, f * 3.5, s.nazev, 'start', BILA, f * 0.9, 700) + T(gx, f * 4.5, s.popis, 'start', BILA, f * 0.72, 500));
 }
 
@@ -143,7 +144,7 @@ function tvar(w, h, s) {
   s.tvar.forEach((row, j) => [...row].forEach((ch, i) => { if (ch === '.') return; o += `<circle cx="${(gx + (i + 0.5) * step).toFixed(1)}" cy="${(gy + (j + 0.5) * step).toFixed(1)}" r="${(step * 0.4).toFixed(1)}" fill="${ch === 'o' ? DIM : s.barva}"/>`; }));
   if (s.levy) o += T(gx - f * 0.8, gy + gh / 2 + f * 0.4, s.levy, 'end', BILA, f * 1.3);
   if (s.pravy) o += T(gx + gw + f * 0.8, gy + gh / 2 + f * 0.4, s.pravy, 'start', s.barva, f * 1.3);
-  if (s.napis) o += T(w / 2, h - f * 0.4, s.napis, 'middle', BILA, f * 1.1, 600);
+  if (s.napis) o += T(w / 2, h - f * 0.4, s.napis, 'middle', BILA, Math.min(f * 1.1, (w * 0.96) / (s.napis.length * 0.55)), 600);
   return svg(w, h, o);
 }
 
@@ -209,20 +210,20 @@ const OTAZNIK = ['.#####.', '#######', '##...##', '.....##', '....##.', '...##..
 const KRIZ = ['...###...', '...###...', '...###...', '#########', '#########', '#########', '...###...', '...###...', '...###...'];
 const SIPKA = ['.........#....', '..........##..', '..............', '#############.', '#############.', '..........##..', '.........#....'].map((r, i) => r);
 const DEF = {
-  '01-pyramida': { zvyraz: 'polovina', zdroj: 'ÚZIS, ČSÚ', glow: ['#3a2a8a', '#6a3a14'], motiv: 'tecky100', titulek: 'Polovina praktických lékařů dosáhne do deseti let důchodového věku', pod: 'Lékařů je v součtu nejvíc v historii, jenže ordinace zavírají tam, kde lékař skončí bez náhrady',
+  '01-pyramida': { zvyraz: 'Polovina', zdroj: 'ÚZIS, ČSÚ', glow: ['#3a2a8a', '#6a3a14'], motiv: 'tecky100', titulek: 'Polovina praktických lékařů dosáhne do deseti let důchodového věku', pod: 'Lékařů je v součtu nejvíc v historii, jenže ordinace zavírají tam, kde lékař skončí bez náhrady',
     spec: { mrizky: [{ text: '53', nazev: 'ze sta praktických lékařů', popis: 'bude za deset let v důchodovém věku', casti: [[53, ZLU]], barva: ZLU }] } },
-  '02-stari': { zvyraz: 'osm let', zdroj: 'Eurostat 2023', glow: ['#1a4a8a', '#5a1a4a'], motiv: 'evropa', titulek: 'Po pětašedesátce prožijí Češi ve zdraví osm let, Švédové skoro čtrnáct', pod: 'Dožíváme se vyššího věku, ale s nemocemi žijeme déle než v západní Evropě',
-    spec: { barva: (z) => (HLY[z] != null ? rampaH(z) : null), obrys: ['CZ'], zaklad: () => NEUT, popisky: [{ zeme: ['SE'], dx: 20, dy: -40, t: 'Švédsko', a: 'middle', c: '#fff', s: 0.75, w: 600 }] } },
+  '02-stari': { zbarva: '#d6609a', zvyraz: 'osm let', zdroj: 'Eurostat 2023', glow: ['#1a4a8a', '#5a1a4a'], motiv: 'evropa', titulek: 'Po pětašedesátce prožijí Češi ve zdraví osm let, Švédové skoro čtrnáct', pod: 'Dožíváme se vyššího věku, ale s nemocemi žijeme déle než v západní Evropě',
+    spec: { barva: (z) => (HLY[z] != null ? rampaH(z) : null), obrys: ['CZ'], zaklad: () => NEUT } },
   '03-digital': { zvyraz: 'polovina', zdroj: 'ÚZIS', glow: ['#5a1a6a', '#0a4a5a'], motiv: 'pocet', titulek: 'Skoro polovina dětských psychiatrů dosáhne do pěti let důchodového věku', pod: 'Dětských psychiatrů je v celé zemi 157 a lůžek je o třetinu míň, než by bylo potřeba',
     spec: { celkem: 157, zvyrazneno: 74, cols: 14, text: '74', nazev: 'ze 157 dětských psychiatrů', popis: 'dosáhne do pěti let důchodového věku', barva: ZLU } },
-  '04-sestry-a-skupinove-praxe': { zvyraz: '16 sester', zdroj: 'OECD', rubrika: 'Evropa', glow: ['#0a5a6a', '#4a2a7a'], motiv: 'rady', titulek: 'Na tisíc Norů připadá 16 sester, na tisíc Čechů devět', pod: 'Rakousko řeší ubývání praktických lékařů jinak: podporuje ordinace, kde pracuje víc lékařů pohromadě',
+  '04-sestry-a-skupinove-praxe': { zbarva: '#5fcce6', zvyraz: '16 sester', zdroj: 'OECD', rubrika: 'Evropa', glow: ['#0a5a6a', '#4a2a7a'], motiv: 'rady', titulek: 'Na tisíc Norů připadá 16 sester, na tisíc Čechů devět', pod: 'Rakousko řeší ubývání praktických lékařů jinak: podporuje ordinace, kde pracuje víc lékařů pohromadě',
     spec: { jednotka: 'jedna tečka je jedna sestra na tisíc obyvatel', rady: [{ nazev: 'Norsko', hodnota: 15.6, text: '16', barva: '#5fcce6' }, { nazev: 'Česko', hodnota: 9, text: '9', barva: ZLU }] } },
-  '07-zubari': { zvyraz: 'sedm tisíc', zdroj: 'ČSÚ', glow: ['#6a2a5a', '#14405a'], motiv: 'tvar', titulek: 'Zubařů je skoro sedm tisíc, a přesto nový pacient často nikoho nenajde', pod: 'Rozhoduje smlouva s pojišťovnou, kapacita ordinací a místo, ne celkový počet',
+  '07-zubari': { zbarva: '#dfe3ff', zvyraz: 'sedm tisíc', zdroj: 'ČSÚ', glow: ['#6a2a5a', '#14405a'], motiv: 'tvar', titulek: 'Zubařů je skoro sedm tisíc, a přesto nový pacient často nikoho nenajde', pod: 'Rozhoduje smlouva s pojišťovnou, kapacita ordinací a místo, ne celkový počet',
     spec: { tvar: ZUB, barva: '#dfe3ff', napis: 'skoro 7 000 zubních lékařů, o 176 víc než před čtyřmi lety' } },
   '09-nemocnice': { zvyraz: 'neměří', zdroj: 'ÚZIS', glow: ['#1a3a7a', '#6a2a2a'], motiv: 'tvar', titulek: 'Miliardy do nemocnic se utrácejí, ale nikdo neměří, zda se zkrátí čekání', pod: 'Nová budova je vidět hned, výsledky léčby se dají změřit, zatím se to ale neděje',
     spec: { tvar: OTAZNIK, barva: ZLU } },
   '10-kdo-se-postara': { zvyraz: 'dva lidé', zdroj: 'OECD, ČSÚ', glow: ['#4a1a7a', '#0a5a4a'], motiv: 'rady', titulek: 'V péči o seniory pracují v Česku dva lidé na sto seniorů, v Norsku třináct', pod: 'Kolik péče navíc zvládají rodiny, statistika neukazuje',
-    spec: { jednotka: 'jedna tečka je jeden pracovník na sto seniorů nad 65 let', rady: [{ nazev: 'Česko', hodnota: 2, text: '2', barva: ZLU }, { nazev: 'vyspělé země', hodnota: 5, text: '5', barva: '#899aeb' }, { nazev: 'Norsko', hodnota: 13, text: '13', barva: '#5fcce6' }] } },
+    spec: { L: 8, jednotka: 'jedna tečka je jeden pracovník na sto seniorů nad 65 let', rady: [{ nazev: 'Česko', hodnota: 2, text: '2', barva: ZLU }, { nazev: 'vyspělé země', hodnota: 5, text: '5', barva: '#899aeb' }, { nazev: 'Norsko', hodnota: 13, text: '13', barva: '#5fcce6' }] } },
   '11-kdo-vlastni-peci': { zvyraz: 'pětadvacet korporací', zdroj: 'Investigate Europe', rubrika: 'Investigace', glow: ['#6a1a4a', '#14305a'], motiv: 'pocet', titulek: 'Domovy pro stovky tisíc seniorů v Evropě ovládá jen pětadvacet korporací', pod: 'Za čtyři roky jejich kapacita vzrostla o pětinu a kdo domovy vlastní, je hůř vidět',
     spec: { celkem: 25, zvyrazneno: 25, cols: 5, text: '25', nazev: 'největších korporací', popis: 'spravuje domovy pro 455 tisíc lidí', barva: ZLU } },
   '12-treti-navrat-vojtecha': { zvyraz: '21 miliard', zdroj: 'Ministerstvo zdravotnictví', rubrika: 'Kontext', glow: ['#2a2a8a', '#6a4a0a'], motiv: 'rady', titulek: 'Vláda chtěla zdravotnictví přidat 21 miliard, poslanci navrhují 13', pod: 'Jde o platbu státu za děti, seniory, studenty a rodiče na rodičovské',
@@ -231,15 +232,15 @@ const DEF = {
     spec: { barva: (z) => (WL[z] != null ? rampaW(z) : null), obrys: ['CZ'], zaklad: () => NEUT } },
   '14-kolik-stoji-kdo-plati': { zvyraz: '14 sami', zdroj: 'OECD', glow: ['#1a4a7a', '#6a1a3a'], motiv: 'tecky100', titulek: 'Ze sta korun, které se v Česku utratí za zdraví, zaplatí pacienti 14 sami', pod: 'Zbytek hradí zdravotní pojištění a státní rozpočet',
     spec: { mrizky: [{ text: '14', nazev: 'ze sta korun platíme sami', popis: 'zbytek hradí veřejné peníze', casti: [[14, ZLU]], barva: ZLU }] } },
-  '15-sousede-stredni-evropa': { zvyraz: 'třetinu', zdroj: 'Eurostat 2023', rubrika: 'Komparace', glow: ['#14406a', '#5a2a6a'], motiv: 'evropa', titulek: 'Rakousko dává na zdraví o třetinu větší díl bohatství než Česko', pod: 'Česko necelých devět procent toho, co za rok vyrobí, Rakousko skoro dvanáct',
+  '15-sousede-stredni-evropa': { zbarva: '#dccffc', zvyraz: 'třetinu', zdroj: 'Eurostat 2023', rubrika: 'Komparace', glow: ['#14406a', '#5a2a6a'], motiv: 'evropa', titulek: 'Rakousko dává na zdraví o třetinu větší díl bohatství než Česko', pod: 'Česko necelých devět procent toho, co za rok vyrobí, Rakousko skoro dvanáct',
     spec: { barva: (z) => (SHA[z] != null ? rampaS(z) : null), obrys: ['CZ', 'AT'], zaklad: () => NEUT, popisky: [{ zeme: ['AT'], dx: 70, dy: -50, t: 'Rakousko', a: 'start', c: '#fff', s: 0.75, w: 600 }] } },
   'explainer-drg': { zvyraz: 'podle diagnózy', zdroj: 'ÚZIS', rubrika: 'Explainer', glow: ['#2a2a7a', '#0a5a5a'], motiv: 'tvar', titulek: 'Nemocnice dostávají zaplaceno podle diagnózy, ne podle dní v posteli', pod: 'Pacienti o tom většinou nevědí, přitom to ovlivňuje, co nemocnice dělají',
     spec: { tvar: SIPKA, barva: ZLU, levy: 'diagnóza', pravy: 'platba' } },
   'one-pager': { zvyraz: 'péče v regionech mizí', zdroj: 'ÚZIS, OECD', rubrika: 'Přehled', glow: ['#3a2a8a', '#0a4a6a'], motiv: 'tvar', titulek: 'Lékařů přibývá, ale péče v regionech mizí', pod: 'Rozhoduje věk lékařů, jejich rozmístění a úvazky. Do zdravotnictví jde míň než v Rakousku',
     spec: { tvar: KRIZ, barva: ZLU } },
-  'svet-japonsko-stari': { zvyraz: 'čtvrt století', zdroj: 'OECD', rubrika: 'Svět', glow: ['#6a1a3a', '#14406a'], motiv: 'tecky100', titulek: 'Japonsko ukazuje, jak bude vypadat Česko za čtvrt století', pod: 'Skoro třetina Japonců je starší 65 let, v Česku to bude podobně kolem roku 2050',
+  'svet-japonsko-stari': { zbarva: '#d6609a', zvyraz: 'čtvrt století', zdroj: 'OECD', rubrika: 'Svět', glow: ['#6a1a3a', '#14406a'], motiv: 'tecky100', titulek: 'Japonsko ukazuje, jak bude vypadat Česko za čtvrt století', pod: 'Skoro třetina Japonců je starší 65 let, v Česku to bude podobně kolem roku 2050',
     spec: { mrizky: [{ text: '21', nazev: 'ze sta Čechů', popis: 'je dnes starší 65 let', casti: [[21, '#899aeb']], barva: '#899aeb' }, { text: '27', nazev: 'ze sta Čechů', popis: 'bude v roce 2050', casti: [[27, '#d6609a']], barva: '#d6609a' }, { text: '29', nazev: 'ze sta Japonců', popis: 'je dnes starší 65 let', casti: [[29, ZLU]], barva: ZLU }] } },
-  'svet-jizni-korea-lekari': { zvyraz: 'o dvě pětiny méně lékařů', zdroj: 'OECD', rubrika: 'Svět', glow: ['#0a4a6a', '#6a2a5a'], motiv: 'rady', titulek: 'Jižní Korea má o dvě pětiny méně lékařů než Česko a méně zbytečných úmrtí', pod: 'Úmrtí, kterým mohla včasná léčba předejít, je tam o polovinu méně',
+  'svet-jizni-korea-lekari': { zbarva: '#5fcce6', zvyraz: 'o dvě pětiny méně lékařů', zdroj: 'OECD', rubrika: 'Svět', glow: ['#0a4a6a', '#6a2a5a'], motiv: 'rady', titulek: 'Jižní Korea má o dvě pětiny méně lékařů než Česko a méně zbytečných úmrtí', pod: 'Úmrtí, kterým mohla včasná léčba předejít, je tam o polovinu méně',
     spec: { jednotka: 'jedna tečka je jeden praktikující lékař na tisíc obyvatel', rady: [{ nazev: 'Česko', hodnota: 4.3, barva: ZLU }, { nazev: 'Jižní Korea', hodnota: 2.6, barva: '#5fcce6' }] } },
 };
 
@@ -253,15 +254,16 @@ function coverHtml(F, d, fmt, og) {
   const rE = F.rectE, rEw = [rE[0], rE[1], rE[2] - rE[0], rE[3] - rE[1]];
   const [rx, ry, rw, rh] = d.motiv === 'evropa' ? rEw : ['tecky100', 'pocet', 'rady', 'tvar'].includes(d.motiv) ? rG : F.rect;
   return `<div id="cv" ${d.motiv === 'evropa' ? 'data-fix="1"' : ''} style="position:relative;width:${W}px;height:${H}px;overflow:hidden;${og ? '' : BG(d.glow)};font-family:'IBM Plex Sans',Arial,sans-serif;color:#fff;display:flex;flex-direction:column;padding:${F.top}px ${m}px ${F.bot}px ${m}px;box-sizing:border-box">
-    <div style="display:flex;align-items:center;gap:${F.head * 0.14}px;flex:none;height:${F.head * 0.84}px">
+    <div style="position:relative;z-index:2;display:flex;align-items:center;gap:${F.head * 0.14}px;flex:none;height:${F.head * 0.84}px">
       <div style="height:${F.head * 0.84}px;width:${F.head * 0.84 * 0.78}px;flex:none">${hlava}</div>
       <div style="font:700 ${F.hl}px/1.05 'IBM Plex Serif',Georgia,serif;color:${CORAL};white-space:nowrap">Data pro budoucí premiérku</div>
     </div>
     <div style="position:relative;z-index:2;flex:none;margin-top:${F.head * 0.1}px;align-self:flex-end;font:600 ${F.kick}px 'IBM Plex Sans';letter-spacing:.12em;text-transform:uppercase;white-space:nowrap"><span style="color:${CORAL};border-bottom:3px solid ${CORAL};padding-bottom:5px">${d.rubrika || 'Analýza'}</span><span style="margin-left:${F.kick * 1.4}px">02 Zdravotnictví</span></div>
-    <div style="margin-top:${F.head * 0.1}px;font:700 ${F.t * tz}px/${tl} 'IBM Plex Serif',Georgia,serif;flex:none;position:relative;z-index:2;text-wrap:balance;${d.motiv === 'evropa' ? 'text-shadow:0 0 22px #101432,0 0 8px #101432;' : ''}">${zvyrazni(typo(d.titulek), d.zvyraz)}</div>
+    <div style="margin-top:${F.head * 0.1}px;font:700 ${F.t * tz}px/${tl} 'IBM Plex Serif',Georgia,serif;flex:none;position:relative;z-index:2;text-wrap:balance;${d.motiv === 'evropa' ? 'text-shadow:0 0 22px #101432,0 0 8px #101432;' : ''}">${zvyrazni(typo(d.titulek), d.zvyraz, d.zbarva)}</div>
     <div id="sub" style="margin-top:${F.t * 0.35}px;font:500 ${F.sub * (d.podZ || 1)}px/1.3 'IBM Plex Sans';color:#e2e5fb;max-width:${(W - 2 * m) * (d.motiv === 'evropa' ? 0.6 : 0.92)}px;flex:none;position:relative;z-index:2;${d.motiv === 'evropa' ? 'text-shadow:0 0 14px #101432,0 0 6px #101432;' : ''}">${typo(d.pod)}</div>
     ${d.zdroj ? `<div style="position:absolute;right:${m}px;bottom:${F.bot}px;z-index:3;font:500 ${F.dt * 0.62}px 'IBM Plex Sans';color:#e2e5fb;opacity:.8">Zdroj: ${d.zdroj}</div>` : ''}
-    <div id="motiv" style="position:absolute;left:${rx}px;top:${ry}px;width:${rw}px;height:${rh}px;z-index:1"></div>
+    ${d.motiv === 'evropa' ? `<div style="position:absolute;left:0;top:0;width:${W}px;height:${H * 0.5}px;${og ? '-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);' : ''}z-index:1;background:linear-gradient(180deg,#101432e6 0%,#101432b3 55%,#10143200 100%);pointer-events:none"></div><div style="position:absolute;left:0;bottom:0;width:${W}px;height:${H * 0.14}px;${og ? '-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);' : ''}z-index:1;background:linear-gradient(0deg,#101432e6 0%,#10143200 100%);pointer-events:none"></div>` : ''}
+    <div id="motiv" style="position:absolute;left:${rx}px;top:${ry}px;width:${rw}px;height:${rh}px;z-index:${d.motiv === 'evropa' ? 0 : 1}"></div>
     <div style="position:absolute;left:${m}px;bottom:${F.bot}px;z-index:3;display:flex;align-items:center;gap:12px;font:700 ${F.dt}px 'IBM Plex Serif',Georgia,serif;color:#fff"><span style="width:${F.dt * 1.4}px;height:${F.dt * 1.4}px;display:block">${donut}</span>DataTimes.cz</div>
   </div>`;
 }
