@@ -325,6 +325,8 @@ The InfoBox left-border system is the most distinctive depth signal: a 4px solid
 
 ## 10. Charts and Data Visualization – Binding Standard (added 2026-07-09)
 
+**Title highlight (`{text|#color}`) – tight fit (2026-12-10).** The colored strip behind highlighted title words overhangs the letters only slightly (`padding: 0 0.14em` in `apps/web/components/charts/chartText.tsx`); 6 px each side looked too wide (Kateřina). Keep the full font height: a lower strip cuts off white háčky above capitals (Č, Ě) and descenders (p, j). Keep a short preposition with its noun using a non-breaking space (`ve\u00a0Sněmovně`).
+
 ### Before you send a chart – mandatory check (added 2026-10-28)
 
 Kateřina, 28. 10. 2026: charts in the UN commission article came out in a grey frame although the no-frame rule
