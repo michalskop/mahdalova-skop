@@ -114,6 +114,17 @@ const EXT_TILES = [...TILES.slice(-VISIBLE), ...TILES, ...TILES.slice(0, VISIBLE
 const EXT_START = VISIBLE; // index první skutečné dlaždice v EXT_TILES
 
 function renderSpecialTitle(title: string) {
+  // závorka na konci titulku jde vcelku na další řádek: „Volební noc“ / „(v Česku volební odpoledne)“
+  const zavorka = /^(.+?) (\([^()]+\))$/.exec(title);
+  if (zavorka) {
+    return (
+      <>
+        {zavorka[1]}
+        <br />
+        {zavorka[2]}
+      </>
+    );
+  }
   if (title !== 'Festival Karlovy Vary v datech') return title;
 
   return (
