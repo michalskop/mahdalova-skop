@@ -68,6 +68,21 @@
 }
 .chip:hover { background: var(--ink); color: #fff; }
 .date { white-space: nowrap; }
+/* řádek pod titulkem/perexem: štítek tématu, pak autor (odkaz) nebo datum */
+.metaPod {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin-top: 12px;
+  font-family: var(--mantine-font-family-headings);
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.metaPod .by { margin-top: 0; }
+.autor { color: var(--ink); text-decoration: none; }
+.autor:hover,
+.autor:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 .title {
   margin: 8px 0 0;
   font-family: var(--mantine-font-family-headings);
@@ -99,9 +114,9 @@
 .lead:hover .img img { transform: scale(1.025); }
 .by { margin-top: 8px; font-family: var(--mantine-font-family-headings); font-size: 12.5px; color: var(--muted); }
 
-.lead .title { font-size: 1.85rem; line-height: 1.15; }
+.lead .title { font-size: 1.85rem; line-height: 1.15; margin-top: 0; }
 .lead .img { margin-top: 16px; }
-.mid .title { font-size: 1.05rem; line-height: 1.3; }
+.mid .title { font-size: 1.05rem; line-height: 1.3; margin-top: 0; }
 .mid .img { margin-top: 10px; }
 .row .title { font-size: 1.02rem; line-height: 1.3; }
 .row .img { margin-top: 0; margin-bottom: 10px; }

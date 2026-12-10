@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { normalizeTag } from '@repo/ui/lib/tagNormalizer';
 import type { Article } from '@/components/common/getArticles';
 import { fixCzechTypography } from '@/lib/remark-czech-typography';
+import { normalizeAuthor, splitAuthors } from '@/utils/authorUtils';
 import s from './vox.module.css';
 
 // NÁHLED faceliftu „Voxpot inspirace“ (Kateřina 10. 12. 2026): horní blok titulky
@@ -19,6 +20,27 @@ function Meta({ a }: { a: Article }) {
       {t ? <Link href={`/tag/${normalizeTag(t)}`} className={s.chip}>{t}</Link> : <span />}
       <span className={s.date}>{datum(a.date)}</span>
     </div>
+  );
+}
+
+/** Štítek tématu v zaobleném rámečku. */
+function Tema({ a }: { a: Article }) {
+  const t = a.tags?.[0];
+  return t ? <Link href={`/tag/${normalizeTag(t)}`} className={s.chip}>{t}</Link> : null;
+}
+
+/** Autoři jako odkazy na jejich stránku se všemi články. */
+function Autori({ author }: { author?: string }) {
+  const jmena = splitAuthors(author);
+  return (
+    <>
+      {jmena.map((j, i) => (
+        <span key={j}>
+          <Link href={`/autor/${normalizeAuthor(j)}`} className={s.autor}>{j}</Link>
+          {i < jmena.length - 1 ? ' & ' : ''}
+        </span>
+      ))}
+    </>
   );
 }
 
@@ -51,20 +73,27 @@ export default function TopVox({ articles, topics }: { articles: Article[]; topi
       ) : null}
 
       <div className={s.grid}>
+        {/* hlavní článek: titulek → perex → štítek tématu, autoři (odkaz) a doba čtení → obrázek */}
         <article className={s.lead}>
-          <Meta a={lead} />
           <h2 className={s.title}><Link href={href(lead)}>{fixCzechTypography(lead.title)}</Link></h2>
           {lead.excerpt ? <p className={s.excerpt}>{fixCzechTypography(lead.excerpt)}</p> : null}
-          <div className={s.by}>{lead.author}{lead.readingTime ? ` · ${lead.readingTime} min čtení` : ''}</div>
+          <div className={s.metaPod}>
+            <Tema a={lead} />
+            <span className={s.by}><Autori author={lead.author} />{lead.readingTime ? ` · ${lead.readingTime} min čtení` : ''}</span>
+          </div>
           <Img a={lead} />
         </article>
 
         <div className={s.mid}>
           {mid.map((a) => (
+            // vedlejší: titulek → obrázek → štítek tématu a datum
             <article key={a.slug} className={s.item}>
-              <Meta a={a} />
               <Title a={a} />
               <Img a={a} />
+              <div className={s.metaPod}>
+                <Tema a={a} />
+                <span className={s.date}>{datum(a.date)}</span>
+              </div>
             </article>
           ))}
         </div>

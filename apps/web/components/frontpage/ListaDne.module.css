@@ -50,7 +50,7 @@
 .udaj { display: inline-flex; align-items: center; gap: 4px; height: 22px; line-height: 22px; font-variant-numeric: tabular-nums; }
 .ikona { width: 22px; height: 22px; flex: none; display: block; color: var(--ink); opacity: 0.85; }
 .sipka { width: 9px; height: 15px; flex: none; display: block; color: var(--ink); opacity: 0.85; margin: 0 2px 0 -3px; }
-.svatek { line-height: 20px; padding-left: 18px; border-left: 1px solid #e2ddd0; overflow: hidden; text-overflow: ellipsis; }
+.svatek { padding-left: 18px; border-left: 1px solid #e2ddd0; overflow: hidden; text-overflow: ellipsis; }
 .svatek strong { color: var(--ink); font-weight: 600; }
 
 /* tablet: průběh dne na vlastní řádek přes celou šíři */

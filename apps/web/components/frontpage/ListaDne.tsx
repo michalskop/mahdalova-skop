@@ -81,6 +81,21 @@ const Sipka = ({ nahoru }: { nahoru: boolean }) => (
     {nahoru ? <path d="M5 14V2.5M1.8 5.7 5 2.5l3.2 3.2" /> : <path d="M5 2v11.5M1.8 10.3 5 13.5l3.2-3.2" />}
   </svg>
 );
+/** Jmeniny: kytička (místo „Svátek má…“, ať nevzniká „Svátek má Nový rok“). */
+const Kyticka = ({ title }: { title: string }) => (
+  <Ikona title={title}>
+    <circle cx="12" cy="8.2" r="2" />
+    <path d="M12 6.2a2.6 2.6 0 1 1 2.4 1.4M12 6.2a2.6 2.6 0 1 0-2.4 1.4M14.4 7.6a2.6 2.6 0 1 1-1.5 2.4M9.6 7.6a2.6 2.6 0 1 0 1.5 2.4" />
+    <path d="M12 10.2V19M12 15.5c1.6-.2 2.8-1.2 3.3-2.6M12 17c-1.5-.2-2.6-1-3.1-2.3" />
+  </Ikona>
+);
+/** Státní / významný den bez jména v kalendáři: kalendářní list. */
+const Kalendar = ({ title }: { title: string }) => (
+  <Ikona title={title}>
+    <rect x="5" y="6.5" width="14" height="12" rx="2" />
+    <path d="M5 10.5h14M9 4.8v3M15 4.8v3M12 13.2l.8 1.6 1.7.2-1.3 1.2.4 1.7-1.6-.9-1.6.9.4-1.7-1.3-1.2 1.7-.2Z" />
+  </Ikona>
+);
 const mrak = <path d="M7.5 16.5h9a3 3 0 0 0 .2-6 4.6 4.6 0 0 0-8.8 1.1 2.5 2.5 0 0 0-.4 4.9Z" />;
 function IkonaPocasi({ kod, den }: { kod: number; den: boolean }) {
   if (kod <= 1) {
@@ -242,13 +257,18 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
             {Math.round(pocasi.t).toLocaleString('cs-CZ')}&nbsp;°C
           </span>
         ) : null}
-        <span className={s.svatek}>
-          {jmeno ? (
-            <>Svátek {/ a |, /.test(jmeno) ? 'mají' : 'má'} <strong>{jmeno}</strong></>
-          ) : svatekDne ? (
+        {/* jmeniny: kytička + jméno (celá věta v popisku); den bez jména: kalendářní list + název svátku */}
+        {jmeno ? (
+          <span className={`${s.udaj} ${s.svatek}`} title={`Svátek ${/ a |, /.test(jmeno) ? 'mají' : 'má'} ${jmeno}`}>
+            <Kyticka title={`Svátek ${/ a |, /.test(jmeno) ? 'mají' : 'má'} ${jmeno}`} />
+            <strong>{jmeno}</strong>
+          </span>
+        ) : svatekDne ? (
+          <span className={`${s.udaj} ${s.svatek}`} title={svatekDne}>
+            <Kalendar title={svatekDne} />
             <strong>{svatekDne}</strong>
-          ) : null}
-        </span>
+          </span>
+        ) : null}
       </div>
     </div>
   );
