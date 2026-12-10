@@ -17,13 +17,15 @@ import s from './ListaDne.module.css';
 //               obzorem během 24 hodin jako křivka „oblohy“, nad obzorem
 //               vyplněná, tečka = teď; pod ní délka dne, rozdíl proti
 //               včerejšku a počet dní do slunovratu
+//   'trajektorie' – jen dráha slunce; datum, počasí a svátek se ukážou až po
+//               najetí myší (na mobilu po ťuknutí) jako rozšíření štítku s časem
 //   'obzor'   – jako slunovrat, ale údaje sedí účařím na myšleném prodloužení
 //               linky obzoru a pás je podmalovaný béžovou jako Další články
 // vpravo minimalistické ikonky východ / západ slunce, počasí (Open-Meteo,
 // jen souřadnice Prahy) a svátek (data/jmeniny.ts).
 // Barvy jen béžové z řady pozadí: prázdné background.4, vyplněné background.7.
 
-export type VariantaListy = 'kolecka' | 'ctverce' | 'pruh' | 'slunce' | 'slunovrat' | 'obzor';
+export type VariantaListy = 'kolecka' | 'ctverce' | 'pruh' | 'slunce' | 'slunovrat' | 'obzor' | 'trajektorie';
 
 const TZ = 'Europe/Prague';
 const PRAHA = { lat: 50.0755, lon: 14.4378 };
@@ -247,7 +249,7 @@ function popisDne(y: number, m: number, d: number) {
   ].join(', ');
 }
 
-function Slunovrat({ tMin, y, m, d, vychod, zapad }: { tMin: number; y: number; m: number; d: number; vychod: Date; zapad: Date }) {
+function Slunovrat({ tMin, y, m, d, vychod, zapad, detail }: { tMin: number; y: number; m: number; d: number; vychod: Date; zapad: Date; detail?: React.ReactNode }) {
   const rad = Math.PI / 180;
   const { poledne, sinD } = slunce(y, m, d);
   const nMin = minutyDne(poledne);
@@ -279,7 +281,12 @@ function Slunovrat({ tMin, y, m, d, vychod, zapad }: { tMin: number; y: number; 
       {/* tečka nese trvale aktuální čas (štítek v nejtmavší béžové) */}
       <span className={s.tecka} style={{ left: `${(tMin / 1440) * 100}%`, top: `${Math.min(Y(tMin), obzor)}px` }}
         aria-label={`Teď je ${Math.floor(tMin / 60)}:${String(tMin % 60).padStart(2, '0')}`}>
-        <span className={s.teckaCas}>{Math.floor(tMin / 60)}:{String(tMin % 60).padStart(2, '0')}</span>
+        {/* trajektorie: štítek se po najetí myší na lištu rozbalí o datum, počasí a svátek;
+            u kraje dne se kotví ke straně, aby nevyjel z obrazovky */}
+        <span className={`${s.teckaCas} ${detail ? (tMin < 480 ? s.kotvaVlevo : tMin > 960 ? s.kotvaVpravo : '') : ''}`}>
+          {Math.floor(tMin / 60)}:{String(tMin % 60).padStart(2, '0')}
+          {detail ? <span className={s.detail}>{detail}</span> : null}
+        </span>
       </span>
       {/* východ a západ jako časy přímo u průsečíků křivky s obzorem */}
       <span className={`${s.casObzor} ${s.casVychod}`} style={{ left: `${vX}%`, top: `${obzor - 18}px` }} title="Východ slunce v Praze">{hhmm(vychod)}</span>
@@ -296,7 +303,7 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
   useEffect(() => {
     if (!varianta) {
       const q = new URLSearchParams(window.location.search).get('lista');
-      if (q === 'kolecka' || q === 'ctverce' || q === 'pruh' || q === 'slunce' || q === 'slunovrat' || q === 'obzor') setV(q);
+      if (q === 'kolecka' || q === 'ctverce' || q === 'pruh' || q === 'slunce' || q === 'slunovrat' || q === 'obzor' || q === 'trajektorie') setV(q);
     }
     setTed(new Date());
     // jednou za minutu (na začátku každé minuty), žádné vteřiny
@@ -321,29 +328,15 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
   const klic = `${String(p.m).padStart(2, '0')}-${String(p.d).padStart(2, '0')}`;
   const jmeno = JMENINY[klic];
   const svatekDne = SVATKY_DNE[klic];
-  const datum = new Intl.DateTimeFormat('cs-CZ', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' }).format(ted);
+  const datum = new Intl.DateTimeFormat('cs-CZ', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(ted);
   const { vychod, zapad } = slunce(p.y, p.m, p.d);
   const tMin = p.h * 60 + p.min;
   const obzor = v === 'obzor';
-  const sl = v === 'slunovrat' || obzor; // obzor = slunovrat s jinou úpravou
+  const traj = v === 'trajektorie';
+  const sl = v === 'slunovrat' || obzor || traj; // obzor a trajektorie = slunovrat s jinou úpravou
 
-  return (
-    <div className={`${s.lista} ${sl ? s.listaSlunovrat : ''} ${obzor ? s.listaObzor : ''}`}>
-      {/* slunovrat: vlevo nic – čas je u tečky na křivce, datum vpravo */}
-      {sl ? null : <div className={s.datum}>
-        <span className={s.den}>{datum.charAt(0).toUpperCase() + datum.slice(1)}</span>
-        <span className={s.cas}>{String(p.h).padStart(2, '0')}:{String(p.min).padStart(2, '0')}</span>
-      </div>}
-
-      <div className={s.stred}>
-        {v === 'kolecka' ? <Kolecka h={p.h} min={p.min} /> : null}
-        {v === 'ctverce' ? <Ctverce h={p.h} min={p.min} /> : null}
-        {v === 'pruh' ? <Pruh tMin={tMin} /> : null}
-        {sl ? <Slunovrat tMin={tMin} y={p.y} m={p.m} d={p.d} vychod={vychod} zapad={zapad} /> : null}
-        {v === 'slunce' ? <DrahaSlunce tMin={tMin} vMin={minutyDne(vychod)} zMin={minutyDne(zapad)} /> : null}
-      </div>
-
-      <div className={s.vpravo}>
+  const udaje = (
+    <>
         {sl ? (
           // slunovrat: vpravo datum, počasí, teplota, svátek (délka dne je v popisku křivky)
           <span className={`${s.udaj} ${s.datumVpravo}`}>{datum.charAt(0).toUpperCase() + datum.slice(1)}</span>
@@ -371,7 +364,27 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
             <strong>{svatekDne}</strong>
           </span>
         ) : null}
+    </>
+  );
+
+  return (
+    <div className={`${s.lista} ${sl ? s.listaSlunovrat : ''} ${obzor ? s.listaObzor : ''} ${traj ? s.listaTraj : ''}`}
+      tabIndex={traj ? 0 : undefined} aria-label={traj ? 'Dnešní den: datum, počasí a svátek' : undefined}>
+      {/* slunovrat: vlevo nic – čas je u tečky na křivce, datum vpravo */}
+      {sl ? null : <div className={s.datum}>
+        <span className={s.den}>{datum.charAt(0).toUpperCase() + datum.slice(1)}</span>
+        <span className={s.cas}>{String(p.h).padStart(2, '0')}:{String(p.min).padStart(2, '0')}</span>
+      </div>}
+
+      <div className={s.stred}>
+        {v === 'kolecka' ? <Kolecka h={p.h} min={p.min} /> : null}
+        {v === 'ctverce' ? <Ctverce h={p.h} min={p.min} /> : null}
+        {v === 'pruh' ? <Pruh tMin={tMin} /> : null}
+        {sl ? <Slunovrat tMin={tMin} y={p.y} m={p.m} d={p.d} vychod={vychod} zapad={zapad} detail={traj ? udaje : undefined} /> : null}
+        {v === 'slunce' ? <DrahaSlunce tMin={tMin} vMin={minutyDne(vychod)} zMin={minutyDne(zapad)} /> : null}
       </div>
+
+      {traj ? null : <div className={s.vpravo}>{udaje}</div>}
     </div>
   );
 }

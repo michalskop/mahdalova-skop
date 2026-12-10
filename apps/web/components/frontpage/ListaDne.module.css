@@ -114,3 +114,21 @@
   .listaSlunovrat .vpravo { flex-basis: 100%; justify-content: flex-end; column-gap: 14px; padding-bottom: 0; }
   .datumVpravo { margin-right: auto; padding-right: 0; border-right: 0; }
 }
+
+/* varianta „trajektorie“: jen dráha; datum, počasí a svátek se po najetí myší (ťuknutí)
+   rozbalí ze štítku s časem jako tooltip v jeho designu (nejtmavší béžová, světlé písmo) */
+.listaTraj { outline: none; cursor: default; padding-left: 0; padding-right: 0; } /* bez podkresu, dráha od kraje do kraje v šíři hero hlavičky */
+.listaTraj .stred { padding-top: 16px; }
+.detail { display: inline-flex; align-items: center; gap: 0 12px; max-width: 0; overflow: hidden; opacity: 0;
+  vertical-align: bottom; white-space: nowrap; transition: max-width 0.35s ease, opacity 0.25s ease, margin 0.35s ease; }
+.listaTraj:hover .detail, .listaTraj:focus-within .detail, .listaTraj:focus .detail { max-width: 640px; opacity: 1; margin-left: 12px; }
+.detail .udaj { height: 16px; line-height: 16px; gap: 4px; }
+.detail .ikona, .detail .svatek strong, .detail .datumVpravo { color: inherit; font-weight: 400; }
+.detail .ikona { width: 16px; height: 16px; opacity: 1; }
+.detail .datumVpravo, .detail .svatek { padding: 0; border: 0; min-height: 0; }
+.kotvaVlevo { left: -6px; transform: none; }
+.kotvaVpravo { left: auto; right: -6px; transform: none; }
+@media (max-width: 767.98px) {
+  .listaTraj:focus-within .detail, .listaTraj:focus .detail { max-width: 88vw; }
+  .detail { white-space: normal; }
+}
