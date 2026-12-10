@@ -5,6 +5,7 @@ import { fixCzechTypography } from '@/lib/remark-czech-typography';
 import { normalizeAuthor, splitAuthors } from '@/utils/authorUtils';
 import NewsletterBox from './NewsletterBox';
 import LicovaniSloupcu from './LicovaniSloupcu';
+import CoverNahled from './CoverNahled';
 import KampanPodpora from './KampanPodpora';
 import s from './vox.module.css';
 
@@ -36,13 +37,30 @@ function Autori({ author }: { author?: string }) {
   );
 }
 
+/** Cover jako náhled (bez vlastního odkazu – odkazem je celá karta přes titulek). */
 function Img({ a }: { a: Article }) {
-  return (
-    <Link href={href(a)} className={s.img} tabIndex={-1} aria-hidden="true">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={a.coverImage || '/placeholder-image.svg'} alt="" loading="lazy" />
-    </Link>
-  );
+  return <CoverNahled src={a.coverImage} coverFit={a.coverFit} coverBg={a.coverBg} />;
+}
+
+/**
+ * Rozložení motivů: dva články se stejným hlavním tématem (a tedy obvykle
+ * podobným coverem, např. dvě „medaile“) nestojí vedle sebe ve stejné skupině
+ * – druhý se vymění s nejbližším dalším článkem jiného tématu. Pořadí podle
+ * data se jinak nemění.
+ */
+function rozlozit<T extends Article>(list: T[], skupiny: number[]): T[] {
+  const out = [...list];
+  let start = 0;
+  for (const delka of skupiny) {
+    for (let i = start + 1; i < Math.min(start + delka, out.length); i++) {
+      const t = (x: T) => x.tags?.[0]?.toLowerCase();
+      if (!t(out[i]) || t(out[i]) !== t(out[i - 1])) continue;
+      const j = out.findIndex((x, k) => k > i && t(x) !== t(out[i - 1]));
+      if (j > 0) [out[i], out[j]] = [out[j], out[i]];
+    }
+    start += delka;
+  }
+  return out;
 }
 
 const Title = ({ a }: { a: Article }) => (
@@ -76,7 +94,9 @@ function Karta({ a, className, hlavni }: { a: Article & { leadText?: string }; c
 
 export default function TopVox({ articles, topics, newsletterUrl }: { articles: (Article & { leadText?: string })[]; topics: string[]; newsletterUrl?: string }) {
   if (!articles.length) return null;
-  const [lead, ...rest] = articles;
+  const [lead, ...rest0] = articles;
+  // skupiny: dva vedle hlavního, řada tří; hlavní článek se nikdy nepřesouvá
+  const rest = rozlozit([lead, ...rest0], [1, 2, 3]).slice(1);
   const mid = rest.slice(0, 2);
   const row = rest.slice(2, 5);
   const side = rest.slice(5, 11);

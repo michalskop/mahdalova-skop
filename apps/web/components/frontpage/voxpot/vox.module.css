@@ -269,3 +269,9 @@
 }
 .kpCta:hover { filter: brightness(1.25); }
 .sidePravy { min-width: 0; }
+
+/* celá karta je odkaz (jako BBC): titulek se natáhne přes celou kartu,
+   štítek tématu a autor zůstávají samostatnými odkazy nad ním */
+.lead, .mid .item, .row .item { position: relative; cursor: pointer; }
+.lead .title a::after, .mid .title a::after, .row .title a::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.metaPod .chip, .metaPod .autor { position: relative; z-index: 2; }
