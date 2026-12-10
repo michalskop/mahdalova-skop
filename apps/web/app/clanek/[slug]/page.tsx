@@ -143,14 +143,14 @@ export default async function ArticlePage({ params }: PageProps) {
             <ArticleHeroK title={article.title} coverImage={article.coverImage} author={article.author}
               date={article.date} readingMinutes={readingMinutes(article.content)} tags={article.tags} />
           ) : null}
-          {!profilHero && FACELIFT === 'ct' ? (
+          {!profilHero && (FACELIFT === 'ct' || FACELIFT === 'voxpot') ? (
             <ArticleHeroArt title={article.title} filter={article.filter ?? undefined} tags={article.tags} />
           ) : null}
           <div className={FACELIFT === 'kleanity' ? 'facelift-k' : FACELIFT === 'newyorker' ? 'facelift-ny' : undefined}>
             <ArticleRenderer {...article} slug={params.slug} shareUrl={articleUrl}
               hideTitle={FACELIFT !== 'off' || Boolean(profilHero)}
-              readingMinutes={FACELIFT === 'ct' ? readingMinutes(article.content) : undefined}
-              leadBig={FACELIFT === 'ct'} />
+              readingMinutes={FACELIFT === 'ct' || FACELIFT === 'voxpot' ? readingMinutes(article.content) : undefined}
+              leadBig={FACELIFT === 'ct' || FACELIFT === 'voxpot'} />
           </div>
         </div>
         <Box my="lg">
