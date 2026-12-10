@@ -123,6 +123,8 @@
 .mid .metaPod, .row .metaPod { margin-top: 8px; }
 /* perex různě dlouhý podle velikosti karty, aby sloupce dole lícovaly */
 .lead .excerpt { -webkit-line-clamp: 6; }
+/* nový odstavec v perexu: zalomení + odsazení prvního řádku */
+.odsazeni { display: inline-block; width: 1.5em; }
 .mid .excerpt, .row .excerpt { font-size: 14.5px; line-height: 1.5; margin-top: 8px; -webkit-line-clamp: 3; }
 
 /* ── béžový sloupec s dalšími texty ── */

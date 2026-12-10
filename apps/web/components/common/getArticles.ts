@@ -66,7 +66,8 @@ export function withLeadText<T extends Article>(article: T): T & { leadText?: st
     len += text.length;
     if (len >= LEAD_TEXT_MAX_CHARS) break;
   }
-  return parts.length ? { ...article, leadText: parts.join(' ') } : article;
+  // odstavce oddělené prázdným řádkem, aby je karta mohla zobrazit jako nové odstavce
+  return parts.length ? { ...article, leadText: parts.join('\n\n') } : article;
 }
 
 /** NÁHLED facelift (ČT Art): doba čtení pro karty na homepage. */

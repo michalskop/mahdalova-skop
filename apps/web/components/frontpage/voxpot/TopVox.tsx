@@ -50,7 +50,8 @@ const Title = ({ a }: { a: Article }) => (
 
 function Karta({ a, className, hlavni }: { a: Article & { leadText?: string }; className: string; hlavni?: boolean }) {
   // hlavní karta: za perex navazující text z těla, LicovaniSloupcu ho zkrátí na výšku sloupce vedle
-  const perex = hlavni && a.leadText ? `${a.excerpt ?? ''} ${a.leadText}` : a.excerpt;
+  // každý odstavec z těla na novém řádku s odsazením (jeden blok kvůli zkrácení na celé řádky)
+  const odstavce = [a.excerpt ?? '', ...(hlavni && a.leadText ? a.leadText.split(/\n\n+/) : [])].filter(Boolean);
   return (
     <article className={className}>
       <Img a={a} />
@@ -61,7 +62,13 @@ function Karta({ a, className, hlavni }: { a: Article & { leadText?: string }; c
         <Tema a={a} />
         <span className={s.by}><Autori author={a.author} />{a.readingTime ? ` · ${a.readingTime} min čtení` : ''}</span>
       </div>
-      {perex ? <p className={s.excerpt} data-lead-excerpt={hlavni ? '' : undefined}>{fixCzechTypography(perex)}</p> : null}
+      {odstavce.length ? (
+        <p className={s.excerpt} data-lead-excerpt={hlavni ? '' : undefined}>
+          {odstavce.map((o, i) => (
+            <span key={i}>{i ? <><br /><span className={s.odsazeni} /></> : null}{fixCzechTypography(o)}</span>
+          ))}
+        </p>
+      ) : null}
     </article>
   );
 }
