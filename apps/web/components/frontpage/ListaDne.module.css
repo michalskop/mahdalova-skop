@@ -59,8 +59,10 @@
 .krivkaMinula { fill: none; stroke: var(--mantine-color-background-9); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .tecka { position: absolute; width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; border-radius: 50%;
   background: var(--mantine-color-background-9); box-shadow: 0 0 0 2.5px var(--mantine-color-background-1); }
-.popis { margin: 6px 0 0; color: var(--muted); font-variant-numeric: tabular-nums; }
-.popis strong { color: var(--ink); font-weight: 600; }
+.casObzor { position: absolute; margin-left: 6px; font-size: 11.5px; line-height: 14px; color: var(--muted);
+  font-variant-numeric: tabular-nums; white-space: nowrap; pointer-events: auto; }
+.casVychod { margin-left: -6px; transform: translateX(-100%); }
+.delka strong { color: var(--ink); font-weight: 600; }
 
 /* vpravo */
 /* údaje se při nedostatku místa zalomí na další řádek, nic se neořízne */

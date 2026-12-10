@@ -232,7 +232,20 @@ function slunovrat(y: number, m: number, d: number) {
 
 const hMin = (min: number) => `${Math.floor(min / 60)} h ${Math.round(min % 60)} min`;
 
-function Slunovrat({ tMin, y, m, d }: { tMin: number; y: number; m: number; d: number }) {
+/** Popisek k délce dne: rozdíl proti včerejšku a odpočet do slunovratu. */
+function popisDne(y: number, m: number, d: number) {
+  const dnes = delkaDne(y, m, d);
+  const x = new Date(Date.UTC(y, m - 1, d - 1));
+  const rozdil = Math.round(dnes - delkaDne(x.getUTCFullYear(), x.getUTCMonth() + 1, x.getUTCDate()));
+  const sv = slunovrat(y, m, d);
+  const druh = sv.zimni ? 'zimní' : 'letní';
+  return [
+    rozdil !== 0 ? `o ${Math.abs(rozdil)} min ${rozdil < 0 ? 'kratší' : 'delší'} než včera` : 'stejně dlouhý jako včera',
+    sv.za === 0 ? `dnes je ${druh} slunovrat` : `${druh} slunovrat za ${sv.za} ${sv.za === 1 ? 'den' : sv.za < 5 ? 'dny' : 'dní'}`,
+  ].join(', ');
+}
+
+function Slunovrat({ tMin, y, m, d, vychod, zapad }: { tMin: number; y: number; m: number; d: number; vychod: Date; zapad: Date }) {
   const rad = Math.PI / 180;
   const { poledne, sinD } = slunce(y, m, d);
   const nMin = minutyDne(poledne);
@@ -249,9 +262,7 @@ function Slunovrat({ tMin, y, m, d }: { tMin: number; y: number; m: number; d: n
   const leto = body.map((t, i) => `${i ? 'L' : 'M'}${X(t).toFixed(1)} ${(obzor - vyskaLeto(t) * k).toFixed(2)}`).join(' ');
   const minule = body.filter((t) => t <= tMin).concat(tMin).map((t, i) => `${i ? 'L' : 'M'}${X(t).toFixed(1)} ${Y(t).toFixed(2)}`).join(' ');
   const dnes = delkaDne(y, m, d);
-  const vcera = (() => { const x = new Date(Date.UTC(y, m - 1, d - 1)); return delkaDne(x.getUTCFullYear(), x.getUTCMonth() + 1, x.getUTCDate()); })();
-  const rozdil = Math.round(dnes - vcera);
-  const sv = slunovrat(y, m, d);
+  const vX = (minutyDne(vychod) / 1440) * 100, zX = (minutyDne(zapad) / 1440) * 100;
   return (
     <div className={s.slunovrat}>
       <svg className={s.obloha} viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" role="img"
@@ -269,12 +280,9 @@ function Slunovrat({ tMin, y, m, d }: { tMin: number; y: number; m: number; d: n
       </svg>
       {/* tečka zvlášť (HTML), aby se při roztažení SVG nedeformovala do elipsy */}
       <span className={s.tecka} style={{ left: `${(tMin / 1440) * 100}%`, top: `${Y(tMin)}px` }} />
-      <p className={s.popis}>
-        Den trvá <strong>{hMin(dnes)}</strong>
-        {rozdil !== 0 ? <> · o {Math.abs(rozdil)}&nbsp;min {rozdil < 0 ? 'kratší' : 'delší'} než včera</> : <> · stejně jako včera</>}
-        {' · '}
-        {sv.za === 0 ? <>dnes je {sv.zimni ? 'zimní' : 'letní'} slunovrat</> : <>{sv.zimni ? 'zimní' : 'letní'} slunovrat za {sv.za}&nbsp;{sv.za === 1 ? 'den' : sv.za < 5 ? 'dny' : 'dní'}</>}
-      </p>
+      {/* východ a západ jako časy přímo u průsečíků křivky s obzorem */}
+      <span className={`${s.casObzor} ${s.casVychod}`} style={{ left: `${vX}%`, top: `${obzor - 18}px` }} title="Východ slunce v Praze">{hhmm(vychod)}</span>
+      <span className={s.casObzor} style={{ left: `${zX}%`, top: `${obzor - 18}px` }} title="Západ slunce v Praze">{hhmm(zapad)}</span>
     </div>
   );
 }
@@ -327,13 +335,22 @@ export default function ListaDne({ varianta }: { varianta?: VariantaListy }) {
         {v === 'kolecka' ? <Kolecka h={p.h} min={p.min} /> : null}
         {v === 'ctverce' ? <Ctverce h={p.h} min={p.min} /> : null}
         {v === 'pruh' ? <Pruh tMin={tMin} /> : null}
-        {v === 'slunovrat' ? <Slunovrat tMin={tMin} y={p.y} m={p.m} d={p.d} /> : null}
+        {v === 'slunovrat' ? <Slunovrat tMin={tMin} y={p.y} m={p.m} d={p.d} vychod={vychod} zapad={zapad} /> : null}
         {v === 'slunce' ? <DrahaSlunce tMin={tMin} vMin={minutyDne(vychod)} zMin={minutyDne(zapad)} /> : null}
       </div>
 
       <div className={s.vpravo}>
-        <span className={s.udaj} title="Východ slunce v Praze"><Slunce title="Východ slunce" /><Sipka nahoru />{hhmm(vychod)}</span>
-        <span className={s.udaj} title="Západ slunce v Praze"><Slunce title="Západ slunce" /><Sipka nahoru={false} />{hhmm(zapad)}</span>
+        {v === 'slunovrat' ? (
+          // slunovrat: východ/západ jsou u křivky, tady jen délka dne (detail v popisku)
+          <span className={`${s.udaj} ${s.delka}`} title={`Den ${popisDne(p.y, p.m, p.d)}`}>
+            <span className={s.delkaText}>Den trvá&nbsp;</span><strong>{hMin(delkaDne(p.y, p.m, p.d))}</strong>
+          </span>
+        ) : (
+          <>
+            <span className={s.udaj} title="Východ slunce v Praze"><Slunce title="Východ slunce" /><Sipka nahoru />{hhmm(vychod)}</span>
+            <span className={s.udaj} title="Západ slunce v Praze"><Slunce title="Západ slunce" /><Sipka nahoru={false} />{hhmm(zapad)}</span>
+          </>
+        )}
         {pocasi ? (
           <span className={s.udaj} title="Teď v Praze">
             <IkonaPocasi kod={pocasi.kod} den={pocasi.den} />
