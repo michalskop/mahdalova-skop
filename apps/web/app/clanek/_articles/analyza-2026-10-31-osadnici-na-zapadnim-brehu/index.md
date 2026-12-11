@@ -1,16 +1,16 @@
 ---
-title: "Osadníci útočí čím dál častěji, palestinský stát nechce ani Netanjahu, ani Eisenkot"
+title: "Nelegální osady na okupovaném Západním břehu přibývají nejrychleji za 30 let"
 date: "2026-10-31"
 time: "20:57"
 author: "Kateřina Mahdalová"
 excerpt: "Osadníci na Západním břehu letos do září zaútočili na Palestince víc než za celý loňský rok a dvě třetiny jejich outpostů vznikly od roku 2023. Radikálové, kteří chtějí celou zemi od moře k řece, mají vliv ve vládě a tresty za útoky téměř nedostávají. Izrael po volbách hledá vládu a palestinský stát v ní nechce ani Netanjahu, ani jeho vyzyvatel Gadi Eisenkot."
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-homepage.png"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-homepage.png"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-square.png"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-instagram.png"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-story.png"
-coverTitulek: "Osadníci zakládají<br>nelegální osady<br>nejrychleji za 30 let"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-homepage-v2.png"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-web.png"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-square-v2.png"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-instagram-v2.png"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-story-v2.png"
+coverTitulek: "Nelegální osady<br>na okupovaném<br>Západním břehu<br>přibývají nejrychleji<br>za 30 let"
 coverPodtitulek: "Palestinský stát nechce ani Netanjahu,<br>ani jeho vyzyvatel Eisenkot"
 filter: ["analýza"]
 tags: ["Izrael-Palestina", "Západní břeh", "osady", "osadníci", "Izrael", "Palestina", "izraelské volby 2026", "Benjamin Netanjahu", "Gadi Eisenkot", "OSN", "Blízký východ"]
@@ -40,6 +40,8 @@ Ten vzorec izraelská pravice netají. „Faktem prostě je, že modus operandi 
 Na Západním břehu mimo východní Jeruzalém žilo na konci roku 2024 podle izraelského statistického úřadu 514 496 Izraelců ve 154 úředně uznaných osadách. V roce 1972 jich bylo asi 1 500, [ukazuje řada úřadu, kterou zveřejňuje Peace Now](https://peacenow.org.il/en/settlements-watch/settlements-data/population). Osadnické organizace počítají z registru obyvatel ministerstva vnitra, který zachycuje hlášené adresy, a k 1. lednu 2026 jim vychází [přes 540 tisíc lidí](https://www.jns.org/exclusive-judea-samaria-jewish-population-grew-at-twice-israels-overall-rate-in-2025/). Dalších asi 234 tisíc Izraelců bydlelo podle [Jeruzalémského institutu pro politický výzkum](https://peacenow.org.il/en/settlements-watch/settlements-data/jerusalem) v roce 2022 ve východním Jeruzalémě, který Izrael anektoval a jehož anexi mezinárodní společenství neuznává.
 
 Osadníci nejsou jednolitá skupina. Necelá třetina z nich, 161 tisíc lidí, žije ve dvou ultraortodoxních městech Modi'in Illit a Betar Illit těsně za hranicí z roku 1949. Další tři osady, Ma'ale Adumim, Giv'at Ze'ev a Ari'el, mají přes dvacet tisíc obyvatel. Naopak 75 nejmenších osad do tisíce obyvatel má dohromady 25 tisíc lidí, asi pět procent všech osadníků. Kolik z půl milionu lidí se na útocích skutečně podílí, statistiky neuvádějí: OCHA počítá útoky, ne pachatele.
+
+Slovo osada, zavedený český překlad anglického _settlement_, tak zní menší, než odpovídá skutečnosti. Modi'in Illit měl na konci roku 2024 podle statistického úřadu 89 627 obyvatel, Betar Illit 71 698 a Ma'ale Adumim 35 845. Podle mezinárodního práva jsou nelegální všechny osady, velká města stejně jako vesnice. Stojí na území, které Izrael od roku 1967 okupuje, a čtvrtá Ženevská úmluva okupační mocnosti zakazuje [stěhovat na obsazené území vlastní civilní obyvatelstvo](https://ihl-databases.icrc.org/en/ihl-treaties/gciv-1949/article-49). Rada bezpečnosti OSN v [rezoluci 2334 z prosince 2016](https://press.un.org/en/2016/sc12657.doc.htm) zopakovala, že osady nemají žádnou právní platnost a jsou flagrantním porušením mezinárodního práva. Mezinárodní soudní dvůr v [posudku z 19. července 2024](https://news.un.org/en/story/2024/07/1152296) označil izraelskou přítomnost na okupovaných palestinských územích za protiprávní a uvedl, že Izrael musí okamžitě zastavit výstavbu nových osad a odsunout z nich všechny osadníky. Posudek není právně závazný a izraelské ministerstvo zahraničí ho odmítlo jako „zásadně chybný“ a „okatě jednostranný“. Outposty jsou tak nelegální dvakrát: podle mezinárodního i podle izraelského práva.
 
 <SupportBanner float="left" />
 

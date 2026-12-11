@@ -22,7 +22,7 @@
   --accent: var(--mantine-color-brand-6);
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
   width: min(780px, 100%);
   min-height: 520px;
   overflow: hidden;
@@ -92,7 +92,7 @@
 .text {
   margin: 0 0 10px;
   font-family: var(--mantine-font-family);
-  font-size: 20px;
+  font-size: 19px;
   line-height: 1.5;
 }
 
@@ -108,15 +108,28 @@
   display: inline-flex;
   align-items: center;
   padding: 16px 30px;
-  border-radius: 999px;
-  background: var(--cta-bg);
-  color: var(--cta-fg);
+  /* rámeček jako nadpisy rubrik (Kateřina 11. 12. 2026): obdélník s mírně zaoblenými rohy, tenká linka;
+     po najetí plný podklad */
+  border: 1.5px solid var(--cta-bg);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--cta-bg);
+  transition: background-color 0.15s ease, color 0.15s ease;
   font-family: var(--mantine-font-family-headings);
   font-size: 21px;
   font-weight: 700;
   line-height: 1;
   text-decoration: none;
   /* plochá, bez stínu a efektů */
+}
+.cta:hover,
+.cta:focus-visible {
+  background: var(--cta-bg);
+  color: var(--cta-fg);
+}
+
+.card:focus {
+  outline: none;
 }
 
 .cta:focus-visible {
@@ -168,7 +181,7 @@
 
 .flower {
   position: absolute;
-  right: -30%;
+  right: -40%;
   bottom: -42%;
   width: 165%;
   aspect-ratio: 1;
@@ -223,7 +236,8 @@
   height: 72px;
 }
 
-.arrowNarrow {
+.arrowNarrow,
+.arrowKotva {
   display: none;
 }
 
@@ -264,7 +278,7 @@
 
 @keyframes pulse {
   0%, 100% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.28); opacity: 0.55; }
+  50% { transform: scale(1.22); opacity: 0.55; }
 }
 
 @keyframes fadeIn {
@@ -335,6 +349,11 @@
     font-size: 17.5px;
   }
 
+  /* na úzkém displeji by se řádky z desktopu lámaly ještě jednou – text teče volně */
+  .zlom {
+    display: none;
+  }
+
   .cta {
     padding: 16px 26px;
     font-size: 19px;
@@ -375,4 +394,148 @@
   .emptyRing {
     animation: none;
   }
+}
+
+/* ---- zakotvená karta pod newsletterem (KampanPodpora) ---------------------
+   Táž karta jako okno, jen „popotažená“ do formátu na výšku (4 : 5, držák .kp ve vox.module.css):
+   text přes celou šíři nahoře, tlačítko dole vlevo, slunečnice vykukuje z pravého dolního rohu
+   (vlevo ztlumená maskou jako v okně), popisek „Zde bude další díl“ vlevo od prázdné tečky.
+   Velikosti rostou s šířkou karty (cqw), takže sedí i na tabletu nebo v jiném formátu.
+   Pravidla stojí za mobilním blokem a mají dvě třídy, takže vždy přebijí mobilní „spodní list“ okna. */
+.card.kotva {
+  display: block;
+  width: 100%;
+  max-width: none;
+  min-height: 0;
+  height: 100%;
+  margin: 0;
+  container-type: inline-size;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.kotva .copy {
+  height: 100%;
+  justify-content: flex-start;
+  padding: clamp(18px, 6.4cqw, 34px);
+}
+
+.kotva .kicker {
+  margin-bottom: 1.4em;
+  font-size: clamp(12px, 3.8cqw, 18px);
+}
+
+.kotva .title {
+  margin-bottom: 0.6em;
+  font-size: clamp(18px, 6.1cqw, 34px);
+}
+
+.kotva .text {
+  margin-bottom: 0.45em;
+  max-width: 34em;
+  font-size: clamp(13px, 4.1cqw, 19px);
+  line-height: 1.42;
+}
+
+.kotva .zlom {
+  display: none;
+}
+
+.kotva .actions {
+  margin-top: auto;
+}
+
+.kotva .cta {
+  padding: 0.75em 1.3em;
+  font-size: clamp(14px, 4.3cqw, 20px);
+}
+
+.kotva .flowerWrap {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  height: auto;
+  min-height: 0;
+  pointer-events: none;
+}
+
+/* Střed květu v pravém dolním rohu, poloměr teček 58 % šířky karty: květ vyplní celý volný
+   kout pod textem. Prázdná tečka (úhel -125°) leží těsně pod posledním odstavcem, popisek vlevo
+   od ní. Vše v cqw (šířka karty), takže při jiné šířce se kompozice jen zvětší/zmenší. */
+.kotva .flower {
+  top: auto;
+  right: -55cqw;
+  bottom: -69cqw;
+  width: 124.5cqw;
+}
+
+.kotva .svg {
+  -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.22) 0%, #000 32%);
+  mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.22) 0%, #000 32%);
+}
+
+.kotva .arrowWide,
+.kotva .arrowNarrow {
+  display: none;
+}
+
+.kotva .arrowKotva {
+  display: block;
+  left: -112px;
+  top: -48px;
+  width: 104px;
+  height: 62px;
+}
+
+.kotva .emptyLabel {
+  transform: translate(calc(-100% - 114px), calc(6px - 50%));
+  font-size: clamp(14px, 4.3cqw, 20px);
+  text-align: right;
+}
+
+/* Titulek v kartě smí zalomit (v okně je každý řádek vcelku); podtržení akcentu na každém řádku. */
+.kotva .titleLine { white-space: normal; text-wrap: balance; }
+.kotva .titleAccent { display: inline; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+/* Široká karta (od 480 px, jeden sloupec na mobilu naležato / úzkém tabletu, Kateřina 11. 12. 2026):
+   text vlevo, slunečnice vpravo dole jako ve vyskakovacím okně; karta je vysoká podle textu. */
+@container (min-width: 480px) {
+  /* text širší (do 66 % šířky), titulky každý na jeden řádek v plném znění (Kateřina 11. 12. 2026) */
+  .kotva .copy { padding-right: 34cqw; min-height: 56cqw; } /* min. výška: nad tečkou zbyde místo na popisek i v širší kartě */
+  .kotva .text { font-size: clamp(14px, 2.6cqw, 17px); }
+  .kotva .title { font-size: clamp(17px, 3.9cqw, 30px); }
+  .kotva .titleLine { white-space: nowrap; }
+  .kotva .kicker { margin-bottom: 1em; font-size: clamp(12px, 2.4cqw, 16px); }
+  .kotva .cta { font-size: clamp(15px, 2.8cqw, 18px); }
+  .kotva .actions { margin-top: 1.1em; }
+  /* slunečnice blíž ke středu a výš; popisek „Zde bude další díl“ nad prázdnou tečkou (šipka shora jako
+     ve vyskakovacím okně), v pravém horním volném místě – do textu nezasahuje */
+  .kotva .flower { right: -30cqw; bottom: -30cqw; width: 72cqw; }
+  .kotva .arrowKotva { display: none; }
+  .kotva .arrowWide { display: block; }
+  .kotva .emptyLabel { font-size: clamp(14px, 2.6cqw, 18px); transform: translate(-50%, calc(-100% - 92px)); text-align: center; }
+}
+
+/* Kompaktní karta (úzký boční sloupec na desktopu, šířka karty pod 320 px, Kateřina 10. 12. 2026):
+   bez odstavců – zůstává značka, titulek, slunečnice s „Zde bude další díl“ (navazuje na titulek)
+   a tlačítko. Popisek a šipka se zmenší kolem prázdné tečky, aby nevyjely z karty. */
+@container (max-width: 319.98px) {
+  /* 250–320 px: jen kratší druhý odstavec („Vaše podpora…“); pod 250 px žádný */
+  .kotva .textPrvni { display: none; }
+  .kotva .text { font-size: 13px; line-height: 1.4; margin-top: 0.2em; }
+  .kotva .kicker { margin-bottom: 0.9em; font-size: 12px; }
+  .kotva .title { font-size: 17px; line-height: 1.18; }
+  .kotva .cta { font-size: 14px; padding: 0.7em 1.15em; }
+  .kotva .callout { transform: scale(0.78); }
+  /* větší slunečnice (poloměr 70 % šířky místo 58 %), střed zůstává u pravého dolního rohu;
+     prázdná tečka i popisek se tím posunou výš a doleva do volného místa pod titulkem */
+  .kotva .flower { right: -68cqw; bottom: -82cqw; width: 151cqw; }
+  /* úzká karta: popisek lícuje vlevo s textem karty (Kateřina 11. 12. 2026). Tečka leží v cqw, proto i odsazení
+     popisku a velikost šipky v cqw (37,5cqw ≈ 104–119 px v šířce 278–317 px) – lícování drží v celém rozsahu */
+  .kotva .emptyLabel { font-size: 14px; transform: translate(calc(-100% - 37.5cqw), calc(6px - 50%)); }
+  .kotva .arrowKotva { left: -36.8cqw; top: -15.8cqw; width: 34.2cqw; height: 20.4cqw; }
+}
+
+@container (max-width: 249.98px) {
+  .kotva .text { display: none; }
 }

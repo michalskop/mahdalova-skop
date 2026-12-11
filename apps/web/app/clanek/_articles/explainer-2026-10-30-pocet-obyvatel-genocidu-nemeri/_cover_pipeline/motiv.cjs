@@ -42,6 +42,8 @@ const FORMATY = {
   homepage: { W: 1500, H: 1200, plot: [470, 545, 1130, 1010], lw: 7, fs: 27, fsS: 22, cara: 660, nap: [-14, 1000, 'end'], pozn: [180, 1000, 22] },
   square: { W: 1080, H: 1080, plot: [110, 525, 790, 900], lw: 6, fs: 25, fsS: 20, cara: 500, nap: [10, 522, 'start'], pozn: [70, 1002, 20] },
   instagram: { W: 1080, H: 1350, plot: [110, 600, 790, 1110], lw: 6.5, fs: 26, fsS: 21, cara: 565, nap: [10, 588, 'start'], pozn: [70, 1232, 21] },
+  // web (5 : 4 bez titulku, 11. 12. 2026): graf přes celou plochu, popisky čitelné, osa let, vysvětlivka vlevo nahoře
+  web: { W: 1500, H: 1200, plot: [120, 270, 1170, 1000], lw: 11, fs: 40, fsS: 30, cara: 250, nap: [16, 286, 'start'], pozn: [80, 168, 30], osa: true },
   story: { W: 1080, H: 1920, plot: [120, 790, 780, 1390], lw: 7.5, fs: 29, fsS: 23, cara: 740, nap: [12, 766, 'start'], pozn: [80, 1562, 24] },
 };
 

@@ -5,6 +5,8 @@ const path = require('path');
 const soubor = (k) => path.join(__dirname, `motiv-${k}.svg`);
 const RED = '#de1743';
 module.exports = {
+  // web: legenda vpravo vedle motivu, motiv vyplní celou výšku vlevo (11. 12. 2026)
+  web: { legendaRadek: false, legendaXY: [960, 420], legendaSirka: 470 },
   vystup: path.join(__dirname, '..', 'images'),
   kicker: { cervene: 'Komunální volby 2026', dal: 'Peníze stran' },
   barvy: { glowA: '#2f325c', glowB: '#522a7a', glowPosB: '80% 70%', sub: '#d2d8e9', stitek: RED },

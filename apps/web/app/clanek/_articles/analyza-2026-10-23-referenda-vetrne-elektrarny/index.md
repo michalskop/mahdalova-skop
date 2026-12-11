@@ -5,12 +5,12 @@ time: "19:20"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Spolu s komunálními volbami se ve 21 obcích hlasovalo o větrných elektrárnách. Ve 20 lidé výstavbu odmítli, jen v Dětřichově na Svitavsku prošla o osm hlasů. Ještě loni přitom dopadala referenda o větrnících napůl, letos odpůrci vyhráli ve 30 z 32. Do konce listopadu budou hlasovat další tři obce."
 coverImage: "images/cover-homepage.png"
-homepageImage: "images/cover-homepage.png"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-23-referenda-vetrne-elektrarny/cover-web-v2.png"
 ogImage: "images/cover-og.jpg"
 squareImage: "images/cover-square.png"
 instagramImage: "images/cover-instagram.png"
 filter: ["analýza"]
-tags: ["referendum", "větrné elektrárny", "energetika", "obce", "data"]
+tags: ["větrné elektrárny", "referendum", "energetika", "obce", "data"]
 promoted: 1
 ---
 

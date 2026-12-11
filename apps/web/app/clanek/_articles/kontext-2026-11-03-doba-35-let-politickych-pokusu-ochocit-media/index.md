@@ -7,7 +7,7 @@ excerpt: "Spor o poplatky za Českou televizi a Český rozhlas je starý jako o
 coverTitulek: "Poplatky<br>za ČT a rozhlas<br>chce poprvé<br>zrušit vláda"
 coverPodtitulek: "35 let politických pokusů sáhnout na peníze médií veřejné služby"
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/kontext-2026-11-03-doba-35-let-politickych-pokusu-ochocit-media/cover-homepage.png"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/kontext-2026-11-03-doba-35-let-politickych-pokusu-ochocit-media/cover-homepage.png"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/kontext-2026-11-03-doba-35-let-politickych-pokusu-ochocit-media/cover-web.png"
 ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/kontext-2026-11-03-doba-35-let-politickych-pokusu-ochocit-media/cover-og.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/kontext-2026-11-03-doba-35-let-politickych-pokusu-ochocit-media/cover-square.png"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/kontext-2026-11-03-doba-35-let-politickych-pokusu-ochocit-media/cover-instagram.png"

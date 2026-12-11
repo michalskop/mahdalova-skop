@@ -1,0 +1,56 @@
+/* NÁHLED faceliftu „New Yorker“: záhlaví článku. */
+.hero {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 56px 24px 8px;
+  text-align: center;
+  color: #111;
+}
+.kicker {
+  font-family: var(--mantine-font-family-headings);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--mantine-color-brand-6);
+  text-decoration: none;
+}
+.kicker:hover { text-decoration: underline; }
+.title {
+  margin: 16px 0 0;
+  font-family: var(--mantine-font-family);
+  font-weight: 700;
+  font-size: clamp(2.1rem, 4.6vw, 3.4rem);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  color: #111;
+  text-wrap: balance;
+}
+.dek {
+  margin: 20px auto 0;
+  max-width: 680px;
+  font-family: var(--mantine-font-family);
+  font-style: italic;
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: #333;
+}
+.by {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 22px;
+  font-family: var(--mantine-font-family-headings);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.muted { color: #6a6a6a; font-weight: 500; }
+.rule { width: 64px; margin: 28px auto 0; border-top: 1px solid #111; }
+
+@media (max-width: 767.98px) {
+  .hero { padding: 36px 16px 4px; }
+  .dek { font-size: 1.1rem; }
+}

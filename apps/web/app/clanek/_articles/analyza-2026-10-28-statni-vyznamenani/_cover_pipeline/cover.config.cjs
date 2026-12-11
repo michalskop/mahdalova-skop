@@ -5,6 +5,8 @@ const { ZENY, MUZI } = require('./motiv.cjs');
 const soubor = (k) => path.join(__dirname, `motiv-${k}.svg`);
 
 module.exports = {
+  // web: legenda vpravo vedle motivu, motiv vyplní celou výšku vlevo (11. 12. 2026)
+  web: { legendaRadek: false, legendaXY: [960, 420], legendaSirka: 470 },
   vystup: path.join(__dirname, '..', 'images'),
   kicker: { cervene: 'Analýza', dal: 'Státní vyznamenání' },
   titulek: 'Za Pavla jsou<br>zásluhy žen<br>méně přehlížené',

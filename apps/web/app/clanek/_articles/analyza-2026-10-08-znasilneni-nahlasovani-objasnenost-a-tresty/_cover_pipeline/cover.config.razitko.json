@@ -1,0 +1,28 @@
+{
+  "formaty": {
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-08-znasilneni-nahlasovani-objasnenost-a-tresty/images/cover-web.png",
+      "otisk": "46218da1a3ea7ff7",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-10-08-znasilneni-nahlasovani-objasnenost-a-tresty/_cover_pipeline/cover.config.cjs": "d2916c5710bbf8bf",
+        "apps/web/app/clanek/_articles/analyza-2026-10-08-znasilneni-nahlasovani-objasnenost-a-tresty/_cover_pipeline/motiv.cjs": "99dc59891eeaaa7c",
+        "apps/web/app/clanek/_articles/analyza-2026-10-08-znasilneni-nahlasovani-objasnenost-a-tresty/_cover_pipeline/motiv-homepage.svg": "4905d5cc21f4f120"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-10-08-znasilneni-nahlasovani-objasnenost-a-tresty/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-11T13:26:29.395Z",
+  "clanek": "apps/web/app/clanek/_articles/analyza-2026-10-08-znasilneni-nahlasovani-objasnenost-a-tresty/index.md",
+  "titulekClanku": "Policie objasní jen polovinu znásilnění. Většina obětí na ni ani nedojde",
+  "texty": {
+    "stitek": "Analýza • Sexuální násilí",
+    "nadtitulek": "",
+    "titulek": "Na policii jde jen zhruba každá desátá oběť znásilnění",
+    "podtitulek": "Policii oznámí násilí 11 obětí ze sta"
+  }
+}

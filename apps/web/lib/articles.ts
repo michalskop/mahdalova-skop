@@ -46,6 +46,7 @@ export async function getArticleBySlug(directorySlug: string) {
     scrollyContent,
     htmlContent,
     tags: data.tags || [],
+    filter: (data.filter as string | string[] | undefined) || null,
     content,
     title: data.title || 'Untitled',
     date: data.date || '',

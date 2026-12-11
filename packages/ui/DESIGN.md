@@ -1029,7 +1029,7 @@ Every real article (not a special landing page) should have:
 2. **A mid-article `<SupportBanner float="left" />`** placed in a text-heavy paragraph (not next to an infographic/chart/table). The full-width end banner is automatic — don't add it by hand.
 3. Any side asides (`infobox … right`, „Napsali jsme" `position="right"`, `<Figure side="right">`) use the shared bleed — nothing else to set.
 4. The Google „Chci víc DataTimes.cz ve zprávách Googlu" button (`PreferredSource`) is automatic in the byline — nothing to add.
-5. **The full cover set, always all five files** — `cover-homepage` 1500×1200 (`coverImage` + `homepageImage`), `cover-og.jpg` 1200×630 ≤ 300 kB with title + logo in the central 630×630 square (`ogImage`), `cover-square` 1080×1080 (`squareImage`), `cover-instagram` 1080×1350, `cover-story` 1080×1920; plus a crop contact sheet shown before publishing. Safe zones and the model generator: `tools/COVER-EDITOR.md` → *Sada pro web a sociální sítě*.
+5. **The full cover set, always all five files** — `cover-homepage` 1500×1200 (`coverImage` + `homepageImage`), `cover-og.jpg` 1200×630 ≤ 300 kB composed across the full width – text left from x 70, motif right; the central-square rule was dropped on 2026-12-11 (`ogImage`), `cover-square` 1080×1080 (`squareImage`), `cover-instagram` 1080×1350, `cover-story` 1080×1920; plus a crop contact sheet shown before publishing. Safe zones and the model generator: `tools/COVER-EDITOR.md` → *Sada pro web a sociální sítě*.
 
 ### Don't
 - Don't hardcode hex colours in new components – always use theme tokens
@@ -1251,3 +1251,25 @@ const projection = geoNaturalEarth1()
 - Mapa musí podporovat tažení myší i jedním prstem (`Pointer Events`, `touchAction: 'none'`) a mít omezený posun, aby ji uživatel nemohl zcela ztratit.
 - Převod souřadnic ukazatele počítá s `WORLD_MAP_VIEWPORT.top` a `WORLD_MAP_VIEWPORT.height`; nepoužívat rozměry celého původního SVG.
 - Projektové barvy, bubliny, popisky, tooltipy a datové vrstvy zůstávají odpovědností konkrétní vizualizace.
+
+## Homepage – poučení z faceliftu (prosinec 2026)
+
+- **Blok Výběr nahoře** (Kateřina 11. 12. 2026): Další články končí zhruba na úrovni hlavního článku a dvojice vedle
+  (linka nad řadou tří karet) – `DoplneniDalsich` na desktopu ukáže jen tolik titulků (min. 3), aby box přesáhl linku
+  nejvýš o 24 px. Pod nimi newsletter a natrvalo Slunečnice (`KampanPodpora`, už nečeká na zavření okna); obojí končí
+  zhruba se spodní trojicí, až pak Speciály. Přesné lícování s linkou není nutné.
+- **Obrázky karet**: web bere `homepageImage` (cover-web bez titulku, s logem), sítě `ogImage` – nikdy naopak.
+- **Nadpisy rubrik** (`.verzalky` v `apps/web/components/frontpage/art/art.module.css`): text, tenký rámeček
+  i vodorovná linka v barvě rubriky (`--rubrika`; u Speciálů linka přes `--rubrika-linka`), bez kostičky;
+  po najetí plný podklad v barvě rubriky a béžový text (Kateřina 11. 12. 2026).
+- **Další články**: nejdřív titulek, pod ním štítek, autoři, datum; délka čtení jen v širokém boxu (tablet).
+  Titulky `text-wrap: pretty`, ne `balance` – řádek má doběhnout do plné šířky.
+- **Zakotvená Slunečnice** (výzva k podpoře, `KampanPodpora` + `.kotva` v `SupportPopup.module.css`): od šířky
+  karty 480 px naležato (text vlevo do 58 %, slunečnice vpravo, výška podle textu), užší karta 4 : 5. Popisek
+  „Zde bude další díl“ nesmí nikdy zasahovat do textu; do teček slunečnice smí, jen když zůstane čitelný.
+  Mediální dotaz v `vox.module.css` (512 px) musí sedět s kontejnerovým dotazem karty (480 px + okraje),
+  jinak se v mezeře potká krátká karta s rozvržením na výšku a popisek vleze do textu.
+  Šipka k prázdné tečce je dlouhá a plochá (nemá se „krčit“, místa je dost); v úzké kartě (pod 320 px) jsou
+  odsazení popisku i velikost šipky v `cqw`, aby popisek lícoval vlevo s textem karty v každé šířce.
+- **Pevné mezery v textech komponent:** za jednopísmennými předložkami a spojkami (v, k, s, z, o, u, a, i)
+  vždy U+00A0 i v napevno psaných textech v TSX – fixCzechTypography na ně nedosáhne.

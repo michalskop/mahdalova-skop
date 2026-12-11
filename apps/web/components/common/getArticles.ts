@@ -10,6 +10,7 @@ import {
 } from '@repo/ui/lib/getArticles';
 import { getDpbpArticles } from './getDpbpArticles';
 import { JACI_JSME_HREF } from '@/lib/jaciJsme';
+import { readingMinutes } from '@/lib/readingTime';
 
 export type { Article, PublishedAt } from '@repo/ui/lib/getArticles';
 export { comparePublishedAt } from '@repo/ui/lib/getArticles';
@@ -65,7 +66,17 @@ export function withLeadText<T extends Article>(article: T): T & { leadText?: st
     len += text.length;
     if (len >= LEAD_TEXT_MAX_CHARS) break;
   }
-  return parts.length ? { ...article, leadText: parts.join(' ') } : article;
+  // odstavce oddělené prázdným řádkem, aby je karta mohla zobrazit jako nové odstavce
+  return parts.length ? { ...article, leadText: parts.join('\n\n') } : article;
+}
+
+/** NÁHLED facelift (ČT Art): doba čtení pro karty na homepage. */
+export function withReadingTime<T extends Article>(article: T): T {
+  if (article.readingTime) return article;
+  const file = path.join(ARTICLES_DIR, article.slug, 'index.md');
+  if (!fs.existsSync(file)) return article;
+  const { content } = matter(fs.readFileSync(file, 'utf8'));
+  return { ...article, readingTime: readingMinutes(content) };
 }
 
 // These _articles/ folders are kept only as content sources (read via

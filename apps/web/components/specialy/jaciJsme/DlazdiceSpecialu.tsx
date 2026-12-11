@@ -89,7 +89,8 @@ function Tecky() {
   // Praha pulzuje jen během týdne 17.–25. 11. a pak pozvolna dozní
   const p = g < 0 ? 0 : prahaSila(OD_DNE + Math.min(g, BEH_MS + 2500) / DEN_MS);
   return (
-    <div ref={ref} style={{ position: 'absolute', inset: 0 }}>
+    // className: na titulce (SpecialsHero) se při najetí myší zvětšuje jen mapka, ne letopočty
+    <div ref={ref} className="specials-zoom" style={{ position: 'absolute', inset: 0 }}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={ZAKLAD} alt="" draggable={false} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
       <svg viewBox={`0 0 ${data.sirka} ${data.vyska}`} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%' }} aria-hidden>

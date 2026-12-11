@@ -5,6 +5,9 @@ import ProfilyKarta from '@/components/specialy/profily/ProfilyKarta';
 import { Box, Group, Stack, Title, Paper } from '@mantine/core';
 import { useState, useRef, useEffect, useLayoutEffect, useCallback } from 'react';
 import { Arrow } from '@repo/ui/components/Arrow';
+import { IconChevronLeft, IconChevronRight } from '@tabler/icons-react';
+import artStyles from './art/art.module.css';
+import nyStyles from './newyorker/ny.module.css';
 
 const BG = '#044d5e';
 const WHITE = '#ffffff';
@@ -88,11 +91,13 @@ const KlimaIcon = () => (
 // Pokud coverImage chybí, zobrazí se SVG ikona (logoType).
 // description: popis speciálu pro OG / meta (na kartě se nezobrazuje).
 const TILES = [
+  { href: '/specialy/data-pro-budouci-premierku', title: 'Data pro budoucí premiérku', bg: '#ff3f30', external: false, logoType: 'dpbp', coverImage: '/images/specials/data-pro-budouci-premierku.svg' },
+  // Svobodná média hned druhá: po načtení je vidět místo Profilů (Kateřina 10. 12. 2026);
+  // Profily jsou dál v karuselu a uvnitř landing page speciálů
+  { href: '/specialy/svobodna-media', title: 'Svobodná média', bg: '#812840', external: false, logoType: 'media', coverImage: '/images/specials/svobodna-media.svg' },
   { href: '/specialy/jaci-jsme-byli-jaci-jsme-1989-2026', title: 'Jací jsme byli, jací jsme', bg: '#101432', external: false, logoType: 'flag', coverImage: 'https://media.datatimes.org/datatimes-cz/articles/2026/11/jaci-jsme-byli-jaci-jsme-1989-2026/dlazdice-v4.png', roky: true },
   // Řada Profily: interaktivní karta „archiv profilů“, pod myší jména osobností (components/specialy/profily)
   { href: '/specialy/profily', title: 'Profily', bg: '#351040', external: false, logoType: 'profily', profily: true },
-  { href: '/specialy/data-pro-budouci-premierku', title: 'Data pro budoucí premiérku', bg: '#ff3f30', external: false, logoType: 'dpbp', coverImage: '/images/specials/data-pro-budouci-premierku.svg' },
-  { href: '/specialy/svobodna-media', title: 'Svobodná média', bg: '#812840', external: false, logoType: 'media', coverImage: '/images/specials/svobodna-media.svg' },
   // statická scrolly prezentace z přednášky GIS Day FSv ČVUT 18. 11. 2026 (apps/web/public/specialy/cvut-gis-day-2026/)
   { href: '/specialy/cvut-gis-day-2026/', title: 'Volební noc (v Česku volební odpoledne)', bg: '#101432', external: false, logoType: 'flag', coverImage: 'https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/karta-v5.png' },
   { href: '/specialy/komunalni-a-senatni-volby-2026', title: 'Komunální a senátní volby 2026', description: 'Vše podstatné o letošních volbách, data & kontext, Volební kalkulačky, analýzy, predikce', bg: '#101432', external: false, logoType: 'vk', coverImage: '/images/specials/volby-2026.svg?v=2026-10-14' },
@@ -109,6 +114,17 @@ const EXT_TILES = [...TILES.slice(-VISIBLE), ...TILES, ...TILES.slice(0, VISIBLE
 const EXT_START = VISIBLE; // index první skutečné dlaždice v EXT_TILES
 
 function renderSpecialTitle(title: string) {
+  // závorka na konci titulku jde vcelku na další řádek: „Volební noc“ / „(v Česku volební odpoledne)“
+  const zavorka = /^(.+?) (\([^()]+\))$/.exec(title);
+  if (zavorka) {
+    return (
+      <>
+        {zavorka[1]}
+        <br />
+        {zavorka[2]}
+      </>
+    );
+  }
   if (title !== 'Festival Karlovy Vary v datech') return title;
 
   return (
@@ -135,7 +151,7 @@ function TileLogo({ type }: { type: string }) {
 }
 
 /* ── Tile ─────────────────────────────────────────────────────────── */
-function SpecialTile({ href, title, bg, external, logoType, coverImage, roky, profily }: typeof TILES[number] & { roky?: boolean; profily?: boolean; coverImage?: string }) {
+function SpecialTile({ href, title, bg, external, logoType, coverImage, roky, profily, art }: typeof TILES[number] & { roky?: boolean; profily?: boolean; coverImage?: string; art?: boolean }) {
   const hasCover = Boolean(coverImage);
   const isFullBleed = logoType === 'media' || hasCover;
 
@@ -143,11 +159,11 @@ function SpecialTile({ href, title, bg, external, logoType, coverImage, roky, pr
     textDecoration: 'none',
     display: 'block',
     flexShrink: 0,
-    borderRadius: 12,
+    // facelift: rohy jen mírně zaoblené (Kateřina 10. 12. 2026, podle Voxpotu / ČT Art)
+    borderRadius: art ? 4 : 12,
     overflow: 'hidden',
     position: 'relative' as const,
     cursor: 'pointer',
-    transition: 'transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94)',
     aspectRatio: '1 / 1',
     // titulek se zmenšuje podle šířky dlaždice (na mobilu ~100 px by jinak zakryl grafiku)
     containerType: 'inline-size',
@@ -156,7 +172,8 @@ function SpecialTile({ href, title, bg, external, logoType, coverImage, roky, pr
   if (profily) {
     return (
       <a href={href} className="specials-tile" style={{ ...base, background: bg }}>
-        <ProfilyKarta />
+        {/* náhled faceliftu: linky profilů bez jmen pod myší, jen přiblížení; dosavadní vzhled: se jmény */}
+        <ProfilyKarta bezJmen={art} />
         <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', background: 'linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.1) 55%, transparent 100%)' }} />
         <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, padding: 'clamp(6px, 5cqw, 12px) clamp(8px, 6cqw, 16px) clamp(8px, 6cqw, 16px)', pointerEvents: 'none' }}>
           <Title order={3} style={{ color: WHITE, fontFamily: "'Roboto Slab', Georgia, serif", fontWeight: 500, fontSize: 'clamp(11px, 7.5cqw, var(--mantine-font-size-lg))', lineHeight: 1.25 }}>
@@ -243,7 +260,12 @@ function animateScroll(el: HTMLElement, targetLeft: number, duration = SCROLL_DU
 }
 
 /* ── SpecialsHero ─────────────────────────────────────────────────── */
-export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLink?: string }) {
+// variant 'art' = NÁHLED faceliftu (inspirace ČT Art): světlý podklad, nadpis bloku
+// nahoře jako ostatní bloky homepage, tlačítko dole; 'band' = dosavadní tyrkysový pás.
+// variant 'ny' = NÁHLED faceliftu (inspirace New Yorker): jako 'art', ale nadpis uprostřed mezi linkami, bílý papír.
+export default function SpecialsHero({ sectionLink = '/specialy', variant = 'band' }: { sectionLink?: string; variant?: 'band' | 'art' | 'ny' }) {
+  const art = variant === 'art' || variant === 'ny';
+  const ny = variant === 'ny';
   const [titleHovered, setTitleHovered] = useState(false);
   const [logicalPos, setLogicalPos] = useState(0);
   const [dragging, setDragging] = useState(false);
@@ -476,7 +498,25 @@ export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLin
     <>
       <style dangerouslySetInnerHTML={{ __html: `
         .specials-tile { -webkit-mask-image: -webkit-radial-gradient(white, black); }
-        .specials-tile:hover { transform: scale(1.025); }
+        /* Rámeček dlaždice zůstává pevný, zvětšuje se jen obsah uvnitř
+           (obrázek / kresba / logo); titulek dole stojí. */
+        .specials-tile > :first-child {
+          transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+          transform-origin: center;
+        }
+        .specials-tile:hover > :first-child,
+        .specials-tile:focus-visible > :first-child { transform: scale(1.07); }
+        /* „Jací jsme byli“: zvětšuje se jen mapka s tečkami, letopočty a popisek stojí */
+        .specials-tile .specials-zoom {
+          transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .specials-tile:hover .specials-zoom,
+        .specials-tile:focus-visible .specials-zoom { transform: scale(1.07); }
+        @media (prefers-reduced-motion: reduce) {
+          .specials-tile > :first-child { transition: none; }
+          .specials-tile:hover > :first-child, .specials-tile:hover .specials-zoom { transform: none; }
+          .specials-tile .specials-zoom { transition: none; }
+        }
         .specials-tile::after {
           content: '';
           position: absolute;
@@ -493,6 +533,9 @@ export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLin
           cursor: grab;
         }
         .carousel-outer.is-dragging { cursor: grabbing; }
+        /* Náhled faceliftu: dlaždice se už nezvětšují, ořez tedy nepotřebuje
+           boční rezervu (jinak by vykukoval proužek další dlaždice). */
+        .specials-art .carousel-outer { margin: -16px 0; padding: 16px 0; }
         .carousel-track {
           display: flex;
           gap: ${GAP}px;
@@ -516,11 +559,57 @@ export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLin
         }
       ` }} />
 
-      <Paper py={16} bg={BG} radius={0}>
+      <Paper py={art ? undefined : 16} bg={art ? undefined : BG} radius={0}
+        className={ny ? `${nyStyles.section} specials-art` : art ? `${artStyles.section} specials-art` : undefined}
+        style={art ? ({ ['--rubrika' as string]: BG, ...(ny ? { background: 'var(--mantine-color-background-1)', maxWidth: 'none', padding: '8px var(--mantine-spacing-md) 48px' } : {}) } as React.CSSProperties) : undefined}>
+        {ny ? (
+          // šipky ve stejné výšce jako linie a nadpis (linie je protíná v půlce): okraje nese obal, ne nadpis
+          <div style={{ display: 'flex', alignItems: 'center', gap: 16, margin: '8px 0 28px' }}>
+            <div className={nyStyles.sectionHead} style={{ flex: 1, margin: 0, ['--rubrika-linka' as string]: 'var(--mantine-color-brandTeal-7)' }}>
+              {/* stejné písmo a kostička jako nadpis Voleb (SectionArt), kostička v tmavé teal */}
+              <h2 className={`${artStyles.heading} ${artStyles.verzalky}`} style={{ ['--rubrika' as string]: 'var(--mantine-color-brandTeal-7)', ['--ink' as string]: 'var(--mantine-color-brandNavy-9)' }}>
+                <a href={sectionLink}><span className={artStyles.mark} aria-hidden="true" />Speciály</a>
+              </h2>
+            </div>
+            <div className={artStyles.arrows} style={{ paddingTop: 0 }}>
+              <button type="button" className={nyStyles.quoteBtn} aria-label="Předchozí speciál"
+                onClick={() => goToExt(posRef.current - 1)}>
+                <IconChevronLeft size={16} />
+              </button>
+              <button type="button" className={nyStyles.quoteBtn} aria-label="Další speciál"
+                onClick={() => goToExt(posRef.current + 1)}>
+                <IconChevronRight size={16} />
+              </button>
+            </div>
+          </div>
+        ) : art ? (
+          <header className={`${artStyles.head} ${artStyles.headRow}`}>
+            <div>
+            <h2 className={artStyles.heading}>
+              <a href={sectionLink}>
+                <span className={artStyles.mark} aria-hidden="true" />
+                Speciály
+              </a>
+            </h2>
+            <p className={artStyles.subtitle}>Dlouhodobé projekty a série</p>
+            </div>
+            {/* šipky dopředu a dozadu jako u „Co o nás říkají“ */}
+            <div className={artStyles.arrows}>
+              <button type="button" className={artStyles.arrowBtn} aria-label="Předchozí speciál"
+                onClick={() => goToExt(posRef.current - 1)}>
+                <IconChevronLeft size={18} />
+              </button>
+              <button type="button" className={artStyles.arrowBtn} aria-label="Další speciál"
+                onClick={() => goToExt(posRef.current + 1)}>
+                <IconChevronRight size={18} />
+              </button>
+            </div>
+          </header>
+        ) : null}
         <Group gap={0} align="flex-start" wrap="wrap">
 
           {/* Nadpis vlevo (na užších displejích mizí – viz .specials-side-title) */}
-          <Stack className="specials-side-title" pt={15} pl="md">
+          {!art && <Stack className="specials-side-title" pt={15} pl="md">
             <a
               href={sectionLink}
               onMouseEnter={() => setTitleHovered(true)}
@@ -532,10 +621,10 @@ export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLin
                 <Arrow size={80} color={WHITE} />
               </Title>
             </a>
-          </Stack>
+          </Stack>}
 
           {/* Karusel vpravo */}
-          <Box flex={1} px="md" style={{ minWidth: 0, overflow: 'visible' }}>
+          <Box flex={1} px={art ? 0 : 'md'} style={{ minWidth: 0, overflow: 'visible' }}>
             {/* Outer: scroll container + horizontální clip */}
             <div
               ref={trackRef}
@@ -555,7 +644,7 @@ export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLin
             <Box ref={innerRef} className="carousel-track">
               {EXT_TILES.map((tile, i) => (
                 <Box key={`${tile.title}-${i}`} className="carousel-tile">
-                  <SpecialTile {...tile} />
+                  <SpecialTile {...tile} art={art} />
                 </Box>
               ))}
             </Box>
@@ -571,7 +660,7 @@ export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLin
                     width: 8,
                     height: 8,
                     borderRadius: '50%',
-                    background: WHITE,
+                    background: art ? 'var(--mantine-color-brandNavy-9)' : WHITE,
                     opacity: i === logicalPos ? 1 : 0.3,
                     cursor: 'pointer',
                     transition: 'opacity 0.35s ease',
@@ -583,6 +672,12 @@ export default function SpecialsHero({ sectionLink = '/specialy' }: { sectionLin
           </Box>
 
         </Group>
+        {/* ny (facelift 'datatimes'): bez „Všechny speciály“ – do rubriky vede nadpis (Kateřina 10. 12. 2026) */}
+        {ny ? null : art ? (
+          <div className={artStyles.moreRow}>
+            <a href={sectionLink} className={artStyles.moreBtn}>Všechny speciály</a>
+          </div>
+        ) : null}
       </Paper>
     </>
   );

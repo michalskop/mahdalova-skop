@@ -1,0 +1,26 @@
+{
+  "formaty": {
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-10-27-komise-osn-zlociny-proti-lidskosti-na-zapadnim-brehu/images/cover-web.png",
+      "otisk": "ba646edda3779eee",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-10-27-komise-osn-zlociny-proti-lidskosti-na-zapadnim-brehu/_cover_pipeline/cover.config.cjs": "d2e1cba59a848487"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/kontext-2026-10-27-komise-osn-zlociny-proti-lidskosti-na-zapadnim-brehu/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-11T13:27:06.884Z",
+  "clanek": "apps/web/app/clanek/_articles/kontext-2026-10-27-komise-osn-zlociny-proti-lidskosti-na-zapadnim-brehu/index.md",
+  "titulekClanku": "Vyšetřování OSN: Izrael po příměří dál páchá v Gaze genocidu",
+  "texty": {
+    "stitek": "Kontext • Zpráva komise OSN",
+    "nadtitulek": "",
+    "titulek": "Vyšetřovatelé OSN viní Izrael z vyhlazování",
+    "podtitulek": "Na Západním břehu zabily izraelské síly za tři roky 1 080 Palestinců"
+  }
+}

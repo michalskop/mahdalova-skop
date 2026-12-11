@@ -10,6 +10,8 @@ module.exports = {
   // záře brandNavy.8 vlevo nahoře × brandOrange.9 u motivu, podtitulek brandOrange.1
   barvy: { glowA: '#2f325c', glowB: '#663200', glowPosA: '0% 0%', glowPosB: '70% 100%', sub: '#ffe0c7', stitek: '#de1743' },
   logo: 'vlevo',
+  // web: plynulá úhlopříčka – oranžová záře zleva zdola, modrá doprava nahoru (Kateřina 11. 12. 2026)
+  web: { barvy: { glowA: '#2f325c', glowPosA: '100% 0%', glowB: '#663200', glowPosB: '0% 100%', glowDosah: 85 } },
   og: 'siroky', ogScrim: false,
   // logo nahoře vpravo vedle krátkého štítku: dole celou šíři zabírá půlkruh Sněmovny
   rozlozeni: {

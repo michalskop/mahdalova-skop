@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/images/cover-homepage.png",
-      "otisk": "5b94d0095c2bebcc",
+      "otisk": "4ea62d8d28aaafd6",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/cover.config.cjs": "45e7a903eb1b844f",
+        "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/cover.config.cjs": "e834013345373622",
         "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/motiv-homepage.svg": "e495ed634a4ae30e"
       },
       "kontrola": {
@@ -15,9 +15,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/images/cover-og.jpg",
-      "otisk": "408df62eef031c08",
+      "otisk": "d47b6540a99681b3",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/cover.config.cjs": "45e7a903eb1b844f",
+        "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/cover.config.cjs": "e834013345373622",
         "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/motiv-og.svg": "3188082b061a2fb4"
       },
       "kontrola": {
@@ -28,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/images/cover-square.png",
-      "otisk": "3d30ecdffbb50f82",
+      "otisk": "a158b0e7daeb24f2",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/cover.config.cjs": "45e7a903eb1b844f",
+        "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/cover.config.cjs": "e834013345373622",
         "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/motiv-square.svg": "d8e9d1f010ef75e8"
       },
       "kontrola": {
@@ -41,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/images/cover-instagram.png",
-      "otisk": "92d442e28c1480db",
+      "otisk": "826566c73f05082f",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/cover.config.cjs": "45e7a903eb1b844f",
+        "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/cover.config.cjs": "e834013345373622",
         "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/motiv-instagram.svg": "43c87dc75818b4f9"
       },
       "kontrola": {
@@ -54,10 +54,23 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/images/cover-story.png",
-      "otisk": "2cd98a1ab55fb038",
+      "otisk": "f1400251d8d0855c",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/cover.config.cjs": "45e7a903eb1b844f",
+        "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/cover.config.cjs": "e834013345373622",
         "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/motiv-story.svg": "bc9fe262bc1c70cd"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/images/cover-web.png",
+      "otisk": "df011fdb54d8560c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/cover.config.cjs": "e834013345373622",
+        "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/motiv-homepage.svg": "e495ed634a4ae30e"
       },
       "kontrola": {
         "chyby": [],
@@ -67,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-10-29T07:01:30.905Z",
+  "vyrenderovano": "2026-12-11T13:45:30.263Z",
   "clanek": "apps/web/app/clanek/_articles/analyza-2026-10-25-poruchy-prijmu-potravy/index.md",
   "titulekClanku": "Dívek léčených s poruchou příjmu potravy je třikrát víc než před patnácti lety",
   "texty": {

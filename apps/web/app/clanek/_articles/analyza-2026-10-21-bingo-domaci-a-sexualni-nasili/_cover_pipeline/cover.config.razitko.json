@@ -1,0 +1,27 @@
+{
+  "formaty": {
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-21-bingo-domaci-a-sexualni-nasili/images/cover-web.png",
+      "otisk": "ed54a9998cc91b2f",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-10-21-bingo-domaci-a-sexualni-nasili/_cover_pipeline/cover.config.cjs": "58a91e5463812124",
+        "apps/web/app/clanek/_articles/analyza-2026-10-21-bingo-domaci-a-sexualni-nasili/_cover_pipeline/motiv/homepage.svg": "997dc6dbaddf7226"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-10-21-bingo-domaci-a-sexualni-nasili/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-11T13:26:34.874Z",
+  "clanek": "apps/web/app/clanek/_articles/analyza-2026-10-21-bingo-domaci-a-sexualni-nasili/index.md",
+  "titulekClanku": "Češi obviňují oběti násilí dvakrát víc než zbytek Evropy",
+  "texty": {
+    "stitek": "Analýza • Domácí a sexuální násilí",
+    "nadtitulek": "",
+    "titulek": "Češi obviňují oběti násilí dvakrát víc než zbytek Evropy",
+    "podtitulek": "Zažité názory jsme porovnali se skutečnými daty"
+  }
+}
