@@ -1264,3 +1264,7 @@ const projection = geoNaturalEarth1()
   „Zde bude další díl“ nesmí nikdy zasahovat do textu; do teček slunečnice smí, jen když zůstane čitelný.
   Mediální dotaz v `vox.module.css` (512 px) musí sedět s kontejnerovým dotazem karty (480 px + okraje),
   jinak se v mezeře potká krátká karta s rozvržením na výšku a popisek vleze do textu.
+  Šipka k prázdné tečce je dlouhá a plochá (nemá se „krčit“, místa je dost); v úzké kartě (pod 320 px) jsou
+  odsazení popisku i velikost šipky v `cqw`, aby popisek lícoval vlevo s textem karty v každé šířce.
+- **Pevné mezery v textech komponent:** za jednopísmennými předložkami a spojkami (v, k, s, z, o, u, a, i)
+  vždy U+00A0 i v napevno psaných textech v TSX – fixCzechTypography na ně nedosáhne.

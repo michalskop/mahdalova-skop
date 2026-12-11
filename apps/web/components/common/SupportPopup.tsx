@@ -277,17 +277,18 @@ export function SlunecniceKarta({
             <span className={`${classes.titleLine} ${classes.titleAccent}`}>Pomozte nám ho vyprávět</span>
           </TitleTag>
           <p className={`${classes.text} ${classes.textPrvni}`}>
-            {/* řádkování v okně podle Kateřiny (10. 12. 2026); v zakotvené kartě se zlomy schovají (.zlom) */}
-            V DataTimes propojujeme data a souvislosti,{' '}
+            {/* řádkování v okně podle Kateřiny (10. 12. 2026); v zakotvené kartě se zlomy schovají (.zlom).
+                Za jednopísmennými předložkami a spojkami pevná mezera (U+00A0), ať nezůstanou na konci řádku. */}
+            V DataTimes propojujeme data a souvislosti,{' '}
             <br className={classes.zlom} />
-            aby bylo jasnější a srozumitelnější,{' '}
+            aby bylo jasnější a srozumitelnější,{' '}
             <br className={classes.zlom} />
-            co se kolem nás děje a co to znamená{' '}
+            co se kolem nás děje a co to znamená{' '}
             <br className={classes.zlom} />
             pro životy nás všech.
           </p>
           <p className={classes.text}>
-            Vaše podpora nám dává čas ověřovat, hledat souvislosti a zpracovávat témata do hloubky.
+            Vaše podpora nám dává čas ověřovat, hledat souvislosti a zpracovávat témata do hloubky.
           </p>
           <div className={classes.actions}>
             <a className={classes.cta} href={STRIPE_URL} target="_blank" rel="noopener noreferrer" onClick={onCta}>
@@ -361,12 +362,13 @@ export function SlunecniceKarta({
                   strokeLinejoin="round"
                 />
               </svg>
-              {/* Zakotvená karta: popisek vlevo od tečky, šipka z něj obloučkem nahoru a shora dopadá na tečku (hrot souměrný, ±32°). */}
-              <svg viewBox="-66 -34 58 48" className={`${classes.arrow} ${classes.arrowKotva}`}>
+              {/* Zakotvená karta: popisek vlevo od tečky, šipka z něj dlouhým plochým obloukem nahoru a shora dopadá na tečku
+                  (hrot souměrný, ±32°). Delší a méně ohnutá než dřív – místa je dost, nemá se „krčit“ (Kateřina 11. 12. 2026). */}
+              <svg viewBox="-112 -48 104 62" className={`${classes.arrow} ${classes.arrowKotva}`}>
                 <path
                   className={classes.arrowLine}
                   pathLength={1}
-                  d="M-62 8 C -60 -22, -28 -28, -17 -17 L -11.3 -11.3"
+                  d="M-106 -2 C -92 -40, -42 -46, -17 -17 L -11.3 -11.3"
                   fill="none"
                   stroke="currentColor"
                   strokeWidth="2.2"
