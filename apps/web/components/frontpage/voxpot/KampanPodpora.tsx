@@ -1,11 +1,11 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { SlunecniceKarta, ZAKOTVENO_EVENT, buildFlower, jeZakotveno } from '@/components/common/SupportPopup';
+import { SlunecniceKarta, ZAKOTVENO_EVENT, buildFlower } from '@/components/common/SupportPopup';
 import s from './vox.module.css';
 
 // NÁHLED faceliftu „DataTimes“ (Kateřina 10. 12. 2026): zakotvená „Slunečnice“.
-// Podpůrné okno (SupportPopup) se po zavření nebo po kliknutí na Podpořím
+// Od 11. 12. 2026 natrvalo pod newsletterem (dřív až po zavření podpůrného okna):
 // usadí sem pod newsletter a na homepage už samo nevyskakuje – dokud nezměníme KAMPAN_PODPORY.
 // Je to TÁŽ karta jako vyskakovací okno (SlunecniceKarta): stejný text, slunečnice, šipka
 // i animace, jen popotažená do formátu 4 : 5 (styly .kotva v SupportPopup.module.css).
@@ -18,8 +18,8 @@ export default function KampanPodpora() {
   const kvet = useMemo(() => buildFlower(false, -125), []);
 
   useEffect(() => {
-    const demo = new URLSearchParams(window.location.search).get('kampan') === 'demo';
-    if (demo || jeZakotveno()) setVidet(true);
+    // natrvalo pod newsletterem (Kateřina 11. 12. 2026) – už nečeká na zavření vyskakovacího okna
+    setVidet(true);
     const on = () => setVidet(true);
     window.addEventListener(ZAKOTVENO_EVENT, on);
     return () => window.removeEventListener(ZAKOTVENO_EVENT, on);

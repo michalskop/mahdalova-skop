@@ -67,9 +67,9 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/images/cover-web.png",
-      "otisk": "664a273a857dcb3c",
+      "otisk": "c8e57d90eb52463e",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs": "19bca265970fab55",
+        "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs": "4990c7b3eb5e4468",
         "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/motiv-homepage.svg": "c58b6bd5ef658b98"
       },
       "kontrola": {
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-11T12:06:25.404Z",
+  "vyrenderovano": "2026-12-11T13:26:55.233Z",
   "clanek": "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/index.md",
   "titulekClanku": "Clo srazilo levné balíky z Číny na pětinu",
   "texty": {

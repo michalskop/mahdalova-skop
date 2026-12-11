@@ -32,7 +32,7 @@ const FORMATY = {
   // web = náhled jen pro web (karty na homepage, v rubrikách, štítcích, Výběru…; od 10. 12. 2026, Kateřina): 5 : 4 jako
   // homepage, ale BEZ textu a loga – jen motiv (vizualizace), zvětšený a vystředěný do zóny box. Na sítě nejde (ty berou
   // ogImage). SVG motiv bere motiv.soubory.web, jinak motiv-homepage.svg, a sám ho ořízne na obsah a vystředí.
-  web: { soubor: 'cover-web.png', w: 1500, h: 1200, box: [110, 90, 1390, 1110], mapa: [110, 90, 1390, 1110], ikona: null, t: 100, sub: 38, kick: 20, leg: 46, logo: 44, bezTextu: true },
+  web: { soubor: 'cover-web.png', w: 1500, h: 1200, box: [70, 60, 1430, 1140], mapa: [70, 60, 1430, 1140], ikona: null, t: 100, sub: 38, kick: 20, leg: 38, logo: 44, bezTextu: true },
   story: { soubor: 'cover-story.png', w: 1080, h: 1920, box: [80, 260, 1000, 1570], mapa: [0, 860, 1080, 1580], ikona: [960, 280, 135], t: 104, sub: 40, kick: 24, leg: 26, logo: 44 },
 };
 
@@ -85,7 +85,8 @@ function obrazek(c, f, klic) {
 function svgVrstva(c, f, klic) {
   const m = c.motiv;
   const op = f.stred || f.og ? m.opacityOg ?? 1 : 1;
-  const svg = m.svg?.[klic] ?? fs.readFileSync(m.soubory[klic] ?? (f.bezTextu ? m.soubory.homepage : undefined), 'utf8');
+  // web (bezTextu) bez vlastní vrstvy bere vrstvu homepage – ze svg i ze souborů
+  const svg = m.svg?.[klic] ?? (f.bezTextu ? m.svg?.homepage : undefined) ?? fs.readFileSync(m.soubory?.[klic] ?? (f.bezTextu ? m.soubory?.homepage : undefined), 'utf8');
   return `<div id="motiv" class="vrstva-motiv" style="position:absolute;left:0;top:0;width:${f.w}px;height:${f.h}px;opacity:${op}">${svg}</div>`;
 }
 
@@ -353,7 +354,8 @@ function html(c0, klic, { ucha = false } = {}) {
        </div>
        ${leg}
        <div class="halo${logoNahore ? ' logo-nahore' : ''}" style="position:absolute;${logoNahore ? `right:${w - bx1}px;top:${(by0 - (f.logo * 1.5 - f.kick * 1.3) / 2).toFixed(1)}px` : `${rohLogo};bottom:${h - by1}px`}">${logo}</div>`;
-  const b = c.barvy;
+  // c.web.barvy = jiné záře jen pro webový obrázek (např. úhlopříčka zleva zdola doprava nahoru)
+  const b = f.bezTextu && c.web?.barvy ? { ...c.barvy, ...c.web.barvy } : c.barvy;
   // web (bezTextu): jen pozadí a motiv; motiv obalí #webMotiv, který prizpusobMotiv() po načtení zvětší a vystředí
   // Legenda zůstává (Kateřina: obrázek má na webu dodávat informaci): větší písmo, levý dolní roh, motiv se vejde nad ni.
   // c.web = { celaPlocha: true, legendaXY: [x, y], legenda: [[barva, text], …] } – motiv přes celou plochu bez zmenšení,
@@ -362,10 +364,12 @@ function html(c0, klic, { ucha = false } = {}) {
   // c.web.legendaRadek = true: položky legendy vedle sebe (zalomí se, až když se nevejdou) – web je naležato, šířku využít
   // (Kateřina 11. 12. 2026); c.web.legendaSirka = max. šířka legendy v px (výchozí do pravého okraje zóny),
   // c.web.legendaPismo = velikost písma legendy v px (výchozí f.leg = 46)
-  const radek = c.web?.legendaRadek, legX = c.web?.legendaXY?.[0] ?? bx0;
-  const webLeg = legW && !c.bezLegendyNaWebu ? `<div id="webLegenda" class="leg halo" style="${c.web?.legendaXY ? `left:${c.web.legendaXY[0]}px;top:${c.web.legendaXY[1]}px` : `left:${bx0}px;bottom:${h - by1}px`}${radek ? `;display:flex;flex-wrap:wrap;column-gap:1.3em;max-width:${c.web.legendaSirka ?? bx1 - legX}px` : ''}${c.web?.legendaPismo ? `;font-size:${c.web.legendaPismo}px` : ''}">${legW.map(([bb, t]) => `<div style="padding-left:1em;text-indent:-1em;line-height:1.25;margin:.35em 0">${bb && bb !== 'transparent' ? `<i style="background:${bb};box-shadow:0 0 0 2px #f8f6f0;margin-right:.4em"></i>` : ''}${t}</div>`).join('')}</div>` : '';
+  // od 11. 12. 2026 výchozí: legenda v řádku dole přes celou šířku, motiv vyplní plochu nad ní (Kateřina: využít 5 : 4)
+  const radek = c.web?.legendaRadek ?? true, legX = c.web?.legendaXY?.[0] ?? bx0;
+  const webLeg = legW && !c.bezLegendyNaWebu ? `<div id="webLegenda" class="leg" style="${c.web?.legendaXY ? `left:${c.web.legendaXY[0]}px;top:${c.web.legendaXY[1]}px` : `left:${bx0}px;bottom:${h - by1}px`}${radek ? `;display:flex;flex-wrap:wrap;column-gap:1.3em;max-width:${c.web?.legendaSirka ?? bx1 - legX - f.logo * 10}px` : ''}${c.web?.legendaPismo ? `;font-size:${c.web.legendaPismo}px` : ''}">${legW.map(([bb, t]) => `<div style="padding-left:1em;text-indent:-1em;line-height:1.25;margin:.35em 0${radek && !(bb && bb !== 'transparent') ? ';flex-basis:100%' : ''}">${bb && bb !== 'transparent' ? `<i style="background:${bb};box-shadow:0 0 0 2px #f8f6f0;margin-right:.4em"></i>` : ''}${t}</div>`).join('')}</div>` : '';
   const telo = f.bezTextu
-    ? `<div id="webMotiv" style="position:absolute;left:0;top:0;width:${w}px;height:${h}px;transform-origin:0 0">${motiv}${c.znak ? znak(c, f, klic) : ''}</div>${webLeg}`
+    // logo DataTimes.cz (kolečko + nápis) vždy vpravo dole, i na webu – kvůli screenshotům (Kateřina 11. 12. 2026)
+    ? `<div id="webMotiv" style="position:absolute;left:0;top:0;width:${w}px;height:${h}px;transform-origin:0 0">${motiv}${c.znak ? znak(c, f, klic) : ''}</div>${webLeg}${c.web?.bezLoga ? '' : logo.replace('class="logo"', `class="logo" id="webLogo" style="position:absolute;right:${w - bx1}px;bottom:${h - by1}px"`)}`
     : `${ucha ? '<div class="ctverec">' : ''}${motiv}${c.znak ? znak(c, f, klic) : ''}${scrim}${ogScrim}${ikona}
 ${text}${ucha ? '</div>' : ''}`;
   return `<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8">
@@ -472,18 +476,26 @@ async function prizpusobMotiv({ box, max }) {
   // nebo na střed a k tomu zóny nad legendou a vpravo od ní; vyhraje největší motiv, který legendu kryje nejvýš z 12 %.
   const [bx0, by0, bx1, by1] = box;
   const leg = document.getElementById('webLegenda')?.getBoundingClientRect();
+  const logoR = document.getElementById('webLogo')?.getBoundingClientRect();
   const zony = [[bx0, by0, bx1, by1, 'stred'], [bx0, by0, bx1, by1, 'vpravo'], [bx0, by0, bx1, by1, 'nahore']];
-  if (leg) zony.push([bx0, by0, bx1, leg.top - 40, 'stred'], [leg.right + 60, by0, bx1, by1, 'stred']);
+  const dole = Math.min(leg?.top ?? Infinity, logoR?.top ?? Infinity);
+  if (dole < Infinity) zony.push([bx0, by0, bx1, dole - 40, 'stred'], [bx0, by0, bx1, dole - 40, 'nahore']);
+  if (leg) zony.push([leg.right + 60, by0, bx1, (logoR?.top ?? by1) - 30, 'stred'], [bx0, by0, leg.left - 50, by1, 'stred']);
   const cw = x1 - x0, ch = y1 - y0;
   const umisti = ([a0, b0, a1, b1, kotva]) => {
     const sc = Math.min((a1 - a0) / cw, (b1 - b0) / ch, max);
     const L = kotva === 'vpravo' ? a1 - cw * sc : (a0 + a1 - cw * sc) / 2;
     const T = kotva === 'nahore' ? b0 : (b0 + b1 - ch * sc) / 2;
     let kryje = 0;
+    if (logoR) {
+      const ox = Math.max(0, Math.min(L + cw * sc, logoR.right) - Math.max(L, logoR.left));
+      const oy = Math.max(0, Math.min(T + ch * sc, logoR.bottom) - Math.max(T, logoR.top));
+      kryje = Math.max(kryje, (ox * oy) / (logoR.width * logoR.height));
+    }
     if (leg) {
       const ox = Math.max(0, Math.min(L + cw * sc, leg.right) - Math.max(L, leg.left));
       const oy = Math.max(0, Math.min(T + ch * sc, leg.bottom) - Math.max(T, leg.top));
-      kryje = (ox * oy) / (leg.width * leg.height);
+      kryje = Math.max(kryje, (ox * oy) / (leg.width * leg.height));
     }
     return { sc, L, T, kryje };
   };
@@ -513,7 +525,7 @@ async function vykresli(browser, c, klic, { ucha = false } = {}) {
   if (otaznicky?.length) console.log(`  otazníčky (${klic}):`, otaznicky.join(' | '));
   await upravStitek(page, klic, f);
   if (f.bezTextu && !c.web?.celaPlocha) {
-    const r = await page.evaluate(prizpusobMotiv, { box: { ...f, ...(c.format?.[klic] ?? {}) }.box, max: c.format?.[klic]?.maxZvetseni ?? 2.5 });
+    const r = await page.evaluate(prizpusobMotiv, { box: { ...f, ...(c.format?.[klic] ?? {}) }.box, max: c.format?.[klic]?.maxZvetseni ?? 4 });
     console.log(`  web: motiv ${r}`);
   }
   return page;

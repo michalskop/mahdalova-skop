@@ -69,7 +69,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-23-referenda-vetrne-elektrarny/images/cover-web.png",
-      "otisk": "5d6988bf433edf35",
+      "otisk": "1c4c9b8678e3738c",
       "vstupy": {
         "apps/web/app/clanek/_articles/analyza-2026-10-23-referenda-vetrne-elektrarny/_cover_pipeline/cover.config.cjs": "eb282f9048e13098",
         "apps/web/app/clanek/_articles/analyza-2026-10-23-referenda-vetrne-elektrarny/_cover_pipeline/motiv-homepage.svg": "708a70b6509aaa2d"
@@ -82,7 +82,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-10-23-referenda-vetrne-elektrarny/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-11T12:05:49.333Z",
+  "vyrenderovano": "2026-12-11T13:26:39.352Z",
   "clanek": "apps/web/app/clanek/_articles/analyza-2026-10-23-referenda-vetrne-elektrarny/index.md",
   "titulekClanku": "Větrníky odmítlo 20 z 21 obcí, které o nich hlasovaly s komunálními volbami",
   "texty": {

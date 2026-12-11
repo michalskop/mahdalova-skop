@@ -16,6 +16,6 @@ module.exports = {
   pro: { og: { titulek: 'Nelegální osady na okupovaném<br>Západním břehu přibývají<br>nejrychleji za 30 let' } },
   format: { og: { t: 52 }, homepage: { t: 70 }, square: { t: 74 }, instagram: { t: 76 }, story: { t: 76 } }, // story: stejné zalomení titulku jako ostatní formáty
   // web náhled: mapa s okolím přes celou plochu (bez automatického zmenšení), legenda dole v řádku přes celou šířku
-  web: { celaPlocha: true, legendaRadek: true, legendaXY: [40, 1050], legendaSirka: 1450, legendaPismo: 34, legenda: [['#ff1a4a', 'nelegální osady (outposty) od roku 2023'], ['#7889be', 'starší outposty'], ['#bcc4df', 'izraelská města a obce, nelegální podle mezinárodního práva; plocha = počet obyvatel']] },
+  web: { celaPlocha: true, legendaRadek: true, legendaXY: [40, 990], legendaSirka: 980, legendaPismo: 32, legenda: [['#ff1a4a', 'nová nelegální sídla od roku 2023'], ['#7889be', 'starší nelegální sídla'], ['#bcc4df', 'izraelská města a obce (podle mezinárodního práva také nelegální); plocha = počet obyvatel']] },
   motiv: { typ: 'svg', opacityOg: 1, soubory: Object.fromEntries(['homepage', 'og', 'square', 'instagram', 'story', 'web'].map((k) => [k, soubor(k)])) },
 };

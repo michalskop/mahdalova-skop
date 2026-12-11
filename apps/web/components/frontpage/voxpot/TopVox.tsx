@@ -117,7 +117,7 @@ export default function TopVox({ articles, topics, newsletterUrl }: { articles: 
         </div>
 
         {row.length ? (
-          <div className={s.row}>
+          <div className={s.row} data-vox-row="">
             {row.map((a) => <Karta key={a.slug} a={a} className={s.item} />)}
           </div>
         ) : null}

@@ -4,6 +4,8 @@
 const path = require('path');
 const soubor = (k) => path.join(__dirname, `motiv-${k}.svg`);
 module.exports = {
+  // web: legenda vpravo vedle motivu, motiv vyplní celou výšku vlevo (11. 12. 2026)
+  web: { legendaRadek: false, legendaXY: [960, 420], legendaSirka: 470 },
   vystup: path.join(__dirname, '..', 'images'),
   kicker: { cervene: 'Balíky z Číny', dal: 'Clo' },
   // brandYellow.6 září, brandTeal.5 obrysy (stejně jako motiv.cjs)

@@ -2,9 +2,9 @@
   "formaty": {
     "web": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-28-statni-vyznamenani/images/cover-web.png",
-      "otisk": "c47c442f79b5336c",
+      "otisk": "da77c14eb7d662c1",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-10-28-statni-vyznamenani/_cover_pipeline/cover.config.cjs": "7c7f66ebea1a7788",
+        "apps/web/app/clanek/_articles/analyza-2026-10-28-statni-vyznamenani/_cover_pipeline/cover.config.cjs": "a9a1fdbb1bb0061b",
         "apps/web/app/clanek/_articles/analyza-2026-10-28-statni-vyznamenani/_cover_pipeline/motiv.cjs": "337eaa30041ca499",
         "apps/web/app/clanek/_articles/analyza-2026-10-28-statni-vyznamenani/_cover_pipeline/motiv-homepage.svg": "fb2da9419b987c90"
       },
@@ -16,7 +16,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-10-28-statni-vyznamenani/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-11T12:06:13.829Z",
+  "vyrenderovano": "2026-12-11T13:26:47.481Z",
   "clanek": "apps/web/app/clanek/_articles/analyza-2026-10-28-statni-vyznamenani/index.md",
   "titulekClanku": "V éře prezidenta Pavla jsou zásluhy žen méně přehlížené",
   "texty": {

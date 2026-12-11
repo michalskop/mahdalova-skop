@@ -67,9 +67,9 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/images/cover-web.png",
-      "otisk": "005dc1ef6e55b9a0",
+      "otisk": "1550e6309db951b0",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs": "7f12780099c26277",
+        "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs": "657b18d1895dbdc8",
         "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/motiv-homepage.svg": "de52e463140c296a"
       },
       "kontrola": {
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-11T12:06:38.120Z",
+  "vyrenderovano": "2026-12-11T13:26:59.079Z",
   "clanek": "apps/web/app/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/index.md",
   "titulekClanku": "Sněmovna poslankyním naslouchá méně než poslancům",
   "texty": {

@@ -1254,6 +1254,11 @@ const projection = geoNaturalEarth1()
 
 ## Homepage – poučení z faceliftu (prosinec 2026)
 
+- **Blok Výběr nahoře** (Kateřina 11. 12. 2026): Další články končí zhruba na úrovni hlavního článku a dvojice vedle
+  (linka nad řadou tří karet) – `DoplneniDalsich` na desktopu ukáže jen tolik titulků (min. 3), aby box přesáhl linku
+  nejvýš o 24 px. Pod nimi newsletter a natrvalo Slunečnice (`KampanPodpora`, už nečeká na zavření okna); obojí končí
+  zhruba se spodní trojicí, až pak Speciály. Přesné lícování s linkou není nutné.
+- **Obrázky karet**: web bere `homepageImage` (cover-web bez titulku, s logem), sítě `ogImage` – nikdy naopak.
 - **Nadpisy rubrik** (`.verzalky` v `apps/web/components/frontpage/art/art.module.css`): text, tenký rámeček
   i vodorovná linka v barvě rubriky (`--rubrika`; u Speciálů linka přes `--rubrika-linka`), bez kostičky;
   po najetí plný podklad v barvě rubriky a béžový text (Kateřina 11. 12. 2026).

@@ -67,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/volby-cr-2026-11-04-ano-vladne-s-opozici/images/cover-web.png",
-      "otisk": "2e14725910d05db9",
+      "otisk": "0f5dd1f7cfda7cfe",
       "vstupy": {
         "apps/web/app/clanek/_articles/volby-cr-2026-11-04-ano-vladne-s-opozici/_cover_pipeline/cover.config.cjs": "7f8334431d3c0e9b",
         "apps/web/app/clanek/_articles/volby-cr-2026-11-04-ano-vladne-s-opozici/_cover_pipeline/mesta.json": "2e43d17cc3f8b08c"
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/volby-cr-2026-11-04-ano-vladne-s-opozici/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-11T12:07:02.640Z",
+  "vyrenderovano": "2026-12-11T13:27:27.416Z",
   "clanek": "apps/web/app/clanek/_articles/volby-cr-2026-11-04-ano-vladne-s-opozici/index.md",
   "titulekClanku": "ANO vládne ve velkých městech se sněmovní opozicí. S Motoristy a SPD nikde",
   "texty": {

@@ -269,6 +269,19 @@ na oko zbývá motiv, sdělení a celkový dojem:
 
 **Ponaučení z oprav (zapisovat sem, ať se chyby neopakují; co platí obecně, přenést do kapitoly *Kompozice podle
 formátu*):**
+- *11. 12. 2026 – Webový obrázek (cover-web) bez titulku, ale s logem.* Kateřina: na webu je titulek pod obrázkem, takže
+  ho obrázek neopakuje; logo DataTimes.cz (kolečko + nápis) ale musí být na každém obrázku kvůli screenshotům – generátor
+  ho dává vpravo dole (`web.bezLoga` jen výjimečně). Výchozí: legenda v řádku dole bez tmavého podkladu (halo dělalo na
+  zářích „divný podkres“), motiv se sám zvětší do plochy nad ní. Kulatý nebo vysoký motiv (slunečnice, medaile, mřížka
+  postav, SPD): `web: { legendaRadek: false, legendaXY: [960, 420], legendaSirka: 470 }` – legenda vpravo, motiv na celou
+  výšku vlevo. Graf s drobnými popisky (genocida) potřebuje vlastní webovou vrstvu (`FORMATY.web` v `motiv.cjs`
+  s větším písmem a osou) a `web.celaPlocha`. Záře jen pro web: `web.barvy` (poslankyně: úhlopříčka zleva zdola).
+  Konfigurace bez `motiv.soubory` (motiv přímo v `motiv.svg`) bere pro web vrstvu homepage. Chybí-li `motiv-*.svg`
+  (nejsou v gitu), nejdřív `node motiv.cjs` ve složce `_cover_pipeline`.
+- *11. 12. 2026 – Pozor na výchozí OG u starších článků.* Kdo přerenderuje celou sadu staršího článku, který spoléhal na
+  tehdejší výchozí „čtverec s ušima“, dostane široké OG – u genocidy by usekl graf. Před uložením porovnej OG s
+  publikovaným; když nesedí, dej do konfigurace `og: 'ucha'` (publikovaný vzhled zůstane). Změna konfigurace kvůli webu
+  zneplatní razítko všech formátů – přerenderovat je a ověřit, že se liší jen o šum renderu.
 - *11. 12. 2026 – Bezpečný čtverec OG zrušen, legenda webu v řádku.* Kateřina: titulek natlačený do středního čtverce
   (pět řádků, prázdné boky) kazil široký náhled na Facebooku, X a Bluesky kvůli ořezu ve WhatsAppu a Signalu – OG
   je teď přes celou šířku (FORMATY.og box x 70–1130, „uši“ jen na `og: 'ucha'`, legenda pod textem i bez
