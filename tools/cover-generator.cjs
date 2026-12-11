@@ -397,6 +397,8 @@ ${text}${ucha ? '</div>' : ''}`;
   .jemny{text-shadow:0 0 .3em ${NAVY},0 0 .1em ${NAVY},0 1px 2px ${NAVY}}
   .halo{isolation:isolate}
   .halo::before{content:'';position:absolute;inset:-.45em -.7em;background:${b.halo ?? NAVY};opacity:.9;filter:blur(16px);border-radius:1em;z-index:-1}
+  /* zalomená položka legendy: další řádek pod textem, ne pod tečkou (11. 12. 2026) */
+  .leg > div{padding-left:1em;text-indent:-1em}
   .leg i{display:inline-block;width:${(f.leg ?? 26) * 0.6}px;height:${(f.leg ?? 26) * 0.6}px;border-radius:50%;margin-right:${(f.leg ?? 26) * 0.4}px}
   .logo{display:flex;align-items:center;gap:${f.logo * 0.3}px;font-family:'IBM Plex Serif',Georgia,serif;font-weight:700;font-size:${f.logo}px;text-shadow:0 1px 6px rgba(0,0,0,.4)}
   .logo svg{width:${f.logo * 1.5}px;height:${f.logo * 1.5}px}
