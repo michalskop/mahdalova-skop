@@ -12,7 +12,7 @@ module.exports = {
   // záře brand.9 × brandNavy.8, podtitulek brandNavy.1
   barvy: { glowA: '#8b0e2b', glowB: '#272a59', kick: '#f8f6f0', sub: '#d2d8e9', stitek: '#de1743' },
   logo: 'vlevo',
-  format: { homepage: { t: 80 }, story: { t: 80 } }, // story: stejné zalomení titulku jako ostatní formáty
+  format: { homepage: { t: 70 }, square: { t: 74 }, instagram: { t: 76 }, story: { t: 76 } }, // story: stejné zalomení titulku jako ostatní formáty
   // web náhled: mapa s okolím přes celou plochu (bez automatického zmenšení), legenda vlevo přes moře, zalomená
   web: { celaPlocha: true, legendaXY: [70, 300], legenda: [['#ff1a4a', 'nelegální osady (outposty)<br>od roku 2023'], ['#7889be', 'starší outposty'], ['#bcc4df', 'izraelská města a obce,<br>podle mezinárodního<br>práva nelegální;<br>plocha = počet obyvatel']] },
   motiv: { typ: 'svg', opacityOg: 1, soubory: Object.fromEntries(['homepage', 'og', 'square', 'instagram', 'story', 'web'].map((k) => [k, soubor(k)])) },

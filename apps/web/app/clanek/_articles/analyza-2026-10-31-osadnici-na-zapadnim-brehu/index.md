@@ -10,7 +10,7 @@ ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-square.png"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-instagram.png"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-31-osadnici-na-zapadnim-brehu/cover-story.png"
-coverTitulek: "Osadníci zakládají<br>nelegální osady<br>nejrychleji za 30 let"
+coverTitulek: "Nelegální osady<br>na okupovaném<br>Západním břehu přibývají<br>nejrychleji za 30 let"
 coverPodtitulek: "Palestinský stát nechce ani Netanjahu,<br>ani jeho vyzyvatel Eisenkot"
 filter: ["analýza"]
 tags: ["Izrael-Palestina", "Západní břeh", "osady", "osadníci", "Izrael", "Palestina", "izraelské volby 2026", "Benjamin Netanjahu", "Gadi Eisenkot", "OSN", "Blízký východ"]
