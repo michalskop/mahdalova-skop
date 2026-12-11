@@ -131,12 +131,13 @@ export default function TopVox({ articles, topics, newsletterUrl }: { articles: 
               </div>
               {side.map((a, i) => (
                 <div key={a.slug} className={`${s.sideItem} ${s.item}`} data-polozka="" hidden={i >= ZAKLAD_DALSICH} data-navic={i >= ZAKLAD_DALSICH ? '' : undefined}>
-                  {/* štítek; v širokém boxu (tablet) vedle něj i autoři | datum | ⏱ min */}
+                  {/* nejdřív titulek, pod ním štítek, autoři a datum (Kateřina 11. 12. 2026);
+                      délka čtení jen v širokém boxu (tablet) */}
+                  <Title a={a} />
                   <div className={s.sideRadek}>
                     <Tema a={a} />
                     <MetaRadek a={a} className={s.sideMeta} />
                   </div>
-                  <Title a={a} />
                 </div>
               ))}
               <DoplneniDalsich />

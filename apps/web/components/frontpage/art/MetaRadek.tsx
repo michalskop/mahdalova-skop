@@ -34,7 +34,7 @@ export default function MetaRadek({ a, className }: { a: Pick<Article, 'author' 
         </span>
       ) : null}
       {a.date ? <span className={styles.datum}>{formatDatum(a.date)}</span> : null}
-      {a.readingTime ? <span className={styles.time}><Clock />{a.readingTime}&nbsp;min</span> : null}
+      {a.readingTime ? <span className={styles.time} data-cas=""><Clock />{a.readingTime}&nbsp;min</span> : null}
     </span>
   );
 }

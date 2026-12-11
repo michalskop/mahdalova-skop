@@ -14,7 +14,7 @@ const OSADA = '#bcc4df', NOVY = '#ff1a4a', STARY = '#7889be', OBRYS = '#d2d8e9',
 // [šířka, výška, box mapy [x0, y0, x1, y1], poloměr největší osady, poloměr outpostu]
 const FORMATY = {
   homepage: [1500, 1200, [780, 110, 1470, 1170], 34, 6.5],
-  og: [1200, 630, [760, 20, 1180, 610], 18, 3.6],
+  og: [1200, 630, [820, 20, 1180, 610], 18, 3.6],
   square: [1080, 1080, [600, 60, 1060, 1050], 30, 5.6],
   instagram: [1080, 1350, [590, 110, 1060, 1260], 32, 5.8],
   story: [1080, 1920, [130, 20, 1080, 1900], 50, 8.5],
@@ -25,7 +25,7 @@ const FORMATY = {
 // zeměkoule: [střed x, střed y, poloměr, ohyb šipky (+ doleva / − doprava vzhledem ke směru od mapy)]
 const GLOBUS = {
   homepage: [610, 955, 88, 0.35],
-  og: [155, 470, 95, -0.45],
+  og: [690, 548, 52, -0.35],
   square: [455, 905, 80, 0.35],
   instagram: [460, 1150, 88, 0.35],
   story: [905, 1560, 115, -0.4],
@@ -103,7 +103,7 @@ console.log('motiv hotový:', osady.length, 'osad,', outposty.length, 'outpostů
 function webMotiv() {
   const okoli = JSON.parse(fs.readFileSync(path.join(__dirname, 'okoli.json'), 'utf8'));
   const W = 1500, H = 1200, rMax = 34, rOut = 6.5;
-  const LON0 = 33.84, LAT1 = 32.72, sc = 790; // px na stupeň šířky
+  const LON0 = 33.65, LAT1 = 32.70, sc = 700; // dole volný pruh pro legendu v řádku; // px na stupeň šířky
   const P = (lo, la) => [(lo - LON0) * kx * sc, (LAT1 - la) * sc];
   const f = (v) => v.toFixed(1);
   const cesta = (ring) => ring.map(([lo, la], i) => { const [x, y] = P(lo, la); return `${i ? 'L' : 'M'}${f(x)},${f(y)}`; }).join('') + 'Z';

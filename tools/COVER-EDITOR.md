@@ -38,7 +38,7 @@ okraje smí přesahovat jen dekorace (mapa, fotka).
 | Soubor | Rozměry | Kde se použije | Bezpečná zóna (text, logo) |
 | --- | --- | --- | --- |
 | cover-homepage | 1500 × 1200 (5:4) | `homepageImage` + `coverImage`: všechny karty webu | x 180–1320, y 120–1080; **oblast x ≥ 950, y ≤ 280 prázdná** (štítek rubriky, delší až od x ≈ 760); text začíná na x 180 / y 120, logo pravý dolní roh zóny |
-| cover-og (JPEG, **do 300 kB** – větší WhatsApp nenačte) | 1200 × 630 | `ogImage`: odkaz na Facebooku, X, LinkedInu, Bluesky, WhatsAppu | **střední čtverec** 630 × 630 (WhatsApp a messengery ořezávají na čtverec); velké písmo, náhled na WhatsAppu má ~100 px |
+| cover-og (JPEG, **do 300 kB** – větší WhatsApp nenačte) | 1200 × 630 | `ogImage`: odkaz na Facebooku, X, LinkedInu, Bluesky, WhatsAppu | **celá šířka** (od 11. 12. 2026): text vlevo od x 70, motiv vpravo, okraj 48 px nahoře a dole; velké písmo, titulek na 2–3 řádky |
 | cover-square | 1080 × 1080 | `squareImage`: ruční sdílení obrázku (Bluesky, WhatsApp) | okraj 70 px |
 | cover-instagram | 1080 × 1350 (4:5) | Instagram feed (nahrává se ručně) | nic důležitého v horních a dolních 80 px (mřížka profilu ořízne na 3:4) |
 | cover-story | 1080 × 1920 (9:16) | Instagram stories (nahrává se ručně) | horních 250 px a dolních 340 px překrývá rozhraní aplikace |
@@ -48,8 +48,8 @@ dřív se postranní karty ořezávaly až na čtverec, proto mají starší cov
 Bolsonaro). Na každou kartu web vkládá vpravo nahoře štítek rubriky: v malých kartách (boční 230 px,
 mobilní seznam) zakryje na coveru oblast x ≥ 950, y ≤ 280. Ikony a odznaky coveru patří pod ni.
 Stejné kotvy (text od x 180 / y 120, logo vpravo dole) drží covery v řadě vedle sebe zarovnané. Odkaz na síti vždy přebírá jeden `ogImage`; web nepozná, kam se sdílí
-(statický web na Cloudflare Pages), proto drží OG všechny texty a logo ve středním čtverci 630 s vůlí 35 px
-(x 320–880). Jak OG skládat, říká kapitola *Kompozice podle formátu* níže.
+(statický web na Cloudflare Pages), OG se skládá pro Facebook, X, Bluesky a LinkedIn, které ukazují celý obdélník.
+Bezpečný střední čtverec pro WhatsApp a Signal je od 11. 12. 2026 zrušený (Kateřina). Jak OG skládat, říká kapitola *Kompozice podle formátu* níže.
 
 **Písma (tvrdé pravidlo, od 12. 10. 2026):** patkový IBM Plex Serif Bold jen titulek a nápis loga „DataTimes.cz“;
 všechno ostatní (štítek, nadtitulek, podtitulek, legenda, nápisy v ikonách) IBM Plex Sans.
@@ -144,18 +144,22 @@ ani zmenšenina jedné šablony. Kompozice se řídí motivem konkrétního čl�
 | Formát | Jak skládat |
 | --- | --- |
 | **homepage** 1500×1200 | text vlevo od x 180, motiv vpravo a velký, logo dole, pravý horní roh (x ≥ 950, y ≤ 280) prázdný pro štítek rubriky |
-| **OG** 1200×630 | motiv uprostřed nebo blízko středu, texty jako bloky kolem něj, všechny v bezpečném čtverci x 320–880, y 48–584 (střední čtverec 285–915 s vůlí 35 px); motiv smí přesahovat do boků i za okraj čtverce |
+| **OG** 1200×630 | přes celou šířku: text vlevo od x 70 (zóna x 70–1130, y 48–584), titulek na 2–3 řádky, motiv vpravo nebo kolem textu tak, aby nesl sdělení; žádný bezpečný čtverec |
 | **čtverec** 1080×1080 | text nahoře, motiv dole a velký, okraj 70 px |
 | **Instagram** 1080×1350 | jako čtverec, motiv využije výšku; nic důležitého v horních a dolních 80 px (mřížka profilu 3:4) |
 | **story** 1080×1920 | text → motiv → logo pod sebou, obsah mezi horními 250 a dolními 340 px, žádný prázdný pás |
 
 **OG podrobněji** (nejvíc chyb jsme dělali tady):
-- WhatsApp, Signal a Messenger ukážou jen střední čtverec 630×630 (x 285–915), Facebook, X a LinkedIn celou šířku.
-  Obojí musí fungovat: ve čtverci celý text a logo a rozpoznatelný motiv, na šířku plná kompozice bez prázdných boků.
+- **Bezpečný čtverec zrušen (11. 12. 2026, Kateřina).** WhatsApp, Signal a Messenger ořezávají náhled na střední
+  čtverec, ale kvůli nim jsme titulek tlačili do úzkého sloupce na pět řádků a široký náhled na Facebooku, X
+  a Bluesky vypadal hůř. Teď platí plná šířka: titulek vlevo na 2–3 řádky (`pro: { og: { titulek } }` s vlastním
+  zalomením, stejná slova jako `coverTitulek`), motiv vpravo. Ořez v messengerech bereme – pod náhledem stejně
+  stojí titulek článku jako text. Vzor: osadníci (`analyza-2026-10-31-osadnici-na-zapadnim-brehu`).
 - **Nevycentrovat text přes motiv.** Text uprostřed přes ztlumenou mapu (Miliarda za volby, větrníky) a motiv
   rozdělený do krajů (dva disky slunečnice na okrajích) nefungovaly: motiv ztratil sdělení, data nebyla vidět.
 - **Ani zmenšený čtverec s prázdnými boky** („čtverec s ušima“) není cíl: motiv je malý a boky nic nenesou.
-  Zůstává jako nouzové výchozí chování generátoru, když článek vlastní rozvržení OG nemá.
+  Generátor ho od 11. 12. 2026 dělá jen na výslovné `og: 'ucha'`; výchozí je široké OG. Starší covery zůstávají,
+  jak jsou; při přegenerování starého článku OG vždy zkontroluj očima (box se posunul z x 285 na x 70).
 - **Rozložení podle motivu**, vzory z 29. 10. 2026 (Kateřina: „zatím nejlepší výsledek“):
   - *Miliarda za volby* (`volby-cr-2026-10-21-kolik-stoji-volby`): mapa ČR přes střed, titulek vlevo nahoře nad
     Krušnými horami, podtitulek vpravo nahoře, logo vlevo dole pod Šumavou. Mapa je podkres, okraj republiky
@@ -265,6 +269,13 @@ na oko zbývá motiv, sdělení a celkový dojem:
 
 **Ponaučení z oprav (zapisovat sem, ať se chyby neopakují; co platí obecně, přenést do kapitoly *Kompozice podle
 formátu*):**
+- *11. 12. 2026 – Bezpečný čtverec OG zrušen, legenda webu v řádku.* Kateřina: titulek natlačený do středního čtverce
+  (pět řádků, prázdné boky) kazil široký náhled na Facebooku, X a Bluesky kvůli ořezu ve WhatsAppu a Signalu – OG
+  je teď přes celou šířku (FORMATY.og box x 70–1130, „uši“ jen na `og: 'ucha'`, legenda pod textem i bez
+  `legendaOg`). Webový formát je naležato, šířku využít: `web: { legendaRadek: true, legendaXY, legendaSirka,
+  legendaPismo }` dá položky legendy vedle sebe; motiv pak zmenšit tak, aby dole zbyl pruh (osadníci: mapa
+  sc 700, legenda 34 px ve dvou řádcích). Jedna dlouhá položka legendy se nedělí do dvou položek (mezera mezi nimi
+  vypadá jako chyba); radši menší písmo nebo širší pruh.
 - *11. 12. 2026 – Webový náhled `cover-web.png` (formát `web`, 1500 × 1200) a OG uložené pod špatným jménem.* Kateřina: obrázky na webu (karty na homepage, v rubrikách, štítcích) mají být jen vizualizace bez titulku a loga, s legendou, aby dodávaly informaci, a mají vyplnit plochu. Generátor proto má formát `web` (`bezTextu`): motiv se změří a sám zvětší do největší volné plochy, legenda zůstává (`c.web.legenda` = zalomená verze, `c.web.legendaXY` = poloha, `c.web.celaPlocha` = motiv bez zmenšení, když motiv kreslí přes celý formát). Úzký tvar bez okolí (Západní břeh) v malé kartě nepoznáš („vypadá jako embryo“): u map přidat tlumené okolí s popisky (sousední státy z Natural Earth, výřez v `okoli.json`), ne zeměkouli se šipkou. Legenda musí říkat, co čtenář vidí: velká kolečka osad jsou města, proto „izraelská města a obce“, ne „osady“. Při té práci vyšla najevo chyba: OG „čtverec s ušima“ se ukládalo jako `cover-square.png` a čtverec ho hned přepsal, takže `cover-og.jpg` se neobnovil. Název souboru se teď bere vždy z vlastního formátu; u coverů vyrenderovaných mezi 28. 10. a 11. 12. 2026 s výchozím OG zkontrolovat, že `cover-og.jpg` odpovídá aktuálnímu textu.
 - *10. 12. 2026 – Poslankyně ve Sněmovně: zvýraznění slov v podtitulku.* Kateřina chtěla „hluk v sále“ zvýraznit decentně. Funguje tenké podtržení v barvě motivu: ve frontmatteru `coverPodtitulek` obalit slova do `<span class="podtrzeni">…</span>` (barva přes `--zvyr`, výchozí #f76800). Nízký podkres (marker) pod písmem vypadal na tmavém pozadí ošklivě, proto ho generátor nemá. Razítko i kontrola textu značky ignorují.
 - *7. 12. 2026 – Profily: roztřepený spodek bysty a story.* Kateřina: roztřepení ramen a hrudníku je „strašně ošklivý“ a moc nápadné. Kresba se proto v `tools/profil-cover.cjs` → `kresba()` od hrudníku dolů rozpouští do pozadí (svislá maska `ZTRACENI` 0,64–0,97 strany kresby × eliptická maska, která ztlumí i konce ramen; obličej zůstává plně viditelný). Story 9:16 má vlastní rozvržení: nahoře štítek, pod ním portrét přes celou šíři (`KRESBA_STORY`), do jeho rozpuštěného spodku velké jméno (108 px), pod ním příběh a logo; vše v bezpečné zóně 250–1580 px. Staré `uprava.story` se u kreseb už neuplatní (doladění story jde přes `upravaStory`, `storyNahore: false` vrátí staré rozvržení). Strana textu: hlava i oči zleva doprava → text vpravo; když se rozchází pohled a natočení těla, rozhoduje dominantní natočení těla (Pellegrini). Přegenerováno všech 42 kreslených profilů.

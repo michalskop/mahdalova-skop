@@ -5,9 +5,9 @@
 //   logo DataTimes.cz  donut + IBM Plex Serif Bold, vpravo dole v bezpečné zóně
 // Kotvy homepage 1500×1200: text od x 180 / y 120, logo pravý dolní roh zóny (1320, 1080),
 // oblast x ≥ 950, y ≤ 280 prázdná (štítek rubriky v malých kartách webu); ikona coveru až pod ní.
-// OG 1200×630: titulek a logo ve středním čtverci 630×630 (WhatsApp, Bluesky a Messenger ořezávají). Od 26. 10. 2026
-// (Kateřina) je výchozí OG „čtverec s ušima“ (html(…, { ucha: true }) níže); FORMATY.og platí jen pro vlastní široké rozvržení
-// (c.format.og nebo c.og = 'siroky'): text vlevo od x 285, logo pod ním, motiv vpravo; c.format.og.stred = true vystředí.
+// OG 1200×630: od 11. 12. 2026 (Kateřina) přes celou šířku – text vlevo od x 70, logo pod ním, motiv vpravo;
+// bezpečný střední čtverec pro WhatsApp je zrušený. „Čtverec s ušima“ (html(…, { ucha: true })) jen na c.og = 'ucha';
+// c.format.og.stred = true vystředí.
 // Barvy jen přesně ze závazné palety (packages/ui/DESIGN.md → Full palette).
 //
 // node tools/cover-generator.cjs <cesta ke cover.config.cjs> [formát…]
@@ -26,7 +26,7 @@ const NAVY = '#101432'; // brandNavy.9
 // i nejdelší štítek série (VOLEBNÍ KALKULAČKA • KOMUNÁLNÍ A SENÁTNÍ VOLBY 2026) vešel na jeden řádek ve stejné velikosti; t/sub/kick/logo = velikosti písma; stred = vše na střed (OG)
 const FORMATY = {
   homepage: { soubor: 'cover-homepage.png', w: 1500, h: 1200, box: [180, 120, 1320, 1080], mapa: [60, 400, 1480, 1150], ikona: [1280, 480, 150], t: 100, sub: 38, kick: 20, leg: 27, logo: 44 },
-  og: { soubor: 'cover-og.jpg', w: 1200, h: 630, box: [285, 48, 880, 584], mapa: [0, 0, 1200, 630], ikona: [1150, 48, 80], t: 58, sub: 23, kick: 15, leg: 19, logo: 28, og: true },
+  og: { soubor: 'cover-og.jpg', w: 1200, h: 630, box: [70, 48, 1130, 584], mapa: [0, 0, 1200, 630], ikona: [1150, 48, 80], t: 58, sub: 23, kick: 15, leg: 19, logo: 28, og: true },
   square: { soubor: 'cover-square.png', w: 1080, h: 1080, box: [70, 70, 1010, 1010], mapa: [20, 470, 1070, 1050], ikona: [970, 80, 125], t: 88, sub: 34, kick: 24, leg: 24, logo: 40 },
   instagram: { soubor: 'cover-instagram.png', w: 1080, h: 1350, box: [70, 110, 1010, 1240], mapa: [20, 560, 1070, 1260], ikona: [970, 120, 125], t: 92, sub: 36, kick: 24, leg: 24, logo: 40 },
   // web = náhled jen pro web (karty na homepage, v rubrikách, štítcích, Výběru…; od 10. 12. 2026, Kateřina): 5 : 4 jako
@@ -320,7 +320,7 @@ function html(c0, klic, { ucha = false } = {}) {
   const legDole = (logoPod ? h - by1 + 2 * (f.leg ?? 26) * 1.6 : h - by1) + (f.legNahoru ?? 0) * (f.leg ?? 26) * 1.6;
   // c.legendaPodTextem: legenda v toku textu pod podtitulkem (karty, kde dolní roh zabírá motiv)
   // c.legendaOg: legenda pod textem i v širokém OG (vyplní místo mezi podtitulkem a logem, motiv je vpravo)
-  const legTok = c.legenda && !f.stred && (f.og ? c.legendaOg : c.legendaPodTextem) ? `<div class="leg" style="position:static;margin-top:${f.t * 0.25}px">${c.legenda.map(([b, t]) => `<div>${b ? `<i style="background:${b};box-shadow:0 0 0 2px #f8f6f0"></i>` : ''}${t}</div>`).join('')}</div>` : '';
+  const legTok = c.legenda && !f.stred && (f.og ? c.legendaOg ?? c.legendaPodTextem : c.legendaPodTextem) ? `<div class="leg" style="position:static;margin-top:${f.t * 0.25}px">${c.legenda.map(([b, t]) => `<div>${b ? `<i style="background:${b};box-shadow:0 0 0 2px #f8f6f0"></i>` : ''}${t}</div>`).join('')}</div>` : '';
   const leg = c.legenda && !c.legendaPodTextem && !f.stred && !f.og ? `<div class="leg halo" style="${rohLeg};bottom:${legDole}px">${c.legenda.map(([b, t]) => logoVlevo ? `<div>${t}${b ? `<i style="background:${b};margin:0 0 0 .4em"></i>` : ''}</div>` : `<div>${b ? `<i style="background:${b}"></i>` : ''}${t}</div>`).join('')}</div>` : '';
   // c.rozlozeni = { og: [{ prvky: ['kicker', 'titulek'], x, y, vpravo?, dole? }, …] } – textové bloky volně kolem motivu
   // (Kateřina 28. 10.: u OG motiv doprostřed, texty okolo, vše v bezpečném středním čtverci x 285–915). x, y = roh bloku:
@@ -359,7 +359,11 @@ function html(c0, klic, { ucha = false } = {}) {
   // c.web = { celaPlocha: true, legendaXY: [x, y], legenda: [[barva, text], …] } – motiv přes celou plochu bez zmenšení,
   // legenda na zadaném místě (levý horní roh bloku), případně s textem zalomeným pro web
   const legW = c.web?.legenda ?? c.legenda;
-  const webLeg = legW && !c.bezLegendyNaWebu ? `<div id="webLegenda" class="leg halo" style="${c.web?.legendaXY ? `left:${c.web.legendaXY[0]}px;top:${c.web.legendaXY[1]}px` : `left:${bx0}px;bottom:${h - by1}px`}">${legW.map(([bb, t]) => `<div style="padding-left:1em;text-indent:-1em;line-height:1.25;margin:.35em 0">${bb && bb !== 'transparent' ? `<i style="background:${bb};box-shadow:0 0 0 2px #f8f6f0;margin-right:.4em"></i>` : ''}${t}</div>`).join('')}</div>` : '';
+  // c.web.legendaRadek = true: položky legendy vedle sebe (zalomí se, až když se nevejdou) – web je naležato, šířku využít
+  // (Kateřina 11. 12. 2026); c.web.legendaSirka = max. šířka legendy v px (výchozí do pravého okraje zóny),
+  // c.web.legendaPismo = velikost písma legendy v px (výchozí f.leg = 46)
+  const radek = c.web?.legendaRadek, legX = c.web?.legendaXY?.[0] ?? bx0;
+  const webLeg = legW && !c.bezLegendyNaWebu ? `<div id="webLegenda" class="leg halo" style="${c.web?.legendaXY ? `left:${c.web.legendaXY[0]}px;top:${c.web.legendaXY[1]}px` : `left:${bx0}px;bottom:${h - by1}px`}${radek ? `;display:flex;flex-wrap:wrap;column-gap:1.3em;max-width:${c.web.legendaSirka ?? bx1 - legX}px` : ''}${c.web?.legendaPismo ? `;font-size:${c.web.legendaPismo}px` : ''}">${legW.map(([bb, t]) => `<div style="padding-left:1em;text-indent:-1em;line-height:1.25;margin:.35em 0">${bb && bb !== 'transparent' ? `<i style="background:${bb};box-shadow:0 0 0 2px #f8f6f0;margin-right:.4em"></i>` : ''}${t}</div>`).join('')}</div>` : '';
   const telo = f.bezTextu
     ? `<div id="webMotiv" style="position:absolute;left:0;top:0;width:${w}px;height:${h}px;transform-origin:0 0">${motiv}${c.znak ? znak(c, f, klic) : ''}</div>${webLeg}`
     : `${ucha ? '<div class="ctverec">' : ''}${motiv}${c.znak ? znak(c, f, klic) : ''}${scrim}${ogScrim}${ikona}
@@ -752,7 +756,7 @@ if (require.main === module) (async () => {
   let chybCelkem = 0;
   for (const klic of Object.keys(FORMATY).filter((k) => !jen.length || jen.includes(k))) {
     const f = FORMATY[klic];
-    const ucha = klic === 'og' && !c.format?.og && c.og !== 'siroky';
+    const ucha = klic === 'og' && c.og === 'ucha';
     const page = ucha ? await vykresli(browser, c, 'square', { ucha: true }) : await vykresli(browser, c, klic);
     // 2. rozvrh a kontrola kompozice před uložením (OG „čtverec s ušima“ nese obsah čtverce – zóny čtverce)
     const kf = ucha ? { ...FORMATY.square, ...(c.format?.square ?? {}) } : { ...f, ...(c.format?.[klic] ?? {}) };

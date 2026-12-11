@@ -86,8 +86,8 @@ Než začneš, přečti a dodržuj:
    - KOTVY, aby covery lícovaly v řadě vedle sebe: text začíná vždy na x 180, y 120 (zrcadlově končí na x 1320,
      když je motiv vlevo); logo DataTimes.cz vždy pravý dolní roh zóny (pravý okraj 1320, spodek 1080).
      Žádné vlastní odsazení „pro jistotu“ – karty webu drží přesně 5:4, nic víc se neořezává.
-   - cover-og.jpg 1200×630: titulek a logo ve STŘEDNÍM ČTVERCI 630×630 (WhatsApp, Bluesky, Messenger ho ořízne),
-     motiv může vyplnit kraje; velké písmo (náhled na WhatsAppu má ~100 px); JPEG do 300 kB
+   - cover-og.jpg 1200×630: přes celou šířku (bezpečný čtverec zrušen 11. 12. 2026), text vlevo od x 70 na 2–3 řádky,
+     motiv vpravo; velké písmo (náhled na WhatsAppu má ~100 px); JPEG do 300 kB
    - cover-square.png 1080×1080, cover-instagram.png 1080×1350 (nic důležitého v horních/dolních 80 px),
      cover-story.png 1080×1920 (horních 250 a dolních 340 px volných)
    - logo DataTimes.cz vpravo dole podle NAVOD_LOGO_NA_COVER.md, jen jednou
