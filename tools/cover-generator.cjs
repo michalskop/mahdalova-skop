@@ -29,6 +29,10 @@ const FORMATY = {
   og: { soubor: 'cover-og.jpg', w: 1200, h: 630, box: [285, 48, 880, 584], mapa: [0, 0, 1200, 630], ikona: [1150, 48, 80], t: 58, sub: 23, kick: 15, leg: 19, logo: 28, og: true },
   square: { soubor: 'cover-square.png', w: 1080, h: 1080, box: [70, 70, 1010, 1010], mapa: [20, 470, 1070, 1050], ikona: [970, 80, 125], t: 88, sub: 34, kick: 24, leg: 24, logo: 40 },
   instagram: { soubor: 'cover-instagram.png', w: 1080, h: 1350, box: [70, 110, 1010, 1240], mapa: [20, 560, 1070, 1260], ikona: [970, 120, 125], t: 92, sub: 36, kick: 24, leg: 24, logo: 40 },
+  // web = náhled jen pro web (karty na homepage, v rubrikách, štítcích, Výběru…; od 10. 12. 2026, Kateřina): 5 : 4 jako
+  // homepage, ale BEZ textu a loga – jen motiv (vizualizace), zvětšený a vystředěný do zóny box. Na sítě nejde (ty berou
+  // ogImage). SVG motiv bere motiv.soubory.web, jinak motiv-homepage.svg, a sám ho ořízne na obsah a vystředí.
+  web: { soubor: 'cover-web.png', w: 1500, h: 1200, box: [110, 90, 1390, 1110], mapa: [110, 90, 1390, 1110], ikona: null, t: 100, sub: 38, kick: 20, leg: 46, logo: 44, bezTextu: true },
   story: { soubor: 'cover-story.png', w: 1080, h: 1920, box: [80, 260, 1000, 1570], mapa: [0, 860, 1080, 1580], ikona: [960, 280, 135], t: 104, sub: 40, kick: 24, leg: 26, logo: 44 },
 };
 
@@ -70,7 +74,7 @@ function tecky(c, f) {
 
 function obrazek(c, f, klic) {
   const m = c.motiv;
-  const [x, y, h] = m.pozice[klic];
+  const [x, y, h] = m.pozice[klic] ?? (f.bezTextu ? [0, f.box[1], f.box[3] - f.box[1]] : undefined);
   const op = f.stred || f.og ? m.opacityOg ?? 0.45 : 1;
   return `<img class="vrstva-motiv" src="${dataUri(m.src)}" style="position:absolute;left:${x}px;top:${y}px;height:${h}px;mix-blend-mode:screen;opacity:${op};filter:brightness(${m.jas ?? 0.75})">`;
 }
@@ -81,7 +85,7 @@ function obrazek(c, f, klic) {
 function svgVrstva(c, f, klic) {
   const m = c.motiv;
   const op = f.stred || f.og ? m.opacityOg ?? 1 : 1;
-  const svg = m.svg?.[klic] ?? fs.readFileSync(m.soubory[klic], 'utf8');
+  const svg = m.svg?.[klic] ?? fs.readFileSync(m.soubory[klic] ?? (f.bezTextu ? m.soubory.homepage : undefined), 'utf8');
   return `<div id="motiv" class="vrstva-motiv" style="position:absolute;left:0;top:0;width:${f.w}px;height:${f.h}px;opacity:${op}">${svg}</div>`;
 }
 
@@ -350,6 +354,16 @@ function html(c0, klic, { ucha = false } = {}) {
        ${leg}
        <div class="halo${logoNahore ? ' logo-nahore' : ''}" style="position:absolute;${logoNahore ? `right:${w - bx1}px;top:${(by0 - (f.logo * 1.5 - f.kick * 1.3) / 2).toFixed(1)}px` : `${rohLogo};bottom:${h - by1}px`}">${logo}</div>`;
   const b = c.barvy;
+  // web (bezTextu): jen pozadí a motiv; motiv obalí #webMotiv, který prizpusobMotiv() po načtení zvětší a vystředí
+  // Legenda zůstává (Kateřina: obrázek má na webu dodávat informaci): větší písmo, levý dolní roh, motiv se vejde nad ni.
+  // c.web = { celaPlocha: true, legendaXY: [x, y], legenda: [[barva, text], …] } – motiv přes celou plochu bez zmenšení,
+  // legenda na zadaném místě (levý horní roh bloku), případně s textem zalomeným pro web
+  const legW = c.web?.legenda ?? c.legenda;
+  const webLeg = legW && !c.bezLegendyNaWebu ? `<div id="webLegenda" class="leg halo" style="${c.web?.legendaXY ? `left:${c.web.legendaXY[0]}px;top:${c.web.legendaXY[1]}px` : `left:${bx0}px;bottom:${h - by1}px`}">${legW.map(([bb, t]) => `<div style="padding-left:1em;text-indent:-1em;line-height:1.25;margin:.35em 0">${bb && bb !== 'transparent' ? `<i style="background:${bb};box-shadow:0 0 0 2px #f8f6f0;margin-right:.4em"></i>` : ''}${t}</div>`).join('')}</div>` : '';
+  const telo = f.bezTextu
+    ? `<div id="webMotiv" style="position:absolute;left:0;top:0;width:${w}px;height:${h}px;transform-origin:0 0">${motiv}${c.znak ? znak(c, f, klic) : ''}</div>${webLeg}`
+    : `${ucha ? '<div class="ctverec">' : ''}${motiv}${c.znak ? znak(c, f, klic) : ''}${scrim}${ogScrim}${ikona}
+${text}${ucha ? '</div>' : ''}`;
   return `<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@700&family=IBM+Plex+Sans:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -391,8 +405,7 @@ function html(c0, klic, { ucha = false } = {}) {
   body.skryj-motiv .vrstva-motiv{visibility:hidden}
   .stin{text-shadow:0 0 .32em ${NAVY},0 0 .12em ${NAVY},0 2px 10px rgba(0,0,0,.35)}
 </style></head><body>
-${ucha ? '<div class="ctverec">' : ''}${motiv}${c.znak ? znak(c, f, klic) : ''}${scrim}${ogScrim}${ikona}
-${text}${ucha ? '</div>' : ''}
+${telo}
 </body></html>`;
 }
 
@@ -406,6 +419,7 @@ async function upravStitek(page, klic, f) {
     const lg = document.querySelector('.logo-nahore');
     if (lg) maxW -= lg.getBoundingClientRect().width + 36;
     const el = document.querySelector('.kick');
+    if (!el) return; // web náhled bez textu
     const s0 = parseFloat(getComputedStyle(el).fontSize);
     let s = s0;
     while (el.scrollWidth > maxW && s > s0 * 0.7) { s -= 1; el.style.fontSize = `${s}px`; }
@@ -417,6 +431,62 @@ async function upravStitek(page, klic, f) {
       el.querySelector('.sep')?.after(zlom);
     }
   }, maxW);
+}
+
+// Web náhled bez textu: změří, kde motiv skutečně kreslí (průhledné okraje SVG vrstvy a slabé záře se nepočítají),
+// a #webMotiv zvětší a vystředí tak, aby obsah vyplnil zónu box. Běží ve stránce (Edge), vrací popis pro log.
+async function prizpusobMotiv({ box, max }) {
+  const obal = document.getElementById('webMotiv');
+  const W = obal.offsetWidth, H = obal.offsetHeight;
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+  const ctx = cv.getContext('2d');
+  for (const el of obal.querySelectorAll(':scope > .vrstva-motiv')) {
+    const svg = el.tagName.toLowerCase() === 'svg' ? el : el.querySelector('svg');
+    let src;
+    if (svg) {
+      const k = svg.cloneNode(true);
+      k.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+      if (!k.getAttribute('width')) { k.setAttribute('width', W); k.setAttribute('height', H); }
+      src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(k));
+    } else if (el.tagName.toLowerCase() === 'img') src = el.src;
+    if (!src) continue;
+    const img = new Image(); img.src = src;
+    await img.decode().catch(() => {});
+    const r = el.getBoundingClientRect(), op = +getComputedStyle(el).opacity || 1;
+    ctx.globalAlpha = op;
+    ctx.drawImage(img, r.left, r.top, svg ? W : r.width, svg ? H : r.height);
+  }
+  const d = ctx.getImageData(0, 0, W, H).data;
+  let x0 = W, y0 = H, x1 = -1, y1 = -1;
+  for (let y = 0; y < H; y += 2) for (let x = 0; x < W; x += 2) {
+    if (d[(y * W + x) * 4 + 3] > 90) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+  }
+  if (x1 < 0) return 'nenalezen – beze změny';
+  // Motiv má plochu co nejvíc vyplnit (Kateřina 10. 12.): zkusí se celá zóna s motivem přisazeným doprava, nahoru
+  // nebo na střed a k tomu zóny nad legendou a vpravo od ní; vyhraje největší motiv, který legendu kryje nejvýš z 12 %.
+  const [bx0, by0, bx1, by1] = box;
+  const leg = document.getElementById('webLegenda')?.getBoundingClientRect();
+  const zony = [[bx0, by0, bx1, by1, 'stred'], [bx0, by0, bx1, by1, 'vpravo'], [bx0, by0, bx1, by1, 'nahore']];
+  if (leg) zony.push([bx0, by0, bx1, leg.top - 40, 'stred'], [leg.right + 60, by0, bx1, by1, 'stred']);
+  const cw = x1 - x0, ch = y1 - y0;
+  const umisti = ([a0, b0, a1, b1, kotva]) => {
+    const sc = Math.min((a1 - a0) / cw, (b1 - b0) / ch, max);
+    const L = kotva === 'vpravo' ? a1 - cw * sc : (a0 + a1 - cw * sc) / 2;
+    const T = kotva === 'nahore' ? b0 : (b0 + b1 - ch * sc) / 2;
+    let kryje = 0;
+    if (leg) {
+      const ox = Math.max(0, Math.min(L + cw * sc, leg.right) - Math.max(L, leg.left));
+      const oy = Math.max(0, Math.min(T + ch * sc, leg.bottom) - Math.max(T, leg.top));
+      kryje = (ox * oy) / (leg.width * leg.height);
+    }
+    return { sc, L, T, kryje };
+  };
+  const moznosti = zony.map(umisti).filter((m) => m.kryje <= 0.12);
+  const best = moznosti.reduce((p, m) => (m.sc > p.sc ? m : p), moznosti[0] ?? umisti(zony[3] ?? zony[0]));
+  const s = best.sc;
+  const tx = best.L - x0 * s, ty = best.T - y0 * s;
+  obal.style.transform = `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) scale(${s.toFixed(3)})`;
+  return `obsah ${x0}–${x1} × ${y0}–${y1} px, zvětšení ${s.toFixed(2)}×`;
 }
 
 // Sdílené s tools/animation-generator.cjs (stejné pozadí, písma, štítek a logo i v animacích).
@@ -436,6 +506,10 @@ async function vykresli(browser, c, klic, { ucha = false } = {}) {
   const otaznicky = await page.evaluate(vykresliOtaznicky);
   if (otaznicky?.length) console.log(`  otazníčky (${klic}):`, otaznicky.join(' | '));
   await upravStitek(page, klic, f);
+  if (f.bezTextu && !c.web?.celaPlocha) {
+    const r = await page.evaluate(prizpusobMotiv, { box: { ...f, ...(c.format?.[klic] ?? {}) }.box, max: c.format?.[klic]?.maxZvetseni ?? 2.5 });
+    console.log(`  web: motiv ${r}`);
+  }
   return page;
 }
 
@@ -536,6 +610,7 @@ function zmerTexty({ NAZVY, vw, vh }) {
 //  - logo přes motiv: zkusí se druhý dolní roh; jinak chyba;
 //  - text mimo bezpečnou zónu, homepage roh štítku rubriky → chyba; prázdný pás ve výškovém formátu → upozornění.
 async function kontrolaKompozice(page, c, klic, f, { ucha = false } = {}) {
+  if (f.bezTextu) return { chyby: [], upozorneni: [], upravy: [], spatne: [] }; // web náhled: žádný text, který by se mohl překrývat
   const s = ucha ? 630 / 1080 : 1, dx = ucha ? 285 : 0;
   const [bx0, by0, bx1, by1] = f.box;
   const bezp = [dx + bx0 * s, by0 * s, dx + bx1 * s, by1 * s];
@@ -667,7 +742,7 @@ if (require.main === module) (async () => {
   // vstupy = konfigurace a všechny soubory, které při načtení přibrala ze své složky (motiv.cjs, data…)
   const slozka = path.dirname(cfgPath);
   const vstupySpolecne = Object.keys(require.cache).filter((p) => p.startsWith(slozka + path.sep) && fs.existsSync(p));
-  const vstupyFormatu = (klic) => [...vstupySpolecne, c.motiv?.soubory?.[klic], c.motiv?.src, c.ikona].filter((p) => p && fs.existsSync(p));
+  const vstupyFormatu = (klic) => [...vstupySpolecne, c.motiv?.soubory?.[klic] ?? (FORMATY[klic].bezTextu ? c.motiv?.soubory?.homepage : null), c.motiv?.src, FORMATY[klic].bezTextu ? null : c.ikona].filter((p) => p && fs.existsSync(p));
 
   const razitkoPath = cfgPath.replace(/\.c?js$/, '') + '.razitko.json';
   const razitko = !jinyVystup && fs.existsSync(razitkoPath) ? JSON.parse(fs.readFileSync(razitkoPath, 'utf8')) : { formaty: {} };
@@ -681,8 +756,11 @@ if (require.main === module) (async () => {
     const kf = ucha ? { ...FORMATY.square, ...(c.format?.square ?? {}) } : { ...f, ...(c.format?.[klic] ?? {}) };
     const k = await kontrolaKompozice(page, c, klic, kf, { ucha });
     // c.format.<klíč>.soubor = jiný název výstupu (fotografické covery: 'cover-homepage.jpg' → JPEG místo PNG)
-    const out = path.join(vystup, kf.soubor);
-    await page.screenshot(kf.soubor.endsWith('.jpg') ? { path: out, type: 'jpeg', quality: 88 } : { path: out });
+    // název souboru vždy podle vlastního formátu: OG „čtverec s ušima“ bere rozměry a zóny čtverce, ale ukládá se jako
+    // cover-og.jpg (do 11. 12. 2026 se omylem ukládal jako cover-square.png a čtverec ho vzápětí přepsal)
+    const nazev = c.format?.[klic]?.soubor ?? f.soubor;
+    const out = path.join(vystup, nazev);
+    await page.screenshot(nazev.endsWith('.jpg') ? { path: out, type: 'jpeg', quality: 88 } : { path: out });
     const nahled = path.join(slozka, `_kontrola-${klic}.png`);
     const maNahled = await nahledKontroly(page, k.spatne, nahled);
     await page.close();

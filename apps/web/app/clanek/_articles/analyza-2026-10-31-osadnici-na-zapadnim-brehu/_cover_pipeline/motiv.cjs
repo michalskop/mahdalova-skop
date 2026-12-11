@@ -17,7 +17,9 @@ const FORMATY = {
   og: [1200, 630, [760, 20, 1180, 610], 18, 3.6],
   square: [1080, 1080, [600, 60, 1060, 1050], 30, 5.6],
   instagram: [1080, 1350, [590, 110, 1060, 1260], 32, 5.8],
-  story: [1080, 1920, [130, 20, 1080, 1900], 50, 8.5], // mapa přes celou výšku, text ji smí překrýt
+  story: [1080, 1920, [130, 20, 1080, 1900], 50, 8.5],
+  // web náhled bez textu (10. 12. 2026): jen mapa, bez zeměkoule a šipky (v malé kartě tvořily s mapou „embryo“)
+  web: [1500, 1200, [0, 0, 0, 0], 34, 6.5], // vlastní výřez s okolím, viz webMotiv()
 };
 
 // zeměkoule: [střed x, střed y, poloměr, ohyb šipky (+ doleva / − doprava vzhledem ke směru od mapy)]
@@ -59,6 +61,7 @@ for (const [klic, [W, H, [bx0, by0, bx1, by1], rMax, rOut]] of Object.entries(FO
     return `<circle cx="${f(x)}" cy="${f(y)}" r="${(novy ? rOut : rOut * 0.8).toFixed(2)}" fill="${novy ? NOVY : STARY}" opacity="${novy ? 0.95 : 0.8}"/>`;
   }).join('');
   // zeměkoule s tečkami pevniny, Izrael a Palestina karmínově
+  if (klic === 'web') { webMotiv(); continue; }
   const [gx, gy, R, ohyb] = GLOBUS[klic];
   const rt = Math.max(1.2, R * 0.03);
   const blizko = (lo, la) => lo > 34 && lo < 36 && la > 29.4 && la < 33.4;
@@ -93,3 +96,36 @@ for (const [klic, [W, H, [bx0, by0, bx1, by1], rMax, rOut]] of Object.entries(FO
     `<path d="${d}" fill="${PLOCHA}" fill-opacity="0.55" stroke="${OBRYS}" stroke-opacity="0.55" stroke-width="${(rOut * 0.35).toFixed(1)}"/>${sOsady}${sOut}${sLok}</svg>`);
 }
 console.log('motiv hotový:', osady.length, 'osad,', outposty.length, 'outpostů,', outposty.filter((o) => o[2] >= 2023).length, 'od roku 2023');
+
+// Web náhled (cover-web, 11. 12. 2026): Západní břeh v okolí – Izrael, Gaza, Jordánsko, Egypt, Libanon tlumeně
+// (Natural Earth 1:10m, okoli.py → okoli.json), Středozemní moře = pozadí coveru. Bez zeměkoule a šipky;
+// výřez pevný, aby mapa vyplnila celých 5 : 4 a byla poznat (samotný Západní břeh v kartě působil jako „embryo“).
+function webMotiv() {
+  const okoli = JSON.parse(fs.readFileSync(path.join(__dirname, 'okoli.json'), 'utf8'));
+  const W = 1500, H = 1200, rMax = 34, rOut = 6.5;
+  const LON0 = 33.84, LAT1 = 32.72, sc = 790; // px na stupeň šířky
+  const P = (lo, la) => [(lo - LON0) * kx * sc, (LAT1 - la) * sc];
+  const f = (v) => v.toFixed(1);
+  const cesta = (ring) => ring.map(([lo, la], i) => { const [x, y] = P(lo, la); return `${i ? 'L' : 'M'}${f(x)},${f(y)}`; }).join('') + 'Z';
+  const souse = Object.values(okoli).flat().map((r) => `<path d="${cesta(r)}" fill="#2f325c" fill-opacity="0.7" stroke="#6267a3" stroke-width="2" stroke-linejoin="round"/>`).join('');
+  const wb = `<path d="${cesta(obrys)}" fill="#4c4f8e" fill-opacity="0.55" stroke="#d2d8e9" stroke-opacity="0.85" stroke-width="3"/>`;
+  const sOsady = [...osady].sort((a, b) => b[2] - a[2]).map(([lo, la, v]) => {
+    const [x, y] = P(lo, la);
+    return `<circle cx="${f(x)}" cy="${f(y)}" r="${Math.max(rOut * 0.8, Math.sqrt(v / maxPop) * rMax).toFixed(2)}" fill="${OSADA}" opacity="0.55"/>`;
+  }).join('');
+  const sOut = [...outposty].sort((a, b) => a[2] - b[2]).map(([lo, la, rok]) => {
+    const [x, y] = P(lo, la); const novy = rok >= 2023;
+    return `<circle cx="${f(x)}" cy="${f(y)}" r="${(novy ? rOut : rOut * 0.8).toFixed(2)}" fill="${novy ? NOVY : STARY}" opacity="${novy ? 0.95 : 0.8}"/>`;
+  }).join('');
+  // popisky míst: Plex Sans, tlumeně; Jeruzalém s bodem
+  const pop = (t, lo, la, o = {}) => { const [x, y] = P(lo, la); return `<text x="${f(x)}" y="${f(y)}" text-anchor="${o.kotva ?? 'middle'}" font-family="IBM Plex Sans, Arial, sans-serif" font-weight="${o.tucne ? 600 : 500}" font-size="${o.vel ?? 34}" fill="${o.barva ?? '#8f9dc9'}"${o.kurziva ? ' font-style="italic"' : ''} letter-spacing="${o.prolozeni ?? 0}">${t}</text>`; };
+  const [jx, jy] = P(35.2137, 31.7683);
+  const popisky = pop('Středozemní moře', 34.3, 32.62, { kurziva: true })
+    + pop('IZRAEL', 34.72, 31.42, { prolozeni: 5 }) + pop('JORDÁNSKO', 35.8, 31.55, { prolozeni: 5 })
+    + pop('Gaza', 34.36, 31.36, { barva: '#bcc4df' })
+    + pop('ZÁPADNÍ BŘEH', 35.32, 32.62, { tucne: true, barva: '#e9ecf4', prolozeni: 4, vel: 36 })
+    + `<circle cx="${f(jx)}" cy="${f(jy)}" r="7" fill="#f8f6f0" stroke="#101432" stroke-width="3"/>`
+    + pop('Jeruzalém', 35.2137 - 0.035, 31.7683 - 0.012, { kotva: 'end', barva: '#f8f6f0', tucne: true });
+  fs.writeFileSync(path.join(__dirname, 'motiv-web.svg'),
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${souse}${wb}${sOsady}${sOut}<g paint-order="stroke" stroke="#101432" stroke-width="8" stroke-linejoin="round">${popisky}</g></svg>`);
+}

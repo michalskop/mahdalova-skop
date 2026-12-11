@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/images/cover-homepage.png",
-      "otisk": "0006aae650dcc178",
+      "otisk": "efeabe5b78a4536f",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/cover.config.cjs": "8a1d8bb15373f43b",
+        "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/cover.config.cjs": "01070fd6fd8d209a",
         "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/motiv-homepage.svg": "8cd47e83763b85a9"
       },
       "kontrola": {
@@ -15,9 +15,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/images/cover-og.jpg",
-      "otisk": "1dc32e658531a4b7",
+      "otisk": "97af4cbce603d04b",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/cover.config.cjs": "8a1d8bb15373f43b",
+        "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/cover.config.cjs": "01070fd6fd8d209a",
         "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/motiv-og.svg": "95a46975946618b4"
       },
       "kontrola": {
@@ -28,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/images/cover-square.png",
-      "otisk": "55ccf3dc68381dc8",
+      "otisk": "2d13edb6cf006d73",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/cover.config.cjs": "8a1d8bb15373f43b",
+        "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/cover.config.cjs": "01070fd6fd8d209a",
         "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/motiv-square.svg": "7c933670cd15ac93"
       },
       "kontrola": {
@@ -41,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/images/cover-instagram.png",
-      "otisk": "e5befe094345dba5",
+      "otisk": "b8c561f2f355a3ff",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/cover.config.cjs": "8a1d8bb15373f43b",
+        "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/cover.config.cjs": "01070fd6fd8d209a",
         "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/motiv-instagram.svg": "b54d771efa098292"
       },
       "kontrola": {
@@ -54,9 +54,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/images/cover-story.png",
-      "otisk": "f27c87301e0b2626",
+      "otisk": "c3cc5c58afc82f0d",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/cover.config.cjs": "8a1d8bb15373f43b",
+        "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/cover.config.cjs": "01070fd6fd8d209a",
         "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/motiv-story.svg": "72667a58de2e48e8"
       },
       "kontrola": {
@@ -68,10 +68,23 @@
           "legenda: podklad pod textem (leží na světlé části motivu)"
         ]
       }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/images/cover-web.png",
+      "otisk": "7e2ab707eace110b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/cover.config.cjs": "01070fd6fd8d209a",
+        "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/motiv-web.svg": "63b10f07e486976c"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-11-01T00:16:26.189Z",
+  "vyrenderovano": "2026-12-11T01:29:21.444Z",
   "clanek": "apps/web/app/clanek/_articles/analyza-2026-10-31-osadnici-na-zapadnim-brehu/index.md",
   "titulekClanku": "Osadníci útočí čím dál častěji, palestinský stát nechce ani Netanjahu, ani Eisenkot",
   "texty": {
