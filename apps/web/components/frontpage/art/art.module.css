@@ -47,11 +47,11 @@
 .headStred { text-align: center; margin-bottom: 28px; }
 .headStred .heading { display: flex; align-items: center; gap: 18px; }
 .headStred .heading::before,
-.headStred .heading::after { content: ''; flex: 1; border-top: 1px solid #111111; }
+.headStred .heading::after { content: ''; flex: 1; border-top: 1px solid var(--rubrika, #111111); } /* linka v barvě rubriky (11. 12. 2026) */
 .headStred .subtitle { margin: 8px 0 0; }
 
-/* nadpisy rubrik verzálkami jako „Další články“ (Kateřina 10. 12. 2026): text i kostička v barvě
-   rubriky; po najetí se převrátí – podklad v barvě rubriky jen kolem nápisu, text a kostička béžové.
+/* nadpisy rubrik verzálkami (Kateřina 10. 12. 2026, úprava 11. 12.): text, tenký rámeček i linka v barvě
+   rubriky, bez kostičky; po najetí se převrátí – podklad v barvě rubriky, text béžový.
    Tlačítko „víc článků“ pod blokem tím odpadá: že se na nadpis dá kliknout, ukazuje právě převrácení. */
 .verzalky { font-size: 20px; font-weight: 600; letter-spacing: 0.08em; line-height: 1; text-transform: uppercase; }
 .verzalky > a,
@@ -60,12 +60,13 @@
   align-items: center;
   gap: 10px;
   padding: 8px 12px;
+  border: 1px solid var(--rubrika); /* tenký rámeček v barvě rubriky; po najetí plný podklad (Kateřina 11. 12. 2026) */
   border-radius: 4px;
   color: var(--rubrika);
   text-decoration: none;
   transition: background-color 0.15s ease, color 0.15s ease;
 }
-.verzalky .mark { width: 11px; height: 11px; border-radius: 2px; background: currentColor; transform: none; }
+.verzalky .mark { display: none; } /* kostička zrušena 11. 12. 2026 – nadpis drží rámeček */
 .verzalky > a:hover,
 .verzalky > a:focus-visible {
   background: var(--rubrika);

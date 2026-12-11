@@ -175,7 +175,7 @@
 @container dalsi (min-width: 440px) {
   .sideMeta [data-cas] { display: inline-flex !important; }
 }
-.sideItem .title { font-size: 0.95rem; line-height: 1.32; }
+.sideItem .title { font-size: 0.95rem; line-height: 1.32; text-wrap: pretty; } /* řádky do plné šířky, ne vyvážené (balance) */
 
 /* ── tablet / mobil ── */
 @media (max-width: 991.98px) {
@@ -203,6 +203,11 @@
   .side { grid-template-columns: 1fr; gap: 0; }
   .sidePravy .kp { flex: none; }
   .side .nlBox { margin-top: 16px; }
+}
+/* široký mobil / úzký tablet (jeden sloupec, 512–768 px): Slunečnice naležato podle obsahu, ne 4 : 5 –
+   na výšku by zbyla obří prázdná plocha (Kateřina 11. 12. 2026); rozvržení naležato řeší SupportPopup.module.css */
+@media (min-width: 512px) and (max-width: 767.98px) { /* 512 = karta ≥ 480 px (okraje 2 × 16), kdy SupportPopup přepne naležato */
+  .sidePravy .kp { aspect-ratio: auto; } /* .sidePravy: přebije základní .kp níž v souboru */
 }
 
 /* ── newsletter pod „Další články“: kompaktní karta v původním vínovém stylu ── */

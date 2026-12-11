@@ -143,7 +143,7 @@
   margin: 8px 0 28px;
 }
 .sectionHead::before,
-.sectionHead::after { content: ''; flex: 1; border-top: 1px solid var(--ink); }
+.sectionHead::after { content: ''; flex: 1; border-top: 1px solid var(--rubrika-linka, var(--ink)); }
 .sectionTitle {
   margin: 0;
   font-family: var(--serif);

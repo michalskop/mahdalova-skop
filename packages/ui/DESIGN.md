@@ -1251,3 +1251,16 @@ const projection = geoNaturalEarth1()
 - Mapa musí podporovat tažení myší i jedním prstem (`Pointer Events`, `touchAction: 'none'`) a mít omezený posun, aby ji uživatel nemohl zcela ztratit.
 - Převod souřadnic ukazatele počítá s `WORLD_MAP_VIEWPORT.top` a `WORLD_MAP_VIEWPORT.height`; nepoužívat rozměry celého původního SVG.
 - Projektové barvy, bubliny, popisky, tooltipy a datové vrstvy zůstávají odpovědností konkrétní vizualizace.
+
+## Homepage – poučení z faceliftu (prosinec 2026)
+
+- **Nadpisy rubrik** (`.verzalky` v `apps/web/components/frontpage/art/art.module.css`): text, tenký rámeček
+  i vodorovná linka v barvě rubriky (`--rubrika`; u Speciálů linka přes `--rubrika-linka`), bez kostičky;
+  po najetí plný podklad v barvě rubriky a béžový text (Kateřina 11. 12. 2026).
+- **Další články**: nejdřív titulek, pod ním štítek, autoři, datum; délka čtení jen v širokém boxu (tablet).
+  Titulky `text-wrap: pretty`, ne `balance` – řádek má doběhnout do plné šířky.
+- **Zakotvená Slunečnice** (výzva k podpoře, `KampanPodpora` + `.kotva` v `SupportPopup.module.css`): od šířky
+  karty 480 px naležato (text vlevo do 58 %, slunečnice vpravo, výška podle textu), užší karta 4 : 5. Popisek
+  „Zde bude další díl“ nesmí nikdy zasahovat do textu; do teček slunečnice smí, jen když zůstane čitelný.
+  Mediální dotaz v `vox.module.css` (512 px) musí sedět s kontejnerovým dotazem karty (480 px + okraje),
+  jinak se v mezeře potká krátká karta s rozvržením na výšku a popisek vleze do textu.
