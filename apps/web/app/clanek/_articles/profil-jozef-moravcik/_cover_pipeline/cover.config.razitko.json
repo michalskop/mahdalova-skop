@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-jozef-moravcik/images/cover-homepage.jpg",
-      "otisk": "35f0f0ebc8ea8af8",
+      "otisk": "6493118b7604dcbe",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "6ceda18daffbf457"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-jozef-moravcik/images/cover-og.jpg",
-      "otisk": "95bf7688d13550bb",
+      "otisk": "0afaf0c7bfe5a315",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "6ceda18daffbf457"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-jozef-moravcik/images/cover-square.jpg",
-      "otisk": "6ed4ef2641e24766",
+      "otisk": "d86d4c25f3c98f44",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "6ceda18daffbf457"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-jozef-moravcik/images/cover-instagram.jpg",
-      "otisk": "49edb5d67aa0eeac",
+      "otisk": "8cb374b50cad77fe",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "6ceda18daffbf457"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-jozef-moravcik/images/cover-story.jpg",
-      "otisk": "305211668f203c50",
+      "otisk": "f1b1c74979484950",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "6ceda18daffbf457"
       },
@@ -67,7 +67,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:33:50.344Z",
+  "vyrenderovano": "2026-12-11T14:08:31.548Z",
   "clanek": "apps/web/app/clanek/_articles/profil-jozef-moravcik/index.md",
   "titulekClanku": "Pomohl sesadit Mečiara a převzal po něm vládu. O devět měsíců později mu ji vracel zpátky",
   "texty": {

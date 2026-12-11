@@ -8,12 +8,12 @@ excerpt: "Jan Fischer se stal premiérem v dubnu 2009, protože se na něm jako 
 filter: ["kontext"]
 tags: ["profily", "Jan Fischer", "Česko", "premiéři", "úřednická vláda", "prezidentská volba", "KSČ", "jaderná energetika", "Ázerbájdžán", "lobbing"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jan-fischer/cover-homepage-v2.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jan-fischer/cover-homepage-v2.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jan-fischer/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jan-fischer/cover-square-v2.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jan-fischer/cover-instagram-v2.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jan-fischer/cover-story-v2.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jan-fischer/cover-homepage-v3.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jan-fischer/cover-homepage-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jan-fischer/cover-og-v3.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jan-fischer/cover-square-v3.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jan-fischer/cover-instagram-v3.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jan-fischer/cover-story-v3.jpg"
 ---
 
 V březnu 2020 Deník N napsal, že bývalý premiér a ministr financí Jan Fischer [radí jihokorejské firmě Korea Hydro & Nuclear Power](https://denikn.cz/301344/poradce-pro-nuklearni-angazma-fischer-pomaha-korejcum-v-miliardovem-boji-o-dukovany/) v hospodářských a politických otázkách. KHNP se tehdy ucházela o zakázku na nový jaderný blok v Dukovanech v hodnotě stovek miliard korun, o kterou soupeřilo šest zájemců. Fischer to Deníku N potvrdil větou, která začínala slovy „Pro KHNP dělám“. Jiný otevřeně dostupný zdroj, který by jeho práci pro KHNP popisoval, jsme nenašli. Vláda pak v červenci 2024 [vybrala](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2024/vlada-rozhodla-o-preferovanem-dodavateli-noveho-ja-56387) jako preferovaného dodavatele právě KHNP.

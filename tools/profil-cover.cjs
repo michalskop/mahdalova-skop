@@ -350,8 +350,9 @@ function kresba(slozka, o) {
   const strana = o.strana === 'vpravo' ? 'vpravo' : 'vlevo';
   const [pozadi, akcent] = Array.isArray(o.barva) ? o.barva : BARVY[o.barva];
   // Kresby s rovným ořezem (Kateřina 11. 12. 2026, balík „45 skic rovný ořez“): celý hrudník useknutý rovně dole,
-  // kresba stojí spodkem na dolním okraji formátu, nic se nerozpouští. Složka: proměnná KRESBY_ROVNE nebo o.kresbaRovna.
-  const rovnaCesta = o.kresbaRovna ?? (process.env.KRESBY_ROVNE ? path.join(process.env.KRESBY_ROVNE, path.basename(o.kresba)) : null);
+  // kresba stojí spodkem na dolním okraji formátu, nic se nerozpouští. Hledá se ve složce rovny-orez vedle kresby
+  // (Profily/kresby/rovny-orez/<stejné jméno>.png), jinak o.kresbaRovna nebo proměnná KRESBY_ROVNE.
+  const rovnaCesta = o.kresbaRovna ?? path.join(process.env.KRESBY_ROVNE ?? path.join(path.dirname(o.kresba), 'rovny-orez'), path.basename(o.kresba));
   const rovny = !!(rovnaCesta && fs.existsSync(rovnaCesta));
   const soubor = rovny ? rovnaCesta : o.kresba;
   const png = fs.readFileSync(soubor);
@@ -393,9 +394,9 @@ function kresba(slozka, o) {
     ];
   }
   // zatím zapínací (návrh 10. 12. 2026): o.sitotisk = true nebo proměnná prostředí SITOTISK=1
-  const sitotiskZap = o.sitotisk ?? process.env.SITOTISK === '1';
+  const sitotiskZap = o.sitotisk ?? (process.env.SITOTISK ? process.env.SITOTISK === '1' : rovny); // od 11. 12. 2026 výchozí s rovným ořezem
   // světlý papír místo barevné karty (Kateřina 10. 12. 2026); barva osobnosti pak žije v tečkách sítotisku
-  const svetle = o.svetle ?? process.env.SVETLE === '1';
+  const svetle = o.svetle ?? (process.env.SVETLE ? process.env.SVETLE === '1' : rovny);
   const svg = vrstva((k) => {
     const [W, H] = ROZMERY[k];
     const nahore = k === 'story' && o.storyNahore !== false;

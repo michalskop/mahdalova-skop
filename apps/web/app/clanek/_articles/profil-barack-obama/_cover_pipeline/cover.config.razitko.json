@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-barack-obama/images/cover-homepage.jpg",
-      "otisk": "ebb05c449074d0d8",
+      "otisk": "37071ffb45b85a8e",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-barack-obama/_cover_pipeline/cover.config.cjs": "89adfdc4c138876d"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-barack-obama/images/cover-og.jpg",
-      "otisk": "90cf736c2e2369e7",
+      "otisk": "72f7b073b74a2a08",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-barack-obama/_cover_pipeline/cover.config.cjs": "89adfdc4c138876d"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-barack-obama/images/cover-square.jpg",
-      "otisk": "abca6cd326fdff6f",
+      "otisk": "f34ce0a3b1e133b1",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-barack-obama/_cover_pipeline/cover.config.cjs": "89adfdc4c138876d"
       },
@@ -41,37 +41,33 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-barack-obama/images/cover-instagram.jpg",
-      "otisk": "fb7fed0cd31d2a95",
+      "otisk": "2486dc4fa1956a65",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-barack-obama/_cover_pipeline/cover.config.cjs": "89adfdc4c138876d"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "podtitulek: podklad pod textem (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-barack-obama/images/cover-story.jpg",
-      "otisk": "00e215722146287e",
+      "otisk": "955b7a08c7b61399",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-barack-obama/_cover_pipeline/cover.config.cjs": "89adfdc4c138876d"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-barack-obama/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:31:03.675Z",
+  "vyrenderovano": "2026-12-11T14:07:29.346Z",
   "clanek": "apps/web/app/clanek/_articles/profil-barack-obama/index.md",
   "titulekClanku": "Do Bílého domu ho vynesl slib, že spojí rozdělenou Ameriku. Odcházel oblíbený, ale po něm přišel muž, který zpochybňoval jeho rodný list",
   "texty": {

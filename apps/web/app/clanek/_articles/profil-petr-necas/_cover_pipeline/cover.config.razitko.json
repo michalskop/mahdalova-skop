@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-homepage.jpg",
-      "otisk": "edc5dc49dbeeb1aa",
+      "otisk": "abe1e9f77a318e27",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "df78eab614d965ae"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-og.jpg",
-      "otisk": "33c73a4a62b4463a",
+      "otisk": "57f2c03dd08c4fa9",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "df78eab614d965ae"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-square.jpg",
-      "otisk": "0b9d553577ae106e",
+      "otisk": "92408bebd3378e83",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "df78eab614d965ae"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-instagram.jpg",
-      "otisk": "bb3b74e2d0febe80",
+      "otisk": "750345abf04a0912",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "df78eab614d965ae"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-story.jpg",
-      "otisk": "fa1da3cce4dc7b1e",
+      "otisk": "205bc14725959272",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "df78eab614d965ae"
       },
@@ -67,7 +67,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:37:06.417Z",
+  "vyrenderovano": "2026-12-11T14:09:59.185Z",
   "clanek": "apps/web/app/clanek/_articles/profil-petr-necas/index.md",
   "titulekClanku": "Do vlády šel se slibem boje proti korupci. Nakonec se stal prvním pravomocně odsouzeným českým expremiérem",
   "texty": {

@@ -2,22 +2,20 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-homepage.jpg",
-      "otisk": "d7f07942ed1f41a3",
+      "otisk": "95602419429fae23",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 9 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
-        ],
+        "upozorneni": [],
         "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-og.jpg",
-      "otisk": "87cd488d40e690d4",
+      "otisk": "608b5547879ecfcc",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
@@ -30,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-square.jpg",
-      "otisk": "84ea2d7f1cc8cdb4",
+      "otisk": "d53802948aebe118",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
@@ -43,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-instagram.jpg",
-      "otisk": "7fc051cff3ca4fb0",
+      "otisk": "3b5a55b934d94345",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
@@ -56,22 +54,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-story.jpg",
-      "otisk": "7e57361017c50b32",
+      "otisk": "e7035f43fa9c7beb",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:33:13.300Z",
+  "vyrenderovano": "2026-12-11T14:08:23.770Z",
   "clanek": "apps/web/app/clanek/_articles/profil-jiri-paroubek/index.md",
   "titulekClanku": "Dovedl sociální demokraty k vítězství ve volbách. Po letech se postavil do čela malé strany, která si vzala jejich zkratku",
   "texty": {

@@ -2,22 +2,20 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-homepage.jpg",
-      "otisk": "f63b1a6ca5807c8a",
+      "otisk": "c2b8a70522151eb7",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 14 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
-        ],
+        "upozorneni": [],
         "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-og.jpg",
-      "otisk": "81363c72f09f5927",
+      "otisk": "958ce74b3adbd65c",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
@@ -30,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-square.jpg",
-      "otisk": "b7b3decaae93d16b",
+      "otisk": "88b0c3eb541b05d2",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
@@ -43,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-instagram.jpg",
-      "otisk": "77a725e76c290e49",
+      "otisk": "14f3eb00afebc452",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
@@ -56,22 +54,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-story.jpg",
-      "otisk": "330aac90457ea7b7",
+      "otisk": "f36a52cf5071f282",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:37:19.133Z",
+  "vyrenderovano": "2026-12-11T14:10:21.469Z",
   "clanek": "apps/web/app/clanek/_articles/profil-petr-pavel/index.md",
   "titulekClanku": "Babiše porazil o 959 tisíc hlasů. Pět jeho vet Sněmovna přehlasovala, ministra mu ale vnutit nedokázala",
   "texty": {

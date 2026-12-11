@@ -8,12 +8,12 @@ excerpt: "Bývalý člen KSČ a frekventant školy komunistické vojenské rozv�
 filter: ["kontext"]
 tags: ["profily", "Petr Pavel", "Česko", "prezident", "veto", "Andrej Babiš", "Filip Turek", "Petr Macinka", "KSČ", "Ústavní soud"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-homepage-v2.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-homepage-v2.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-square-v2.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-instagram-v2.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-story-v2.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-homepage-v3.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-homepage-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-og-v3.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-square-v3.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-instagram-v3.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-story-v3.jpg"
 ---
 
 Sněmovna 14. října 2026 přehlasovala dvě veta prezidenta Petra Pavla najednou. Koalice ANO, SPD a Motoristů znovu schválila zákon o státních zaměstnancích, který usnadňuje výměnu úředníků, a s ním novelu, která prezidentovi bere pravomoc pověřovat a odvolávat vedoucí stálých misí u mezinárodních organizací. Pro bylo [104 poslanců, potřeba bylo 101](https://www.e15.cz/domaci/politika/propousteni-uredniku-bude-jednodussi-poslanci-prehlasovali-prezidentovo-veto-1436557). Pavel změnu své pravomoci [označil za „zjevně protiústavní“](https://tn.nova.cz/zpravodajstvi/clanek/659028-snemovna-prehlasovala-pavlova-veta-a-omezila-mu-pravomoci). Předseda Senátu Miloš Vystrčil (ODS) o čtyři dny později oznámil, že senátoři [připraví stížnost k Ústavnímu soudu](https://www.ceskatelevize.cz/clanek/domaci/senatori-pripravi-stiznost-na-sluzebni-zakon-k-ustavnimu-soudu-rekl-vystrcil-378754). V pátek 23. října pak 38 senátorů a přes 50 opozičních poslanců [navrhlo Ústavnímu soudu](https://www.seznamzpravy.cz/clanek/318853) zrušit tu část zákona, která prezidentovi bere pravomoc vůči vedoucím stálých misí.

@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-homepage.jpg",
-      "otisk": "49867fc41ceefc73",
+      "otisk": "1f823a12ad0f7a47",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-og.jpg",
-      "otisk": "b24d35d2a56c8884",
+      "otisk": "9adedfaec3a60e01",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-square.jpg",
-      "otisk": "fcb9328ba8ddcfc6",
+      "otisk": "41eea9800ded52c8",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-instagram.jpg",
-      "otisk": "38ade818a69193fb",
+      "otisk": "9429cde0d48834d0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -54,22 +54,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-story.jpg",
-      "otisk": "b20b875bfcae1c3b",
+      "otisk": "4f972ce8ebc99482",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:38:12.145Z",
+  "vyrenderovano": "2026-12-11T14:11:07.154Z",
   "clanek": "apps/web/app/clanek/_articles/profil-vaclav-havel/index.md",
   "titulekClanku": "Do prezidentského úřadu přišel z disentu. Spory o moc se stranami vyhrával u Ústavního soudu",
   "texty": {

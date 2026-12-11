@@ -8,12 +8,12 @@ excerpt: "Miloš Zeman vládl díky dohodě s největším soupeřem, jako prezi
 filter: ["kontext"]
 tags: ["profily", "Miloš Zeman", "Česko", "prezident", "opoziční smlouva", "Rusko", "Čína", "milosti", "Vratislav Mynář", "Martin Nejedlý"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-milos-zeman/cover-homepage-v2.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-milos-zeman/cover-homepage-v2.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-milos-zeman/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-milos-zeman/cover-square-v2.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-milos-zeman/cover-instagram-v2.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-milos-zeman/cover-story-v2.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-milos-zeman/cover-homepage-v3.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-milos-zeman/cover-homepage-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-milos-zeman/cover-og-v3.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-milos-zeman/cover-square-v3.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-milos-zeman/cover-instagram-v3.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-milos-zeman/cover-story-v3.jpg"
 ---
 
 V únoru 2026 Miloš Zeman přestěhoval kancelář bývalého prezidenta do Paláce Riesů ze Stallburgu v pražské Panské ulici. Podle [Seznam Zpráv](https://www.seznamzpravy.cz/clanek/domaci-politika-zeman-uz-nespolupracuje-s-ovcackem-a-stehuje-se-z-loznice-k-nejedlemu-299026) v té budově pracuje jeho dlouholetý poradce Martin Nejedlý a sídlí v ní i několik firem, které Zemana sponzorovaly. Nejedlý byl v letech 2007–2015 jednatelem firmy Lukoil Aviation Czech. Z 60 % ji vlastnila nizozemská Lukoil Aviation B.V., ze 40 % firma ENE Investment, jejímž jediným akcionářem je podle rejstříku Nejedlý. Firma měla podle [obchodního rejstříku](https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=321652&typ=UPLNY) od roku 2011 až do výmazu v roce 2016 sídlo na stejné adrese, v Panské 895/6. Jako důvod stěhování kancelář uvedla bezbariérový přístup.

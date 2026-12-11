@@ -8,12 +8,12 @@ excerpt: "Nicușor Dan se stal rumunským prezidentem v květnu 2025, půl roku 
 filter: ["kontext"]
 tags: ["profily", "Nicușor Dan", "Rumunsko", "prezident", "volby", "Călin Georgescu", "George Simion", "Ústavní soud", "justice", "Bukurešť"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-nicusor-dan/cover-homepage-v2.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-nicusor-dan/cover-homepage-v2.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-nicusor-dan/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-nicusor-dan/cover-square-v2.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-nicusor-dan/cover-instagram-v2.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-nicusor-dan/cover-story-v2.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-nicusor-dan/cover-homepage-v3.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-nicusor-dan/cover-homepage-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-nicusor-dan/cover-og-v3.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-nicusor-dan/cover-square-v3.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-nicusor-dan/cover-instagram-v3.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-nicusor-dan/cover-story-v3.jpg"
 ---
 
 Rumunský prezident Nicușor Dan 21. prosince 2025 oznámil, že se v lednu zeptá soudců a státních zástupců, jestli jejich samosprávný orgán, Nejvyšší rada magistratury (CSM), jedná ve veřejném zájmu, nebo v zájmu skupiny. Pokud by vyšla druhá odpověď, rada podle něj [„va pleca de urgență“](https://romania.europalibera.org/a/nicusor-dan-propune-un-referendum-de-nisa-pentru-a-rezolva-criza-din-justitie-gafa-sau-gest-politic-calculat-/33629926.html), tedy musí okamžitě odejít. Sekce soudců CSM odpověděla, že takové referendum zákon nezná. Bývalý ústavní soudce Augustin Zegrean připomněl, že Rumunsko nemá referendum podle povolání. Do konce března 2026 se hlasování nekonalo.

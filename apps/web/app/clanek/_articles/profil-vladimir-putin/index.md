@@ -8,12 +8,12 @@ excerpt: "Vladimir Putin stojí v čele Ruska jako premiér nebo prezident od sr
 filter: ["kontext"]
 tags: ["profily", "Vladimir Putin", "Rusko", "Ukrajina", "Mezinárodní trestní soud", "Alexej Navalnyj", "volby", "Vrbětice", "ruský vliv", "oligarchové", "Kreml"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vladimir-putin/cover-homepage-v2.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vladimir-putin/cover-homepage-v2.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vladimir-putin/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vladimir-putin/cover-square-v2.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vladimir-putin/cover-instagram-v2.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vladimir-putin/cover-story-v2.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vladimir-putin/cover-homepage-v3.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vladimir-putin/cover-homepage-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vladimir-putin/cover-og-v3.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vladimir-putin/cover-square-v3.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vladimir-putin/cover-instagram-v3.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-vladimir-putin/cover-story-v3.jpg"
 ---
 
 Soudci Mezinárodního trestního soudu v Haagu v červnu 2026 odpověděli na dotaz, který [podle švýcarské veřejnoprávní SRF](https://www.swissinfo.ch/eng/foreign-affairs/icc-ruling-limits-switzerland-over-putin-arrest-warrant/91580316) poslalo Švýcarsko: zda smí nechat ruského prezidenta přijet na mírová jednání, aniž by ho zatklo. Odpověď zněla, že samotná mírová jednání vstup bez zatčení neospravedlňují. Výjimku soud připustil jen pro mírovou konferenci svolanou Organizací spojených národů.

@@ -269,6 +269,20 @@ na oko zbývá motiv, sdělení a celkový dojem:
 
 **Ponaučení z oprav (zapisovat sem, ať se chyby neopakují; co platí obecně, přenést do kapitoly *Kompozice podle
 formátu*):**
+- *11. 12. 2026 – Profily: kresby s rovným ořezem, světlý papír a pop-art sítotisk.* Nová várka kreseb má celý hrudník
+  useknutý rovně dole (`Desktop/Mahdalova & Skop/Profily/kresby/rovny-orez/<stejné jméno>.png`). `kresba()` v
+  `tools/profil-cover.cjs` ji najde sama a pak kresba stojí spodkem na dolním okraji formátu (`KRESBA_ROVNE`, nic se
+  nerozpouští), pozadí je náš světlý papír `#f8f6f0` s tmavým písmem a barva osobnosti žije jen v tečkách. Sítotisk
+  (Kateřina: „žádný cikcak klikihák, tečky jsou fajn, využívej plochy, klidně z druhé strany hlavy a malinko do krku“):
+  rastrová pole teček jen z palety – pole v barvě osobnosti u okraje za postavou, **svatozář** v barvě osobnosti za hlavou
+  (drobné tečky u hlavy, ven větší, vykoukne z obou stran vlasů), žluté (akcent) tečky přes límec a rameno s
+  `mix-blend-mode: multiply`, aby kresba prosvítala. Svatozář se na straně textu ořízne kousek za vlasy a ve story nad
+  temenem, jinak leží pod písmem nebo pod logem; **kontrola generátoru překryv loga s tečkami ani s textem ve story
+  nehlásí** – vždy zkontrolovat arch okem. Story s rovným ořezem: text nahoře, logo mezi textem a hlavou, postava
+  (S 1250) přes celou šíři dole; větší postava tlačila logo do dlouhých podtitulků (Obama, Fischer, Gross). Kresba jen
+  s hlavou bez ramen (Dolly Parton) se na rovný ořez nehodí – tečky „na krku“ padnou na bradu; její kopie je proto ve
+  složce přejmenovaná a Dolly zůstává na staré kresbě. Postup: náhledy všech formátů přes `--vystup` (archy po formátech),
+  teprve po schválení ostrý render, CDN pod novou verzí a URL ve frontmatteru.
 - *11. 12. 2026 – Webový obrázek (cover-web) bez titulku, ale s logem.* Kateřina: na webu je titulek pod obrázkem, takže
   ho obrázek neopakuje; logo DataTimes.cz (kolečko + nápis) ale musí být na každém obrázku kvůli screenshotům – generátor
   ho dává vpravo dole (`web.bezLoga` jen výjimečně). Výchozí: legenda v řádku dole bez tmavého podkladu (halo dělalo na

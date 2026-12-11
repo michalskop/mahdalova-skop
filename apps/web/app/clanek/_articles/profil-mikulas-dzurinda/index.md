@@ -8,12 +8,12 @@ excerpt: "Mikuláš Dzurinda vedl slovenskou vládu v letech 1998–2006 a doved
 filter: ["kontext"]
 tags: ["profily", "Mikuláš Dzurinda", "Slovensko", "Gorila", "SDKÚ", "privatizace", "financování stran", "Penta", "Evropská unie", "NATO"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-homepage-v9.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-homepage-v9.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-og-v9.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-square-v9.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-instagram-v9.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-story-v9.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-homepage-v10.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-homepage-v10.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-og-v10.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-square-v10.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-instagram-v10.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-mikulas-dzurinda/cover-story-v10.jpg"
 ---
 
 Strana Modrí – Európske Slovensko, kterou Mikuláš Dzurinda založil v roce 2023, zanikla v únoru 2025. Slovenské ministerstvo vnitra jako důvod uvedlo [vyhlášení konkurzu](https://www.teraz.sk/slovensko/mv-vznikli-strany-pravo-na-pravdu-a-du/931587-clanok.html). Ve stejné době předsedal bývalý premiér v Bruselu think-tanku Evropské lidové strany, Martensovu centru pro evropská studia. Do čela ho zvolili v prosinci 2013 a v dubnu 2023 mu [mandát prodloužili](https://www.martenscentre.eu/media-mentions/new-changes-in-the-composition-of-the-martens-centre-bodies/).
