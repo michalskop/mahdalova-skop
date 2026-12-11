@@ -64,10 +64,23 @@
         "upozorneni": [],
         "upravy": []
       }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/volby-cr-2026-11-04-sila-stran-ve-mestech/images/cover-web.png",
+      "otisk": "b74ace1d51cd4340",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-cr-2026-11-04-sila-stran-ve-mestech/_cover_pipeline/cover.config.cjs": "32ddbfc9cf9e194c",
+        "apps/web/app/clanek/_articles/volby-cr-2026-11-04-sila-stran-ve-mestech/_cover_pipeline/mesta.json": "4704dc367f4d0a66"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/volby-cr-2026-11-04-sila-stran-ve-mestech/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-11-09T11:25:58.074Z",
+  "vyrenderovano": "2026-12-11T12:07:14.415Z",
   "clanek": "apps/web/app/clanek/_articles/volby-cr-2026-11-04-sila-stran-ve-mestech/index.md",
   "titulekClanku": "Velká města se přelila ke Starostům",
   "texty": {
