@@ -491,16 +491,20 @@
 /* Široká karta (od 480 px, jeden sloupec na mobilu naležato / úzkém tabletu, Kateřina 11. 12. 2026):
    text vlevo, slunečnice vpravo dole jako ve vyskakovacím okně; karta je vysoká podle textu. */
 @container (min-width: 480px) {
-  .kotva .copy { padding-right: 48cqw; } /* text končí na 52 % šířky, popisek s dlouhou šipkou začíná až za ním */
+  /* text širší (do 66 % šířky), titulky každý na jeden řádek v plném znění (Kateřina 11. 12. 2026) */
+  .kotva .copy { padding-right: 34cqw; min-height: 56cqw; } /* min. výška: nad tečkou zbyde místo na popisek i v širší kartě */
   .kotva .text { font-size: clamp(14px, 2.6cqw, 17px); }
-  .kotva .title { font-size: clamp(22px, 4.4cqw, 32px); }
+  .kotva .title { font-size: clamp(17px, 3.9cqw, 30px); }
+  .kotva .titleLine { white-space: nowrap; }
   .kotva .kicker { margin-bottom: 1em; font-size: clamp(12px, 2.4cqw, 16px); }
   .kotva .cta { font-size: clamp(15px, 2.8cqw, 18px); }
   .kotva .actions { margin-top: 1.1em; }
-  /* popisek „Zde bude další díl“ (vlevo od prázdné tečky) musí začínat až za textovým sloupcem (60 % šířky):
-     slunečnice posunutá doprava tak, že popisek leží od ~65 % šířky, v každé šířce (vše v cqw) */
-  .kotva .flower { right: -46cqw; bottom: -34cqw; width: 72cqw; }
-  .kotva .emptyLabel { font-size: clamp(14px, 2.6cqw, 18px); }
+  /* slunečnice blíž ke středu a výš; popisek „Zde bude další díl“ nad prázdnou tečkou (šipka shora jako
+     ve vyskakovacím okně), v pravém horním volném místě – do textu nezasahuje */
+  .kotva .flower { right: -30cqw; bottom: -30cqw; width: 72cqw; }
+  .kotva .arrowKotva { display: none; }
+  .kotva .arrowWide { display: block; }
+  .kotva .emptyLabel { font-size: clamp(14px, 2.6cqw, 18px); transform: translate(-50%, calc(-100% - 92px)); text-align: center; }
 }
 
 /* Kompaktní karta (úzký boční sloupec na desktopu, šířka karty pod 320 px, Kateřina 10. 12. 2026):
