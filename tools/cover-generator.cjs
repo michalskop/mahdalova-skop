@@ -241,6 +241,20 @@ function vykresliZnak() {
 }
 
 // CSS pozadí coveru: navy + záře z c.barvy (glowA, glowB, volitelně glowC) – sdílí cover i boky OG „čtverce s ušima“
+// Světlý režim (c.svetly = { pozadi, text }, Kateřina 10. 12. 2026 – profily na světlém papíře): plné světlé pozadí,
+// tmavé písmo bez tmavých stínů, podklady a stíny kolem písmen v barvě pozadí. Kontrola kompozice pak hlídá TMAVOU
+// část motivu pod textem (tmavý text na tmavé kresbě), ne světlou.
+const svetlyCss = ({ pozadi: p, text: t = NAVY }) => `
+  html,body{color:${t}}
+  body{background:${p}}
+  .kick,.nad,.logo{color:${t}}
+  h1{color:${t};text-shadow:none}
+  .sub{color:${t}}
+  .logo{text-shadow:none}
+  .jemny{text-shadow:0 0 .3em ${p},0 0 .1em ${p},0 1px 2px ${p}}
+  .stin{text-shadow:0 0 .32em ${p},0 0 .12em ${p},0 0 .5em ${p}}
+  .leg{text-shadow:0 0 8px ${p},0 0 3px ${p}}
+  .halo::before{background:${p}}`;
 const pozadi = (b) => `${b.glowC ? `radial-gradient(ellipse at ${b.glowPosC ?? '50% 0%'},${b.glowC} 0%,${b.glowC}00 ${b.glowDosah ?? 55}%),` : ''}radial-gradient(ellipse at ${b.glowPosA ?? '0% 20%'},${b.glowA} 0%,${b.glowA}00 ${b.glowDosah ?? 55}%),radial-gradient(ellipse at ${b.glowPosB ?? '100% 100%'},${b.glowB} 0%,${b.glowB}00 ${b.glowDosah ?? 55}%),${NAVY}`;
 
 // Česká typografie: za jednopísmennou předložku nebo spojku nezlomitelná mezera (karty mimo web nejdou přes
@@ -390,6 +404,7 @@ function html(c0, klic, { ucha = false } = {}) {
   body.skryj-text :is(.kick,.nad,h1,.sub,.leg,.logo,.halo){visibility:hidden}
   body.skryj-motiv .vrstva-motiv{visibility:hidden}
   .stin{text-shadow:0 0 .32em ${NAVY},0 0 .12em ${NAVY},0 2px 10px rgba(0,0,0,.35)}
+  ${c.svetly ? svetlyCss(c.svetly) : ''}
 </style></head><body>
 ${ucha ? '<div class="ctverec">' : ''}${motiv}${c.znak ? znak(c, f, klic) : ''}${scrim}${ogScrim}${ikona}
 ${text}${ucha ? '</div>' : ''}
@@ -548,7 +563,7 @@ async function kontrolaKompozice(page, c, klic, f, { ucha = false } = {}) {
   const sMotivem = await snimek('skryj-text');
   const bezMotivu = await snimek('skryj-text skryj-motiv');
   await page.evaluate(() => { document.body.className = ''; });
-  const rohMotiv = await page.evaluate(async ({ sMotivem, bezMotivu, vw, vh }) => {
+  const rohMotiv = await page.evaluate(async ({ sMotivem, bezMotivu, vw, vh, svetly }) => {
     const nacti = (src) => new Promise((ok) => { const i = new Image(); i.onload = () => ok(i); i.src = src; });
     const [a, b] = await Promise.all([nacti(sMotivem), nacti(bezMotivu)]);
     const data = (img) => { const cv = document.createElement('canvas'); cv.width = vw; cv.height = vh; const x = cv.getContext('2d'); x.drawImage(img, 0, 0); return x.getImageData(0, 0, vw, vh).data; };
@@ -559,12 +574,12 @@ async function kontrolaKompozice(page, c, klic, f, { ucha = false } = {}) {
     window.__motiv = motiv;
     // světlá část motivu (bez textu): na ní bílý text ztrácí kontrast; záře pozadí se nepočítá (je i bez motivu)
     const jas = new Uint8Array(vw * vh);
-    for (let i = 0; i < vw * vh; i++) jas[i] = motiv[i] && 0.2126 * A[i * 4] + 0.7152 * A[i * 4 + 1] + 0.0722 * A[i * 4 + 2] > 120 ? 1 : 0;
+    for (let i = 0; i < vw * vh; i++) { const l = 0.2126 * A[i * 4] + 0.7152 * A[i * 4 + 1] + 0.0722 * A[i * 4 + 2]; jas[i] = motiv[i] && (svetly ? l < 140 : l > 120) ? 1 : 0; } // světlý režim: hlídá tmavou část motivu
     window.__jas = jas;
     window.__radekMotivu = Array.from({ length: vh }, (_, y) => { let n = 0; for (let x = 0; x < vw; x++) n += motiv[y * vw + x]; return n > vw * 0.01 ? 1 : 0; });
     let n = 0; for (let y = 0; y < Math.min(vh, 280); y++) for (let x = 950; x < vw; x++) n += motiv[y * vw + x];
     return vw > 950 ? n / ((vw - 950) * Math.min(vh, 280)) : 0;
-  }, { sMotivem, bezMotivu, vw, vh });
+  }, { sMotivem, bezMotivu, vw, vh, svetly: !!c.svetly });
 
   const sel = Object.fromEntries(NAZVY);
   const uprav = (nazev, i, styl) => page.evaluate(({ s, i, styl }) => { const el = document.querySelectorAll(s)[i]; if (el) Object.assign(el.style, styl); }, { s: sel[nazev], i, styl });

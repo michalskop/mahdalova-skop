@@ -207,6 +207,140 @@ const TEXT_STORY = {
 };
 const VELIKOST_STORY = [108, 42];
 
+// ── Pop-art sítotisk na světlém papíře (Kateřina 10. 12. 2026, vzor covery Svobodná média z Canvy) ─────────────
+// Rastrová pole teček (velikost teček roste k jednomu okraji pole, okraj se rozpadá jako ručně tištěný rastr) jen
+// ve VOLNÝCH plochách formátu: za kresbou u okraje, vedle ramen, ve vysokých formátech z obou stran postavy;
+// nikdy pod textem a v rohu štítku rubriky. Žádné čmáranice (Kateřina: „to vůbec nemá s tím offsetem nic společného“).
+// Barvy jen z palety: barva osobnosti (pozadí ze schématu BARVY), její průsvitná verze, ink #101432 a pop akcent
+// (akcent schématu; krémové akcenty nahradí brandYellow.6 #ffcf02, ať jsou na papíře vidět).
+const PAPIR = '#f8f6f0'; // naše světlá (papír coverů a webu)
+function nahoda(seed) { // mulberry32 – stejný profil = stejné tečky při každém renderu
+  let a = seed >>> 0;
+  return () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+function seedZ(text) { let h = 2166136261; for (const c of text) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0; }
+/** rastrové pole: elipsa w×h kolem (cx, cy), mřížka natočená o uhel, poloměr roste ve směru smer (rad) */
+function pole({ cx, cy, w, h, krok, rMin, rMax, uhel = 0.5, smer = Math.PI / 2, barva, rnd, vypadek = 0.1, opacity = 1, nasobit = false, orez = null }) {
+  const radial = smer === 'radial';
+  const out = [], cu = Math.cos(uhel), su = Math.sin(uhel), cs = radial ? 0 : Math.cos(smer), ss = radial ? 0 : Math.sin(smer);
+  const R = Math.max(w, h);
+  for (let i = -R; i <= R; i += krok) for (let j = -R; j <= R; j += krok) {
+    const u = i * cu - j * su, v = i * su + j * cu; // natočená mřížka
+    const e = (u / (w / 2)) ** 2 + (v / (h / 2)) ** 2;
+    if (e > 1) continue;
+    const t = radial ? Math.min(1, Math.sqrt(e) + (rnd() - 0.5) * 0.1) : Math.min(1, Math.max(0, ((u * cs + v * ss) / R) * 0.5 + 0.5 + (rnd() - 0.5) * 0.1));
+    if (rnd() < vypadek + e * e * (radial ? 0.8 : 0.5)) continue;
+    const r = (rMin + (rMax - rMin) * t) * (1 - e * (radial ? 0.15 : 0.4)) * (0.88 + rnd() * 0.24);
+    if (r < 0.7) continue;
+    if (orez && !orez(cx + u, cy + v)) continue;
+    out.push(`<circle cx="${(cx + u).toFixed(1)}" cy="${(cy + v).toFixed(1)}" r="${r.toFixed(1)}"/>`);
+  }
+  return `<g fill="${barva}"${opacity < 1 ? ` opacity="${opacity}"` : ''}${nasobit ? ' style="mix-blend-mode:multiply"' : ''}>${out.join('')}</g>`;
+}
+// Pole pro text VLEVO (kresba vpravo), v podílech plátna: [cx, cy, w, h] + role a směr růstu teček.
+// role: 'hlavni' = barva osobnosti, velké tečky za kresbou u okraje; 'tint' = průsvitná barva osobnosti na druhé straně;
+// 'pop' = akcent přes rameno (před kresbou); 'jemne' = drobné ink tečky. smer v radiánech (0 = doprava, π/2 = dolů).
+const POLE = {
+  homepage: [
+    { role: 'hlavni', p: [0.93, 0.45, 0.3, 0.8], smer: 0 },
+    { role: 'tint', p: [0.5, 0.86, 0.36, 0.3], smer: Math.PI / 2 },
+    { role: 'pop', p: [0.9, 0.86, 0.2, 0.28], smer: -Math.PI / 2 },
+    { role: 'jemne', p: [0.36, 0.11, 0.42, 0.17], smer: Math.PI },
+  ],
+  square: [
+    { role: 'hlavni', p: [0.92, 0.5, 0.3, 0.72], smer: 0 },
+    { role: 'tint', p: [0.26, 0.69, 0.36, 0.32], smer: Math.PI },
+    { role: 'pop', p: [0.9, 0.86, 0.24, 0.26], smer: -Math.PI / 2 },
+    { role: 'jemne', p: [0.8, 0.09, 0.3, 0.15], smer: -Math.PI / 2 },
+  ],
+  instagram: [
+    { role: 'hlavni', p: [0.93, 0.55, 0.26, 0.52], smer: 0 },
+    { role: 'tint', p: [0.12, 0.6, 0.26, 0.36], smer: Math.PI },
+    { role: 'pop', p: [0.9, 0.88, 0.26, 0.2], smer: -Math.PI / 2 },
+  ],
+  story: [
+    { role: 'hlavni', p: [0.87, 0.33, 0.3, 0.3], smer: 0 },
+    { role: 'tint', p: [0.13, 0.31, 0.28, 0.27], smer: Math.PI },
+    { role: 'pop', p: [0.84, 0.51, 0.26, 0.1], smer: -Math.PI / 2 },
+    { role: 'jemne', p: [0.16, 0.5, 0.24, 0.1], smer: Math.PI },
+  ],
+  og: [
+    { role: 'hlavni', p: [0.93, 0.5, 0.16, 0.86], smer: 0 },
+    { role: 'tint', p: [0.13, 0.62, 0.2, 0.6], smer: Math.PI },
+    { role: 'pop', p: [0.88, 0.88, 0.16, 0.24], smer: -Math.PI / 2 },
+    { role: 'jemne', p: [0.12, 0.16, 0.16, 0.24], smer: Math.PI },
+  ],
+};
+// Kresba s rovným ořezem: S = šířka kresby, x = levý okraj pro text vlevo (výška z poměru stran PNG, spodek na okraji).
+// Pravý horní roh homepage (x ≥ 950, y ≤ 280) zůstává volný pro štítek rubriky; OG obličej ve středním čtverci 630.
+const KRESBA_ROVNE = {
+  homepage: { S: 1040, x: 540 },
+  square: { S: 860, x: 300 },
+  instagram: { S: 940, x: 250 },
+  story: { S: 1250, x: 0, hlava: 0.02 },
+  og: { S: 620, x: 560 },
+};
+// Pole teček pro rovný ořez (text vlevo, kresba vpravo dole): plochy kolem postavy, ne pod textem ani v rohu štítku.
+const POLE_ROVNE = {
+  homepage: [
+    { role: 'hlavni', p: [0.97, 0.6, 0.3, 0.55], smer: 0 },
+    { role: 'pop', p: [0.93, 0.92, 0.2, 0.2], smer: -Math.PI / 2 },
+  ],
+  square: [
+    { role: 'hlavni', p: [0.97, 0.58, 0.26, 0.5], smer: 0 },
+    { role: 'tint', p: [0.13, 0.64, 0.24, 0.32], smer: Math.PI },
+    { role: 'pop', p: [0.92, 0.93, 0.22, 0.16], smer: -Math.PI / 2 },
+    { role: 'jemne', p: [0.72, 0.09, 0.3, 0.12], smer: -Math.PI / 2 },
+  ],
+  instagram: [
+    { role: 'hlavni', p: [0.96, 0.52, 0.24, 0.42], smer: 0 },
+    { role: 'tint', p: [0.08, 0.6, 0.2, 0.3], smer: Math.PI },
+    { role: 'pop', p: [0.9, 0.94, 0.24, 0.12], smer: -Math.PI / 2 },
+  ],
+  story: [
+    { role: 'hlavni', p: [0.93, 0.5, 0.26, 0.2], smer: 0 },
+    { role: 'tint', p: [0.08, 0.55, 0.24, 0.18], smer: Math.PI },
+    { role: 'pop', p: [0.86, 0.95, 0.3, 0.08], smer: -Math.PI / 2 },
+  ],
+  og: [
+    { role: 'hlavni', p: [0.97, 0.45, 0.14, 0.8], smer: 0 },
+    { role: 'tint', p: [0.12, 0.6, 0.18, 0.62], smer: Math.PI },
+    { role: 'pop', p: [0.9, 0.92, 0.14, 0.2], smer: -Math.PI / 2 },
+    { role: 'jemne', p: [0.13, 0.12, 0.14, 0.18], smer: Math.PI },
+  ],
+};
+const VELIKOST_TECEK = { hlavni: [34, 3, 15], tint: [30, 2.5, 12], pop: [36, 5, 15], jemne: [24, 1.5, 4.5] }; // krok, rMin, rMax na 1000 px
+/** vrstvy sítotisku; strana = strana textu (pro 'vpravo' se pole zrcadlí) */
+function sitotisk({ W, H, strana, pozadi, akcent, seed, k, rovny = false, hlava = null }) {
+  const rnd = nahoda(seed + k.length * 7919);
+  const u = Math.min(W, H) / 1000;
+  const pop = ['#ffcf02', '#4fd6b4', '#f76800', '#de1743'].includes(akcent) ? akcent : '#ffcf02';
+  const barvy = { hlavni: [pozadi, 1], tint: [pozadi, 0.38], pop: [pop, 1], jemne: [NAVY, 0.85] };
+  const za = [], pred = [];
+  for (const { role, p: [fx, fy, fw, fh], smer } of (rovny ? POLE_ROVNE : POLE)[k]) {
+    const zrc = strana === 'vpravo';
+    const [krok, rMin, rMax] = VELIKOST_TECEK[role];
+    const g = pole({ cx: (zrc ? 1 - fx : fx) * W, cy: fy * H, w: fw * W, h: fh * H, krok: krok * u, rMin: rMin * u, rMax: rMax * u,
+      uhel: 0.35 + rnd() * 0.3, smer: zrc ? Math.PI - smer : smer, barva: barvy[role][0], opacity: barvy[role][1], rnd });
+    (role === 'pop' ? pred : za).push(g);
+  }
+  // Kreativnější sítotisk (Kateřina 11. 12. 2026: „klidně i z druhé strany hlavy, může malinko zasahovat do krku“):
+  // svatozář = rastr v barvě osobnosti za hlavou, drobné tečky u hlavy a větší ven, vykoukne z obou stran vlasů;
+  // střed mírně ke straně od textu, ať tečky nejdou pod písmo. Krk = pop tečky přes krk a límec (násobení, kresba prosvítá).
+  if (hlava) {
+    const ven = strana === 'vpravo' ? -1 : 1; // směr od textu
+    const v = 0.85 + rnd() * 0.3; // každý profil trochu jinak
+    za.unshift(pole({ cx: hlava.cx + ven * hlava.s * 0.07, cy: hlava.cy, w: hlava.s * 1.25 * v, h: hlava.s * 1.05 * v,
+      krok: 30 * u, rMin: 2.5 * u, rMax: 14 * u, uhel: 0.3 + rnd() * 0.4, smer: 'radial', barva: pozadi, opacity: 0.62, rnd, vypadek: 0.06,
+      // na straně textu jen kousek za vlasy, nad hlavou nízko: tečky nesmí pod text ani pod logo
+      orez: (x, y) => (x - hlava.cx) * ven > -hlava.s * 0.44 && y > hlava.temeno - hlava.s * (hlava.nad ?? 0.08) }));
+    const strankaKrku = rnd() < 0.5 ? ven : -ven;
+    pred.push(pole({ cx: hlava.cx + strankaKrku * hlava.s * 0.3, cy: hlava.krk, w: hlava.s * 0.42, h: hlava.s * 0.22,
+      krok: 30 * u, rMin: 3 * u, rMax: 11 * u, uhel: 0.5 + rnd() * 0.3, smer: strankaKrku > 0 ? 0 : Math.PI, barva: pop, opacity: 0.9, rnd, nasobit: true }));
+  }
+  return { za: za.join(''), pred: pred.join('') };
+}
+
 /**
  * @param {string} slozka __dirname konfigurace (_cover_pipeline)
  * @param {object} o  strana 'vlevo' | 'vpravo' (strana TEXTU), kresba (cesta k PNG), barva (klíč z BARVY), zeme (do štítku),
@@ -215,7 +349,15 @@ const VELIKOST_STORY = [108, 42];
 function kresba(slozka, o) {
   const strana = o.strana === 'vpravo' ? 'vpravo' : 'vlevo';
   const [pozadi, akcent] = Array.isArray(o.barva) ? o.barva : BARVY[o.barva];
-  const uri = `data:image/png;base64,${fs.readFileSync(o.kresba).toString('base64')}`;
+  // Kresby s rovným ořezem (Kateřina 11. 12. 2026, balík „45 skic rovný ořez“): celý hrudník useknutý rovně dole,
+  // kresba stojí spodkem na dolním okraji formátu, nic se nerozpouští. Složka: proměnná KRESBY_ROVNE nebo o.kresbaRovna.
+  const rovnaCesta = o.kresbaRovna ?? (process.env.KRESBY_ROVNE ? path.join(process.env.KRESBY_ROVNE, path.basename(o.kresba)) : null);
+  const rovny = !!(rovnaCesta && fs.existsSync(rovnaCesta));
+  const soubor = rovny ? rovnaCesta : o.kresba;
+  const png = fs.readFileSync(soubor);
+  const pomer = png.readUInt32BE(20) / png.readUInt32BE(16); // výška / šířka z hlavičky PNG
+  const uri = `data:image/png;base64,${png.toString('base64')}`;
+  if (rovny) o = { ...o, storyNahore: false };
   const format = {}, rozlozeni = {};
   for (const k of Object.keys(ROZMERY)) {
     const [t, sub] = VELIKOST_KRESBA[k];
@@ -241,6 +383,19 @@ function kresba(slozka, o) {
       { prvky: ['logo'], x: T.logo[0], y: T.logo[1], dole: true, ...(strana === 'vpravo' ? { vpravo: true } : {}) },
     ];
   }
+  // Rovný ořez ve story: text nahoře, kresba přes celou šíři stojí na spodním okraji, logo těsně nad hlavou
+  if (rovny) {
+    const R = { ...KRESBA_ROVNE.story, ...(o.upravaRovne?.story ?? {}) };
+    const T = TEXT_KRESBA[strana].story;
+    rozlozeni.story = [
+      { prvky: ['kicker', 'titulek', 'pod'], ...T.blok, y: 270 },
+      { prvky: ['logo'], x: T.logo[0], y: Math.round(1920 - R.S * pomer + R.hlava * R.S - 20), dole: true, ...(strana === 'vpravo' ? { vpravo: true } : {}) },
+    ];
+  }
+  // zatím zapínací (návrh 10. 12. 2026): o.sitotisk = true nebo proměnná prostředí SITOTISK=1
+  const sitotiskZap = o.sitotisk ?? process.env.SITOTISK === '1';
+  // světlý papír místo barevné karty (Kateřina 10. 12. 2026); barva osobnosti pak žije v tečkách sítotisku
+  const svetle = o.svetle ?? process.env.SVETLE === '1';
   const svg = vrstva((k) => {
     const [W, H] = ROZMERY[k];
     const nahore = k === 'story' && o.storyNahore !== false;
@@ -251,13 +406,22 @@ function kresba(slozka, o) {
     // Roztřepený spodek bysty se rozpouští do pozadí (Kateřina 7. 12. 2026: „aby to nebylo tak nápadný, to roztřepení“):
     // svislý přechod od hrudníku dolů × eliptický přechod, který ztlumí i konce ramen; obličej zůstává plně viditelný.
     const y0 = p.y + p.S * ZTRACENI[0], y1 = p.y + p.S * ZTRACENI[1];
-    return `<defs><radialGradient id="kz${k}" gradientUnits="userSpaceOnUse" cx="${cx}" cy="${cy}" r="${p.S * 0.62}"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    if (rovny) {
+      const R = { ...KRESBA_ROVNE[k], ...(o.upravaRovne?.[k] ?? {}) };
+      const h = R.S * pomer, xr = k === 'story' ? (W - R.S) / 2 : strana === 'vpravo' ? W - R.x - R.S : R.x;
+      const top = H - h; // hlava kreseb s rovným ořezem: střed ~0,33 výšky, krk ~0,68 výšky, šířka hlavy ~0,45 šířky kresby
+      const pop = sitotiskZap ? sitotisk({ W, H, strana, pozadi, akcent, seed: seedZ(path.basename(o.kresba)), k, rovny,
+        hlava: { cx: xr + R.S * 0.5, cy: top + h * 0.33, temeno: top + h * 0.02, nad: k === 'story' ? -0.04 : 0.08, krk: top + h * 0.86, s: R.S * 0.62 } }) : { za: '', pred: '' };
+      return `${pop.za}<image href="${uri}" x="${xr.toFixed(1)}" y="${(H - h + 1).toFixed(1)}" width="${R.S}" height="${h.toFixed(1)}" preserveAspectRatio="none"/>${pop.pred}`;
+    }
+    const pop = sitotiskZap ? sitotisk({ W, H, strana, pozadi, akcent, seed: seedZ(path.basename(o.kresba)), k }) : { za: '', pred: '' };
+    return `${pop.za}<defs><radialGradient id="kz${k}" gradientUnits="userSpaceOnUse" cx="${cx}" cy="${cy}" r="${p.S * 0.62}"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
       <linearGradient id="kfv${k}" gradientUnits="userSpaceOnUse" x1="0" y1="${y0}" x2="0" y2="${y1}"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#fff" stop-opacity=".62"/><stop offset=".78" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
       <radialGradient id="kfr${k}" gradientUnits="userSpaceOnUse" cx="${cx}" cy="${p.y + p.S * 0.36}" r="${p.S * 0.62}" gradientTransform="translate(${cx} ${p.y + p.S * 0.36}) scale(1 1.12) translate(${-cx} ${-(p.y + p.S * 0.36)})"><stop offset=".72" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
       <mask id="kmv${k}" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="url(#kfv${k})"/></mask>
       <mask id="kmr${k}" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="url(#kfr${k})"/></mask></defs>
-      <rect width="${W}" height="${H}" fill="url(#kz${k})"/>
-      <g mask="url(#kmr${k})"><image mask="url(#kmv${k})" href="${uri}" x="${x}" y="${p.y}" width="${p.S}" height="${p.S}" preserveAspectRatio="xMidYMid meet"/></g>`;
+      ${svetle ? '' : `<rect width="${W}" height="${H}" fill="url(#kz${k})"/>`}
+      <g mask="url(#kmr${k})"><image mask="url(#kmv${k})" href="${uri}" x="${x}" y="${p.y}" width="${p.S}" height="${p.S}" preserveAspectRatio="xMidYMid meet"/></g>${pop.pred}`;
   });
   return {
     vystup: path.join(slozka, '..', 'images'),
@@ -267,7 +431,10 @@ function kresba(slozka, o) {
     format,
     rozlozeni,
     kontrola: { prekryv: ['podtitulek'], duvod: 'Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej' },
-    barvy: { halo: pozadi, glowA: pozadi, glowB: NAVY, glowC: pozadi, glowDosah: 120, glowPosA: '0% 0%', glowPosB: '100% 100%', glowPosC: '100% 0%', kick: akcent, kickCervena: akcent, stitek: akcent, titulek: '#ffffff', sub: '#ffffffeb' },
+    barvy: svetle
+      ? { halo: PAPIR, glowA: PAPIR, glowB: PAPIR, glowC: PAPIR, kick: NAVY, kickCervena: '#de1743', stitek: '#de1743', titulek: NAVY, sub: NAVY }
+      : { halo: pozadi, glowA: pozadi, glowB: NAVY, glowC: pozadi, glowDosah: 120, glowPosA: '0% 0%', glowPosB: '100% 100%', glowPosC: '100% 0%', kick: akcent, kickCervena: akcent, stitek: akcent, titulek: '#ffffff', sub: '#ffffffeb' },
+    ...(svetle ? { svetly: { pozadi: PAPIR, text: NAVY } } : {}),
     motiv: { typ: 'svg', opacityOg: 1, svg },
   };
 }
