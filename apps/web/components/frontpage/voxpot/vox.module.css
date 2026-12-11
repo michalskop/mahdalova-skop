@@ -66,7 +66,7 @@
   text-overflow: ellipsis;
   max-width: 70%;
 }
-.chip:hover { background: var(--ink); color: #fff; }
+/* štítek po najetí nemění barvu (Kateřina 11. 12. 2026: přebarvování je na stránce příliš) */
 .date { white-space: nowrap; }
 /* řádek pod titulkem/perexem: štítek tématu, pak autor (odkaz) nebo datum */
 .metaPod {
@@ -144,8 +144,8 @@
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  margin-left: -8px;
   padding: 5px 8px;
+  border: 1px solid currentColor; /* rámeček jako nadpisy rubrik (11. 12. 2026) */
   border-radius: 4px;
   font-family: var(--mantine-font-family-headings);
   font-size: 12px;
@@ -157,7 +157,7 @@
   transition: background-color 0.15s ease, color 0.15s ease;
 }
 /* kostička jako u Speciálů a Voleb; barvou textu, takže v tlačítku po najetí zbéžoví */
-.sideMark { width: 8px; height: 8px; border-radius: 2px; background: currentColor; flex: none; }
+.sideMark { display: none; } /* kostička zrušena 11. 12. 2026 – nadpis drží rámeček */
 .sideLabel:hover,
 .sideLabel:focus-visible {
   background: var(--mantine-color-brandRoyalBlue-5);
@@ -225,8 +225,9 @@
   border-radius: 4px;
 }
 .nlStamp { position: absolute; top: 10px; right: 10px; width: 26px; height: 26px; }
-.nlTitle { font-family: var(--mantine-font-family-headings); font-weight: 700; font-size: 1.15rem; padding-right: 34px; }
-.nlText { margin: 6px 0 12px; font-size: 13.5px; line-height: 1.45; }
+/* nadpis Newsletteru v rámečku verzálkami jako nadpisy rubrik (11. 12. 2026) */
+.nlTitle { display: inline-block; padding: 5px 8px; border: 1px solid currentColor; border-radius: 4px; font-family: var(--mantine-font-family-headings); font-weight: 600; font-size: 12px; letter-spacing: 0.08em; line-height: 1.2; text-transform: uppercase; }
+.nlText { margin: 10px 0 12px; font-size: 13.5px; line-height: 1.45; }
 .nlInput {
   display: block;
   width: 100%;
@@ -246,7 +247,7 @@
   margin-top: 8px;
   padding: 8px 12px;
   border: 1px solid var(--mantine-color-background-0);
-  border-radius: 999px;
+  border-radius: 4px; /* obdélník s mírně zaoblenými rohy jako rámečky rubrik */
   background: transparent;
   color: var(--mantine-color-background-0);
   font-family: var(--mantine-font-family-headings);

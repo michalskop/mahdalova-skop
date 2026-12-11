@@ -36,7 +36,7 @@
   text-decoration: none;
   transition: background-color 0.15s ease, color 0.15s ease;
 }
-a.chip:hover,
+/* po najetí myší se štítek nepřebarvuje (11. 12. 2026), jen při ovládání klávesnicí */
 a.chip:focus-visible {
   background: var(--mantine-color-brandNavy-9);
   color: #fff;

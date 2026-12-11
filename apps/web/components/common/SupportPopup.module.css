@@ -108,15 +108,24 @@
   display: inline-flex;
   align-items: center;
   padding: 16px 30px;
-  border-radius: 999px;
-  background: var(--cta-bg);
-  color: var(--cta-fg);
+  /* rámeček jako nadpisy rubrik (Kateřina 11. 12. 2026): obdélník s mírně zaoblenými rohy, tenká linka;
+     po najetí plný podklad */
+  border: 1.5px solid var(--cta-bg);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--cta-bg);
+  transition: background-color 0.15s ease, color 0.15s ease;
   font-family: var(--mantine-font-family-headings);
   font-size: 21px;
   font-weight: 700;
   line-height: 1;
   text-decoration: none;
   /* plochá, bez stínu a efektů */
+}
+.cta:hover,
+.cta:focus-visible {
+  background: var(--cta-bg);
+  color: var(--cta-fg);
 }
 
 .card:focus {

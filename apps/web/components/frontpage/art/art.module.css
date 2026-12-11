@@ -204,7 +204,7 @@
   text-decoration: none;
   white-space: nowrap;
 }
-.chip:hover { background: var(--ink); color: #fff; }
+/* štítek po najetí nemění barvu (Kateřina 11. 12. 2026: přebarvování je na stránce příliš) */
 
 /* Rubrika | autor | datum | čas – oddělené svislou čarou jako na ČT Art */
 .metaLine,
