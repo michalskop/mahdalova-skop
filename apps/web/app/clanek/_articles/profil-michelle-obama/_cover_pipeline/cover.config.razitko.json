@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-homepage.jpg",
-      "otisk": "1a6824e3f4a7aa42",
+      "otisk": "4feaad55c1de1f6d",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "7f245c1dfa3e7cf8"
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "4ccb0d5632bfdf22"
       },
       "kontrola": {
         "chyby": [],
@@ -15,9 +15,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-og.jpg",
-      "otisk": "bda2749713c20afb",
+      "otisk": "028d260bc2ce6179",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "7f245c1dfa3e7cf8"
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "4ccb0d5632bfdf22"
       },
       "kontrola": {
         "chyby": [],
@@ -28,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-square.jpg",
-      "otisk": "37bcab1ca128712e",
+      "otisk": "d2ffeed972dfb4b6",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "7f245c1dfa3e7cf8"
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "4ccb0d5632bfdf22"
       },
       "kontrola": {
         "chyby": [],
@@ -41,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-instagram.jpg",
-      "otisk": "3e70721e4b92ac89",
+      "otisk": "66352647b15a66d3",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "7f245c1dfa3e7cf8"
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "4ccb0d5632bfdf22"
       },
       "kontrola": {
         "chyby": [],
@@ -54,9 +54,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-story.jpg",
-      "otisk": "43445a28cc4b1f5e",
+      "otisk": "f1ad1741a56756c5",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "7f245c1dfa3e7cf8"
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "4ccb0d5632bfdf22"
       },
       "kontrola": {
         "chyby": [],
@@ -69,9 +69,9 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-web.png",
-      "otisk": "11af97016c16dbed",
+      "otisk": "fc950af90071869a",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "7f245c1dfa3e7cf8"
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "4ccb0d5632bfdf22"
       },
       "kontrola": {
         "chyby": [],
@@ -82,7 +82,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-12T01:54:55.731Z",
+  "vyrenderovano": "2026-12-12T02:14:29.673Z",
   "clanek": "apps/web/app/clanek/_articles/profil-michelle-obama/index.md",
   "titulekClanku": "Podle průzkumů by s přehledem porazila Trumpa. Do Bílého domu se ale vracet nechce",
   "texty": {

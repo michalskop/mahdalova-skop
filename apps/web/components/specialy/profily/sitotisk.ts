@@ -92,7 +92,7 @@ function skvrna({ cx, cy, L, Wd, osa, mrizka, krok, rMax, konec, rnd, volno }: S
 
 /** Čtyři skupiny teček kolem kresby s rovným ořezem v plátně W × H (kresba přes celou šíři od y = nad, výška h).
  *  strana = strana TEXTU. Vrací skupiny v pořadí kreslení (všechny před kresbou). */
-export function skvrnyHlavicky(W: number, nad: number, h: number, strana: 'vlevo' | 'vpravo', pozadi: string, seed: number) {
+export function skvrnyHlavicky(W: number, nad: number, h: number, strana: 'vlevo' | 'vpravo', pozadi: string, seed: number, posunA: [number, number] = [0, 0]) {
   const rnd = nahoda(seed);
   const u = W / 1000;
   const ven = strana === 'vpravo' ? -1 : 1;
@@ -101,7 +101,7 @@ export function skvrnyHlavicky(W: number, nad: number, h: number, strana: 'vlevo
   const kv = 0.9 + rnd() * 0.2;
   const fx = hx, fy = hy + hs * 0.06, frx = hs * 0.4, fry = hs * 0.56;
   const volno = (x: number, y: number) => Math.max(0, Math.min(1, (Math.hypot((x - fx) / frx, (y - fy) / fry) - 1) / 0.45));
-  const A: Skvrna = { cx: hx + ven * hs * 0.74, cy: hy + hs * 0.5, L: hs * 2.05 * kv, Wd: hs * 0.62, osa: deg(-90 + ven * 14), mrizka: 0, krok: 27 * u, rMax: 11.5 * u, konec: 0.45, rnd: nahoda(seed + 99), volno };
+  const A: Skvrna = { cx: hx + ven * hs * 0.74 + posunA[0] * hs, cy: hy + hs * (0.5 + posunA[1]), L: hs * 2.05 * kv, Wd: hs * 0.62, osa: deg(-90 + ven * 14), mrizka: 0, krok: 27 * u, rMax: 11.5 * u, konec: 0.45, rnd: nahoda(seed + 99), volno };
   const B: Skvrna = { cx: hx + ven * hs * 0.42, cy: hy - hs * 0.5, L: hs * 1.05, Wd: hs * 0.42, osa: deg(-90 + ven * 22), mrizka: deg(45), krok: 19 * u, rMax: 7 * u, konec: 0.8, rnd, volno };
   const C: Skvrna = { cx: hx - ven * hs * 0.82, cy: hy + hs * 0.95, L: hs * 1.55 * kv, Wd: hs * 0.75, osa: deg(-90 - ven * 30), mrizka: deg(45), krok: 26 * u, rMax: 11 * u, konec: 0.6, rnd, volno };
   const D: Skvrna = { cx: hx - ven * hs * 0.55, cy: Math.min(nad + h - hs * 0.3, brada + hs * 0.95), L: hs * 0.9, Wd: hs * 0.5, osa: deg(-90 - ven * 40), mrizka: deg(75), krok: 23 * u, rMax: 8 * u, konec: 0.5, rnd, volno };

@@ -79,7 +79,7 @@ export const BARVY_LISTU: Record<BarvaProfilu, [string, string]> = {
 export const KRESBY_BASE = 'https://media.datatimes.org/shared/profily/kresby/';
 
 // sitotisk = doladění rastrového pole podle kompozice: strana obrázku (výchozí za týlem, od textu) a směr ve stupních
-export type Kresba = { kresba: string; barva: BarvaProfilu; text: 'vlevo' | 'vpravo'; sitotisk?: { strana?: 'vlevo' | 'vpravo'; uhel?: number } };
+export type Kresba = { kresba: string; barva: BarvaProfilu; text: 'vlevo' | 'vpravo'; sitotisk?: { strana?: 'vlevo' | 'vpravo'; uhel?: number; posunA?: [number, number] } };
 
 // Strana textu podle pohledu kresby (kontrola všech 42 kreseb 30. 11. 2026): vpravo = dívá se doprava (i slabě,
 // u Kneissl a Pellegriniho rozhodují oči); přímo nebo doleva = text vlevo. Moravčík a Nečas hledí těsně k pravému okraji.
@@ -114,7 +114,7 @@ export const KRESBY: Record<string, Kresba> = {
   'profil-mikulas-dzurinda': { kresba: 'mikulas-dzurinda-v2', barva: 'teal', text: 'vlevo' },
   'profil-michael-jackson': { kresba: 'michael-jackson-v4', barva: 'losos', text: 'vlevo' },
   'profil-barack-obama': { kresba: 'barack-obama', barva: 'kralovska', text: 'vpravo' },
-  'profil-michelle-obama': { kresba: 'michelle-obama-v2', barva: 'oceanska', text: 'vpravo', sitotisk: { strana: 'vpravo' } },
+  'profil-michelle-obama': { kresba: 'michelle-obama-v2', barva: 'oceanska', text: 'vpravo', sitotisk: { strana: 'vpravo', posunA: [0.14, 0] } },
   'profil-milos-zeman': { kresba: 'milos-zeman-v2', barva: 'rezava', text: 'vlevo' },
   'profil-mirek-topolanek': { kresba: 'mirek-topolanek-v2', barva: 'modra2', text: 'vpravo' },
   'profil-nicolas-sarkozy': { kresba: 'nicolas-sarkozy', barva: 'navy', text: 'vlevo' },

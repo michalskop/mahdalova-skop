@@ -47,7 +47,7 @@ export default function ProfilHero({ kresba, jmeno, titulek }: Props) {
   const obr = rovna ? { src: `${KRESBY_ROVNE_BASE}${rovna.jmeno}.webp`, pomer: rovna.pomer } : { src: `${KRESBY_BASE}${kresba.kresba}.webp`, pomer: 1 };
   const vyskaR = Math.round(NAD + 1000 * obr.pomer);
   // tečky podle The Nerve (12. 12. 2026), stejně jako covery – všechny před kresbou, obličej v oválu volný
-  const skvrny = skvrnyHlavicky(1000, NAD, 1000 * obr.pomer, kresba.text, bg, seedZ(`${kresba.kresba}.png`));
+  const skvrny = skvrnyHlavicky(1000, NAD, 1000 * obr.pomer, kresba.text, bg, seedZ(`${kresba.kresba}.png`), kresba.sitotisk?.posunA);
   // Busta s rovným ořezem = béžový papír jako na coverech (Kateřina 12. 12. 2026: „béžový bylo lepší, bysta posazená až dolů“):
   // tmavé písmo, barva osobnosti jen ve štítku, jménu, listu archivu a tečkách. Řada listů jde pod titulek, ať busta sedí na dolní hraně.
   const papir = true; // béžový papír u všech profilů (Kateřina 12. 12. 2026)

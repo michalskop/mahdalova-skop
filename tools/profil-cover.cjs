@@ -363,7 +363,8 @@ const SVIT = {
  *  (3) sloupec v jasné barvě osobnosti z boku hlavy dolů – nad ramenem za kresbou, na saku přes ni,
  *  (4) žluté tečky přes sako na straně textu. Barvy jen z palety (inkoust #101432, žlutá #ffcf02, SVIT).
  *  Hlava rovného ořezu: střed ~0,33 výšky kresby, brada ~0,58, šířka hlavy ~0,45 šířky kresby.
- *  o.skvrny = { otocit: true } prohodí strany; { hx: podíl S } posune osu hlavy (kresba s hlavou mimo střed). */
+ *  o.skvrny = { otocit: true } prohodí strany; { hx: podíl S } posune osu hlavy (kresba s hlavou mimo střed);
+ *  { posunA: [dx, dy] } posune barevný sloupec (podíl šířky hlavy, +x doprava) – web: sitotisk.posunA v kresby.ts. */
 function skvrnyKresby({ x0, y0, S, h, strana, pozadi, seed, k, W, H, o = {} }) {
   const rnd = nahoda(seed + k.length * 7919);
   const u = Math.min(W, H) / 1000;
@@ -374,7 +375,7 @@ function skvrnyKresby({ x0, y0, S, h, strana, pozadi, seed, k, W, H, o = {} }) {
   const sacko = (x, y) => y > brada + hs * 0.25; // přes sako, obličej a krk čisté
   const kv = 0.9 + rnd() * 0.2; // každý profil trochu jinak
   // (3) jasný sloupec z boku hlavy dolů na sako (u The Nerve magenta) – osa od velkých (dole) k menším (nahoře)
-  const A = { cx: hx + ven * hs * 0.74, cy: hy + hs * 0.5, L: hs * 2.05 * kv, Wd: hs * 0.62, osa: deg(-90 + ven * 14),
+  const A = { cx: hx + ven * hs * 0.74 + (o.posunA?.[0] ?? 0) * hs, cy: hy + hs * (0.5 + (o.posunA?.[1] ?? 0)), L: hs * 2.05 * kv, Wd: hs * 0.62, osa: deg(-90 + ven * 14),
     mrizka: deg(0), krok: 27 * u, rMax: 11.5 * u, barva: svit, konec: 0.45 };
   // (2) drobné inkoustové tečky nad hlavou na straně týlu, zmenšují se nahoru
   const B = { cx: hx + ven * hs * 0.42, cy: hy - hs * 0.5, L: hs * 1.05, Wd: hs * 0.42, osa: deg(-90 + ven * 22),
