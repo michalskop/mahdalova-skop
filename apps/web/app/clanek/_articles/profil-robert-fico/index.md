@@ -8,12 +8,12 @@ excerpt: "Robert Fico vede slovenskou vládu počtvrté. V roce 2018 odstoupil p
 filter: ["kontext"]
 tags: ["profily", "Robert Fico", "Slovensko", "Smer", "justice", "nezávislost justice", "média", "Ján Kuciak", "Rusko", "korupce"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-homepage-v3.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-og-v3.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-square-v3.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-instagram-v3.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-story-v3.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-homepage-v4.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-homepage-v4.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-og-v4.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-square-v4.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-instagram-v4.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-robert-fico/cover-story-v4.jpg"
 ---
 
 Koaliční Slovenská národná strana 29. září 2026 pomohla opozici [odvolat místopředsedu vlády Tomáše Tarabu](https://www.ta3.com/clanok/1074311/taraba-uz-nie-je-minister-pellegrini-ho-odvolal-z-postu-sefa-envirorezortu-ten-docasne-povedie-fico). Za odvolání hlasovalo 77 poslanců, prezident Peter Pellegrini Tarabu druhý den odvolal a ministerstvo životního prostředí dočasně převzal sám premiér Robert Fico. Koalice, se kterou Fico vede slovenskou vládu počtvrté, naposledy od října 2023, se drolí. Řádné parlamentní volby čekají Slovensko v roce 2027.

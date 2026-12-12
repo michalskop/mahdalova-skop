@@ -8,12 +8,12 @@ excerpt: "Jozef Moravčík byl Mečiarovým ministrem zahraničí, v březnu 199
 filter: ["kontext"]
 tags: ["profily", "Jozef Moravčík", "Slovensko", "Vladimír Mečiar", "HZDS", "Demokratická únia", "Michal Kováč", "vyslovení nedůvěry", "kupónová privatizace", "premiéři"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-homepage-v6.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-homepage-v6.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-og-v6.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-square-v6.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-instagram-v6.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-story-v6.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-homepage-v7.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-homepage-v7.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-og-v7.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-square-v7.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-instagram-v7.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-jozef-moravcik/cover-story-v7.jpg"
 ---
 
 Mezi červnem 1992 a říjnem 1998 vládl Slovensku Vladimír Mečiar s jedinou přestávkou. Trvala od [15. března do 13. prosince 1994](https://www.vlada.gov.sk/vlada-sr/historia-vlad-sr/) a premiérem byl v té době Jozef Moravčík, do té doby Mečiarův ministr zahraničí a člen jeho hnutí.

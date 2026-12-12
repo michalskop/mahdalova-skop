@@ -8,12 +8,12 @@ excerpt: "Petr Fiala dovedl ODS ze 7,7 % v roce 2013 do čela vlády. Jeho kabin
 filter: ["kontext"]
 tags: ["profily", "Petr Fiala", "Česko", "ODS", "SPOLU", "Andrej Babiš", "vláda", "bitcoinová kauza", "Ukrajina", "premiéři"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-homepage-v3.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-og-v3.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-square-v3.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-instagram-v3.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-story-v3.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-homepage-v4.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-homepage-v4.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-og-v4.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-square-v4.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-instagram-v4.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-story-v4.jpg"
 ---
 
 Petr Fiala je od ledna 2026 členem sněmovního [výboru pro vědu, vzdělávání, mládež a sport](https://www.psp.cz/sqw/detail.sqw?id=6074&o=10) a jeho podvýboru pro vědu a vysoké školy. Do 15. prosince 2025 byl předsedou vlády. Dnes je řadovým poslancem ODS a na sociálních sítích se trefuje do svého nástupce Andreje Babiše. „Profesor Nutella zdraví soudruha Bureše do Průhonic,“ napsal na jaře 2026. Podle [Novinek](https://www.novinky.cz/clanek/domaci-fiala-radi-na-sitich-a-chce-to-i-po-zbytku-ods-podle-odborniku-spis-skodi-40575212) tím narážel na Babišovu minulost spojovanou se StB a na vlastní přešlap s cenou Nutelly.

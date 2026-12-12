@@ -8,12 +8,12 @@ excerpt: "Peter Pellegrini nahradil v roce 2018 Roberta Fica v čele vlády a v 
 filter: ["kontext"]
 tags: ["profily", "Peter Pellegrini", "Slovensko", "Robert Fico", "Hlas-SD", "Smer", "prezident", "financování kampaní", "média veřejné služby", "Benešovy dekrety"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-peter-pellegrini/cover-homepage-v4.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-peter-pellegrini/cover-homepage-v4.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-peter-pellegrini/cover-og-v4.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-peter-pellegrini/cover-square-v4.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-peter-pellegrini/cover-instagram-v4.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-peter-pellegrini/cover-story-v4.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-peter-pellegrini/cover-homepage-v5.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-peter-pellegrini/cover-homepage-v5.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-peter-pellegrini/cover-og-v5.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-peter-pellegrini/cover-square-v5.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-peter-pellegrini/cover-instagram-v5.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-peter-pellegrini/cover-story-v5.jpg"
 ---
 
 Vyšetřovatel slovenské policie 21. října 2026 rozhodl, že kvůli financování prezidentské kampaně Petera Pellegriniho [není důvod zahájit trestní stíhání](https://www.noviny.sk/slovensko/1281545-podozrenia-okolo-pellegriniho-kampane-policia-nenasla-dovod-na-trestne-stihanie). Trestní oznámení podal v roce 2025 Juraj Šeliga z Demokratů. Podle Denníku N, jak jeho zjištění převzala agentura SITA, vyšetřovatel nevyslechl ani prezidenta, ani ministra vnitra a předsedu strany Hlas-SD Matúše Šutaje Eštoka. Šeliga chce podat stížnost, o dalším postupu rozhodne prokurátor.

@@ -8,12 +8,12 @@ excerpt: "Andrej Babiš vládne potřetí. Jeho bývalou poradkyni Janu Nagyovou
 filter: ["kontext"]
 tags: ["profily", "Andrej Babiš", "Česko", "ANO", "Agrofert", "střet zájmů", "Čapí hnízdo", "Evropská komise", "justice", "média veřejné služby"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-andrej-babis/cover-homepage-v3.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-andrej-babis/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-andrej-babis/cover-og-v3.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-andrej-babis/cover-square-v3.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-andrej-babis/cover-instagram-v3.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-andrej-babis/cover-story-v3.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-andrej-babis/cover-homepage-v4.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-andrej-babis/cover-homepage-v4.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-andrej-babis/cover-og-v4.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-andrej-babis/cover-square-v4.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-andrej-babis/cover-instagram-v4.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-andrej-babis/cover-story-v4.jpg"
 ---
 
 Premiér Andrej Babiš (ANO) 20. února 2026 vložil akcie holdingu Agrofert do svěřenského fondu RSVP Trust. Evropská komise to za vyřešení střetu zájmů nepovažuje. V září 2026 [pozastavila proplácení části zemědělských dotací](https://www.ceska-justice.cz/2026/09/komise-pozastavila-dotace-agrofertu-babis-stret-zajmu/) firmám z Agrofertu za druhé čtvrtletí, zhruba 76,9 milionu korun.

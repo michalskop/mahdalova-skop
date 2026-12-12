@@ -8,12 +8,12 @@ excerpt: "Vladimír Špidla podepsal opoziční smlouvu, pak jako premiér vlád
 filter: ["kontext"]
 tags: ["profily", "Vladimír Špidla", "Česko", "premiér", "ČSSD", "SOCDEM", "Nová sociální demokracie", "opoziční smlouva", "Evropská unie", "Miloš Zeman"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-vladimir-spidla/cover-homepage-v3.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-vladimir-spidla/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-vladimir-spidla/cover-og-v3.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-vladimir-spidla/cover-square-v3.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-vladimir-spidla/cover-instagram-v3.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-vladimir-spidla/cover-story-v3.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-vladimir-spidla/cover-homepage-v4.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-vladimir-spidla/cover-homepage-v4.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-vladimir-spidla/cover-og-v4.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-vladimir-spidla/cover-square-v4.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-vladimir-spidla/cover-instagram-v4.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-vladimir-spidla/cover-story-v4.jpg"
 ---
 
 V pondělí 16. března 2026 se v pražském kině Atlas sešlo několik desítek sociálních demokratů kolem bývalého premiéra, eurokomisaře a předsedy ČSSD Vladimíra Špidly. Chtějí založit stranu s pracovním názvem Nová sociální demokracie a podle [ČTK](https://www.seznamzpravy.cz/clanek/domaci-politika-socialni-demokrate-kolem-spidly-planuji-v-cervnu-zaregistrovat-novou-stranu-301770) ji zaregistrovat v červnu. K registraci potřebují petici s tisícem podpisů. Strana má vzniknout v reakci na to, že se Sociální demokracie (SOCDEM), nástupkyně Špidlovy ČSSD, spojila s hnutím Stačilo! vedeným komunisty.

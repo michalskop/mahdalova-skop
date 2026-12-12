@@ -8,12 +8,12 @@ excerpt: "Andrej Kiska porazil v roce 2014 Roberta Fica v prezidentské volbě a
 filter: ["kontext"]
 tags: ["profily", "Andrej Kiska", "Slovensko", "Robert Fico", "prezident", "justice", "Ústavní soud", "daňový podvod", "Za ľudí"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-andrej-kiska/cover-homepage-v4.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-andrej-kiska/cover-homepage-v4.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-andrej-kiska/cover-og-v4.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-andrej-kiska/cover-square-v4.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-andrej-kiska/cover-instagram-v4.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-andrej-kiska/cover-story-v4.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-andrej-kiska/cover-homepage-v5.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-andrej-kiska/cover-homepage-v5.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-andrej-kiska/cover-og-v5.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-andrej-kiska/cover-square-v5.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-andrej-kiska/cover-instagram-v5.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-andrej-kiska/cover-story-v5.jpg"
 ---
 
 Krajský soud v Prešově 31. října 2024 [potvrdil vinu Andreje Kisky](https://www.noviny.sk/slovensko/985857-exprezident-andrej-kiska-pred-sudom-sudca-potvrdil-jeho-vinu). Bývalý slovenský prezident podle soudu jako organizátor spáchal pokračující daňový podvod: jeho rodinná firma KTAG žádala od státu vrácení víc než 155 tisíc eur na DPH z faktur za prezidentskou kampaň z let 2013 a 2014. Odvolací senát mu uložil rok vězení s podmíněným odkladem na dva roky a [zrušil pokutu i zákaz podnikání](https://www.ceskenoviny.cz/zpravy/2589530), které mu rok předtím vyměřil okresní soud. Řádné odvolání už možné není. Kiska vinu odmítá a ohlásil mimořádný opravný prostředek k Nejvyššímu soudu.

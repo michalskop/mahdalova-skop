@@ -8,12 +8,12 @@ excerpt: "Giorgia Meloni, první italská premiérka, vede od 2. května 2026 dr
 filter: ["kontext"]
 tags: ["profily", "Giorgia Meloni", "Itálie", "Bratři Itálie", "krajní pravice", "justice", "média", "migrace", "Donald Trump", "Evropská unie"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-homepage-v3.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-homepage-v3.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-og-v3.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-square-v3.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-instagram-v3.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-story-v3.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-homepage-v4.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-homepage-v4.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-og-v4.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-square-v4.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-instagram-v4.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-giorgia-meloni/cover-story-v4.jpg"
 ---
 
 Vláda Giorgie Meloni 2. května 2026 [dosáhla 1 288 dnů](https://www.avvenire.it/politica/il-governo-meloni-e-il-secondo-piu-longevo-di-sempre-1288-giorni_107844) od přísahy a stala se druhou nejdéle sloužící vládou Italské republiky. Delší byla jen druhá vláda Silvia Berlusconiho z let 2001–2005. Premiérka ten den [na sítích oznámila](https://tg24.sky.it/politica/2026/05/02/meloni-governo), že její vláda je od toho dne druhou nejdéle sloužící v dějinách republiky.
