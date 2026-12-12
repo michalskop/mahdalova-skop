@@ -278,6 +278,14 @@ formátu*):**
   s větším písmem a osou) a `web.celaPlocha`. Záře jen pro web: `web.barvy` (poslankyně: úhlopříčka zleva zdola).
   Konfigurace bez `motiv.soubory` (motiv přímo v `motiv.svg`) bere pro web vrstvu homepage. Chybí-li `motiv-*.svg`
   (nejsou v gitu), nejdřív `node motiv.cjs` ve složce `_cover_pipeline`.
+- *12. 12. 2026 – Webový obrázek se čte na malé kartě.* Na homepage je cover-web asi 4× menší, takže písmo 38–40 px
+  je nečitelné (Kateřina: clo, Gaza, genocida). Legendu webu zjednoduš na 2–3 krátké položky bez přepočtů typu
+  „1 balíček = 100 000 položek“ a dej jí `web.legendaPismo` kolem 58–60 px (tečky legendy rostou s písmem); popisky
+  grafu ve vlastní webové vrstvě kolem 60 px, bez vedlejších řádků. Fotky před/po potřebují velké štítky s datem
+  (Gaza: `extra` ve `foto.cjs`, data ze scrollytelling.yaml). Když vrstva homepage motiv na okraji usekne (půlkruh
+  Sněmovny vpravo), nedělej to přes zvětšení – přidej formát `web` do `motiv.cjs` s motivem uprostřed a `web.celaPlocha`.
+  Konfigurace jen se `svg` vrstvami (Gaza) se renderuje jen `… cover.config.cjs web`; celé přerenderování přepíše
+  publikované covery – nejdřív zálohovat a porovnat.
 - *11. 12. 2026 – Pozor na výchozí OG u starších článků.* Kdo přerenderuje celou sadu staršího článku, který spoléhal na
   tehdejší výchozí „čtverec s ušima“, dostane široké OG – u genocidy by usekl graf. Před uložením porovnej OG s
   publikovaným; když nesedí, dej do konfigurace `og: 'ucha'` (publikovaný vzhled zůstane). Změna konfigurace kvůli webu

@@ -1254,6 +1254,8 @@ const projection = geoNaturalEarth1()
 
 ## Homepage – poučení z faceliftu (prosinec 2026)
 
+- **Tlačítko v banneru podpory** (Kateřina 12. 12. 2026): obrysové `.cta` má podklad v barvě karty (`var(--bg)`) a
+  `z-index: 2`, ne průhledný – ve formátu se slunečnicí leží přes tečky a nápis by se ztratil, dokud na něj nenajede myš.
 - **Blok Výběr nahoře** (Kateřina 11. 12. 2026): Další články končí zhruba na úrovni hlavního článku a dvojice vedle
   (linka nad řadou tří karet) – `DoplneniDalsich` na desktopu ukáže jen tolik titulků (min. 3), aby box přesáhl linku
   nejvýš o 24 px. Pod nimi newsletter a natrvalo Slunečnice (`KampanPodpora`, už nečeká na zavření okna); obojí končí

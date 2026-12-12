@@ -43,7 +43,9 @@ const FORMATY = {
   square: { W: 1080, H: 1080, plot: [110, 525, 790, 900], lw: 6, fs: 25, fsS: 20, cara: 500, nap: [10, 522, 'start'], pozn: [70, 1002, 20] },
   instagram: { W: 1080, H: 1350, plot: [110, 600, 790, 1110], lw: 6.5, fs: 26, fsS: 21, cara: 565, nap: [10, 588, 'start'], pozn: [70, 1232, 21] },
   // web (5 : 4 bez titulku, 11. 12. 2026): graf přes celou plochu, popisky čitelné, osa let, vysvětlivka vlevo nahoře
-  web: { W: 1500, H: 1200, plot: [120, 270, 1170, 1000], lw: 11, fs: 40, fsS: 30, cara: 250, nap: [16, 286, 'start'], pozn: [80, 168, 30], osa: true },
+  // 12. 12. 2026: na kartě je obrázek asi 4× menší, proto písmo kolem 60 px, bez názvů skupin a s jednořádkovou vysvětlivkou
+  web: { W: 1500, H: 1200, plot: [90, 250, 1080, 990], lw: 14, fs: 62, fsS: 44, cara: 230, nap: [18, 272, 'start'], pozn: [80, 150, 46], osa: true, bezSkupin: true,
+    poznRadky: ['Počet obyvatel, rok před genocidou = 100'], poznZdroj: false },
   story: { W: 1080, H: 1920, plot: [120, 790, 780, 1390], lw: 7.5, fs: 29, fsS: 23, cara: 740, nap: [12, 766, 'start'], pozn: [80, 1562, 24] },
 };
 
@@ -116,14 +118,14 @@ function graf(klic, { konec = T1, popisky = 1, L: Lx, rozmer, poznamka = true, o
   s += `<g mask="url(#m-${klic})">${cary}</g>${tecky}`;
   // popisky zemí na koncích křivek
   if (popisky > 0) {
-    const pol = ZEME.map((z) => ({ z, y0: Y(RADY[z].at(-1).index), y: Y(RADY[z].at(-1).index), h: SKUPINA[z] ? L.fs * 1.05 + L.fsS * 1.15 : L.fs * 1.05 }));
+    const pol = ZEME.map((z) => ({ z, y0: Y(RADY[z].at(-1).index), y: Y(RADY[z].at(-1).index), h: SKUPINA[z] && !L.bezSkupin ? L.fs * 1.05 + L.fsS * 1.15 : L.fs * 1.05 }));
     rozestup(pol, L.fs * 0.25);
     const lx = x1 + L.lw * 1.25 + L.fs * 0.45;
     let p = '';
     for (const o of pol) {
       const top = o.y - o.h / 2;
       p += `<text x="${f1(lx)}" y="${f1(top + L.fs * 0.82)}" font-family="${SANS}" font-weight="600" font-size="${L.fs}" fill="${B[o.z]}" ${halo(L.fs)}>${esc(o.z)}</text>`;
-      if (SKUPINA[o.z]) p += `<text x="${f1(lx)}" y="${f1(top + L.fs * 1.05 + L.fsS * 0.92)}" font-family="${SANS}" font-weight="500" font-size="${L.fsS}" fill="${POPIS}" ${halo(L.fsS)}>${esc(SKUPINA[o.z])}</text>`;
+      if (SKUPINA[o.z] && !L.bezSkupin) p += `<text x="${f1(lx)}" y="${f1(top + L.fs * 1.05 + L.fsS * 0.92)}" font-family="${SANS}" font-weight="500" font-size="${L.fsS}" fill="${POPIS}" ${halo(L.fsS)}>${esc(SKUPINA[o.z])}</text>`;
     }
     s += `<g opacity="${popisky}">${p}</g>`;
   }

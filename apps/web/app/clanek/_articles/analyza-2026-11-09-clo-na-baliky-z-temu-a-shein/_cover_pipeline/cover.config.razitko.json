@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/images/cover-homepage.png",
-      "otisk": "e3c765ff3024f331",
+      "otisk": "5b90a83f11c96626",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs": "19bca265970fab55",
+        "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs": "fcec4f79cbec237d",
         "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/motiv-homepage.svg": "c58b6bd5ef658b98"
       },
       "kontrola": {
@@ -15,9 +15,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/images/cover-og.jpg",
-      "otisk": "8c81e3090c39bcde",
+      "otisk": "eddd6e430b843a46",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs": "19bca265970fab55",
+        "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs": "fcec4f79cbec237d",
         "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/motiv-og.svg": "bca799e1820201bd"
       },
       "kontrola": {
@@ -28,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/images/cover-square.png",
-      "otisk": "c6ef2a5d999d28d5",
+      "otisk": "3da79f464f45aace",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs": "19bca265970fab55",
+        "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs": "fcec4f79cbec237d",
         "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/motiv-square.svg": "0ee23f8f432a0f98"
       },
       "kontrola": {
@@ -41,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/images/cover-instagram.png",
-      "otisk": "f171f3687abc76de",
+      "otisk": "2234a0102b0d70cb",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs": "19bca265970fab55",
+        "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs": "fcec4f79cbec237d",
         "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/motiv-instagram.svg": "6fe6021aa3e2ba6b"
       },
       "kontrola": {
@@ -54,9 +54,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/images/cover-story.png",
-      "otisk": "09e26722c3ef0add",
+      "otisk": "f096938ab6a99386",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs": "19bca265970fab55",
+        "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs": "fcec4f79cbec237d",
         "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/motiv-story.svg": "6596bb2878fe8eed"
       },
       "kontrola": {
@@ -67,9 +67,9 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/images/cover-web.png",
-      "otisk": "c8e57d90eb52463e",
+      "otisk": "7abc97b534bff125",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs": "4990c7b3eb5e4468",
+        "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs": "fcec4f79cbec237d",
         "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/motiv-homepage.svg": "c58b6bd5ef658b98"
       },
       "kontrola": {
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-11T13:26:55.233Z",
+  "vyrenderovano": "2026-12-12T02:41:44.637Z",
   "clanek": "apps/web/app/clanek/_articles/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein/index.md",
   "titulekClanku": "Clo srazilo levné balíky z Číny na pětinu",
   "texty": {

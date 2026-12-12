@@ -67,10 +67,10 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/explainer-2026-10-30-pocet-obyvatel-genocidu-nemeri/images/cover-web.png",
-      "otisk": "80a5e529db6c2d60",
+      "otisk": "83bb52384e299663",
       "vstupy": {
         "apps/web/app/clanek/_articles/explainer-2026-10-30-pocet-obyvatel-genocidu-nemeri/_cover_pipeline/cover.config.cjs": "e2cc08964ea83fca",
-        "apps/web/app/clanek/_articles/explainer-2026-10-30-pocet-obyvatel-genocidu-nemeri/_cover_pipeline/motiv-web.svg": "8df56c6c5209ed92"
+        "apps/web/app/clanek/_articles/explainer-2026-10-30-pocet-obyvatel-genocidu-nemeri/_cover_pipeline/motiv-web.svg": "96a4485f4e6c414c"
       },
       "kontrola": {
         "chyby": [],
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/explainer-2026-10-30-pocet-obyvatel-genocidu-nemeri/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-11T13:46:50.135Z",
+  "vyrenderovano": "2026-12-12T02:39:50.146Z",
   "clanek": "apps/web/app/clanek/_articles/explainer-2026-10-30-pocet-obyvatel-genocidu-nemeri/index.md",
   "titulekClanku": "Počet obyvatel genocidu neměří. Proč neobstojí graf, podle kterého v Gaze o genocidu nejde",
   "texty": {
