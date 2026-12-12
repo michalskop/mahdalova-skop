@@ -259,7 +259,9 @@ const svetlyCss = ({ pozadi: p, text: t = NAVY }) => `
   .jemny{text-shadow:0 0 .3em ${p},0 0 .1em ${p},0 1px 2px ${p}}
   .stin{text-shadow:0 0 .32em ${p},0 0 .12em ${p},0 0 .5em ${p}}
   .leg{text-shadow:0 0 8px ${p},0 0 3px ${p}}
-  .halo::before{background:${p}}`;
+  .halo::before{background:${p}}
+  .obrys{-webkit-text-stroke:.16em ${p};paint-order:stroke fill;text-shadow:0 0 .2em ${p}}
+  .logoObal .logo{-webkit-text-stroke:.12em ${p}}`;
 const pozadi = (b) => `${b.glowC ? `radial-gradient(ellipse at ${b.glowPosC ?? '50% 0%'},${b.glowC} 0%,${b.glowC}00 ${b.glowDosah ?? 55}%),` : ''}radial-gradient(ellipse at ${b.glowPosA ?? '0% 20%'},${b.glowA} 0%,${b.glowA}00 ${b.glowDosah ?? 55}%),radial-gradient(ellipse at ${b.glowPosB ?? '100% 100%'},${b.glowB} 0%,${b.glowB}00 ${b.glowDosah ?? 55}%),${NAVY}`;
 
 // Česká typografie: za jednopísmennou předložku nebo spojku nezlomitelná mezera (karty mimo web nejdou přes
@@ -351,7 +353,7 @@ function html(c0, klic, { ucha = false } = {}) {
     if (p === 'titulek') return `<h1 style="${m(f.t * 0.3)}${sirka ? 'text-wrap:balance;' : ''}">${c.titulek}</h1>`;
     if (p === 'pod') return pod && `<div style="${m(f.t * 0.3)}">${pod}</div>`;
     if (p === 'legenda') return c.legenda ? `<div class="leg" style="position:static;${m(f.t * 0.25)}">${c.legenda.map(([b, t]) => `<div>${vpravo ? t : ''}${b ? `<i style="background:${b};box-shadow:0 0 0 2px #f8f6f0;${vpravo ? 'margin:0 0 0 .4em' : ''}"></i>` : ''}${vpravo ? '' : t}</div>`).join('')}</div>` : '';
-    if (p === 'logo') return `<div class="halo" style="display:inline-block;position:relative;${m(f.t * 0.3)}">${logo}</div>`;
+    if (p === 'logo') return `<div class="logoObal" style="display:inline-block;position:relative;${m(f.t * 0.3)}">${logo}</div>`;
     throw new Error(`rozlozeni: neznámý prvek ${p}`);
   };
   const text = bloky
@@ -418,6 +420,11 @@ ${text}${ucha ? '</div>' : ''}`;
      plný podklad .halo dostane jen tehdy, když kontrola kompozice najde pod textem světlý motiv */
   .jemny{text-shadow:0 0 .3em ${NAVY},0 0 .1em ${NAVY},0 1px 2px ${NAVY}}
   .halo{isolation:isolate}
+  /* logo bez rozmazaného podkladu (Kateřina 12. 12. 2026), jen obrys kolem písmen v barvě pozadí */
+  .logoObal .logo{-webkit-text-stroke:.12em ${b.halo ?? NAVY};paint-order:stroke fill}
+  /* obrys kolem každého písmene místo rozpitého obdélníku (Kateřina 12. 12. 2026: podklad pod podtitulkem přes vlasy
+     „vypadá jako poškozené vlasy“) – světlý obrys pod tmavým písmem, tmavý pod světlým */
+  .obrys{-webkit-text-stroke:.16em ${b.halo ?? NAVY};paint-order:stroke fill;text-shadow:0 0 .2em ${b.halo ?? NAVY}}
   .halo::before{content:'';position:absolute;inset:-.45em -.7em;background:${b.halo ?? NAVY};opacity:.9;filter:blur(16px);border-radius:1em;z-index:-1}
   /* zalomená položka legendy: další řádek pod textem, ne pod tečkou (11. 12. 2026) */
   .leg > div{padding-left:1em;text-indent:-1em}
@@ -707,8 +714,8 @@ async function kontrolaKompozice(page, c, klic, f, { ucha = false } = {}) {
     upravy.push(`${t.nazev}: stín kolem písmen (leží na světlé části motivu)`);
   }
   for (const t of texty) if (t.svetle > MIRNY && !['logo', 'titulek', 'štítek'].includes(t.nazev)) {
-    const ma = await page.evaluate(({ s, i }) => { const el = document.querySelectorAll(s)[i]; if (!el || el.closest('.halo')) return true; el.classList.add('halo'); if (getComputedStyle(el).position === 'static') el.style.position = 'relative'; if (getComputedStyle(el).display === 'block') el.style.width = 'fit-content'; return false; }, { s: sel[t.nazev], i: t.i });
-    if (!ma) upravy.push(`${t.nazev}: podklad pod textem (leží na světlé části motivu)`);
+    const ma = await page.evaluate(({ s, i }) => { const el = document.querySelectorAll(s)[i]; if (!el || el.closest('.halo') || el.classList.contains('obrys')) return true; el.classList.add('obrys'); return false; }, { s: sel[t.nazev], i: t.i });
+    if (!ma) upravy.push(`${t.nazev}: obrys kolem písmen (leží na části motivu)`);
   }
 
   // výsledná kontrola
@@ -788,6 +795,16 @@ if (require.main === module) (async () => {
     // 2. rozvrh a kontrola kompozice před uložením (OG „čtverec s ušima“ nese obsah čtverce – zóny čtverce)
     const kf = ucha ? { ...FORMATY.square, ...(c.format?.square ?? {}) } : { ...f, ...(c.format?.[klic] ?? {}) };
     const k = await kontrolaKompozice(page, c, klic, kf, { ucha });
+    // Dekorativní rastr (svg g.rastr) nikdy pod textem ani pod logem (Kateřina 12. 12. 2026): po konečném rozvržení
+    // se odeberou kuličky, které by zasahovaly do textu nebo loga (s odstupem), ať je písmo čisté a pole končí před ním.
+    await page.evaluate(() => {
+      const pole = [...document.querySelectorAll('.kick,.nad,h1,.sub,.leg,.logoObal,.logo')].flatMap((el) => [...el.getClientRects()]);
+      if (!pole.length) return;
+      for (const kr of document.querySelectorAll('g.rastr circle')) {
+        const b = kr.getBoundingClientRect(), o = 14;
+        if (pole.some((r) => b.right > r.left - o && b.left < r.right + o && b.bottom > r.top - o && b.top < r.bottom + o)) kr.remove();
+      }
+    });
     // c.format.<klíč>.soubor = jiný název výstupu (fotografické covery: 'cover-homepage.jpg' → JPEG místo PNG)
     // název souboru vždy podle vlastního formátu: OG „čtverec s ušima“ bere rozměry a zóny čtverce, ale ukládá se jako
     // cover-og.jpg (do 11. 12. 2026 se omylem ukládal jako cover-square.png a čtverec ho vzápětí přepsal)

@@ -1,7 +1,7 @@
 ---
-title: "Babiše porazil o 959 tisíc hlasů. Pět jeho vet Sněmovna přehlasovala, ministra mu ale vnutit nedokázala"
+title: "V prezidentské volbě porazil Babiše. Sněmovna mu přehlasovává veta, ministra mu ale vnutit nedokázala"
 coverTitulek: "Petr Pavel"
-coverPodtitulek: "Babiše porazil o 959 tisíc hlasů. Pět jeho vet Sněmovna přehlasovala, ministra mu ale vnutit nedokázala"
+coverPodtitulek: "V prezidentské volbě porazil Babiše. Sněmovna mu přehlasovává veta, ministra mu ale vnutit nedokázala"
 date: "2026-11-18"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Bývalý člen KSČ a frekventant školy komunistické vojenské rozvědky se v roce 2023 stal prezidentem s 58,32 % hlasů. Do poloviny listopadu 2026 vetoval pět zákonů a Sněmovna všechna veta přehlasovala. Prosadil se tam, kde poslední slovo nemá nikdo jiný: u jmenování ministrů."

@@ -1,7 +1,7 @@
 ---
-title: "Vyhodil Babiše z vlády. O pět měsíců později dostalo ANO ve volbách čtyřikrát víc hlasů než jeho ČSSD"
+title: "Vyhodil Babiše z vlády. Babiš pak volby vyhrál a ČSSD skončila šestá"
 coverTitulek: "Bohuslav Sobotka"
-coverPodtitulek: "Vyhodil Babiše z vlády. O pět měsíců později dostalo ANO ve volbách čtyřikrát víc hlasů než jeho ČSSD"
+coverPodtitulek: "Vyhodil Babiše z vlády. Babiš pak volby vyhrál a ČSSD skončila šestá"
 date: "2026-05-18"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Bohuslav Sobotka vedl v letech 2014–2017 vládu, za které vznikl registr smluv a zákaz dotací a veřejných zakázek pro firmy členů vlády. Ministra financí Andreje Babiše nechal v květnu 2017 odvolat, v říjnových volbách pak ANO získalo 29,64 % a ČSSD 7,27 %. Sobotka z politiky odešel v roce 2018 a pracuje ve firmě na zdravotnickou techniku."

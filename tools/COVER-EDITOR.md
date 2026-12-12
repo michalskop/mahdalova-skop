@@ -269,6 +269,35 @@ na oko zbývá motiv, sdělení a celkový dojem:
 
 **Ponaučení z oprav (zapisovat sem, ať se chyby neopakují; co platí obecně, přenést do kapitoly *Kompozice podle
 formátu*):**
+- *12. 12. 2026 – Profily: tečky podle The Nerve, jen jméno a logo, titulky jako příběh.* Vzor je portrét Stewarta
+  Leeho na titulce thenerve.news (Kateřina: „pro portréty výrazně vhodnější“ než naše Svobodná média; „my to máme proti
+  nim hrozně chudý“). `skvrnyKresby()` v `tools/profil-cover.cjs` (web: `skvrnyHlavicky()` v `sitotisk.ts`, stejný
+  výpočet) kreslí čtyři skupiny teček: velké inkoustové od ramene k uchu na straně textu, drobné inkoustové nad hlavou
+  na straně týlu, sloupec v **jasném odstínu barvy osobnosti** (`SVIT`, stejná škála palety, světlejší stupeň) z boku
+  hlavy na sako a žluté #ffcf02 přes sako. Každá barva má jiný úhel mřížky (0°, 45°, 75°) jako skutečný sítotisk.
+  Tvar **vždy ovál do ztracena** (Kateřina: „žádný hranatý překryvy“) – superelipsa a rovný předěl za/před kresbou
+  vypadaly hranatě. Tečky smí přes vlasy a ramena, kolem obličeje je volný ovál, u něj se tečky plynule zmenší.
+  Cover nese jen štítek, jméno a logo, **bez podtitulku na všech formátech** (`o.podtitulek: true` ho vrátí); postava
+  je proto víc uprostřed (`KRESBA_ROVNE`), ať mají tečky místo z obou stran. Logo vždy **vlevo dole** na výšce konce
+  límce košile u Babiše (čtverec 30 px nad spodkem, poměrně jinde; Instagram nad ořezem mřížky; story má logo pod
+  jménem nahoře, dole by leželo přes obličej) – smí přes rameno, čitelné díky obrysu písmen (výjimka `prekryv: 'logo'`). Titulek článku je příběh,
+  ne výsledek voleb na desetinná místa (Kateřina: „vyhrál o 0,5 % a propadl o 11 % je informace bezcenná“; vzor
+  „Podle průzkumů by s přehledem porazila Trumpa. Do Bílého domu se ale vracet nechce“). Kresbu s chybou (pramen vlasů
+  přes rameno u Michelle Obamy) neopravovat dokreslováním látky (vypadalo „prožrané od molů“): když chyba leží hlavně
+  na průhledném pozadí, zmizí morfologickým otevřením masky vlasů (tenký pramen zmizí, masa vlasů zůstane) a linka
+  ramene se o pár pixelů sníží pod jeho konec – žádný nový pixel; skript `Profily/kresby/michelle-obama-v2-pramen.py`,
+  nová verze `michelle-obama-v2`.
+- *12. 12. 2026 – Žádný rozpitý obdélník pod textem ani pod logem, cover pro web bez povídání.* Kateřina k Michelle
+  Obamě: podtitulek přes vlasy s rozmazaným podkladem „vypadá jako poškozené vlasy“. Drobný text na motivu proto
+  dostane **obrys kolem každého písmene** (`.obrys`: `-webkit-text-stroke` + `paint-order: stroke fill` v barvě pozadí –
+  světlý pod tmavým písmem, tmavý pod světlým), nikdy blok `.halo`; logo nemá podklad vůbec, jen obrys písmen
+  (`.logoObal`). Logo DataTimes.cz patří na každý obrázek (sdílení screenshotem). Cover pro náš web (homepage karta)
+  profilu nese jen štítek, jméno a logo – krátký příběh je jen na OG a sítích. Postup: nejdřív portrét co největší,
+  pak tečky, pak text. OG s rovným ořezem: text v celé volné polovině (sloupec 460 px od okraje), jméno na jeden řádek.
+  Když náhodná strana pop teček padne do tmavých vlasů, zvolit rameno v oblečení: v configu `krk: 'vlevo'|'vpravo'`
+  + `krkPosun`, ve webové hlavičce `pop` v `kresby.ts`. Hlavička profilu na webu (`ProfilHero`) je u všech profilů na
+  béžovém papíře (#f8f6f0), busta sedí na spodní hraně, řada listů archivu je pod titulkem; kresby s rovným ořezem
+  jsou na CDN v `shared/profily/kresby-rovne/`.
 - *11. 12. 2026 – Profily: kresby s rovným ořezem, světlý papír a pop-art sítotisk.* Nová várka kreseb má celý hrudník
   useknutý rovně dole (`Desktop/Mahdalova & Skop/Profily/kresby/rovny-orez/<stejné jméno>.png`). `kresba()` v
   `tools/profil-cover.cjs` ji najde sama a pak kresba stojí spodkem na dolním okraji formátu (`KRESBA_ROVNE`, nic se

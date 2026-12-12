@@ -1,7 +1,7 @@
 ---
-title: "Porazil Babiše o necelý bod. Po čtyřech letech vlády s ním prohrál o víc než jedenáct"
+title: "Porazil Babiše a vládl v době války a drahoty. Po čtyřech letech mu Babiš vládu zase vzal"
 coverTitulek: "Petr Fiala"
-coverPodtitulek: "Porazil Babiše o necelý bod. Po čtyřech letech vlády s ním prohrál o víc než jedenáct"
+coverPodtitulek: "Porazil Babiše a vládl v době války a drahoty. Po čtyřech letech mu Babiš vládu zase vzal"
 date: "2026-07-13"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Petr Fiala dovedl ODS ze 7,7 % v roce 2013 do čela vlády. Jeho kabinet vládl v době války na Ukrajině a inflace přes 14 %, odvolal vicepremiéra Bartoše a čelil bitcoinové kauze ministerstva spravedlnosti. Po prohraných volbách 2025 skončil v čele ODS a zůstal řadovým poslancem."

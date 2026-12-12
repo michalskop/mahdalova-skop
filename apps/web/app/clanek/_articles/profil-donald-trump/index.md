@@ -1,7 +1,7 @@
 ---
-title: "Za snahu zvrátit volby ho obžalovali, přesto se vrátil do Bílého domu. Za první rok druhého mandátu přiznal přes 1,4 miliardy dolarů z kryptoměn"
+title: "Za snahu zvrátit volby ho obžalovali, přesto se vrátil do Bílého domu. Ve druhém mandátu jeho rodina bohatne na kryptoměnách"
 coverTitulek: "Donald Trump"
-coverPodtitulek: "Za snahu zvrátit volby ho obžalovali, přesto se vrátil do Bílého domu. Za první rok druhého mandátu přiznal přes 1,4 miliardy dolarů z kryptoměn"
+coverPodtitulek: "Za snahu zvrátit volby ho obžalovali, přesto se vrátil do Bílého domu. Ve druhém mandátu jeho rodina bohatne na kryptoměnách"
 date: "2026-08-10"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Donald Trump je první americký prezident, kterého porota uznala vinným z trestného činu. Ve svém majetkovém přiznání za rok 2025 uvedl přes 1,4 miliardy dolarů z kryptoměnových firem své rodiny. Nejvyšší soud mu zrušil cla i výnos o občanství. Profil muže, který z prezidentského úřadu udělal zkoušku toho, kam až sahá moc jednoho člověka."

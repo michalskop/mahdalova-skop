@@ -1,7 +1,7 @@
 ---
-title: "Podle průzkumů by porazila Trumpa, kandidovat ale odmítla. Popularitu z Bílého domu proměnila v knihy, filmy a podcasty"
+title: "Podle průzkumů by s přehledem porazila Trumpa. Do Bílého domu se ale vracet nechce"
 coverTitulek: "Michelle Obama"
-coverPodtitulek: "Podle průzkumů by porazila Trumpa, kandidovat ale odmítla. Popularitu z Bílého domu proměnila v knihy, filmy a podcasty"
+coverPodtitulek: "Podle průzkumů by s přehledem porazila Trumpa. Do Bílého domu se ale vracet nechce"
 date: "2026-03-08"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Michelle Obama by podle průzkumu z léta 2024 porazila Donalda Trumpa o 11 bodů, kandidovat ale opakovaně odmítla. Jako první dáma prosadila přísnější pravidla školních obědů, po odchodu z Bílého domu vydala jedny z nejprodávanějších pamětí a s manželem vyráběla filmy pro Netflix. Profil ženy, jejíž vliv nestojí na funkci, ale na pozornosti, a která od roku 2025 vynechává i ceremonie, na které bývalé první dámy chodí."

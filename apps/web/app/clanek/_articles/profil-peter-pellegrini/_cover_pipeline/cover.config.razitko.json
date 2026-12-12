@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-pellegrini/images/cover-homepage.jpg",
-      "otisk": "dde784be58282fd2",
+      "otisk": "14cddb70a93b9b0d",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-pellegrini/_cover_pipeline/cover.config.cjs": "5864d5485eb05d20"
       },
@@ -10,12 +10,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-pellegrini/images/cover-og.jpg",
-      "otisk": "2aad151ad2655eae",
+      "otisk": "c21b5f1d9512a2f3",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-pellegrini/_cover_pipeline/cover.config.cjs": "5864d5485eb05d20"
       },
@@ -23,12 +23,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-pellegrini/images/cover-square.jpg",
-      "otisk": "b01b997279cd4398",
+      "otisk": "9dc663df4684bb4f",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-pellegrini/_cover_pipeline/cover.config.cjs": "5864d5485eb05d20"
       },
@@ -36,25 +36,42 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-pellegrini/images/cover-instagram.jpg",
-      "otisk": "cf8b74692ad05986",
+      "otisk": "c13b05da77945175",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-pellegrini/_cover_pipeline/cover.config.cjs": "5864d5485eb05d20"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [],
+        "upozorneni": [
+          "prázdný pás 227 px (y 277–504): motiv má využít výšku mezi textem a logem"
+        ],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-pellegrini/images/cover-story.jpg",
-      "otisk": "9db27fa7bf6ba672",
+      "otisk": "27833f730b0c4ec6",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-peter-pellegrini/_cover_pipeline/cover.config.cjs": "5864d5485eb05d20"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "prázdný pás 430 px (y 533–963): motiv má využít výšku mezi textem a logem"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-peter-pellegrini/images/cover-web.png",
+      "otisk": "85c2c4ca59018d16",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-pellegrini/_cover_pipeline/cover.config.cjs": "5864d5485eb05d20"
       },
@@ -62,12 +79,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-peter-pellegrini/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-11T14:09:31.184Z",
+  "vyrenderovano": "2026-12-12T01:55:18.161Z",
   "clanek": "apps/web/app/clanek/_articles/profil-peter-pellegrini/index.md",
   "titulekClanku": "Dvakrát udržel Smer Roberta Fica u moci. Jako prezident ho brzdí jen občas",
   "texty": {

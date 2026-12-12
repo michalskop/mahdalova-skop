@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-nicusor-dan/images/cover-homepage.jpg",
-      "otisk": "684f0f7e194ba9f3",
+      "otisk": "73ca24e0940253b8",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-nicusor-dan/_cover_pipeline/cover.config.cjs": "92ca2f057ed37fda"
       },
@@ -10,12 +10,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-nicusor-dan/images/cover-og.jpg",
-      "otisk": "df704143b37fbc4d",
+      "otisk": "87b709b7421fa323",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-nicusor-dan/_cover_pipeline/cover.config.cjs": "92ca2f057ed37fda"
       },
@@ -23,12 +23,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-nicusor-dan/images/cover-square.jpg",
-      "otisk": "1378fc9c04e3cf66",
+      "otisk": "2f459a1c4b339907",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-nicusor-dan/_cover_pipeline/cover.config.cjs": "92ca2f057ed37fda"
       },
@@ -36,12 +36,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-nicusor-dan/images/cover-instagram.jpg",
-      "otisk": "0dd618b4b167302b",
+      "otisk": "e335db5b9bdd8aae",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-nicusor-dan/_cover_pipeline/cover.config.cjs": "92ca2f057ed37fda"
       },
@@ -49,12 +49,27 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-nicusor-dan/images/cover-story.jpg",
-      "otisk": "2f3f5a7e23f98ca7",
+      "otisk": "e2c5085548fe7de5",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-nicusor-dan/_cover_pipeline/cover.config.cjs": "92ca2f057ed37fda"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "prázdný pás 415 px (y 533–948): motiv má využít výšku mezi textem a logem"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-nicusor-dan/images/cover-web.png",
+      "otisk": "cc175c3f067aca0f",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-nicusor-dan/_cover_pipeline/cover.config.cjs": "92ca2f057ed37fda"
       },
@@ -62,12 +77,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-nicusor-dan/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-11T14:09:31.094Z",
+  "vyrenderovano": "2026-12-12T01:55:16.311Z",
   "clanek": "apps/web/app/clanek/_articles/profil-nicusor-dan/index.md",
   "titulekClanku": "Vyhrál opakované prezidentské volby v Rumunsku. Slíbené vysvětlení, proč se ty první rušily, zatím nedodal",
   "texty": {

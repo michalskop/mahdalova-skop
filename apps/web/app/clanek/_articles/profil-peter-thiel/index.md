@@ -1,7 +1,7 @@
 ---
-title: "Pochybuje o demokracii. Americký stát se jeho Palantiru za necelý rok zavázal zaplatit přes dvě miliardy dolarů"
+title: "Pochybuje o demokracii. Jeho Palantir přitom bohatne na zakázkách amerického státu"
 coverTitulek: "Peter Thiel"
-coverPodtitulek: "Pochybuje o demokracii. Americký stát se jeho Palantiru za necelý rok zavázal zaplatit přes dvě miliardy dolarů"
+coverPodtitulek: "Pochybuje o demokracii. Jeho Palantir přitom bohatne na zakázkách amerického státu"
 date: "2026-08-19"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Americké federální úřady se od října 2025 do poloviny srpna 2026 zavázaly zaplatit firmě Palantir, kterou Peter Thiel spoluzaložil a od roku 2003 vede její správní radu, 2,08 miliardy dolarů, víc než pětkrát tolik jako za celý rok 2023. Thiel v roce 2009 napsal, že už nevěří, že jsou svoboda a demokracie slučitelné. Výboru na podporu kampaně dnešního viceprezidenta J. D. Vance poslal 15 milionů dolarů. Profil investora, který moc buduje přes firmy, soudy a peníze pro politiky."

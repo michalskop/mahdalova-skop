@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-homepage.jpg",
-      "otisk": "abe1e9f77a318e27",
+      "otisk": "cd8f8b4fcf446a4b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "df78eab614d965ae"
       },
@@ -10,12 +10,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-og.jpg",
-      "otisk": "57f2c03dd08c4fa9",
+      "otisk": "3e9749871bfb80b6",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "df78eab614d965ae"
       },
@@ -23,12 +23,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-square.jpg",
-      "otisk": "92408bebd3378e83",
+      "otisk": "48e5c9d5dc866767",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "df78eab614d965ae"
       },
@@ -36,25 +36,42 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-instagram.jpg",
-      "otisk": "750345abf04a0912",
+      "otisk": "d8a7eece219fe853",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "df78eab614d965ae"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [],
+        "upozorneni": [
+          "prázdný pás 248 px (y 277–525): motiv má využít výšku mezi textem a logem"
+        ],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-story.jpg",
-      "otisk": "205bc14725959272",
+      "otisk": "a1ce1c00ae713bde",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "df78eab614d965ae"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "prázdný pás 452 px (y 533–985): motiv má využít výšku mezi textem a logem"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-web.png",
+      "otisk": "84b19b8639f3ef12",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "df78eab614d965ae"
       },
@@ -62,12 +79,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-11T14:09:59.185Z",
+  "vyrenderovano": "2026-12-12T01:55:38.132Z",
   "clanek": "apps/web/app/clanek/_articles/profil-petr-necas/index.md",
   "titulekClanku": "Do vlády šel se slibem boje proti korupci. Nakonec se stal prvním pravomocně odsouzeným českým expremiérem",
   "texty": {

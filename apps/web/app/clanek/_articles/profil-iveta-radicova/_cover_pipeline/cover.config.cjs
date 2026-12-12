@@ -13,5 +13,6 @@ module.exports = kresba(__dirname, {
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/iveta-radicova.png',
   barva: 'oceanska',
   zeme: 'Slovensko',
+  krk: 'vlevo', // rastr na jejím pravém rameni, z pohledu diváka vlevo (Kateřina 12. 12. 2026)
   uprava: { og: { S: 640, x: 490, y: 20 } }, // OG: vlasy dál od podtitulku, ať nevznikne podklad
 });

@@ -78,7 +78,8 @@ export const BARVY_LISTU: Record<BarvaProfilu, [string, string]> = {
 // s kresbou se ukáže jen u profilu s coverPodtitulek – před tím kresbu nahrát, jinak bude obrázek prázdný.
 export const KRESBY_BASE = 'https://media.datatimes.org/shared/profily/kresby/';
 
-export type Kresba = { kresba: string; barva: BarvaProfilu; text: 'vlevo' | 'vpravo' };
+// sitotisk = doladění rastrového pole podle kompozice: strana obrázku (výchozí za týlem, od textu) a směr ve stupních
+export type Kresba = { kresba: string; barva: BarvaProfilu; text: 'vlevo' | 'vpravo'; sitotisk?: { strana?: 'vlevo' | 'vpravo'; uhel?: number } };
 
 // Strana textu podle pohledu kresby (kontrola všech 42 kreseb 30. 11. 2026): vpravo = dívá se doprava (i slabě,
 // u Kneissl a Pellegriniho rozhodují oči); přímo nebo doleva = text vlevo. Moravčík a Nečas hledí těsně k pravému okraji.
@@ -97,7 +98,7 @@ export const KRESBY: Record<string, Kresba> = {
   'profil-giorgia-meloni': { kresba: 'giorgia-meloni-v2', barva: 'modra2', text: 'vlevo' },
   'profil-igor-matovic': { kresba: 'igor-matovic-v2', barva: 'zelena', text: 'vlevo' },
   'profil-ivan-gasparovic': { kresba: 'ivan-gasparovic', barva: 'karmin', text: 'vpravo' },
-  'profil-iveta-radicova': { kresba: 'iveta-radicova', barva: 'oceanska', text: 'vlevo' },
+  'profil-iveta-radicova': { kresba: 'iveta-radicova', barva: 'oceanska', text: 'vlevo', sitotisk: { strana: 'vlevo' } },
   'profil-jan-fischer': { kresba: 'jan-fischer-v2', barva: 'zelena', text: 'vlevo' },
   'profil-jiri-paroubek': { kresba: 'jiri-paroubek', barva: 'losos', text: 'vlevo' },
   'profil-jiri-rusnok': { kresba: 'jiri-rusnok-v2', barva: 'smaragd', text: 'vpravo' },
@@ -113,7 +114,7 @@ export const KRESBY: Record<string, Kresba> = {
   'profil-mikulas-dzurinda': { kresba: 'mikulas-dzurinda-v2', barva: 'teal', text: 'vlevo' },
   'profil-michael-jackson': { kresba: 'michael-jackson-v4', barva: 'losos', text: 'vlevo' },
   'profil-barack-obama': { kresba: 'barack-obama', barva: 'kralovska', text: 'vpravo' },
-  'profil-michelle-obama': { kresba: 'michelle-obama', barva: 'oceanska', text: 'vpravo' },
+  'profil-michelle-obama': { kresba: 'michelle-obama-v2', barva: 'oceanska', text: 'vpravo', sitotisk: { strana: 'vpravo' } },
   'profil-milos-zeman': { kresba: 'milos-zeman-v2', barva: 'rezava', text: 'vlevo' },
   'profil-mirek-topolanek': { kresba: 'mirek-topolanek-v2', barva: 'modra2', text: 'vpravo' },
   'profil-nicolas-sarkozy': { kresba: 'nicolas-sarkozy', barva: 'navy', text: 'vlevo' },
@@ -133,6 +134,28 @@ export const KRESBY: Record<string, Kresba> = {
   'profil-vladimir-spidla': { kresba: 'vladimir-spidla-v2', barva: 'oriskova', text: 'vlevo' },
   'profil-zuzana-caputova': { kresba: 'zuzana-caputova-v2', barva: 'purpur', text: 'vpravo' },
 };
+
+// Kresby s rovným ořezem (balík „45 skic rovný ořez“, 11. 12. 2026): busta po ramena useknutá rovně dole, v hlavičce stojí
+// na polici listů. Klíč = jméno souboru v Profily/kresby/rovny-orez/, hodnota = výška / šířka. WebP 900 px na CDN
+// shared/profily/kresby-rovne/<jméno>.webp. Profil bez kresby tady (Dolly Parton – jen hlava) zůstává na staré kresbě.
+export const KRESBY_ROVNE_BASE = process.env.NEXT_PUBLIC_KRESBY_ROVNE_BASE ?? 'https://media.datatimes.org/shared/profily/kresby-rovne/';
+export const KRESBY_ROVNE: Record<string, number> = {
+  'andrej-babis': 0.868, 'andrej-kiska': 0.787, 'barack-obama': 0.891, 'bohuslav-sobotka': 0.863, 'donald-trump': 0.781,
+  'eduard-heger': 0.846, 'friedrich-merz': 0.803, 'giorgia-meloni': 0.847, 'igor-matovic': 0.839, 'ivan-gasparovic': 0.78,
+  'iveta-radicova': 0.767, 'jan-fischer': 0.861, 'jiri-paroubek': 0.734, 'jiri-rusnok': 0.846, 'josef-tosovsky': 0.763,
+  'jozef-moravcik': 0.772, 'kamala-harris': 0.844, 'karin-kneissl': 0.805, 'karol-nawrocki': 0.832, 'ludovit-odor': 0.874,
+  'michael-jackson-v4': 0.784, 'michal-kovac': 0.799, 'michelle-obama': 0.857, 'michelle-obama-v2': 0.857, 'mikulas-dzurinda': 0.851,
+  'milos-zeman': 0.802, 'mirek-topolanek': 0.772, 'nicusor-dan': 0.821, 'peter-pellegrini': 0.782, 'peter-thiel': 0.821,
+  'petr-fiala': 0.849, 'petr-necas': 0.751, 'petr-pavel': 0.88, 'robert-fico': 0.792, 'rudolf-schuster': 0.794,
+  'stanislav-gross': 0.891, 'vaclav-havel': 0.792, 'vaclav-klaus': 0.794, 'vladimir-meciar': 0.703,
+  'vladimir-putin': 0.777, 'vladimir-spidla': 0.781, 'zuzana-caputova': 0.857,
+};
+
+/** Kresba s rovným ořezem ke kresbě profilu (jméno bez -vN), nebo undefined. */
+export function rovnaKresba(k: Kresba): { jmeno: string; pomer: number } | undefined {
+  const jmeno = KRESBY_ROVNE[k.kresba] ? k.kresba : k.kresba.replace(/-v\d+$/, '');
+  return KRESBY_ROVNE[jmeno] ? { jmeno, pomer: KRESBY_ROVNE[jmeno] } : undefined;
+}
 
 /** Kresba k článku: nový slug profilu i starší díl Kneissl (kontext-2025-07-01-profil-karin-kneissl). */
 export function kresbaProSlug(slug: string): Kresba | undefined {

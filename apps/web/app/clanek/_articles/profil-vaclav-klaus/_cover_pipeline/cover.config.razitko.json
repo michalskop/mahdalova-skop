@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-homepage.jpg",
-      "otisk": "0008c7d9d200fcb3",
+      "otisk": "97c348f5683f026b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
@@ -10,12 +10,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-og.jpg",
-      "otisk": "fa184b97bfda20f7",
+      "otisk": "0303fa4401e90840",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
@@ -23,12 +23,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-square.jpg",
-      "otisk": "0b33919c7e9f0dca",
+      "otisk": "d126f9c67e7b1316",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
@@ -36,25 +36,42 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-instagram.jpg",
-      "otisk": "085830d8b825beb1",
+      "otisk": "48a74108cb3a1bf2",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [],
+        "upozorneni": [
+          "prázdný pás 234 px (y 277–511): motiv má využít výšku mezi textem a logem"
+        ],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-story.jpg",
-      "otisk": "a87c20ff7ceb3ec5",
+      "otisk": "235184e34cdb10cb",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "prázdný pás 434 px (y 533–967): motiv má využít výšku mezi textem a logem"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-web.png",
+      "otisk": "60c4466b47eaffbb",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
@@ -62,12 +79,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-11T14:11:05.545Z",
+  "vyrenderovano": "2026-12-12T01:56:11.018Z",
   "clanek": "apps/web/app/clanek/_articles/profil-vaclav-klaus/index.md",
   "titulekClanku": "Postavil vlastní stranu a vedl první vládu samostatného Česka. Z Hradu odcházel s ústavní žalobou pro velezradu",
   "texty": {

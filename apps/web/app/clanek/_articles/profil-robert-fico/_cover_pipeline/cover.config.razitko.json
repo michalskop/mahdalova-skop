@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-homepage.jpg",
-      "otisk": "e50e0a46733eebf1",
+      "otisk": "a5d016cef1b7a1cb",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
       },
@@ -10,12 +10,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-og.jpg",
-      "otisk": "dd9e5ff1b211f954",
+      "otisk": "890e63fe63e8fedc",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
       },
@@ -23,12 +23,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-square.jpg",
-      "otisk": "46332efc035006e1",
+      "otisk": "39404f1146ba4967",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
       },
@@ -36,12 +36,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-instagram.jpg",
-      "otisk": "4a0cc94e2a0fe8f2",
+      "otisk": "dff39b440a88bac5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
       },
@@ -49,12 +49,27 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-story.jpg",
-      "otisk": "1d22331b9d04619b",
+      "otisk": "4d16cc01d02baf4c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "prázdný pás 423 px (y 533–956): motiv má využít výšku mezi textem a logem"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-web.png",
+      "otisk": "c6247b70337a1e1a",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
       },
@@ -62,12 +77,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-11T14:10:21.578Z",
+  "vyrenderovano": "2026-12-12T01:55:49.673Z",
   "clanek": "apps/web/app/clanek/_articles/profil-robert-fico/index.md",
   "titulekClanku": "Po vraždě novináře musel z vlády odejít. Po návratu zrušil úřad, který dozoroval jeho obvinění",
   "texty": {
