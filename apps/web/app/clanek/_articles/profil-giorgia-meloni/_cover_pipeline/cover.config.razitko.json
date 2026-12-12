@@ -2,22 +2,20 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-homepage.jpg",
-      "otisk": "7e9e2e4f79002049",
+      "otisk": "3e1ea77626cedbe8",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 12 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
-        ],
+        "upozorneni": [],
         "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-og.jpg",
-      "otisk": "f99e08b6e8592d65",
+      "otisk": "10bae97e77f40a2e",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
       },
@@ -30,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-square.jpg",
-      "otisk": "358008b901f32391",
+      "otisk": "8c1c2d82b5321a14",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
       },
@@ -43,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-instagram.jpg",
-      "otisk": "569b950ed1aeb3f2",
+      "otisk": "a9167151715592dc",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
       },
@@ -56,22 +54,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-story.jpg",
-      "otisk": "762f2001df7d6494",
+      "otisk": "65e239eb9d9faa35",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:32:08.389Z",
+  "vyrenderovano": "2026-12-11T14:07:50.408Z",
   "clanek": "apps/web/app/clanek/_articles/profil-giorgia-meloni/index.md",
   "titulekClanku": "Její vláda patří k nejdelším v dějinách Itálie. Reformu justice i albánské tábory jí ale zastavili voliči a soudy",
   "texty": {

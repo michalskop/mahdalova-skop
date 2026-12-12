@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-homepage.jpg",
-      "otisk": "586df537bd9bc701",
+      "otisk": "1c06018a9b60f5d4",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-og.jpg",
-      "otisk": "b3f1a273741def11",
+      "otisk": "1cb2bf2f1500f1aa",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-square.jpg",
-      "otisk": "469883facde722b8",
+      "otisk": "da9ea7b7bf106d4b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-instagram.jpg",
-      "otisk": "012e862821b499e1",
+      "otisk": "9bb4245062febef8",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
       },
@@ -54,22 +54,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-story.jpg",
-      "otisk": "bc2bd304678013e0",
+      "otisk": "778c8be94b903adf",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:33:25.384Z",
+  "vyrenderovano": "2026-12-11T14:08:24.684Z",
   "clanek": "apps/web/app/clanek/_articles/profil-jiri-rusnok/index.md",
   "titulekClanku": "Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vládnout. Jako guvernér pak zvedl sazby na 7 %",
   "texty": {

@@ -2,22 +2,20 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-fiala/images/cover-homepage.jpg",
-      "otisk": "2081f586a210d922",
+      "otisk": "f391800bb18dcf27",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-fiala/_cover_pipeline/cover.config.cjs": "ddf5533e23da181d"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 13 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
-        ],
+        "upozorneni": [],
         "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-fiala/images/cover-og.jpg",
-      "otisk": "784d7737932e14cb",
+      "otisk": "9c75bbf86658eed0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-fiala/_cover_pipeline/cover.config.cjs": "ddf5533e23da181d"
       },
@@ -30,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-fiala/images/cover-square.jpg",
-      "otisk": "b2472badb8081c28",
+      "otisk": "59650f40ce234886",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-fiala/_cover_pipeline/cover.config.cjs": "ddf5533e23da181d"
       },
@@ -43,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-fiala/images/cover-instagram.jpg",
-      "otisk": "b22d6482b4a1a794",
+      "otisk": "bb09bb5a58785347",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-fiala/_cover_pipeline/cover.config.cjs": "ddf5533e23da181d"
       },
@@ -56,22 +54,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-fiala/images/cover-story.jpg",
-      "otisk": "eb34c7225ae8ef52",
+      "otisk": "e54bc74317f81ad5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-fiala/_cover_pipeline/cover.config.cjs": "ddf5533e23da181d"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-petr-fiala/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:36:53.063Z",
+  "vyrenderovano": "2026-12-11T14:09:52.242Z",
   "clanek": "apps/web/app/clanek/_articles/profil-petr-fiala/index.md",
   "titulekClanku": "Porazil Babiše o necelý bod. Po čtyřech letech vlády s ním prohrál o víc než jedenáct",
   "texty": {

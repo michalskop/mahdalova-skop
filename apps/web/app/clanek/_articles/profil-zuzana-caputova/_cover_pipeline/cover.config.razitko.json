@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-homepage.jpg",
-      "otisk": "307ee65c9d21b9f2",
+      "otisk": "647af7f5a311b0ba",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-og.jpg",
-      "otisk": "193ad6d4322ea3c3",
+      "otisk": "762bad9c678b34bc",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-square.jpg",
-      "otisk": "e158bc56e2d76a34",
+      "otisk": "7b48d3648f61ece7",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-instagram.jpg",
-      "otisk": "2e13c0e42b981bfd",
+      "otisk": "1b48cdc483ad2d7d",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
@@ -54,22 +54,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-story.jpg",
-      "otisk": "21b9c20611e2d2d0",
+      "otisk": "bd9a31706a00fd64",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:39:18.042Z",
+  "vyrenderovano": "2026-12-11T14:11:52.894Z",
   "clanek": "apps/web/app/clanek/_articles/profil-zuzana-caputova/index.md",
   "titulekClanku": "Jako první slovenská prezidentka brzdila Fica přes Ústavní soud. Zrušení speciální prokuratury ale nezastavila",
   "texty": {

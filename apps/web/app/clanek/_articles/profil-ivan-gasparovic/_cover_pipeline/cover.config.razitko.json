@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-homepage.jpg",
-      "otisk": "9eb006eb2f5dad4f",
+      "otisk": "cc367105d4166463",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "60d2f3d7210d7358"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-og.jpg",
-      "otisk": "d7f12adae5b33132",
+      "otisk": "90b7d3256ea2531d",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "60d2f3d7210d7358"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-square.jpg",
-      "otisk": "81604be7280a573b",
+      "otisk": "082d2ac8d8a0a0d1",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "60d2f3d7210d7358"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-instagram.jpg",
-      "otisk": "a84f32739b52db04",
+      "otisk": "ca456f62b9f8fe4a",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "60d2f3d7210d7358"
       },
@@ -54,22 +54,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/images/cover-story.jpg",
-      "otisk": "929068767fac7dfc",
+      "otisk": "b4988debda6f6fb5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs": "60d2f3d7210d7358"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:32:35.378Z",
+  "vyrenderovano": "2026-12-11T14:08:12.018Z",
   "clanek": "apps/web/app/clanek/_articles/profil-ivan-gasparovic/index.md",
   "titulekClanku": "Řídil Mečiarův parlament, pak Mečiara porazil v prezidentské volbě. Zvoleného generálního prokurátora odmítl jmenovat",
   "texty": {

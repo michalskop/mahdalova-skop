@@ -2,22 +2,20 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-homepage.jpg",
-      "otisk": "1c7d771c219e9cca",
+      "otisk": "0345f206d2a21223",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 13 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
-        ],
+        "upozorneni": [],
         "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-og.jpg",
-      "otisk": "e483e0a76c604e74",
+      "otisk": "c03326428cac0ed1",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
       },
@@ -30,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-square.jpg",
-      "otisk": "7d59a54cc8ed870c",
+      "otisk": "ddfca58ca8bcee0e",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
       },
@@ -43,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-instagram.jpg",
-      "otisk": "7ba5b2fb7e704253",
+      "otisk": "38fa386b69a0201e",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
       },
@@ -56,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-story.jpg",
-      "otisk": "092057b830052cd1",
+      "otisk": "15379a8be172bfaf",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
       },
@@ -69,7 +67,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:36:39.356Z",
+  "vyrenderovano": "2026-12-11T14:10:00.328Z",
   "clanek": "apps/web/app/clanek/_articles/profil-peter-thiel/index.md",
   "titulekClanku": "Pochybuje o demokracii. Americký stát se jeho Palantiru za necelý rok zavázal zaplatit přes dvě miliardy dolarů",
   "texty": {

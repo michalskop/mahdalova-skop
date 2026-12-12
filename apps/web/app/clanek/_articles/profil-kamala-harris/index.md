@@ -8,12 +8,12 @@ excerpt: "Kamala Harris se stala kandidátkou demokratů na prezidentku bez jedi
 filter: ["kontext"]
 tags: ["profily", "Kamala Harris", "USA", "Demokratická strana", "prezidentské volby", "Joe Biden", "justice", "trest smrti", "migrace", "financování kampaní"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-homepage-v5.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-homepage-v5.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-og-v5.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-square-v5.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-instagram-v5.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-story-v5.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-homepage-v6.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-homepage-v6.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-og-v6.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-square-v6.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-instagram-v6.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-kamala-harris/cover-story-v6.jpg"
 ---
 
 V knize 107 dní, kterou vydalo nakladatelství Simon & Schuster 23. září 2025, napsala Kamala Harris o rozhodnutí nechat Joea Bidena, aby o své znovukandidatuře rozhodl sám: „Byla to grácie, nebo lehkomyslnost? Při zpětném pohledu si myslím, že lehkomyslnost.“ Podle ní to nemělo být rozhodnutí [ponechané na ego a ambici jednoho člověka](https://www.pbs.org/newshour/politics/harris-says-leaving-reelection-decision-to-biden-was-recklessness-but-she-defends-his-abilities). Knihy se za první týden [prodalo 350 tisíc výtisků](https://lunch.publishersmarketplace.com/2025/10/harris-memoir-sells-350000-copies-in-first-week/) ve všech formátech.

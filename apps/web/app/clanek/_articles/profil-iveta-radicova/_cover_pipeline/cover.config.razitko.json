@@ -2,22 +2,20 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-homepage.jpg",
-      "otisk": "2479e9307c1c981f",
+      "otisk": "c08a5fc29cb5b3a0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "7f208e256c0d2cf1"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 9 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
-        ],
+        "upozorneni": [],
         "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-og.jpg",
-      "otisk": "69daedea6f7747fb",
+      "otisk": "4166689fad99127a",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "7f208e256c0d2cf1"
       },
@@ -30,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-square.jpg",
-      "otisk": "dfda4a55624e465e",
+      "otisk": "eafbb1e3b7532cc6",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "7f208e256c0d2cf1"
       },
@@ -43,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-instagram.jpg",
-      "otisk": "e71dc2b5aec134fe",
+      "otisk": "ade1b8833a8ecf48",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "7f208e256c0d2cf1"
       },
@@ -56,22 +54,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-story.jpg",
-      "otisk": "f29537dd7cbcb81d",
+      "otisk": "2481790f76685af9",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "7f208e256c0d2cf1"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:32:47.775Z",
+  "vyrenderovano": "2026-12-11T14:08:12.457Z",
   "clanek": "apps/web/app/clanek/_articles/profil-iveta-radicova/index.md",
   "titulekClanku": "Spojila pomoc eurozóně s důvěrou své vládě. Vlastní koalice ji nechala padnout",
   "texty": {

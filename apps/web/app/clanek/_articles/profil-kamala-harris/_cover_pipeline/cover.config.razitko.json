@@ -2,22 +2,20 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-kamala-harris/images/cover-homepage.jpg",
-      "otisk": "93a442e322579ad9",
+      "otisk": "3a1ffcfc57f55307",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-kamala-harris/_cover_pipeline/cover.config.cjs": "a47bb73cf87c4459"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 8 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
-        ],
+        "upozorneni": [],
         "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-kamala-harris/images/cover-og.jpg",
-      "otisk": "4c83c9e028d5f8d7",
+      "otisk": "a36810acdbf97c71",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-kamala-harris/_cover_pipeline/cover.config.cjs": "a47bb73cf87c4459"
       },
@@ -30,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-kamala-harris/images/cover-square.jpg",
-      "otisk": "47d6e522a9d7f59e",
+      "otisk": "820eac13330b6444",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-kamala-harris/_cover_pipeline/cover.config.cjs": "a47bb73cf87c4459"
       },
@@ -43,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-kamala-harris/images/cover-instagram.jpg",
-      "otisk": "a0d1c1dffaea25a8",
+      "otisk": "af356564f859ad39",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-kamala-harris/_cover_pipeline/cover.config.cjs": "a47bb73cf87c4459"
       },
@@ -56,22 +54,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-kamala-harris/images/cover-story.jpg",
-      "otisk": "4fa2ad0422b2bd1d",
+      "otisk": "2320904526fc562d",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-kamala-harris/_cover_pipeline/cover.config.cjs": "a47bb73cf87c4459"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-kamala-harris/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:34:03.228Z",
+  "vyrenderovano": "2026-12-11T14:08:44.541Z",
   "clanek": "apps/web/app/clanek/_articles/profil-kamala-harris/index.md",
   "titulekClanku": "Měla pomoci Bidenovi k dalšímu vítězství. Nakonec převzala jeho místo v souboji s Trumpem",
   "texty": {

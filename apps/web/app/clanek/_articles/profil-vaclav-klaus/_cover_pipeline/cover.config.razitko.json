@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-homepage.jpg",
-      "otisk": "7db7ae6c7e5254d5",
+      "otisk": "0008c7d9d200fcb3",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-og.jpg",
-      "otisk": "eda5e8f88257c22b",
+      "otisk": "fa184b97bfda20f7",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-square.jpg",
-      "otisk": "08d8ab09c868d914",
+      "otisk": "0b33919c7e9f0dca",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-instagram.jpg",
-      "otisk": "377366ab33975e53",
+      "otisk": "085830d8b825beb1",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
@@ -54,22 +54,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-story.jpg",
-      "otisk": "6ed3b83ad33b1960",
+      "otisk": "a87c20ff7ceb3ec5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:38:25.615Z",
+  "vyrenderovano": "2026-12-11T14:11:05.545Z",
   "clanek": "apps/web/app/clanek/_articles/profil-vaclav-klaus/index.md",
   "titulekClanku": "Postavil vlastní stranu a vedl první vládu samostatného Česka. Z Hradu odcházel s ústavní žalobou pro velezradu",
   "texty": {

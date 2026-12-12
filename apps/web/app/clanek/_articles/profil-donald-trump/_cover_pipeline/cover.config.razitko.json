@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-homepage.jpg",
-      "otisk": "ff4c53255eabe76c",
+      "otisk": "92dfff8be9219e3f",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "e44bc8c57d73d47f"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-og.jpg",
-      "otisk": "5d50b7d0955d082a",
+      "otisk": "4dc22669b61cde1b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "e44bc8c57d73d47f"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-square.jpg",
-      "otisk": "e1e877645b9fcc9d",
+      "otisk": "83c83ce14ad2343e",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "e44bc8c57d73d47f"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-instagram.jpg",
-      "otisk": "9ffd02a5c92b909a",
+      "otisk": "bb3fb623c8085411",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "e44bc8c57d73d47f"
       },
@@ -54,22 +54,20 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-story.jpg",
-      "otisk": "02ca81fa962c79af",
+      "otisk": "f6626fab48c7776f",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "e44bc8c57d73d47f"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-07T07:31:29.530Z",
+  "vyrenderovano": "2026-12-11T14:07:52.475Z",
   "clanek": "apps/web/app/clanek/_articles/profil-donald-trump/index.md",
   "titulekClanku": "Za snahu zvrátit volby ho obžalovali, přesto se vrátil do Bílého domu. Za první rok druhého mandátu přiznal přes 1,4 miliardy dolarů z kryptoměn",
   "texty": {

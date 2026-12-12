@@ -8,12 +8,12 @@ excerpt: "Igor Matovič přivedl v roce 2020 hnutí OĽaNO k vítězství s 25,0
 filter: ["kontext"]
 tags: ["profily", "Igor Matovič", "Slovensko", "OĽaNO", "hnutí Slovensko", "Robert Fico", "Sputnik V", "covid-19", "korupce", "Peter Pellegrini"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-igor-matovic/cover-homepage-v2.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-igor-matovic/cover-homepage-v2.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-igor-matovic/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-igor-matovic/cover-square-v2.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-igor-matovic/cover-instagram-v2.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-igor-matovic/cover-story-v2.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-igor-matovic/cover-homepage-v3.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-igor-matovic/cover-homepage-v3.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-igor-matovic/cover-og-v3.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-igor-matovic/cover-square-v3.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-igor-matovic/cover-instagram-v3.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/06/profil-igor-matovic/cover-story-v3.jpg"
 ---
 
 Mandátový a imunitní výbor slovenského parlamentu vyzval v únoru 2026 Igora Matoviče, aby se omluvil za výroky o poslancích „pod vplyvom alkoholu“. Matovič omluvu v pléně [odmítl](https://www.noviny.sk/politika/1169650-matovic-namiesto-ospravedlnenia-trhnite-si-nohou) slovy „Trhnite si nohou“. Na konci roku 2025 mu soud prvního stupně [nařídil omluvit se](https://sita.sk/este-nie-je-vsetkym-dnom-koniec-reaguje-matovic-na-verdikt-sudu-ze-sa-musi-ficovi-ospravedlnit-pre-tvrdenia-o-milionoch-na-ucte-v-belize-video/) premiérovi Robertu Ficovi za tvrzení o milionech na účtu v Belize. Matovič ohlásil odvolání.
