@@ -2,9 +2,9 @@
   "formaty": {
     "web": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-09-29-mapy-ukazuji-jak-se-promenila-gaza/images/cover-web.png",
-      "otisk": "10d669126ce8fabc",
+      "otisk": "c06c9757597dca0e",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-09-29-mapy-ukazuji-jak-se-promenila-gaza/_cover_pipeline/cover.config.cjs": "c01bcd2092e0397a",
+        "apps/web/app/clanek/_articles/analyza-2026-09-29-mapy-ukazuji-jak-se-promenila-gaza/_cover_pipeline/cover.config.cjs": "5ea201eaf543a951",
         "apps/web/app/clanek/_articles/analyza-2026-09-29-mapy-ukazuji-jak-se-promenila-gaza/_cover_pipeline/foto.cjs": "b67139aaec00b5c2"
       },
       "kontrola": {
@@ -15,7 +15,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-09-29-mapy-ukazuji-jak-se-promenila-gaza/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-11T13:26:20.995Z",
+  "vyrenderovano": "2026-12-12T02:40:36.216Z",
   "clanek": "apps/web/app/clanek/_articles/analyza-2026-09-29-mapy-ukazuji-jak-se-promenila-gaza/index.md",
   "titulekClanku": "Mapy ukazují, jak se proměnila Gaza: celé čtvrti zmizely, na jejich místě stojí stany",
   "texty": {

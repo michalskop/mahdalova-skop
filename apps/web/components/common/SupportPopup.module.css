@@ -109,10 +109,13 @@
   align-items: center;
   padding: 16px 30px;
   /* rámeček jako nadpisy rubrik (Kateřina 11. 12. 2026): obdélník s mírně zaoblenými rohy, tenká linka;
-     po najetí plný podklad */
+     po najetí plný podklad. Podklad v barvě karty, ne průhledný: tlačítko leží i přes slunečnici a tečky
+     by jinak přebily nápis (Kateřina 12. 12. 2026) */
+  position: relative;
+  z-index: 2;
   border: 1.5px solid var(--cta-bg);
   border-radius: 4px;
-  background: transparent;
+  background: var(--bg);
   color: var(--cta-bg);
   transition: background-color 0.15s ease, color 0.15s ease;
   font-family: var(--mantine-font-family-headings);

@@ -18,6 +18,8 @@ const FORMATY = {
   instagram: { W: 1080, H: 1350, cx: 560, cy: 1200, R: 470 },
   story: { W: 1080, H: 1920, cx: 540, cy: 1420, R: 500 },
   og: { W: 1200, H: 630, cx: 600, cy: 622, R: 285 },
+  // web (5 : 4 bez titulku, 12. 12. 2026): celý půlkruh uprostřed, pod ním legenda a logo (homepage vrstva ho vpravo usekla)
+  web: { W: 1500, H: 1200, cx: 750, cy: 900, R: 660 },
 };
 
 function sedadla(R) {

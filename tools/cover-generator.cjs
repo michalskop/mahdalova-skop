@@ -382,7 +382,7 @@ function html(c0, klic, { ucha = false } = {}) {
   // c.web.legendaPismo = velikost písma legendy v px (výchozí f.leg = 46)
   // od 11. 12. 2026 výchozí: legenda v řádku dole přes celou šířku, motiv vyplní plochu nad ní (Kateřina: využít 5 : 4)
   const radek = c.web?.legendaRadek ?? true, legX = c.web?.legendaXY?.[0] ?? bx0;
-  const webLeg = legW && !c.bezLegendyNaWebu ? `<div id="webLegenda" class="leg" style="${c.web?.legendaXY ? `left:${c.web.legendaXY[0]}px;top:${c.web.legendaXY[1]}px` : `left:${bx0}px;bottom:${h - by1}px`}${radek ? `;display:flex;flex-wrap:wrap;column-gap:1.3em;max-width:${c.web?.legendaSirka ?? bx1 - legX - f.logo * 10}px` : ''}${c.web?.legendaPismo ? `;font-size:${c.web.legendaPismo}px` : ''}">${legW.map(([bb, t]) => `<div style="padding-left:1em;text-indent:-1em;line-height:1.25;margin:.35em 0${radek && !(bb && bb !== 'transparent') ? ';flex-basis:100%' : ''}">${bb && bb !== 'transparent' ? `<i style="background:${bb};box-shadow:0 0 0 2px #f8f6f0;margin-right:.4em"></i>` : ''}${t}</div>`).join('')}</div>` : '';
+  const webLeg = legW && !c.bezLegendyNaWebu ? `<div id="webLegenda" class="leg" style="${c.web?.legendaXY ? `left:${c.web.legendaXY[0]}px;top:${c.web.legendaXY[1]}px` : `left:${bx0}px;bottom:${h - by1}px`}${radek ? `;display:flex;flex-wrap:wrap;column-gap:1.3em;max-width:${c.web?.legendaSirka ?? bx1 - legX - f.logo * 10}px` : ''}${c.web?.legendaPismo ? `;font-size:${c.web.legendaPismo}px` : ''}">${legW.map(([bb, t]) => `<div style="${bb && bb !== 'transparent' ? '' : 'padding-left:0;text-indent:0;'}line-height:1.25;margin:.35em 0${radek && !(bb && bb !== 'transparent') ? ';flex-basis:100%' : ''}">${bb && bb !== 'transparent' ? `<i style="background:${bb};box-shadow:0 0 0 2px #f8f6f0;margin-right:.4em"></i>` : ''}${t}</div>`).join('')}</div>` : '';
   const telo = f.bezTextu
     // logo DataTimes.cz (kolečko + nápis) vždy vpravo dole, i na webu – kvůli screenshotům (Kateřina 11. 12. 2026)
     ? `<div id="webMotiv" style="position:absolute;left:0;top:0;width:${w}px;height:${h}px;transform-origin:0 0">${motiv}${c.znak ? znak(c, f, klic) : ''}</div>${webLeg}${c.web?.bezLoga ? '' : logo.replace('class="logo"', `class="logo" id="webLogo" style="position:absolute;right:${w - bx1}px;bottom:${h - by1}px"`)}`
@@ -428,7 +428,7 @@ ${text}${ucha ? '</div>' : ''}`;
   .halo::before{content:'';position:absolute;inset:-.45em -.7em;background:${b.halo ?? NAVY};opacity:.9;filter:blur(16px);border-radius:1em;z-index:-1}
   /* zalomená položka legendy: další řádek pod textem, ne pod tečkou (11. 12. 2026) */
   .leg > div{padding-left:1em;text-indent:-1em}
-  .leg i{display:inline-block;width:${(f.leg ?? 26) * 0.6}px;height:${(f.leg ?? 26) * 0.6}px;border-radius:50%;margin-right:${(f.leg ?? 26) * 0.4}px}
+  .leg i{display:inline-block;width:.6em;height:.6em;border-radius:50%;margin-right:.4em} /* v em: tečka roste s legendaPismo (12. 12. 2026) */
   .logo{display:flex;align-items:center;gap:${f.logo * 0.3}px;font-family:'IBM Plex Serif',Georgia,serif;font-weight:700;font-size:${f.logo}px;text-shadow:0 1px 6px rgba(0,0,0,.4)}
   .logo svg{width:${f.logo * 1.5}px;height:${f.logo * 1.5}px}
   /* kontrola kompozice (kontrolaKompozice níže): motiv a text se vyfotí každý zvlášť */
