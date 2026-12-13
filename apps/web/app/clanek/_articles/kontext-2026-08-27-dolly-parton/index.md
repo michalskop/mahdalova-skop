@@ -1,7 +1,7 @@
 ---
-title: "Vyrostla s otcem, který neuměl číst. Dětem pak poslala přes 300 milionů knih"
+title: "Vyrostla s otcem, který neuměl číst. Dětem pak posílala stovky milionů knih"
 coverTitulek: "Dolly Parton"
-coverPodtitulek: "Vyrostla s otcem, který neuměl číst. Dětem pak poslala přes 300 milionů knih"
+coverPodtitulek: "Vyrostla s otcem, který neuměl číst. Dětem pak posílala stovky milionů knih"
 date: "2026-08-27"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Byla čtvrtá z dvanácti dětí a vyrostla v horské chalupě, kde se zpívalo a vyprávělo. Vydělala jmění a část ho vracela dětem, rodinám v nouzi a nemocným. Dolly Parton zemřela 25. srpna 2026 ve věku 80 let po krátké nemoci."

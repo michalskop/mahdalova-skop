@@ -39,7 +39,8 @@ export default async function ProfilyPage() {
         </Box>
         <ProfilyHlavicka dily={hotove} />
       </Box>
-      {dily.length > 0 && <ArticlesSection sectionTitle="Profily" articles={dily} themeColor="#351040" />}
+      {/* karty bez štítku rubriky (Kateřina 13. 12. 2026: na landing page Profilů tag nechceme, jako v náhledech) */}
+      {dily.length > 0 && <ArticlesSection sectionTitle="Profily" articles={dily.map((a) => ({ ...a, tags: [] }))} themeColor="#351040" />}
       <SupportBanner />
     </Container>
   );
