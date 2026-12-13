@@ -13,4 +13,10 @@ module.exports = kresba(__dirname, {
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/andrej-babis.png',
   barva: 'modra',
   zeme: 'Česko',
+  // Babiš se dívá zleva doprava → zrcadlí se jen poloha: kresba vlevo, štítek, jméno a logo vpravo (Kateřina 13. 12. 2026,
+  // stejně jako Dolly Parton a Michelle Obama); kresba se nepřetáčí. Vrstvy na plátně 1620 px, tahy vpravo bez ořezu.
+  zrcadlo: true,
+  f22Vrstvy: { sitotisk: 'andrej-babis-siroky', portret: 'andrej-babis-siroky', sirka: 1620 },
+  f22Text: { homepage: { y: 300 } },
+  f22Celek: { homepage: { a: 0.85, x: -230, y: 180, abs: true }, instagram: { a: 0.9, x: -328, y: 45, mlha: 150 }, story: { a: 1.2, x: -618, y: 290 } },
 });
