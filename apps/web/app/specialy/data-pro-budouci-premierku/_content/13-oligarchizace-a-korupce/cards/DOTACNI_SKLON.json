@@ -1,11 +1,11 @@
 {
   "id": "DOTACNI_SKLON",
-  "number": "1",
+  "number": "23",
   "unit": "%",
   "perUnit": "",
-  "label": "Příjemců bere až 40 % peněz SZP",
-  "sublabel": "Příjemců bere až 40 % peněz SZP",
+  "label": "zemědělských dotací v Česku dostane 1 % největších příjemců",
+  "sublabel": "zemědělských dotací v Česku dostane 1 % největších příjemců",
   "context": "State capture nezačíná obálkou. Začíná pravidly, která z veřejné podpory udělají výhodu pro hráče s nejlepšími právníky, daty a přístupem k ministerstvům.",
-  "source": "Greenpeace EU 2026 / SZP",
+  "source": "Greenpeace EU / Kaas & Mulvad, data SZP za rok 2024",
   "accent": "#de1743"
 }
