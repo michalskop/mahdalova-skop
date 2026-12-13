@@ -1,19 +1,19 @@
 ---
-title: "Podle průzkumů by porazila Trumpa, kandidovat ale odmítla. Popularitu z Bílého domu proměnila v knihy, filmy a podcasty"
+title: "Podle průzkumů by s přehledem porazila Trumpa. Do Bílého domu se ale vracet nechce"
 coverTitulek: "Michelle Obama"
-coverPodtitulek: "Podle průzkumů by porazila Trumpa, kandidovat ale odmítla. Popularitu z Bílého domu proměnila v knihy, filmy a podcasty"
+coverPodtitulek: "Podle průzkumů by s přehledem porazila Trumpa. Do Bílého domu se ale vracet nechce"
 date: "2026-03-08"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Michelle Obama by podle průzkumu z léta 2024 porazila Donalda Trumpa o 11 bodů, kandidovat ale opakovaně odmítla. Jako první dáma prosadila přísnější pravidla školních obědů, po odchodu z Bílého domu vydala jedny z nejprodávanějších pamětí a s manželem vyráběla filmy pro Netflix. Profil ženy, jejíž vliv nestojí na funkci, ale na pozornosti, a která od roku 2025 vynechává i ceremonie, na které bývalé první dámy chodí."
 filter: ["kontext"]
 tags: ["profily", "Michelle Obama", "USA", "Barack Obama", "Demokratická strana", "první dámy", "ženy v politice", "školní obědy", "Netflix", "podcasty", "knihy"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-homepage-v2.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-homepage-v2.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-square-v2.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-instagram-v2.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-story-v2.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-homepage-v4.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-homepage-v4.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-og-v4.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-square-v4.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-instagram-v4.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/03/profil-michelle-obama/cover-story-v4.jpg"
 ---
 
 V pátek 6. března 2026 se v chicagském kostele House of Hope loučily tisíce lidí s Jessem Jacksonem, vůdcem hnutí za občanská práva, který zemřel 17. února ve věku 84 let. Na pětihodinovém obřadu promluvil Barack Obama, přišli bývalí prezidenti Bill Clinton a Joe Biden s manželkami i bývalá viceprezidentka Kamala Harris ([WBEZ](https://www.wbez.org/politics/2026/03/06/jesse-jackson-chicago-service-obama-biden-clinton-kamala-harris)). Michelle Obama podle deníku The Independent [na obřadu nebyla](https://www.aol.com/michelle-obama-raises-eyebrows-again-233107181.html). Obamovi přitom po Jacksonově smrti napsali, že první zkušenost s politickým organizováním získala jako teenagerka u kuchyňského stolu Jacksonových. Důvod její nepřítomnosti nikdo veřejně nevysvětlil.

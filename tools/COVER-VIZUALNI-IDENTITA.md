@@ -23,7 +23,7 @@ Pevné prvky, které drží řadu coverů pohromadě, ať je motiv jakýkoli:
 Závazná pravidla po formátech jsou v COVER-EDITOR.md → *Kompozice podle formátu*. Tady jen princip a jak jsme k němu došli:
 
 - **Každý formát se skládá zvlášť podle motivu**, ne jednou šablonou. Středové vrstvení textu přes ztlumený motiv ani pevné „text vlevo, motiv vpravo“ nejsou výchozí volby (Kateřina 26. 10. u Brazílie: „vycentrování na tomhle formátu není odůvodněné“; 29. 10.: „mustr nemá být jednotný za každou cenu“).
-- **OG naležato (od 29. 10. 2026):** motiv uprostřed nebo blízko středu, texty jako bloky kolem něj ve středním čtverci s vůlí 35 px (x 320–880), motiv smí do boků. Vzory: Miliarda za volby, slunečnice, větrníky. „Čtverec s ušima“ (zmenšený čtvercový cover a prázdné boky) zůstává jen nouzově. Boky nikdy nenatahovat ani nerozmazávat z obrázku (švy a „rozpité skvrny“, 26. 10.).
+- **OG naležato (od 11. 12. 2026 přes celou šířku):** bezpečný střední čtverec pro WhatsApp je zrušený; text vlevo od x 70 na 2–3 řádky, motiv vpravo nebo kolem textu, celá plocha nese sdělení. Dřív (29. 10.–10. 12.) texty ve středním čtverci x 320–880. Vzory: Miliarda za volby, slunečnice, větrníky. „Čtverec s ušima“ (zmenšený čtvercový cover a prázdné boky) zůstává jen nouzově. Boky nikdy nenatahovat ani nerozmazávat z obrázku (švy a „rozpité skvrny“, 26. 10.).
 - **Propojení přes ztmavený okraj (OG Brazílie, 26. 10.):** motiv smí dojet pod text, když jeho strana u textu plynule mizí do tmy (scrim v barvě pozadí); silnější přechod jen pro jeden formát: `pro.og.motiv.scrim`. Vzor `volby-brazilie-2026-10-25-druhe-kolo-vyhrava-lula`.
 - **Homepage:** text vlevo od x 180, motiv vpravo a velký, pravý horní roh (x ≥ 950, y ≤ 280) volný pro štítek rubriky.
 - **Kontrola:** rozhoduje čitelnost, ne dotyk (COVER-EDITOR.md, bod 5 kontroly). Na kontaktním archu se kontroluje i OG ořezaný na čtverec.
@@ -250,3 +250,58 @@ Konfigurace článku (`_cover_pipeline/animace.config.cjs`) převezme štítek, 
 4. Kontaktní arch: všech pět formátů, karty 5:4 se štítkem rubriky, mobilní seznam, náhled 120×96, OG a jeho čtvercový ořez, mřížka Instagramu, zóny stories.
 5. Carousel a případné animace podle kapitoly 8.
 6. **Ukázat Kateřině:** kontaktní arch, homepage, OG, carousel a animace poslat jako náhled, tedy soubory přímo do chatu, ne jen zmínku „hotovo“. Platí i pro výstupy od pomocného agenta. Na web a sítě až po jejím souhlasu nebo pokynu.
+
+## 10. Profily osobností (řada Profily)
+
+Řada Profily má vlastní, pevný vizuál. Nový profil se nekreslí „od nuly“, jen se do řady doplní podle těchto pravidel
+(stav 12. 12. 2026, schválila Kateřina). Technické detaily a historie oprav: `tools/COVER-EDITOR.md` → *Ponaučení z oprav*.
+
+### 10.1 Kresba
+- Tužková kresba osobnosti, černobílá, **transparentní PNG s rovným ořezem**: busta po hrudník, useknutá rovně dole,
+  ramena dost pod kravatu nebo límec. Uložit do `Desktop/Mahdalova & Skop/Profily/kresby/rovny-orez/<jmeno-prijmeni>.png`
+  (mimo git). Kresba jen s hlavou bez ramen se na řadu nehodí.
+- Kresbu nikdy nezrcadlit. Opravená kresba dostane nové jméno (`-v2`), CDN je neměnné.
+- Chybu v kresbě (odstávající pramen, díra v oblečení) neopravovat dokreslováním látky v Pythonu – vypadá to „prožrané
+  od molů“. Buď kresbu nechat přegenerovat, nebo chybu odstranit bez nových pixelů (viz Michelle Obama v COVER-EDITOR).
+
+### 10.2 Pop-art sítotisk podle The Nerve
+- Vzor: portrét Stewarta Leeho na titulce thenerve.news – černobílá postava na světlém papíře a kolem hlavy skvrny
+  rastru v několika barvách. Naše covery Svobodná média (retro televize) jsou jen vedlejší inspirace.
+- Papír `#f8f6f0`, písmo navy `#101432`. Barvy teček **jen z palety**: inkoustová navy `#101432`, žlutá `#ffcf02`
+  a jasný odstín barvy osobnosti (barva podle strany, viz 10.4; jasný stupeň téže škály, tabulka `SVIT`).
+- Čtyři skupiny teček: velké inkoustové od ramene k uchu na straně textu, drobné inkoustové ve sloupci nad hlavou,
+  sloupec v barvě osobnosti z boku hlavy dolů přes sako, žluté přes sako. Každá barva má jinou mřížku (0°, 45°, 75°).
+- Skvrny jsou **ovály do ztracena**, nikdy hranaté ani s rovným předělem. Smí přes vlasy a ramena, obličej zůstává
+  v čistém oválu. Žádné klikyháky a čmáranice.
+- Generuje to `tools/profil-cover.cjs` → `skvrnyKresby()`; hlavička na webu `apps/web/components/specialy/profily/
+  sitotisk.ts` → `skvrnyHlavicky()` se stejným výpočtem. Při změně upravit obojí.
+
+### 10.3 Cover: málo textu
+- Na coveru jen **štítek** (PROFILY • země), **jméno** (`coverTitulek`) a **logo DataTimes.cz vlevo dole** (na výšce
+  konce límce košile, ve čtverci 30 px nad spodkem; Instagram nad ořezem mřížky). Výjimka: ve story je logo pod
+  jménem nahoře, protože spodních 340 px zakrývá rozhraní Instagramu a logo by leželo přes obličej.
+  Žádný podtitulek ani „message“ – všechno podstatné nese titulek článku.
+- Text tam, kam se kresba dívá (rozhoduje natočení hlavy). Postava stojí spodkem na dolním okraji, víc ke středu,
+  aby měly tečky místo z obou stran.
+- Všech pět formátů (homepage, OG, čtverec, Instagram 4:5, story) vyrábí generátor; před nasazením vždy plachta všech
+  profilů po formátech jako náhled pro Kateřinu.
+
+### 10.4 Barva osobnosti
+- Řídí se stranou: ODS, SDKÚ-DS, HZDS, DÚ, Demokraté a FPÖ modré, ČSSD oranžová, Smer malinová atd.; bez strany volná
+  barva z palety. Stranu a barvu ověřit u zdroje. Klíč barvy je v `BARVY` (`profil-cover.cjs`) a `BARVY_PROFILU`
+  (`kresby.ts`).
+
+### 10.5 Titulek: příběh, ne výpočet
+- Titulek (`title` = `coverPodtitulek`) říká, jak dotyčný vládl nebo co se s ním stalo – dvě krátké věty, oblouk.
+  Žádné volební skóre na desetinná místa („vyhrál o 0,5 bodu, propadl o 11“ je pro čtenáře bezcenné).
+- Vzor: „Podle průzkumů by s přehledem porazila Trumpa. Do Bílého domu se ale vracet nechce“; „Vyhodil Babiše z vlády.
+  Babiš pak volby vyhrál a ČSSD skončila šestá“.
+- Každé tvrzení titulku musí stát v textu článku se zdrojem; když tam není, nejdřív doplnit článek.
+
+### 10.6 Postup pro nový profil
+1. Zeptat se na slug a rubriku (viz CLAUDE.md), napsat článek podle redakčního manuálu, titulek podle 10.5.
+2. Kresbu s rovným ořezem uložit podle 10.1, WebP 900 px nahrát na CDN `shared/profily/kresby-rovne/<jméno>.webp`.
+3. Do `kresby.ts` doplnit profil (`KRESBY`: kresba, barva, strana textu) a poměr stran do `KRESBY_ROVNE`.
+4. `_cover_pipeline/cover.config.cjs` podle vzoru jiného profilu (`kresba()`, `strana`, `barva`, `zeme`).
+5. Náhled: `node tools/cover-generator.cjs --vystup <složka> <config>`, plachta, schválení, pak ostrý render, covery
+   na CDN pod novou verzí a URL do frontmatteru.

@@ -1,19 +1,19 @@
 ---
-title: "Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vládnout. Jako guvernér pak zvedl sazby na 7 %"
+title: "Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vládnout. Jako guvernér pak zvedal úroky proti nejvyšší inflaci od devadesátých let"
 coverTitulek: "Jiří Rusnok"
-coverPodtitulek: "Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vládnout. Jako guvernér pak zvedl sazby na 7 %"
+coverPodtitulek: "Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vládnout. Jako guvernér pak zvedal úroky proti nejvyšší inflaci od devadesátých let"
 date: "2026-04-01"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Jiří Rusnok vedl v letech 2013–2014 vládu, kterou jmenoval prezident Miloš Zeman a které Sněmovna nevyslovila důvěru. Zeman ho pak poslal do bankovní rady ČNB a jmenoval guvernérem. Celou dobu v centrální bance zároveň seděl ve správní radě Zemanova nadačního fondu."
 filter: ["kontext"]
 tags: ["profily", "Jiří Rusnok", "Česko", "Miloš Zeman", "ČNB", "inflace", "úřednická vláda", "nezávislost centrální banky", "SPOZ"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-homepage-v2.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-homepage-v2.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-square-v2.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-instagram-v2.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-story-v2.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-homepage-v4.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-homepage-v4.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-og-v4.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-square-v4.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-instagram-v4.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/04/profil-jiri-rusnok/cover-story-v4.jpg"
 ---
 
 Bývalý premiér a guvernér České národní banky Jiří Rusnok je od ledna 2025 členem ekonomické rady pražského arcibiskupství. Funkci podle [Seznam Zpráv](https://www.seznamzpravy.cz/clanek/domaci-politika-byvaly-guverner-cnb-rusnok-radi-arcibiskupovi-s-penezi-271233) vykonává bez nároku na odměnu a sám ji označil za „čestnou záležitost“. Od května 2025 je podle [obchodního rejstříku](https://or.justice.cz/ias/ui/rejstrik-$firma?ico=19593872) také v dozorčí radě firmy APIF, osoba rizikového kapitálu, která spravuje majetek podobně jako investiční fond. Firma sídlí na Hradčanském náměstí 56/16, tedy na [adrese pražského arcibiskupství](https://apha.cz/kontakty-a-dokumenty/fakturacni-udaje/) v Arcibiskupském paláci.
@@ -62,7 +62,7 @@ Jako guvernér Rusnok veřejně hájil nezávislost banky i proti premiérovi. V
 
 Za Rusnokova vedení banka měnila sazby oběma směry. Dvoutýdenní repo sazba zůstávala až do srpna 2017 na 0,05 %, pak ji bankovní rada během necelých dvou let zvedla na 2 %. V únoru 2020 ji zvýšila na 2,25 % a na začátku pandemie ji na jaře ve třech krocích snížila na 0,25 %. Podle [přehledu ČNB](https://www.cnb.cz/cs/casto-kladene-dotazy/Jak-se-vyvijela-dvoutydenni-repo-sazba-CNB/) ji od června 2021 zvedala devětkrát za sebou, z 0,25 % na 7 % platných od 23. června 2022, týden před koncem Rusnokova mandátu.
 
-Podle [dat ČSÚ](https://data.csu.gov.cz/opendata/sady/CEN0101E) byly spotřebitelské ceny v červnu 2021, kdy ČNB začala zdražovat úvěry, meziročně vyšší o 2,8 %. V červnu 2022, v posledním měsíci Rusnokova mandátu, už o 17,2 % a v září 2022 o 18,0 %. Průměrná roční míra inflace dosáhla v roce 2022 hodnoty 15,1 %. Inflační cíl ČNB je 2 %. Rusnokova nástupce Aleše Michla jmenoval rovněž Zeman.
+Podle [dat ČSÚ](https://data.csu.gov.cz/opendata/sady/CEN0101E) byly spotřebitelské ceny v červnu 2021, kdy ČNB začala zdražovat úvěry, meziročně vyšší o 2,8 %. V červnu 2022, v posledním měsíci Rusnokova mandátu, už o 17,2 % a v září 2022 o 18,0 %. Průměrná roční míra inflace dosáhla v roce 2022 hodnoty 15,1 %, nejvíc od roku 1993. Inflační cíl ČNB je 2 %. Rusnokova nástupce Aleše Michla jmenoval rovněž Zeman.
 
 ## Zemanův nadační fond i během guvernérství
 

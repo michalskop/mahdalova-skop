@@ -38,7 +38,7 @@ okraje smí přesahovat jen dekorace (mapa, fotka).
 | Soubor | Rozměry | Kde se použije | Bezpečná zóna (text, logo) |
 | --- | --- | --- | --- |
 | cover-homepage | 1500 × 1200 (5:4) | `homepageImage` + `coverImage`: všechny karty webu | x 180–1320, y 120–1080; **oblast x ≥ 950, y ≤ 280 prázdná** (štítek rubriky, delší až od x ≈ 760); text začíná na x 180 / y 120, logo pravý dolní roh zóny |
-| cover-og (JPEG, **do 300 kB** – větší WhatsApp nenačte) | 1200 × 630 | `ogImage`: odkaz na Facebooku, X, LinkedInu, Bluesky, WhatsAppu | **střední čtverec** 630 × 630 (WhatsApp a messengery ořezávají na čtverec); velké písmo, náhled na WhatsAppu má ~100 px |
+| cover-og (JPEG, **do 300 kB** – větší WhatsApp nenačte) | 1200 × 630 | `ogImage`: odkaz na Facebooku, X, LinkedInu, Bluesky, WhatsAppu | **celá šířka** (od 11. 12. 2026): text vlevo od x 70, motiv vpravo, okraj 48 px nahoře a dole; velké písmo, titulek na 2–3 řádky |
 | cover-square | 1080 × 1080 | `squareImage`: ruční sdílení obrázku (Bluesky, WhatsApp) | okraj 70 px |
 | cover-instagram | 1080 × 1350 (4:5) | Instagram feed (nahrává se ručně) | nic důležitého v horních a dolních 80 px (mřížka profilu ořízne na 3:4) |
 | cover-story | 1080 × 1920 (9:16) | Instagram stories (nahrává se ručně) | horních 250 px a dolních 340 px překrývá rozhraní aplikace |
@@ -48,8 +48,8 @@ dřív se postranní karty ořezávaly až na čtverec, proto mají starší cov
 Bolsonaro). Na každou kartu web vkládá vpravo nahoře štítek rubriky: v malých kartách (boční 230 px,
 mobilní seznam) zakryje na coveru oblast x ≥ 950, y ≤ 280. Ikony a odznaky coveru patří pod ni.
 Stejné kotvy (text od x 180 / y 120, logo vpravo dole) drží covery v řadě vedle sebe zarovnané. Odkaz na síti vždy přebírá jeden `ogImage`; web nepozná, kam se sdílí
-(statický web na Cloudflare Pages), proto drží OG všechny texty a logo ve středním čtverci 630 s vůlí 35 px
-(x 320–880). Jak OG skládat, říká kapitola *Kompozice podle formátu* níže.
+(statický web na Cloudflare Pages), OG se skládá pro Facebook, X, Bluesky a LinkedIn, které ukazují celý obdélník.
+Bezpečný střední čtverec pro WhatsApp a Signal je od 11. 12. 2026 zrušený (Kateřina). Jak OG skládat, říká kapitola *Kompozice podle formátu* níže.
 
 **Písma (tvrdé pravidlo, od 12. 10. 2026):** patkový IBM Plex Serif Bold jen titulek a nápis loga „DataTimes.cz“;
 všechno ostatní (štítek, nadtitulek, podtitulek, legenda, nápisy v ikonách) IBM Plex Sans.
@@ -144,18 +144,22 @@ ani zmenšenina jedné šablony. Kompozice se řídí motivem konkrétního čl�
 | Formát | Jak skládat |
 | --- | --- |
 | **homepage** 1500×1200 | text vlevo od x 180, motiv vpravo a velký, logo dole, pravý horní roh (x ≥ 950, y ≤ 280) prázdný pro štítek rubriky |
-| **OG** 1200×630 | motiv uprostřed nebo blízko středu, texty jako bloky kolem něj, všechny v bezpečném čtverci x 320–880, y 48–584 (střední čtverec 285–915 s vůlí 35 px); motiv smí přesahovat do boků i za okraj čtverce |
+| **OG** 1200×630 | přes celou šířku: text vlevo od x 70 (zóna x 70–1130, y 48–584), titulek na 2–3 řádky, motiv vpravo nebo kolem textu tak, aby nesl sdělení; žádný bezpečný čtverec |
 | **čtverec** 1080×1080 | text nahoře, motiv dole a velký, okraj 70 px |
 | **Instagram** 1080×1350 | jako čtverec, motiv využije výšku; nic důležitého v horních a dolních 80 px (mřížka profilu 3:4) |
 | **story** 1080×1920 | text → motiv → logo pod sebou, obsah mezi horními 250 a dolními 340 px, žádný prázdný pás |
 
 **OG podrobněji** (nejvíc chyb jsme dělali tady):
-- WhatsApp, Signal a Messenger ukážou jen střední čtverec 630×630 (x 285–915), Facebook, X a LinkedIn celou šířku.
-  Obojí musí fungovat: ve čtverci celý text a logo a rozpoznatelný motiv, na šířku plná kompozice bez prázdných boků.
+- **Bezpečný čtverec zrušen (11. 12. 2026, Kateřina).** WhatsApp, Signal a Messenger ořezávají náhled na střední
+  čtverec, ale kvůli nim jsme titulek tlačili do úzkého sloupce na pět řádků a široký náhled na Facebooku, X
+  a Bluesky vypadal hůř. Teď platí plná šířka: titulek vlevo na 2–3 řádky (`pro: { og: { titulek } }` s vlastním
+  zalomením, stejná slova jako `coverTitulek`), motiv vpravo. Ořez v messengerech bereme – pod náhledem stejně
+  stojí titulek článku jako text. Vzor: osadníci (`analyza-2026-10-31-osadnici-na-zapadnim-brehu`).
 - **Nevycentrovat text přes motiv.** Text uprostřed přes ztlumenou mapu (Miliarda za volby, větrníky) a motiv
   rozdělený do krajů (dva disky slunečnice na okrajích) nefungovaly: motiv ztratil sdělení, data nebyla vidět.
 - **Ani zmenšený čtverec s prázdnými boky** („čtverec s ušima“) není cíl: motiv je malý a boky nic nenesou.
-  Zůstává jako nouzové výchozí chování generátoru, když článek vlastní rozvržení OG nemá.
+  Generátor ho od 11. 12. 2026 dělá jen na výslovné `og: 'ucha'`; výchozí je široké OG. Starší covery zůstávají,
+  jak jsou; při přegenerování starého článku OG vždy zkontroluj očima (box se posunul z x 285 na x 70).
 - **Rozložení podle motivu**, vzory z 29. 10. 2026 (Kateřina: „zatím nejlepší výsledek“):
   - *Miliarda za volby* (`volby-cr-2026-10-21-kolik-stoji-volby`): mapa ČR přes střed, titulek vlevo nahoře nad
     Krušnými horami, podtitulek vpravo nahoře, logo vlevo dole pod Šumavou. Mapa je podkres, okraj republiky
@@ -265,6 +269,79 @@ na oko zbývá motiv, sdělení a celkový dojem:
 
 **Ponaučení z oprav (zapisovat sem, ať se chyby neopakují; co platí obecně, přenést do kapitoly *Kompozice podle
 formátu*):**
+- *12. 12. 2026 – Profily: tečky podle The Nerve, jen jméno a logo, titulky jako příběh.* Vzor je portrét Stewarta
+  Leeho na titulce thenerve.news (Kateřina: „pro portréty výrazně vhodnější“ než naše Svobodná média; „my to máme proti
+  nim hrozně chudý“). `skvrnyKresby()` v `tools/profil-cover.cjs` (web: `skvrnyHlavicky()` v `sitotisk.ts`, stejný
+  výpočet) kreslí čtyři skupiny teček: velké inkoustové od ramene k uchu na straně textu, drobné inkoustové nad hlavou
+  na straně týlu, sloupec v **jasném odstínu barvy osobnosti** (`SVIT`, stejná škála palety, světlejší stupeň) z boku
+  hlavy na sako a žluté #ffcf02 přes sako. Každá barva má jiný úhel mřížky (0°, 45°, 75°) jako skutečný sítotisk.
+  Tvar **vždy ovál do ztracena** (Kateřina: „žádný hranatý překryvy“) – superelipsa a rovný předěl za/před kresbou
+  vypadaly hranatě. Tečky smí přes vlasy a ramena, kolem obličeje je volný ovál, u něj se tečky plynule zmenší.
+  Cover nese jen štítek, jméno a logo, **bez podtitulku na všech formátech** (`o.podtitulek: true` ho vrátí); postava
+  je proto víc uprostřed (`KRESBA_ROVNE`), ať mají tečky místo z obou stran. Logo vždy **vlevo dole** na výšce konce
+  límce košile u Babiše (čtverec 30 px nad spodkem, poměrně jinde; Instagram nad ořezem mřížky; story má logo pod
+  jménem nahoře, dole by leželo přes obličej) – smí přes rameno, čitelné díky obrysu písmen (výjimka `prekryv: 'logo'`). Titulek článku je příběh,
+  ne výsledek voleb na desetinná místa (Kateřina: „vyhrál o 0,5 % a propadl o 11 % je informace bezcenná“; vzor
+  „Podle průzkumů by s přehledem porazila Trumpa. Do Bílého domu se ale vracet nechce“). Kresbu s chybou (pramen vlasů
+  přes rameno u Michelle Obamy) neopravovat dokreslováním látky (vypadalo „prožrané od molů“): když chyba leží hlavně
+  na průhledném pozadí, zmizí morfologickým otevřením masky vlasů (tenký pramen zmizí, masa vlasů zůstane) a linka
+  ramene se o pár pixelů sníží pod jeho konec – žádný nový pixel; skript `Profily/kresby/michelle-obama-v2-pramen.py`,
+  nová verze `michelle-obama-v2`.
+- *12. 12. 2026 – Žádný rozpitý obdélník pod textem ani pod logem, cover pro web bez povídání.* Kateřina k Michelle
+  Obamě: podtitulek přes vlasy s rozmazaným podkladem „vypadá jako poškozené vlasy“. Drobný text na motivu proto
+  dostane **obrys kolem každého písmene** (`.obrys`: `-webkit-text-stroke` + `paint-order: stroke fill` v barvě pozadí –
+  světlý pod tmavým písmem, tmavý pod světlým), nikdy blok `.halo`; logo nemá podklad vůbec, jen obrys písmen
+  (`.logoObal`). Logo DataTimes.cz patří na každý obrázek (sdílení screenshotem). Cover pro náš web (homepage karta)
+  profilu nese jen štítek, jméno a logo – krátký příběh je jen na OG a sítích. Postup: nejdřív portrét co největší,
+  pak tečky, pak text. OG s rovným ořezem: text v celé volné polovině (sloupec 460 px od okraje), jméno na jeden řádek.
+  Když náhodná strana pop teček padne do tmavých vlasů, zvolit rameno v oblečení: v configu `krk: 'vlevo'|'vpravo'`
+  + `krkPosun`, ve webové hlavičce `pop` v `kresby.ts`. Hlavička profilu na webu (`ProfilHero`) je u všech profilů na
+  béžovém papíře (#f8f6f0), busta sedí na spodní hraně, řada listů archivu je pod titulkem; kresby s rovným ořezem
+  jsou na CDN v `shared/profily/kresby-rovne/`.
+- *11. 12. 2026 – Profily: kresby s rovným ořezem, světlý papír a pop-art sítotisk.* Nová várka kreseb má celý hrudník
+  useknutý rovně dole (`Desktop/Mahdalova & Skop/Profily/kresby/rovny-orez/<stejné jméno>.png`). `kresba()` v
+  `tools/profil-cover.cjs` ji najde sama a pak kresba stojí spodkem na dolním okraji formátu (`KRESBA_ROVNE`, nic se
+  nerozpouští), pozadí je náš světlý papír `#f8f6f0` s tmavým písmem a barva osobnosti žije jen v tečkách. Sítotisk
+  (Kateřina: „žádný cikcak klikihák, tečky jsou fajn, využívej plochy, klidně z druhé strany hlavy a malinko do krku“):
+  rastrová pole teček jen z palety – pole v barvě osobnosti u okraje za postavou, **svatozář** v barvě osobnosti za hlavou
+  (drobné tečky u hlavy, ven větší, vykoukne z obou stran vlasů), žluté (akcent) tečky přes límec a rameno s
+  `mix-blend-mode: multiply`, aby kresba prosvítala. Svatozář se na straně textu ořízne kousek za vlasy a ve story nad
+  temenem, jinak leží pod písmem nebo pod logem; **kontrola generátoru překryv loga s tečkami ani s textem ve story
+  nehlásí** – vždy zkontrolovat arch okem. Story s rovným ořezem: text nahoře, logo mezi textem a hlavou, postava
+  (S 1250) přes celou šíři dole; větší postava tlačila logo do dlouhých podtitulků (Obama, Fischer, Gross). Kresba jen
+  s hlavou bez ramen (Dolly Parton) se na rovný ořez nehodí – tečky „na krku“ padnou na bradu; její kopie je proto ve
+  složce přejmenovaná a Dolly zůstává na staré kresbě. Postup: náhledy všech formátů přes `--vystup` (archy po formátech),
+  teprve po schválení ostrý render, CDN pod novou verzí a URL ve frontmatteru.
+- *11. 12. 2026 – Webový obrázek (cover-web) bez titulku, ale s logem.* Kateřina: na webu je titulek pod obrázkem, takže
+  ho obrázek neopakuje; logo DataTimes.cz (kolečko + nápis) ale musí být na každém obrázku kvůli screenshotům – generátor
+  ho dává vpravo dole (`web.bezLoga` jen výjimečně). Výchozí: legenda v řádku dole bez tmavého podkladu (halo dělalo na
+  zářích „divný podkres“), motiv se sám zvětší do plochy nad ní. Kulatý nebo vysoký motiv (slunečnice, medaile, mřížka
+  postav, SPD): `web: { legendaRadek: false, legendaXY: [960, 420], legendaSirka: 470 }` – legenda vpravo, motiv na celou
+  výšku vlevo. Graf s drobnými popisky (genocida) potřebuje vlastní webovou vrstvu (`FORMATY.web` v `motiv.cjs`
+  s větším písmem a osou) a `web.celaPlocha`. Záře jen pro web: `web.barvy` (poslankyně: úhlopříčka zleva zdola).
+  Konfigurace bez `motiv.soubory` (motiv přímo v `motiv.svg`) bere pro web vrstvu homepage. Chybí-li `motiv-*.svg`
+  (nejsou v gitu), nejdřív `node motiv.cjs` ve složce `_cover_pipeline`.
+- *12. 12. 2026 – Webový obrázek se čte na malé kartě.* Na homepage je cover-web asi 4× menší, takže písmo 38–40 px
+  je nečitelné (Kateřina: clo, Gaza, genocida). Legendu webu zjednoduš na 2–3 krátké položky bez přepočtů typu
+  „1 balíček = 100 000 položek“ a dej jí `web.legendaPismo` kolem 58–60 px (tečky legendy rostou s písmem); popisky
+  grafu ve vlastní webové vrstvě kolem 60 px, bez vedlejších řádků. Fotky před/po potřebují velké štítky s datem
+  (Gaza: `extra` ve `foto.cjs`, data ze scrollytelling.yaml). Když vrstva homepage motiv na okraji usekne (půlkruh
+  Sněmovny vpravo), nedělej to přes zvětšení – přidej formát `web` do `motiv.cjs` s motivem uprostřed a `web.celaPlocha`.
+  Konfigurace jen se `svg` vrstvami (Gaza) se renderuje jen `… cover.config.cjs web`; celé přerenderování přepíše
+  publikované covery – nejdřív zálohovat a porovnat.
+- *11. 12. 2026 – Pozor na výchozí OG u starších článků.* Kdo přerenderuje celou sadu staršího článku, který spoléhal na
+  tehdejší výchozí „čtverec s ušima“, dostane široké OG – u genocidy by usekl graf. Před uložením porovnej OG s
+  publikovaným; když nesedí, dej do konfigurace `og: 'ucha'` (publikovaný vzhled zůstane). Změna konfigurace kvůli webu
+  zneplatní razítko všech formátů – přerenderovat je a ověřit, že se liší jen o šum renderu.
+- *11. 12. 2026 – Bezpečný čtverec OG zrušen, legenda webu v řádku.* Kateřina: titulek natlačený do středního čtverce
+  (pět řádků, prázdné boky) kazil široký náhled na Facebooku, X a Bluesky kvůli ořezu ve WhatsAppu a Signalu – OG
+  je teď přes celou šířku (FORMATY.og box x 70–1130, „uši“ jen na `og: 'ucha'`, legenda pod textem i bez
+  `legendaOg`). Webový formát je naležato, šířku využít: `web: { legendaRadek: true, legendaXY, legendaSirka,
+  legendaPismo }` dá položky legendy vedle sebe; motiv pak zmenšit tak, aby dole zbyl pruh (osadníci: mapa
+  sc 700, legenda 34 px ve dvou řádcích). Jedna dlouhá položka legendy se nedělí do dvou položek (mezera mezi nimi
+  vypadá jako chyba); radši menší písmo nebo širší pruh.
+- *11. 12. 2026 – Webový náhled `cover-web.png` (formát `web`, 1500 × 1200) a OG uložené pod špatným jménem.* Kateřina: obrázky na webu (karty na homepage, v rubrikách, štítcích) mají být jen vizualizace bez titulku a loga, s legendou, aby dodávaly informaci, a mají vyplnit plochu. Generátor proto má formát `web` (`bezTextu`): motiv se změří a sám zvětší do největší volné plochy, legenda zůstává (`c.web.legenda` = zalomená verze, `c.web.legendaXY` = poloha, `c.web.celaPlocha` = motiv bez zmenšení, když motiv kreslí přes celý formát). Úzký tvar bez okolí (Západní břeh) v malé kartě nepoznáš („vypadá jako embryo“): u map přidat tlumené okolí s popisky (sousední státy z Natural Earth, výřez v `okoli.json`), ne zeměkouli se šipkou. Legenda musí říkat, co čtenář vidí: velká kolečka osad jsou města, proto „izraelská města a obce“, ne „osady“. Při té práci vyšla najevo chyba: OG „čtverec s ušima“ se ukládalo jako `cover-square.png` a čtverec ho hned přepsal, takže `cover-og.jpg` se neobnovil. Název souboru se teď bere vždy z vlastního formátu; u coverů vyrenderovaných mezi 28. 10. a 11. 12. 2026 s výchozím OG zkontrolovat, že `cover-og.jpg` odpovídá aktuálnímu textu.
+- *10. 12. 2026 – Poslankyně ve Sněmovně: zvýraznění slov v podtitulku.* Kateřina chtěla „hluk v sále“ zvýraznit decentně. Funguje tenké podtržení v barvě motivu: ve frontmatteru `coverPodtitulek` obalit slova do `<span class="podtrzeni">…</span>` (barva přes `--zvyr`, výchozí #f76800). Nízký podkres (marker) pod písmem vypadal na tmavém pozadí ošklivě, proto ho generátor nemá. Razítko i kontrola textu značky ignorují.
 - *7. 12. 2026 – Profily: roztřepený spodek bysty a story.* Kateřina: roztřepení ramen a hrudníku je „strašně ošklivý“ a moc nápadné. Kresba se proto v `tools/profil-cover.cjs` → `kresba()` od hrudníku dolů rozpouští do pozadí (svislá maska `ZTRACENI` 0,64–0,97 strany kresby × eliptická maska, která ztlumí i konce ramen; obličej zůstává plně viditelný). Story 9:16 má vlastní rozvržení: nahoře štítek, pod ním portrét přes celou šíři (`KRESBA_STORY`), do jeho rozpuštěného spodku velké jméno (108 px), pod ním příběh a logo; vše v bezpečné zóně 250–1580 px. Staré `uprava.story` se u kreseb už neuplatní (doladění story jde přes `upravaStory`, `storyNahore: false` vrátí staré rozvržení). Strana textu: hlava i oči zleva doprava → text vpravo; když se rozchází pohled a natočení těla, rozhoduje dominantní natočení těla (Pellegrini). Přegenerováno všech 42 kreslených profilů.
 - *6. 12. 2026 – Profily: kresba v JPG s vykreslenou šachovnicí.* Kresba Michaela Jacksona přišla jako JPG; šedobílá šachovnice „průhlednosti“ byla nakreslená přímo v obrázku (JPG průhlednost neumí). Nestačí odstranit pozadí od okrajů: zůstanou kapsy šachovnice a bílého papíru mezi prameny vlasů a prohnou se i do bílé košile (Kateřina: „vypadá to špatně a neesteticky“). Postup: pozadí = světlé oblasti spojené s okrajem + uzavřené kapsy s plochou šedou šachovnice (tužka je zrnitá, šachovnice dokonale rovná), bílý papír zprůhlednit podle jasu jen v pásu u vnějšího obrysu, obličej, límec a košili nechat neprůhledné; pak kresbu **zesvětlit** na tón ostatních kreseb (černá ≈ 45, střední tóny výš), jinak je kontrastnější než zbytek řady. Výsledek vždy zkontrolovat na barvě karty vedle jiné kresby řady a ve zvětšeném výřezu vlasů a košile. Pozor na kresbu, která končí rovnou hranou těsně pod kravatou: v covery story a v hlavičce je spodek vidět jako díra (Kateřina: „dej toho víc pod kravatu“). Spodní pruh od hrudi se natáhne po celé šířce až k okraji a ukončí nepravidelně; zrcadlení řádků ani vodorovné vyblednutí nefungují (zrcadlo dělá souměrné artefakty, vyblednutí uřízne kravatu). Skript: `Desktop/Mahdalova & Skop/Profily/kresby/michael-jackson-odsach.py`. Kontrolní srovnání s jinou kresbou posílat vždy z FINÁLNÍHO souboru, ne z meziverze. Od kreslíře si příště říct o PNG se skutečnou průhledností a s rameny dost pod kravatu.
 - *30. 11. 2026 – Profily: kreslené karty a hero bez zdvojení.* Řada přechází na tužkové kresby (transparentní PNG, zdroj `Desktop/Mahdalova & Skop/Profily/kresby/`). Cover = karta: `kresba()` v `tools/profil-cover.cjs`, jméno = `coverTitulek`, krátký příběh = `coverPodtitulek`, kresba bez masek, text tam, kam se kresba dívá. Na webu je hero hlavička profilu (`ProfilHero`) zároveň záhlavím článku: štítek + titulek článku jako jediný H1, pod ní se titulek neopakuje (`ArticleRenderer hideTitle`); krátký příběh do hlavičky nepatří, zdvojil by titulek (Kateřina: „dublují se nápisy“). Jméno se v hlavičce vynechá, když ho titulek obsahuje. Listy archivu profilů leží v řadě POD kresbou (kresba na nich stojí jako na polici), nikdy za obličejem v pozadí (Kateřina 1. 12. 2026). Text vpravo od kresby lícuje vpravo (štítek, jméno, příběh i logo zarovnané doprava), text vlevo lícuje vlevo. Rozhoduje natočení hlavy, ne jen zorničky: Kneissl a Pellegrini mají hlavu natočenou doleva, proto text vlevo (Kateřina 1. 12. 2026). Listy archivu mají vlastní světlý odstín škály pozadí (BARVY_LISTU v kresby.ts), ne akcent štítku a jména – jinak splývají (Kateřina 1. 12. 2026). Velikost kresby podle formátu (Kateřina 5. 12. 2026): homepage 5:4 (karta na webu a v přehledu řady) zůstává střídmá, hlava nahoře se stejným okrajem jako ostatní; čtverec, OG, 4:5 a story mají hlavu co největší a ramena smí uříznout spodní okraj (KRESBA v profil-cover.cjs). Text profilu leží vždy na čistém pozadí bez podkladu – když generátor hlásí „podklad pod textem“, posuň nebo zmenši kresbu (`uprava` v konfiguraci), podklad nenech. Kresba jen s hlavou bez ramen (Dolly Parton) potřebuje `uprava` pro každý formát. Barvy karet (Kateřina 5. 12. 2026): vedle osmi nejtmavších schémat je osm pestřejších středních odstínů z palety (losos, karmin, ruzova, purpur, oranzova, modra, tyrkys, zelena; BARVY v profil-cover.cjs = BARVY_PROFILU v kresby.ts); **barva karty se řídí stranickou příslušností** (Kateřina 5. 12. 2026): ODS, SDKÚ-DS, HZDS, DÚ, Demokraté a FPÖ modré, ČSSD oranžová (Paroubek losos, Gross oranzova, Sobotka cihlova, Špidla oranzova), Gašparovič červená (karmin); odstín nemusí být totožný – strany samy odstíny měnily, bereme různé modré z palety (modra, modra2, navy, navy2, navy3, kralovska, teal, tyrkys, oceanska). Bez strany (Dolly, Kneissl) nebo s nedoloženou barvou strany (Schuster, SOP) volná barva z palety. Stranu a barvu ověřit u zdroje (wiki infobox, logo). Řadu dělá poznatelnou stejná kompozice, štítek PROFILY a kresba, ne jedna barva. Kresbu lze vyměnit (Topolánek z doby konce funkce, ne nemocný) – na CDN vždy pod novým jménem (`-v2`). OG profilů (Kateřina 5. 12. 2026: „není bezpečně na středu“): nestačí, že text a logo leží v x 320–880 – ve středním čtverci 630 (ořez WhatsApp/Signal) musí být vidět i **celý obličej**. Kresba proto v OG sedí u středu (S 660, obličej kolem x ≈ 770 při textu vlevo) a text je úzký sloupec (šířka 250) v druhé půlce čtverce. Kontrola: arch OG s vyznačeným čtvercem a výřezem pro všechny profily. Pozor: hlášení generátoru (↻ podklad, ⚠) se vypisuje až ZA řádkem formátu, kterého se týká.

@@ -6,6 +6,7 @@ excerpt: "Kde je podle Media Literacy Indexu 2026 společnost vůči dezinformac
 coverTitulek: "Kde zabírá ruská<br>propaganda"
 coverPodtitulek: "<span style='color:#33b9d9;font-weight:600'>Sankce</span> podporují dvě třetiny Čechů,<br><span style='color:#c49ad8;font-weight:600'>zbraně pro Ukrajinu</span> necelá třetina"
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/analyza-2026-09-28-ruska-propaganda-v-eu/cover.webp"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/analyza-2026-09-28-ruska-propaganda-v-eu/cover-web.png"
 ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/09/analyza-2026-09-28-ruska-propaganda-v-eu/cover-og.jpg"
 filter: ["analýza"]
 promoted: 1

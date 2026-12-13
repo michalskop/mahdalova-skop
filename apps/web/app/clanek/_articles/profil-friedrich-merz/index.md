@@ -1,19 +1,19 @@
 ---
-title: "K moci se dostal dvěma obraty, které dřív odmítal. Po roce s ním byla spokojená jen šestina Němců"
+title: "K moci se dostal dvěma obraty, které dřív odmítal. Po roce je nejméně oblíbeným kancléřem, odkdy se to v Německu měří"
 coverTitulek: "Friedrich Merz"
-coverPodtitulek: "K moci se dostal dvěma obraty, které dřív odmítal. Po roce s ním byla spokojená jen šestina Němců"
+coverPodtitulek: "K moci se dostal dvěma obraty, které dřív odmítal. Po roce je nejméně oblíbeným kancléřem, odkdy se to v Německu měří"
 date: "2026-05-12"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Friedrich Merz v lednu 2025 prosadil v Bundestagu usnesení o migraci hlasy AfD, ačkoli o dva měsíce dřív sliboval opak. Po volbách nechal ještě starý parlament uvolnit dluhovou brzdu, kterou v opozici hájil. Rok po zvolení je s ním podle průzkumu ARD spokojeno 16 % Němců, nejméně u kancléře od roku 1997."
 filter: ["kontext"]
 tags: ["profily", "Friedrich Merz", "Německo", "CDU", "AfD", "Brandmauer", "dluhová brzda", "migrace", "BlackRock", "kancléři"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-friedrich-merz/cover-homepage-v2.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-friedrich-merz/cover-homepage-v2.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-friedrich-merz/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-friedrich-merz/cover-square-v2.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-friedrich-merz/cover-instagram-v2.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-friedrich-merz/cover-story-v2.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-friedrich-merz/cover-homepage-v4.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-friedrich-merz/cover-homepage-v4.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-friedrich-merz/cover-og-v4.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-friedrich-merz/cover-square-v4.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-friedrich-merz/cover-instagram-v4.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-friedrich-merz/cover-story-v4.jpg"
 ---
 
 S prací kancléře Friedricha Merze je spokojeno 16 % Němců. Průzkum agentury Infratest dimap pro ARD, provedený 4.–6. května 2026 mezi 1 303 respondenty, to [označuje za nejnižší hodnotu, jakou kdy naměřil u kancléře](https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/2026/mai/). Řada DeutschlandTrend běží od roku 1997. S vládou CDU/CSU a SPD je spokojeno 13 %, nejméně ze všech spolkových vlád po prvním roce. V otázce, koho by lidé volili, vede poprvé v historii řady Alternativa pro Německo (AfD) s 27 % před Merzovou unií CDU/CSU s 24 %.

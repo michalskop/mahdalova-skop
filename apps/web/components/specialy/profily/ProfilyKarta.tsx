@@ -28,7 +28,9 @@ const ZALOZKA_Y = 18;
 
 const LINKY = Array.from({ length: N }, (_, i) => ({ i, dx: i * ROZESTUP, dy: OFFY - i * STOUPANI, ...vzhledLinky(i, N, PROFILY.length) }));
 
-export default function ProfilyKarta({ ariaLabel = 'Profily: archiv profilů. Najeďte na linku a ukáže se jméno osobnosti.' }: { ariaLabel?: string }) {
+// bezJmen (náhled faceliftu 12/2026, Kateřina): na titulce bez záložek se jmény pod myší –
+// dlaždice se při najetí jen přiblíží směrem k profilům mizícím do tmy (CSS v SpecialsHero).
+export default function ProfilyKarta({ ariaLabel = 'Profily: archiv profilů. Najeďte na linku a ukáže se jméno osobnosti.', bezJmen = false }: { ariaLabel?: string; bezJmen?: boolean }) {
   const svgRef = useRef<SVGSVGElement>(null);
   const zakladRef = useRef<SVGPathElement>(null);
   const textyRef = useRef<SVGGElement>(null);
@@ -91,12 +93,12 @@ export default function ProfilyKarta({ ariaLabel = 'Profily: archiv profilů. Na
   }
 
   function onPointerMove(e: React.PointerEvent) {
-    if (e.pointerType === 'touch') return;
+    if (bezJmen || e.pointerType === 'touch') return;
     setAktivni(najdi(e.clientX, e.clientY));
   }
 
   function onPointerDown(e: React.PointerEvent) {
-    if (e.pointerType === 'mouse') return;
+    if (bezJmen || e.pointerType === 'mouse') return;
     const i = najdi(e.clientX, e.clientY);
     // první klepnutí na linku jen ukáže záložku, druhé na tutéž přejde dál
     dotykem.current = { potlacitKlik: i !== null && i !== aktivni };
@@ -152,8 +154,8 @@ export default function ProfilyKarta({ ariaLabel = 'Profily: archiv profilů. Na
       viewBox="0 0 600 600"
       preserveAspectRatio="xMidYMid slice"
       role="img"
-      aria-label={kdo ? `${kdo.jmeno}, ${kdo.zeme}: ${kdo.funkce.join(', ')}` : ariaLabel}
-      style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', display: 'block', cursor: 'pointer' }}
+      aria-label={kdo ? `${kdo.jmeno}, ${kdo.zeme}: ${kdo.funkce.join(', ')}` : bezJmen ? 'Profily: archiv profilů mocných' : ariaLabel}
+      style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', display: 'block', cursor: 'pointer', ...(bezJmen ? { transformOrigin: '80% 42%' } : {}) }}
       onPointerMove={onPointerMove}
       onPointerDown={onPointerDown}
       onPointerLeave={(e) => e.pointerType !== 'touch' && setAktivni(null)}

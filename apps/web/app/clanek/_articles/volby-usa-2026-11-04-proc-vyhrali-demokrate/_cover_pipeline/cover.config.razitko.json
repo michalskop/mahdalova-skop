@@ -75,10 +75,24 @@
         "upozorneni": [],
         "upravy": []
       }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/volby-usa-2026-11-04-proc-vyhrali-demokrate/images/cover-web.png",
+      "otisk": "daebf9bdbff0a626",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-04-proc-vyhrali-demokrate/_cover_pipeline/cover.config.cjs": "8bb4e3141d1b56f5",
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-04-proc-vyhrali-demokrate/_cover_pipeline/mapa-pozice.json": "1582524019b33479",
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-04-proc-vyhrali-demokrate/_cover_pipeline/motiv-homepage.svg": "a2923e4ef49e9c75"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/volby-usa-2026-11-04-proc-vyhrali-demokrate/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-11-04T13:20:56.176Z",
+  "vyrenderovano": "2026-12-11T13:27:38.580Z",
   "clanek": "apps/web/app/clanek/_articles/volby-usa-2026-11-04-proc-vyhrali-demokrate/index.md",
   "titulekClanku": "Jak Trump prohrál republikánům Kongres",
   "texty": {

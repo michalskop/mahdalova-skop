@@ -73,10 +73,24 @@
         "upozorneni": [],
         "upravy": []
       }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/volby-usa-2026-11-03-predikce/images/cover-web.png",
+      "otisk": "b0e71020604358d2",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-predikce/_cover_pipeline/cover.config.cjs": "52c033794e0be55b",
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-predikce/_cover_pipeline/mapa-pozice.json": "5f63f571454b2460",
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-predikce/_cover_pipeline/motiv-homepage.svg": "ac918defae93f9e6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/volby-usa-2026-11-03-predikce/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-11-04T10:37:32.973Z",
+  "vyrenderovano": "2026-12-11T13:27:35.074Z",
   "clanek": "apps/web/app/clanek/_articles/volby-usa-2026-11-03-predikce/index.md",
   "titulekClanku": "Predikce DataTimes: Kongres ovládnou demokraté",
   "texty": {
