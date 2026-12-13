@@ -2,13 +2,16 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-homepage.jpg",
-      "otisk": "7751ced02b89e3ee",
+      "otisk": "2118deed6bbbe633",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6c137f443a9f04a6"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [],
+        "upozorneni": [
+          "štítek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje",
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
         "upravy": [],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
@@ -17,7 +20,7 @@
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-og.jpg",
       "otisk": "fff1b4334abd4d07",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6c137f443a9f04a6"
       },
       "kontrola": {
         "chyby": [],
@@ -30,7 +33,7 @@
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-square.jpg",
       "otisk": "daf5a70f88720a33",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6c137f443a9f04a6"
       },
       "kontrola": {
         "chyby": [],
@@ -45,7 +48,7 @@
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-instagram.jpg",
       "otisk": "393a83c60f0d623f",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6c137f443a9f04a6"
       },
       "kontrola": {
         "chyby": [],
@@ -58,7 +61,7 @@
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-story.jpg",
       "otisk": "0d7543c1d9c83beb",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6c137f443a9f04a6"
       },
       "kontrola": {
         "chyby": [],
@@ -69,9 +72,9 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-web.png",
-      "otisk": "0bc5b7c0b364a39b",
+      "otisk": "382e5cfa90564db8",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6c137f443a9f04a6"
       },
       "kontrola": {
         "chyby": [],
@@ -82,7 +85,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:52:32.393Z",
+  "vyrenderovano": "2026-12-13T13:30:33.933Z",
   "clanek": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/index.md",
   "titulekClanku": "Vyrostla s otcem, který neuměl číst. Dětem pak posílala stovky milionů knih",
   "texty": {

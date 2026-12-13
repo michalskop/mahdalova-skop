@@ -17,6 +17,7 @@ module.exports = kresba(__dirname, {
   // stejně jako Dolly Parton a Michelle Obama); kresba se nepřetáčí. Vrstvy na plátně 1620 px, tahy vpravo bez ořezu.
   zrcadlo: true,
   f22Vrstvy: { sitotisk: 'andrej-babis-siroky', portret: 'andrej-babis-siroky', sirka: 1620 },
-  f22Text: { homepage: { y: 300 } },
-  f22Celek: { homepage: { a: 0.85, x: -230, y: 180, abs: true }, instagram: { a: 0.9, x: -328, y: 45, mlha: 150 }, story: { a: 1.2, x: -618, y: 290 } },
+  // homepage: stejné měřítko jako ostatní profily (a 1, Kateřina 13. 12. 2026: „strašně malý hlavy“), hlava zrcadlově
+  // tam, kde ji mají profily s textem vpravo (střed hlavy x ≈ 609); jméno ve stejné výšce jako u ostatních (výchozí y 130)
+  f22Celek: { homepage: { a: 1, x: -233, y: 0, abs: true }, instagram: { a: 0.9, x: -328, y: 45, mlha: 150 }, story: { a: 1.2, x: -618, y: 290 } },
 });
