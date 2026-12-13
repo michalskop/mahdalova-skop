@@ -194,8 +194,14 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
           .ph22[data-dohleda=zrcadlo] .ph22-hlava{padding:0;align-self:end}
           .ph22[data-dohleda=zrcadlo] .ph22-titulek{align-self:start}
           .ph22[data-dohleda=zrcadlo] .ph22-obraz .ph22-logo{display:none}
+          /* zrcadlo: obrázek bez ořezu vpravo (…-cela.webp, 1296 × 960: sítotisk znovu vykreslený kódem exportu F2.2 na širší plátno,
+             prvních 1200 px = původní obrázek, fialové tahy dál až k vlastním zaobleným koncům, nic dokreslené). Přesahuje pod titulek,
+             text leží ve vrstvě nad ním (Kateřina 13. 12. 2026: „neodsekávat, linka 100% jako byla“) */
+          .ph22[data-dohleda=zrcadlo] .ph22-obraz{overflow:visible;clip-path:inset(0 -3000px 0 0)}
+          .ph22[data-dohleda=zrcadlo] .ph22-obraz>img{width:108%;max-width:none;transform-origin:92.593% 100%}
+          .ph22[data-dohleda=zrcadlo] .ph22-hlava,.ph22[data-dohleda=zrcadlo] .ph22-titulek{position:relative;z-index:1}
           .ph22-logo2{display:none}
-          .ph22[data-dohleda=zrcadlo] .ph22-logo2{display:flex;position:absolute;left:auto;right:40px;bottom:22px}
+          .ph22[data-dohleda=zrcadlo] .ph22-logo2{display:flex;position:absolute;left:auto;right:40px;bottom:22px;z-index:1}
           .ph22[data-dohleda=vlevo] .ph22-obraz .ph22-logo{display:none}
           .ph22[data-dohleda=vlevo] .ph22-logo2{display:flex;position:absolute;left:40px;bottom:22px}
           .ph22-stitek{display:inline-block;font-weight:500;font-size:12px;line-height:1;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:4px;background:${NAVY};color:#fff;text-decoration:none;margin-bottom:12px}
@@ -214,6 +220,8 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
             .ph22[data-dohleda=vlevo] .ph22-hlava,.ph22[data-dohleda=zrcadlo] .ph22-hlava{padding:18px 0 2px}
             .ph22[data-dohleda=vlevo] .ph22-obraz .ph22-logo,.ph22[data-dohleda=zrcadlo] .ph22-obraz .ph22-logo{display:flex}
             .ph22[data-dohleda=vlevo] .ph22-logo2,.ph22[data-dohleda=zrcadlo] .ph22-logo2{display:none}
+            .ph22[data-dohleda=zrcadlo] .ph22-obraz{overflow:hidden;clip-path:none}
+            .ph22[data-dohleda=zrcadlo] .ph22-obraz>img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:0 100%;transform-origin:right bottom}
             .ph22-obraz{margin:0 -22px}
             .ph22-hlava{padding:18px 0 2px}
             .ph22-logo{left:22px;bottom:12px;font-size:16px}
@@ -227,7 +235,7 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
         </div>
         <div className="ph22-obraz">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={obr.src} alt={`Kresba: ${jmeno}`} width={1200} height={960} />
+          <img src={f22.zrcadlo ? `${KRESBY_F22_BASE}${f22.slug}-cela.webp` : obr.src} alt={`Kresba: ${jmeno}`} width={f22.zrcadlo ? 1296 : 1200} height={960} />
           <div className="ph22-logo" style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/images/datatimes-donut.svg" alt="" />
