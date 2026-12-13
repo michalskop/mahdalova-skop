@@ -21,6 +21,7 @@ const hlava = fs.readFileSync(path.join(__dirname, 'logo-dpbp-hlava.svg'), 'utf8
   .replace('viewBox="-8 -8 716 716"', 'viewBox="-4 -4 548 701"')
   .replace('<svg ', '<svg style="height:100%;width:100%;transform:scaleX(-1)" ');
 
+const zvyrazni = (t, w, c) => (w && t.includes(w) ? t.replace(w, `<span style="background:${c || ZLU};color:#101432;padding:0 .2em;border-radius:.14em;text-shadow:none;-webkit-box-decoration-break:clone;box-decoration-break:clone">${w}</span>`) : t);
 const typo = (s) => s
   .replace(/(^|[\s>])([vkszouaiVKSZOUAI]) /g, '$1$2&nbsp;')
   .replace(/([A-Za-zÁ-ž]) (\d)/g, '$1&nbsp;$2')
@@ -75,7 +76,7 @@ function mapa(w, h, s) {
 // ---------- mřížky 10×10: s.mrizky = [{ text, nazev, popis, casti: [[kolik, barva], …] }] ----------
 function tecky100(w, h, s) {
   const f = fOf(w), n = s.mrizky.length, gap = f * 1.6, capH = f * 5.0;
-  if (n === 1 && w > 1250) {
+  if (n === 1 && w > h * 1.6) {
     const m0 = s.mrizky[0], side1 = Math.min(h * 0.98, w * 0.42), step1 = side1 / 10, tw = w * 0.4, gx1 = (w - side1 - f * 2 - tw) / 2, gy1 = (h - side1) / 2;
     let o = '';
     for (let i = 0; i < 100; i++) {
@@ -84,7 +85,8 @@ function tecky100(w, h, s) {
       o += `<circle cx="${(gx1 + (col + 0.5) * step1).toFixed(1)}" cy="${(gy1 + (row + 0.5) * step1).toFixed(1)}" r="${(step1 * 0.37).toFixed(1)}" fill="${c}"/>`;
     }
     const tx1 = gx1 + side1 + f * 2;
-    return svg(w, h, o + T(tx1, h / 2 - f * 0.3, m0.text, 'start', m0.barva, f * 5) + T(tx1, h / 2 + f * 1.3, m0.nazev, 'start', BILA, f * 1.05, 700) + T(tx1, h / 2 + f * 2.5, m0.popis, 'start', BILA, f * 0.9, 500));
+    const fit = (t, fs) => Math.min(fs, (w - tx1 - f * 0.4) / (t.length * 0.53));
+    return svg(w, h, o + T(tx1, h / 2 - f * 0.3, m0.text, 'start', m0.barva, f * 5) + T(tx1, h / 2 + f * 1.3, m0.nazev, 'start', BILA, fit(m0.nazev, f * 1.05), 700) + T(tx1, h / 2 + f * 2.5, m0.popis, 'start', BILA, fit(m0.popis, f * 0.9), 500));
   }
   const side = Math.min((w - gap * (n - 1)) / n, h - capH), step = side / 10, r = step * 0.37, x0 = (w - (side * n + gap * (n - 1))) / 2;
   let out = '';
@@ -168,26 +170,26 @@ const MOTIVY = { mapa, tecky100, rady, sloupce, evropa };
 const ZATIZENI = { BE: 31.3, BG: 27.0, CZ: 43.4, DK: 59.8, DE: 35.0, EE: 33.3, IE: 17.1, EL: 82.6, ES: 28.3, FR: 25.4, HR: 14.9, IT: 21.7, CY: 7.6, LV: 22.3, LT: 20.2, LU: 30.4, HU: 21.2, MT: 23.0, NL: 29.9, AT: 32.1, PL: 21.9, PT: 24.4, RO: 16.9, SI: 18.7, SK: 15.4, FI: 20.7, SE: 46.8, NO: 43.8 };
 const rampaZ = (z) => { const v = ZATIZENI[z]; return v == null ? '#262a52' : v < 20 ? '#4d5aa8' : v < 30 ? '#7f59ae' : v < 40 ? '#b24f9c' : v < 50 ? '#e0486b' : '#ff7a4d'; };
 const DEF = {
-  '01-platy': { glow: ['#7a2a14', '#14305a'], motiv: 'rady', titulek: 'Nový byt v Praze stojí sedmnáct ročních mezd, v Berlíně deset', pod: 'Z 49 evropských měst je hůř jen v albánské Vlorë. Počítá se průměrná hrubá mzda v každém městě',
+  '01-platy': { zvyraz: 'sedmnáct ročních mezd', zbarva: CORAL, zdroj: 'Deloitte Property Index 2026', glow: ['#7a2a14', '#14305a'], motiv: 'rady', titulek: 'Nový byt v Praze stojí sedmnáct ročních mezd, v Berlíně deset', pod: 'Z 49 evropských měst je hůř jen v albánské Vlorë. Počítá se průměrná hrubá mzda v každém městě',
     spec: { jednotka: 'jedna tečka je jedna roční mzda', rady: [{ nazev: 'Praha', hodnota: 17, text: '17', barva: CORAL }, { nazev: 'Berlín', hodnota: 10, text: '10', barva: TEALS }, { nazev: 'Varšava', hodnota: 9, text: '9', barva: TEALS }] } },
-  '02-deficit': { glow: ['#5a1a3a', '#0a4a5a'], motiv: 'tecky100', titulek: 'Praha dokončila jen šest bytů z deseti, které si naplánovala', pod: 'Kolik bytů chybí v celé zemi, nikdo přesně neví',
+  '02-deficit': { zvyraz: 'šest bytů z deseti', zbarva: CORAL, zdroj: 'ČSÚ, IPR Praha', glow: ['#5a1a3a', '#0a4a5a'], motiv: 'tecky100', titulek: 'Praha dokončila jen šest bytů z deseti, které si naplánovala', pod: 'Kolik bytů chybí v celé zemi, nikdo přesně neví',
     spec: { mrizky: [{ text: '59', nazev: 'ze sta bytů, které město chce,', popis: 'se loni skutečně dokončilo', casti: [[59, CORAL]], barva: CORAL }] } },
-  '03-rent': { glow: ['#3a1a6a', '#6a2a14'], motiv: 'evropa', titulek: 'Čtyřem z deseti chudších lidí v Česku bydlení spolkne víc než 40 % příjmu', pod: 'V EU necelým třem z deseti. Hůř jsou na tom jen Řecko, Dánsko a Švédsko',
+  '03-rent': { zvyraz: 'Čtyřem z deseti', zbarva: '#f08cae', zdroj: 'Eurostat', glow: ['#3a1a6a', '#6a2a14'], motiv: 'evropa', titulek: 'Čtyřem z deseti chudších lidí v Česku bydlení spolkne víc než 40 % příjmu', pod: 'V EU necelým třem z deseti. Hůř jsou na tom jen Řecko, Dánsko a Švédsko',
     spec: { barva: (z) => (ZATIZENI[z] != null ? rampaZ(z) : null), obrys: ['CZ'], zaklad: () => '#262a52', popisky: [{ zeme: ['EL'], dx: 0, dy: 70, t: 'Řecko', a: 'middle', c: '#fff', s: 0.75, w: 600 }] } },
-  '04-polsko-a-tokio': { rubrika: 'Komparace', glow: ['#0a4a6a', '#6a1a2a'], motiv: 'evropa', titulek: 'Polsko vydalo v EU nejvíc stavebních povolení, ceny nových bytů přesto vyskočily o pětinu', pod: 'Rychlé povolování samo ceny nesráží. Tokio staví víc než Praha a ceny bytů tam jsou dvojnásobné',
-    spec: { zoom: ['PL', 'CZ'], zoomW: 0.8, zoomH: 0.45, zoomY: 0.5, barva: (z) => (z === 'PL' ? CORAL : z === 'CZ' ? '#7f59ae' : null), obrys: ['CZ'], popisky: [{ zeme: ['PL'], dx: 0, dy: -10, t: 'Polsko', a: 'middle', c: '#fff', s: 1.0 }] } },
-  '05-overili-159-mezd': { rubrika: 'Ověřeno', glow: ['#5a2a6a', '#0a4a3a'], motiv: 'rady', titulek: 'Často citované číslo o cenách pražských bytů nikde není', pod: 'Správně je sedmnáct ročních mezd. Skoro šestnáct, jak se opakuje, Deloitte neuvádí',
+  '04-polsko-a-tokio': { zvyraz: 'nejvíc stavebních povolení', zbarva: CORAL, zdroj: 'Eurostat, Deloitte', rubrika: 'Komparace', glow: ['#0a4a6a', '#6a1a2a'], motiv: 'evropa', titulek: 'Polsko vydalo v EU nejvíc stavebních povolení, ceny nových bytů přesto vyskočily o pětinu', pod: 'Rychlé povolování samo ceny nesráží. Tokio staví víc než Praha a ceny bytů tam jsou dvojnásobné',
+    spec: { zoom: ['PL', 'CZ'], zoomW: 0.8, zoomH: 0.4, zoomY: 0.67, barva: (z) => (z === 'PL' ? CORAL : z === 'CZ' ? '#7f59ae' : null), obrys: ['CZ'], popisky: [{ zeme: ['PL'], dx: 0, dy: -10, t: 'Polsko', a: 'middle', c: '#fff', s: 1.0 }] } },
+  '05-overili-159-mezd': { zvyraz: 'nikde není', zbarva: ZLU, zdroj: 'Deloitte Property Index', rubrika: 'Ověřeno', glow: ['#5a2a6a', '#0a4a3a'], motiv: 'rady', titulek: 'Často citované číslo o cenách pražských bytů nikde není', pod: 'Správně je sedmnáct ročních mezd. Skoro šestnáct, jak se opakuje, Deloitte neuvádí',
     spec: { jednotka: 'jedna tečka je jedna roční mzda', rady: [{ nazev: 'loni', hodnota: 15, text: '15', barva: TEALS }, { nazev: 'v debatě', pozn: 'nikde není', hodnota: 16, text: 'skoro 16', barva: ZLU, duch: true }, { nazev: 'letos', hodnota: 17, text: '17', barva: CORAL }] } },
-  '06-obecni-a-neziskove-bydleni': { glow: ['#14604a', '#5a1a2a'], motiv: 'mapa', titulek: 'Obecních bytů nepřibývá a Brno jich víc prodalo, než postavilo', pod: 'Ve Vídni drží obecní byty nájmy o třetinu níž, Česko nemá nic podobného',
+  '06-obecni-a-neziskove-bydleni': { zvyraz: 'víc prodalo', zbarva: CORAL, zdroj: 'IPR Praha, město Brno', glow: ['#14604a', '#5a1a2a'], motiv: 'mapa', titulek: 'Obecních bytů nepřibývá a Brno jich víc prodalo, než postavilo', pod: 'Ve Vídni drží obecní byty nájmy o třetinu níž, Česko nemá nic podobného',
     spec: { barva: () => null, body: [{ at: BODY.praha, k: 3.2, barva: CORAL }, { at: BODY.brno, k: 2.6, barva: CORAL }],
       popisky: [{ at: BODY.praha, dx: -55, dy: -35, t: 'Praha: fond neroste', a: 'end', c: CORS, s: 0.95, cara: true }, { at: BODY.brno, dx: -50, dy: 55, t: 'Brno: prodává víc, než staví', a: 'end', c: CORS, s: 0.95, cara: true }] } },
-  '07-najmy-a-bytova-nouze': { glow: ['#6a2a1a', '#1a1a76'], motiv: 'mapa', titulek: 'Bytová nouze nejvíc doléhá na sever Čech a Ostravsko, ne na Prahu', pod: 'Asi 160 tisíc lidí žije na ulici, v azylovém domě, na ubytovně nebo o byt přichází',
+  '07-najmy-a-bytova-nouze': { zvyraz: 'sever Čech', zbarva: CORAL, zdroj: 'MPSV', glow: ['#6a2a1a', '#1a1a76'], motiv: 'mapa', titulek: 'Bytová nouze nejvíc doléhá na sever Čech a Ostravsko, ne na Prahu', pod: 'Asi 160 tisíc lidí žije na ulici, v azylovém domě, na ubytovně nebo o byt přichází',
     spec: { barva: (k) => (jeKraj('ulk', 'kvk', 'msk')(k) ? CORAL : null), body: [{ at: BODY.praha, k: 2.4, barva: ZLU }],
       popisky: [{ at: BODY.usti, dx: -75, dy: 62, t: 'nejvíc lidí v nouzi', a: 'end', c: CORS, s: 0.95 }, { at: BODY.praha, dx: 80, dy: 5, t: 'nejdražší nájmy', c: ZLU, s: 0.95, cara: true }] } },
-  'one-pager': { rubrika: 'Přehled', glow: ['#1a3a7a', '#6a2a14'], motiv: 'mapa', titulek: 'Bydlení v Praze je drahé, na severu a Ostravsku lidé bydlí v nouzi', pod: 'Praha navíc staví o dvě pětiny méně bytů, než sama plánuje',
+  'one-pager': { zvyraz: 'drahé', zbarva: ZLU, zdroj: 'Deloitte, ČSÚ, MPSV', rubrika: 'Přehled', glow: ['#1a3a7a', '#6a2a14'], motiv: 'mapa', titulek: 'Bydlení v Praze je drahé, na severu a Ostravsku lidé bydlí v nouzi', pod: 'Praha navíc staví o dvě pětiny méně bytů, než sama plánuje',
     spec: { barva: (k) => (jeKraj('praha')(k) ? ZLU : jeKraj('ulk', 'kvk', 'msk')(k) ? CORAL : null), body: [{ at: BODY.praha, k: 2.4, barva: ZLU }],
       popisky: [{ at: BODY.praha, dx: 60, dy: -45, t: 'drahé a málo bytů', c: ZLU, s: 0.9, cara: true }, { at: BODY.usti, dx: -50, dy: 45, t: 'bytová nouze', a: 'end', c: CORS, s: 0.9 }] } },
-  'svet-viden-socialni-bydleni': { rubrika: 'Svět', glow: ['#6a1a3a', '#0a5a5a'], motiv: 'tecky100', titulek: 'Vídeň má na obyvatele pětkrát víc obecních bytů než Praha', pod: 'Nájem v nich je o třetinu nižší než v soukromých bytech',
+  'svet-viden-socialni-bydleni': { zvyraz: 'pětkrát víc', zbarva: CORAL, zdroj: 'Statistik Austria, Wiener Wohnen', rubrika: 'Svět', glow: ['#6a1a3a', '#0a5a5a'], motiv: 'tecky100', titulek: 'Vídeň má na obyvatele pětkrát víc obecních bytů než Praha', pod: 'Nájem v nich je o třetinu nižší než v soukromých bytech',
     spec: { mrizky: [{ text: '11', nazev: 'obecních bytů', popis: 'na sto Vídeňanů', casti: [[11, CORAL]], barva: CORAL }, { text: '2', nazev: 'obecních bytů', popis: 'na sto Pražanů', casti: [[2, TEALS]], barva: TEALS }] } },
 };
 
@@ -201,14 +203,16 @@ function coverHtml(F, d, fmt, og) {
   const rE = F.rectE, rEw = [rE[0], rE[1], rE[2] - rE[0], rE[3] - rE[1]];
   const [rx, ry, rw, rh] = d.motiv === 'evropa' ? rEw : ['tecky100', 'sloupce', 'rady'].includes(d.motiv) ? rG : F.rect;
   return `<div id="cv" ${d.motiv === 'evropa' ? 'data-fix="1"' : ''} style="position:relative;width:${W}px;height:${H}px;overflow:hidden;${og ? '' : BG(d.glow)};font-family:'IBM Plex Sans',Arial,sans-serif;color:#fff;display:flex;flex-direction:column;padding:${F.top}px ${m}px ${F.bot}px ${m}px;box-sizing:border-box">
-    <div style="display:flex;align-items:center;gap:${F.head * 0.14}px;flex:none;height:${F.head * 0.84}px">
+    <div style="position:relative;z-index:2;display:flex;align-items:center;gap:${F.head * 0.14}px;flex:none;height:${F.head * 0.84}px">
       <div style="height:${F.head * 0.84}px;width:${F.head * 0.84 * 0.78}px;flex:none">${hlava}</div>
       <div style="font:700 ${F.hl}px/1.05 'IBM Plex Serif',Georgia,serif;color:${CORAL};white-space:nowrap">Data pro budoucí premiérku</div>
     </div>
     <div style="position:relative;z-index:2;flex:none;margin-top:${F.head * 0.1}px;align-self:flex-end;font:600 ${F.kick}px 'IBM Plex Sans';letter-spacing:.12em;text-transform:uppercase;white-space:nowrap"><span style="color:${CORAL};border-bottom:3px solid ${CORAL};padding-bottom:5px">${d.rubrika || 'Analýza'}</span><span style="margin-left:${F.kick * 1.4}px">03 Bydlení</span></div>
-    <div style="margin-top:${F.head * 0.1}px;font:700 ${F.t * tz}px/${tl} 'IBM Plex Serif',Georgia,serif;flex:none;position:relative;z-index:2;text-wrap:balance;${d.motiv === 'evropa' ? 'text-shadow:0 0 22px #101432,0 0 8px #101432;' : ''}">${typo(d.titulek)}</div>
+    <div style="margin-top:${F.head * 0.1}px;font:700 ${F.t * tz}px/${tl} 'IBM Plex Serif',Georgia,serif;flex:none;position:relative;z-index:2;text-wrap:balance;${d.motiv === 'evropa' ? 'text-shadow:0 0 22px #101432,0 0 8px #101432;' : ''}">${zvyrazni(typo(d.titulek), typo(d.zvyraz || ''), d.zbarva)}</div>
     <div id="sub" style="margin-top:${F.t * 0.35}px;font:500 ${F.sub * (d.podZ || 1)}px/1.3 'IBM Plex Sans';color:#ffd9d3;max-width:${(W - 2 * m) * (d.motiv === 'evropa' ? 0.6 : 0.92)}px;flex:none;position:relative;z-index:2;${d.motiv === 'evropa' ? 'text-shadow:0 0 14px #101432,0 0 6px #101432;' : ''}">${typo(d.pod)}</div>
-    <div id="motiv" style="position:absolute;left:${rx}px;top:${ry}px;width:${rw}px;height:${rh}px;z-index:1"></div>
+    ${d.motiv === 'evropa' ? `<div style="position:absolute;left:0;top:0;width:${W}px;height:${H * 0.5}px;z-index:1;${og ? '-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);' : ''}background:linear-gradient(180deg,#101432e6 0%,#101432b3 55%,#10143200 100%)"></div><div style="position:absolute;left:0;bottom:0;width:${W}px;height:${H * 0.14}px;z-index:1;${og ? '-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);' : ''}background:linear-gradient(0deg,#101432e6 0%,#10143200 100%)"></div>` : ''}
+    ${d.zdroj ? `<div style="position:absolute;right:${m}px;bottom:${F.bot}px;z-index:3;font:500 ${F.dt * 0.62}px 'IBM Plex Sans';color:#e2e5fb;opacity:.8">Zdroj: ${d.zdroj}</div>` : ''}
+    <div id="motiv" style="position:absolute;left:${rx}px;top:${ry}px;width:${rw}px;height:${rh}px;z-index:${d.motiv === 'evropa' ? 0 : 1}"></div>
     <div style="position:absolute;left:${m}px;bottom:${F.bot}px;z-index:3;display:flex;align-items:center;gap:12px;font:700 ${F.dt}px 'IBM Plex Serif',Georgia,serif;color:#fff"><span style="width:${F.dt * 1.4}px;height:${F.dt * 1.4}px;display:block">${donut}</span>DataTimes.cz</div>
   </div>`;
 }
