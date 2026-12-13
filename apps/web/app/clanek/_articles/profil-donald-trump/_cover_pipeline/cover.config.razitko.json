@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-homepage.jpg",
-      "otisk": "39960adf7fb144a5",
+      "otisk": "d27d85c1786cb9a1",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "e44bc8c57d73d47f"
+        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "709dafdfbf503b96"
       },
       "kontrola": {
         "chyby": [],
@@ -17,9 +17,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-og.jpg",
-      "otisk": "c5b6e00b78bdbc6a",
+      "otisk": "1f364878967c86b7",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "e44bc8c57d73d47f"
+        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "709dafdfbf503b96"
       },
       "kontrola": {
         "chyby": [],
@@ -30,9 +30,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-square.jpg",
-      "otisk": "72c3721198685ce5",
+      "otisk": "7e968fb6dd3b36be",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "e44bc8c57d73d47f"
+        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "709dafdfbf503b96"
       },
       "kontrola": {
         "chyby": [],
@@ -45,9 +45,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-instagram.jpg",
-      "otisk": "84242d31837b35d0",
+      "otisk": "2ae755902ece4d36",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "e44bc8c57d73d47f"
+        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "709dafdfbf503b96"
       },
       "kontrola": {
         "chyby": [],
@@ -58,9 +58,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-story.jpg",
-      "otisk": "4b515002343e6c89",
+      "otisk": "975dbe37b364c0b9",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "e44bc8c57d73d47f"
+        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "709dafdfbf503b96"
       },
       "kontrola": {
         "chyby": [],
@@ -71,9 +71,9 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-web.png",
-      "otisk": "692e880e886d379c",
+      "otisk": "d05c2c177301ac6c",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "e44bc8c57d73d47f"
+        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "709dafdfbf503b96"
       },
       "kontrola": {
         "chyby": [],
@@ -84,7 +84,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:43:59.637Z",
+  "vyrenderovano": "2026-12-13T08:27:18.853Z",
   "clanek": "apps/web/app/clanek/_articles/profil-donald-trump/index.md",
   "titulekClanku": "Za snahu zvrátit volby ho obžalovali, přesto se vrátil do Bílého domu. Ve druhém mandátu jeho rodina bohatne na kryptoměnách",
   "texty": {

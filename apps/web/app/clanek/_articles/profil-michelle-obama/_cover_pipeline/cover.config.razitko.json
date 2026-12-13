@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-homepage.jpg",
-      "otisk": "b5ed8b2cd861b84f",
+      "otisk": "ad774fd721bca53e",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "a29cce394ce11347"
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "6a236b07f30810d1"
       },
       "kontrola": {
         "chyby": [],
@@ -15,35 +15,39 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-og.jpg",
-      "otisk": "c929f9c7d7090de7",
+      "otisk": "391d69262c88cb4f",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "a29cce394ce11347"
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "6a236b07f30810d1"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-square.jpg",
-      "otisk": "e7d356124f33339a",
+      "otisk": "a30c588948c2e859",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "a29cce394ce11347"
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "6a236b07f30810d1"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-instagram.jpg",
-      "otisk": "e36a3a012ab13889",
+      "otisk": "42fa3a5f38b6277c",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "a29cce394ce11347"
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "6a236b07f30810d1"
       },
       "kontrola": {
         "chyby": [],
@@ -54,9 +58,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-story.jpg",
-      "otisk": "fb35f043603a7def",
+      "otisk": "a679c2811e23bda7",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "a29cce394ce11347"
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "6a236b07f30810d1"
       },
       "kontrola": {
         "chyby": [],
@@ -67,9 +71,9 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-web.png",
-      "otisk": "8d1242c353b534f9",
+      "otisk": "02b5867b2e0e7a33",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "a29cce394ce11347"
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "6a236b07f30810d1"
       },
       "kontrola": {
         "chyby": [],
@@ -80,7 +84,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:46:44.587Z",
+  "vyrenderovano": "2026-12-13T08:27:07.952Z",
   "clanek": "apps/web/app/clanek/_articles/profil-michelle-obama/index.md",
   "titulekClanku": "Podle průzkumů by s přehledem porazila Trumpa. Do Bílého domu se ale vracet nechce",
   "texty": {

@@ -236,7 +236,7 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
         </div>
         <div className="ph22-obraz">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={f22.zrcadlo ? `${KRESBY_F22_BASE}${f22.slug}-cela-v2.webp` : obr.src} alt={`Kresba: ${jmeno}`} width={f22.zrcadlo ? 1296 : 1200} height={960} />
+          <img src={f22.zrcadlo ? `${KRESBY_F22_BASE}${f22.zrcadlo}.webp` : obr.src} alt={`Kresba: ${jmeno}`} width={f22.zrcadlo ? 1296 : 1200} height={960} />
           <div className="ph22-logo" style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/images/datatimes-donut.svg" alt="" />

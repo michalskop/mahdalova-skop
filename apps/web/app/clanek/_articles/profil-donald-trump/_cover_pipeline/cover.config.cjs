@@ -14,5 +14,7 @@ module.exports = kresba(__dirname, {
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/donald-trump.png',
   barva: 'karmin',
   zeme: 'USA',
+  // vlastní barvy sítotisku (Kateřina 13. 12. 2026): tahy za ním baby růžové #ffb3c0 místo modrých
+  f22Vrstvy: { sitotisk: 'donald-trump-barvy-siroky' },
   uprava: { story: { S: 1000, x: 40, y: 660 }, instagram: { S: 1050, x: 160, y: 450 } }, // story: hlava níž, ať ji podtitulek nepřekrývá
 });
