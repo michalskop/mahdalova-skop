@@ -196,7 +196,8 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
           .ph22[data-dohleda=zrcadlo] .ph22-obraz .ph22-logo{display:none}
           /* zrcadlo: obrázek bez ořezu vpravo (…-cela.webp, 1296 × 960: sítotisk znovu vykreslený kódem exportu F2.2 na širší plátno,
              prvních 1200 px = původní obrázek, fialové tahy dál až k vlastním zaobleným koncům, nic dokreslené). Přesahuje pod titulek,
-             text leží ve vrstvě nad ním (Kateřina 13. 12. 2026: „neodsekávat, linka 100% jako byla“) */
+             text leží ve vrstvě nad ním (Kateřina 13. 12. 2026: „neodsekávat, linka 100% jako byla“).
+             v2 (13. 12. 2026): Dolly ve vlastních barvách sítotisku – nahoře tyrkys #33b9d9, vpravo žlutá #ffcf02, vlevo gradient #ff1a4a → #8b0e2b, tahy #bb3a5d */
           .ph22[data-dohleda=zrcadlo] .ph22-obraz{overflow:visible;clip-path:inset(0 -3000px 0 0)}
           .ph22[data-dohleda=zrcadlo] .ph22-obraz>img{width:108%;max-width:none;transform-origin:92.593% 100%}
           .ph22[data-dohleda=zrcadlo] .ph22-hlava,.ph22[data-dohleda=zrcadlo] .ph22-titulek{position:relative;z-index:1}
@@ -235,7 +236,7 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
         </div>
         <div className="ph22-obraz">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={f22.zrcadlo ? `${KRESBY_F22_BASE}${f22.slug}-cela.webp` : obr.src} alt={`Kresba: ${jmeno}`} width={f22.zrcadlo ? 1296 : 1200} height={960} />
+          <img src={f22.zrcadlo ? `${KRESBY_F22_BASE}${f22.slug}-cela-v2.webp` : obr.src} alt={`Kresba: ${jmeno}`} width={f22.zrcadlo ? 1296 : 1200} height={960} />
           <div className="ph22-logo" style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/images/datatimes-donut.svg" alt="" />

@@ -113,8 +113,16 @@ function kresbaF22(slozka, o, slug) {
   const clovek = lide.find((p) => p.slug === slug);
   const strana = clovek?.side === 'left' ? 'vpravo' : 'vlevo'; // strana TEXTU podle kompozice F2.2
   const vpravo = strana === 'vpravo';
-  const uri = (d) => `data:image/png;base64,${fs.readFileSync(path.join(F22_DIR, d, `${slug}.png`)).toString('base64')}`;
-  const sit = uri('sitotisk'), por = uri('portret');
+  // o.zrcadlo (Dolly Parton, Kateřina 13. 12. 2026): zrcadlí se jen POLOHA – kresba na druhou stranu formátu, štítek, jméno
+  // a logo vpravo a zarovnané doprava. Kresba sama se nikdy nepřetáčí (kouká dál stejným směrem, teď k textu).
+  const zrc = o.zrcadlo === true;
+  const zx = (k, x) => (zrc ? ROZMERY[k][0] - x : x); // vodorovná poloha textu zrcadlově
+  // o.f22Vrstvy = { sitotisk, portret, sirka }: jiné soubory vrstev v Profily/f22/<vrstva>/ (vlastní barvy sítotisku, širší plátno
+  // bez ořezu tahů vpravo – Dolly Parton 13. 12. 2026); sirka = šířka plátna vrstev (výchozí 1500, výška vždy 1200, levý okraj stejný)
+  const V = o.f22Vrstvy ?? {};
+  const uri = (d, soubor) => `data:image/png;base64,${fs.readFileSync(path.join(F22_DIR, d, `${soubor ?? slug}.png`)).toString('base64')}`;
+  const sit = uri('sitotisk', V.sitotisk), por = uri('portret', V.portret);
+  const SIRKA = V.sirka ?? 1500;
   let jmeno = '';
   try { jmeno = (fs.readFileSync(path.join(slozka, '..', 'index.md'), 'utf8').match(/^coverTitulek:\s*"?([^"\n]*)/m) || [])[1] || ''; } catch { /* bez článku */ }
   const format = {}, rozlozeni = {};
@@ -122,10 +130,10 @@ function kresbaF22(slozka, o, slug) {
     const [W] = ROZMERY[k];
     const T = { ...F22_TEXT[k], ...(o.f22Text?.[k] ?? {}) };
     format[k] = { t: T.t, sub: VELIKOST_KRESBA[k][1], ...(k === 'og' ? { kick: 15 } : { soubor: `cover-${k}.jpg` }), ...(F22_ZONA[k] ? { box: F22_ZONA[k] } : {}), ...(k === 'instagram' ? { logo: 54 } : {}), ...(o.format?.[k] ?? {}) }; // větší logo na Instagramu (Kateřina 13. 12. 2026)
-    const blok = { x: T.x, y: T.y, sirka: T.sirka };
+    const blok = { x: zx(k, T.x), y: T.y, sirka: T.sirka, ...(zrc ? { vpravo: true } : {}) };
     if (k === 'story') { rozlozeni[k] = [{ prvky: ['kicker', 'titulek', 'logo'], ...blok }]; continue; }
     const [lx, ly] = F22_LOGO[k];
-    rozlozeni[k] = [{ prvky: ['kicker', 'titulek'], ...blok }, { prvky: ['logo'], x: lx, y: ly, dole: true }];
+    rozlozeni[k] = [{ prvky: ['kicker', 'titulek'], ...blok }, { prvky: ['logo'], x: zx(k, lx), y: ly, dole: true, ...(zrc ? { vpravo: true } : {}) }];
   }
   const svg = vrstva((k) => {
     const [W] = ROZMERY[k];
@@ -140,7 +148,9 @@ function kresbaF22(slozka, o, slug) {
     }
     C = { ...C, ...(o.f22Celek?.[k] ?? {}) };
     // OG s kresbou vlevo: celek vpravo jako u ostatních, ať text vlevo nahoře nejde přes hlavu
-    const w = 1500 * C.a, h = 1200 * C.a, x = C.abs ? C.x : vpravo && k !== 'og' ? W - w - C.x : C.x;
+    const w = 1500 * C.a, h = 1200 * C.a, x0 = C.abs ? C.x : vpravo && k !== 'og' ? W - w - C.x : C.x;
+    // zrcadlo: hlava na zrcadlové místo formátu (W − poloha hlavy), obrázek se neotáčí
+    const x = zrc && clovek?.hlava_x && !o.f22Celek?.[k] ? W - 2 * (x0 + clovek.hlava_x * C.a) + x0 : x0;
     // homepage: pravý horní roh kryje štítek rubriky na kartách → sítotisk tam do ztracena
     // sítotisk se rozpustí pod štítkem a jménem (text vlevo nahoře) a na homepage v pravém horním rohu (štítek rubriky)
     const H0 = ROZMERY[k][1], T = { ...F22_TEXT[k], ...(o.f22Text?.[k] ?? {}) };
@@ -148,20 +158,20 @@ function kresbaF22(slozka, o, slug) {
     const roh = `<defs><filter id="f22b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="${(T.t * 0.45).toFixed(0)}"/></filter>
       ${k === 'homepage' ? '<radialGradient id="f22r" gradientUnits="userSpaceOnUse" cx="1500" cy="0" r="620"><stop offset=".5" stop-color="#000"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>' : ''}
       <mask id="f22m" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H0}"><rect width="${W}" height="${H0}" fill="#fff"/>
-      <rect x="${T.x - 40}" y="${T.y - 30}" width="${tw.toFixed(0)}" height="${th.toFixed(0)}" rx="${T.t}" fill="#000" filter="url(#f22b)"/>
+      <rect x="${zrc ? (W - T.x + 40 - tw).toFixed(0) : T.x - 40}" y="${T.y - 30}" width="${tw.toFixed(0)}" height="${th.toFixed(0)}" rx="${T.t}" fill="#000" filter="url(#f22b)"/>
       ${k === 'homepage' ? `<circle cx="1500" cy="0" r="620" fill="url(#f22r)"/>` : ''}</mask></defs>`;
     // story: celek je výš než spodní okraj (brada nad lištou Instagramu) → spodek kresby i teček se rozpustí do papíru
     const dno = C.y + h, zv = dno < ROZMERY[k][1] - 2;
     const spodek = zv ? `<defs><linearGradient id="f22zg" gradientUnits="userSpaceOnUse" x1="0" y1="${(dno - (C.mlha ?? 280)).toFixed(1)}" x2="0" y2="${dno.toFixed(1)}"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
       <mask id="f22z" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${ROZMERY[k][1]}"><rect width="${W}" height="${ROZMERY[k][1]}" fill="url(#f22zg)"/></mask></defs>` : '';
-    const img = (href, m) => `<image href="${href}" x="${x.toFixed(1)}" y="${C.y.toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" preserveAspectRatio="none"${m ? ` mask="url(#${m})"` : ''}/>`;
+    const img = (href, m) => `<image href="${href}" x="${x.toFixed(1)}" y="${C.y.toFixed(1)}" width="${(w * SIRKA / 1500).toFixed(1)}" height="${h.toFixed(1)}" preserveAspectRatio="none"${m ? ` mask="url(#${m})"` : ''}/>`;
     const sitImg = zv ? `<g mask="url(#f22z)">${img(sit, 'f22m')}</g>` : img(sit, 'f22m');
     return `${roh}${spodek}${sitImg}${img(por, zv ? 'f22z' : '')}`;
   });
   return {
     vystup: path.join(slozka, '..', 'images'),
     kicker: { cervene: 'Profil', dal: o.zeme }, // jednotné číslo (Kateřina 13. 12. 2026)
-    logo: 'vlevo', og: 'siroky', ogScrim: false, format, rozlozeni,
+    logo: zrc ? 'vpravo' : 'vlevo', og: 'siroky', ogScrim: false, format, rozlozeni,
     kontrola: { prekryv: ['podtitulek', 'logo'], duvod: 'Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením' },
     barvy: { halo: PAPIR, glowA: PAPIR, glowB: PAPIR, glowC: PAPIR, kick: NAVY, kickCervena: '#de1743', stitek: '#de1743', titulek: NAVY, sub: NAVY },
     svetly: { pozadi: PAPIR, text: NAVY },

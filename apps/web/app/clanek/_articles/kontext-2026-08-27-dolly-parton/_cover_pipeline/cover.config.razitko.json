@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-homepage.jpg",
-      "otisk": "2e5bbef2522cec6a",
+      "otisk": "65516dad4ecb819c",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "3fb13cabd5925156"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
       },
       "kontrola": {
         "chyby": [],
@@ -15,9 +15,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-og.jpg",
-      "otisk": "6574cf107fc12f2e",
+      "otisk": "56df8a90e55d2392",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "3fb13cabd5925156"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
       },
       "kontrola": {
         "chyby": [],
@@ -28,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-square.jpg",
-      "otisk": "a0a44b2e3d09816c",
+      "otisk": "ef3619cd59469039",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "3fb13cabd5925156"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
       },
       "kontrola": {
         "chyby": [],
@@ -41,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-instagram.jpg",
-      "otisk": "d0030bf93c612510",
+      "otisk": "7b1b983fd81a9d1c",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "3fb13cabd5925156"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
       },
       "kontrola": {
         "chyby": [],
@@ -54,9 +54,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-story.jpg",
-      "otisk": "ac4e7b9a4c05ac35",
+      "otisk": "07b84ff867a3cff8",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "3fb13cabd5925156"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
       },
       "kontrola": {
         "chyby": [],
@@ -67,9 +67,9 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-web.png",
-      "otisk": "e0bd1d00898bb007",
+      "otisk": "ac515fea2929b283",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "3fb13cabd5925156"
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
       },
       "kontrola": {
         "chyby": [],
@@ -80,13 +80,13 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:43:38.302Z",
+  "vyrenderovano": "2026-12-13T07:32:25.753Z",
   "clanek": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/index.md",
-  "titulekClanku": "Vyrostla s otcem, který neuměl číst. Dětem pak poslala přes 300 milionů knih",
+  "titulekClanku": "Vyrostla s otcem, který neuměl číst. Dětem pak posílala stovky milionů knih",
   "texty": {
     "stitek": "Profil • USA",
     "nadtitulek": "",
     "titulek": "Dolly Parton",
-    "podtitulek": "Vyrostla s otcem, který neuměl číst. Dětem pak poslala přes 300 milionů knih"
+    "podtitulek": "Vyrostla s otcem, který neuměl číst. Dětem pak posílala stovky milionů knih"
   }
 }
