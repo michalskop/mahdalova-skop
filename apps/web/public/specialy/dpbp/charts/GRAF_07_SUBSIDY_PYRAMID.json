@@ -1,139 +1,159 @@
 {
- "_source": "[Greenpeace EU 2026: 40 % zemědělských dotací EU inkasuje 1 % příjemců](https://www.greenpeace.org/czech/tiskova-zprava/23328/40-zemedelskych-dotaci-eu-inkasuje-pouhe-jedno-procento-prijemcu-mezi-nimi-i-agrofert/), SZIF",
- "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Podíl zemědělských dotací podle velikosti příjemců",
- "width": 450,
- "height": 150,
- "title": {
-  "text": "Jedno procento příjemců, čtyřicet procent peněz",
-  "subtitle": "Rozdělení přímých plateb Společné zemědělské politiky mezi příjemce v EU"
- },
- "data": {
-  "values": [
-   {
-    "skupina": "Horní 1 % příjemců",
-    "podil": 40,
-    "poradi": 1,
-    "label": "40 %"
-   },
-   {
-    "skupina": "Ostatních 99 % příjemců",
-    "podil": 60,
-    "poradi": 2,
-    "label": "60 %"
-   }
-  ]
- },
- "layer": [
-  {
-   "mark": {
-    "type": "bar",
-    "cornerRadiusEnd": 3,
-    "height": 40
-   },
-   "encoding": {
-    "x": {
-     "field": "podil",
-     "type": "quantitative",
-     "title": null,
-     "scale": {
-      "domain": [
-       0,
-       100
-      ]
-     },
-     "axis": {
-      "grid": false,
-      "domain": false,
-      "ticks": false,
-      "labels": false
-     }
-    },
-    "y": {
-     "field": "skupina",
-     "type": "nominal",
-     "title": null,
-     "axis": {
-      "domain": false,
-      "ticks": false,
-      "labelPadding": 8
-     },
-     "sort": [
-      "Horní 1 % příjemců",
-      "Ostatních 99 % příjemců"
-     ]
-    },
-    "color": {
-     "field": "skupina",
-     "type": "nominal",
-     "scale": {
-      "domain": [
-       "Horní 1 % příjemců",
-       "Ostatních 99 % příjemců"
-      ],
-      "range": [
-       "#de1743",
-       "#d4d4c8"
-      ]
-     },
-     "legend": null
-    },
-    "tooltip": [
-     {
-      "field": "skupina",
-      "title": "Skupina příjemců"
-     },
-     {
-      "field": "label",
-      "title": "Podíl vyplacených peněz"
-     }
-    ]
-   }
-  },
-  {
-   "mark": {
-    "type": "text",
-    "align": "right",
-    "baseline": "middle",
-    "dx": -10,
-    "fontSize": 12,
-    "fontWeight": "bold"
-   },
-   "encoding": {
-    "x": {
-     "field": "podil",
-     "type": "quantitative",
-     "scale": {
-      "domain": [
-       0,
-       100
-      ]
-     }
-    },
-    "y": {
-     "field": "skupina",
-     "type": "nominal",
-     "sort": [
-      "Horní 1 % příjemců",
-      "Ostatních 99 % příjemců"
-     ]
-    },
-    "text": {
-     "field": "label"
-    },
-    "color": {
-     "condition": {
-      "test": "datum.skupina == 'Horní 1 % příjemců'",
-      "value": "#ffffff"
-     },
-     "value": "#1a1a1a"
-    }
-   }
-  }
- ],
- "config": {
-  "view": {
-   "stroke": "transparent"
-  }
- }
+    "_source":  "[Greenpeace EU / Kaas \u0026 Mulvad: Welfare for the rich (2026), data SZP za rok 2024](https://www.greenpeace.org/eu-unit/issues/nature-food/47864/welfare-for-the-rich-up-to-40-of-cap-money-goes-to-1-of-recipients/)",
+    "$schema":  "https://vega.github.io/schema/vega-lite/v5.json",
+    "description":  "Podíl zemědělských dotací v Česku podle velikosti příjemců",
+    "width":  450,
+    "height":  200,
+    "title":  {
+                  "text":  "Procento příjemců, necelá čtvrtina peněz",
+                  "subtitle":  "Rozdělení zemědělských dotací (SZP včetně národního spolufinancování) mezi příjemce v Česku, 2024"
+              },
+    "data":  {
+                 "values":  [
+                                {
+                                    "skupina":  "Horní 1 % příjemců",
+                                    "podil":  23,
+                                    "poradi":  1,
+                                    "label":  "23 %"
+                                },
+                                {
+                                    "skupina":  "Dalších 9 %",
+                                    "podil":  46,
+                                    "poradi":  2,
+                                    "label":  "46 %"
+                                },
+                                {
+                                    "skupina":  "Dalších 10 %",
+                                    "podil":  14,
+                                    "poradi":  3,
+                                    "label":  "14 %"
+                                },
+                                {
+                                    "skupina":  "Zbylých 80 %",
+                                    "podil":  17,
+                                    "poradi":  4,
+                                    "label":  "17 %"
+                                }
+                            ]
+             },
+    "layer":  [
+                  {
+                      "mark":  {
+                                   "type":  "bar",
+                                   "cornerRadiusEnd":  3,
+                                   "height":  30
+                               },
+                      "encoding":  {
+                                       "x":  {
+                                                 "field":  "podil",
+                                                 "type":  "quantitative",
+                                                 "title":  null,
+                                                 "scale":  {
+                                                               "domain":  [
+                                                                              0,
+                                                                              50
+                                                                          ]
+                                                           },
+                                                 "axis":  {
+                                                              "grid":  false,
+                                                              "domain":  false,
+                                                              "ticks":  false,
+                                                              "labels":  false
+                                                          }
+                                             },
+                                       "y":  {
+                                                 "field":  "skupina",
+                                                 "type":  "nominal",
+                                                 "title":  null,
+                                                 "axis":  {
+                                                              "domain":  false,
+                                                              "ticks":  false,
+                                                              "labelPadding":  8
+                                                          },
+                                                 "sort":  [
+                                                              "Horní 1 % příjemců",
+                                                              "Dalších 9 %",
+                                                              "Dalších 10 %",
+                                                              "Zbylých 80 %"
+                                                          ]
+                                             },
+                                       "color":  {
+                                                     "field":  "skupina",
+                                                     "type":  "nominal",
+                                                     "scale":  {
+                                                                   "domain":  [
+                                                                                  "Horní 1 % příjemců",
+                                                                                  "Dalších 9 %",
+                                                                                  "Dalších 10 %",
+                                                                                  "Zbylých 80 %"
+                                                                              ],
+                                                                   "range":  [
+                                                                                 "#de1743",
+                                                                                 "#e9788e",
+                                                                                 "#d4d4c8",
+                                                                                 "#d4d4c8"
+                                                                             ]
+                                                               },
+                                                     "legend":  null
+                                                 },
+                                       "tooltip":  [
+                                                       {
+                                                           "field":  "skupina",
+                                                           "title":  "Skupina příjemců"
+                                                       },
+                                                       {
+                                                           "field":  "label",
+                                                           "title":  "Podíl vyplacených peněz"
+                                                       }
+                                                   ]
+                                   }
+                  },
+                  {
+                      "mark":  {
+                                   "type":  "text",
+                                   "align":  "right",
+                                   "baseline":  "middle",
+                                   "dx":  -10,
+                                   "fontSize":  12,
+                                   "fontWeight":  "bold"
+                               },
+                      "encoding":  {
+                                       "x":  {
+                                                 "field":  "podil",
+                                                 "type":  "quantitative",
+                                                 "scale":  {
+                                                               "domain":  [
+                                                                              0,
+                                                                              50
+                                                                          ]
+                                                           }
+                                             },
+                                       "y":  {
+                                                 "field":  "skupina",
+                                                 "type":  "nominal",
+                                                 "sort":  [
+                                                              "Horní 1 % příjemců",
+                                                              "Dalších 9 %",
+                                                              "Dalších 10 %",
+                                                              "Zbylých 80 %"
+                                                          ]
+                                             },
+                                       "text":  {
+                                                    "field":  "label"
+                                                },
+                                       "color":  {
+                                                     "condition":  {
+                                                                       "test":  "datum.podil \u003e= 20",
+                                                                       "value":  "#ffffff"
+                                                                   },
+                                                     "value":  "#1a1a1a"
+                                                 }
+                                   }
+                  }
+              ],
+    "config":  {
+                   "view":  {
+                                "stroke":  "transparent"
+                            }
+               }
 }
