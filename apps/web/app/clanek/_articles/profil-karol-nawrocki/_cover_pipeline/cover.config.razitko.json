@@ -2,20 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-homepage.jpg",
-      "otisk": "1815b1b9661ee7b3",
+      "otisk": "973393f3f1922a4b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-og.jpg",
-      "otisk": "af89d2972e293f68",
+      "otisk": "094c2d42097770d2",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
       },
@@ -28,20 +30,22 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-square.jpg",
-      "otisk": "9d488ed1de9a7610",
+      "otisk": "d1547dc948081431",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-instagram.jpg",
-      "otisk": "4b541df46827bf72",
+      "otisk": "41e649af0afc8692",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
       },
@@ -54,7 +58,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-story.jpg",
-      "otisk": "88e8c83eaa76f6ce",
+      "otisk": "7f54848aab4ecfcb",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
       },
@@ -67,7 +71,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-web.png",
-      "otisk": "29814eaa2f78f143",
+      "otisk": "173650406112a606",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
       },
@@ -80,7 +84,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:46:10.887Z",
+  "vyrenderovano": "2026-12-13T12:48:07.763Z",
   "clanek": "apps/web/app/clanek/_articles/profil-karol-nawrocki/index.md",
   "titulekClanku": "Prezidentem se stal bez stranické knížky a jediné volené funkce. Za první rok vetoval víc zákonů než kterýkoli polský prezident za celé působení",
   "texty": {

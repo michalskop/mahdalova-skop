@@ -8,12 +8,12 @@ excerpt: "Josef Tošovský vedl centrální banku od prosince 1989 do listopadu 
 filter: ["kontext"]
 tags: ["profily", "Josef Tošovský", "Česko", "Česká národní banka", "IPB", "Nomura", "úřednická vláda", "privatizace bank", "Rusko"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-josef-tosovsky/cover-homepage-v7.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-josef-tosovsky/cover-homepage-v7.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-josef-tosovsky/cover-og-v7.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-josef-tosovsky/cover-square-v7.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-josef-tosovsky/cover-instagram-v7.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-josef-tosovsky/cover-story-v7.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-josef-tosovsky/cover-homepage-v8.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-josef-tosovsky/cover-homepage-v8.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-josef-tosovsky/cover-og-v8.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-josef-tosovsky/cover-square-v8.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-josef-tosovsky/cover-instagram-v8.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-josef-tosovsky/cover-story-v8.jpg"
 ---
 
 Ekonomové Mezinárodního měnového fondu dali jméno českého guvernéra problému, se kterým se potýkaly postkomunistické ekonomiky. Když centrální banka drží vysoké úrokové sazby, aby udržela inflaci na uzdě, přitahuje zahraniční kapitál. Když je sníží, aby kapitál odradila, investice předběhnou úspory. Obojí vede k velkému deficitu vůči zahraničí. V MMF se tomu podle [článku tří jeho ekonomů z roku 2002](http://www.imf.org/external/pubs/ft/fandd/2002/09/lipschit.htm) začalo říkat „Tošovského dilema“.

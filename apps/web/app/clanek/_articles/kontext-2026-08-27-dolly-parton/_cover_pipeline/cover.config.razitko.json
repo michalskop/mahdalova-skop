@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-homepage.jpg",
-      "otisk": "65516dad4ecb819c",
+      "otisk": "7751ced02b89e3ee",
       "vstupy": {
         "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-og.jpg",
-      "otisk": "56df8a90e55d2392",
+      "otisk": "fff1b4334abd4d07",
       "vstupy": {
         "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
       },
@@ -28,20 +28,22 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-square.jpg",
-      "otisk": "ef3619cd59469039",
+      "otisk": "daf5a70f88720a33",
       "vstupy": {
         "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-instagram.jpg",
-      "otisk": "7b1b983fd81a9d1c",
+      "otisk": "393a83c60f0d623f",
       "vstupy": {
         "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
       },
@@ -54,7 +56,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-story.jpg",
-      "otisk": "07b84ff867a3cff8",
+      "otisk": "0d7543c1d9c83beb",
       "vstupy": {
         "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
       },
@@ -67,7 +69,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-web.png",
-      "otisk": "ac515fea2929b283",
+      "otisk": "0bc5b7c0b364a39b",
       "vstupy": {
         "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "6a3428f8ab3ced04"
       },
@@ -80,7 +82,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T07:32:25.753Z",
+  "vyrenderovano": "2026-12-13T12:52:32.393Z",
   "clanek": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/index.md",
   "titulekClanku": "Vyrostla s otcem, který neuměl číst. Dětem pak posílala stovky milionů knih",
   "texty": {

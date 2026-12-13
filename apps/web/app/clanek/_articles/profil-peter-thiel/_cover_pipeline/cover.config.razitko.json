@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-homepage.jpg",
-      "otisk": "af1edf017e9d9665",
+      "otisk": "30c258db9a2b79d0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-og.jpg",
-      "otisk": "e1d6b97ffd08762f",
+      "otisk": "17dedbb9f5e3f2ca",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-square.jpg",
-      "otisk": "44a08282ad14c808",
+      "otisk": "176d688a5a9747a8",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-instagram.jpg",
-      "otisk": "1383dc00bac082c7",
+      "otisk": "95c5fc5acaf479a7",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-story.jpg",
-      "otisk": "753b8f0f55b0f57d",
+      "otisk": "e3f736644aed7f19",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
       },
@@ -67,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-web.png",
-      "otisk": "9737ed7a9af7bfb9",
+      "otisk": "51a9946c833a065a",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
       },
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:47:47.414Z",
+  "vyrenderovano": "2026-12-13T12:50:02.597Z",
   "clanek": "apps/web/app/clanek/_articles/profil-peter-thiel/index.md",
   "titulekClanku": "Pochybuje o demokracii. Jeho Palantir přitom bohatne na zakázkách amerického státu",
   "texty": {

@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-homepage.jpg",
-      "otisk": "6a711d37169a5f0b",
+      "otisk": "73abd722110c06ba",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "7327a107b120c67e"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-og.jpg",
-      "otisk": "091d809ac8b7a963",
+      "otisk": "6f1d165b5adbe388",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "7327a107b120c67e"
       },
@@ -28,20 +28,22 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-square.jpg",
-      "otisk": "386224e4097758b1",
+      "otisk": "9a0b2ccd86da96e5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "7327a107b120c67e"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-instagram.jpg",
-      "otisk": "e7e0873796251b16",
+      "otisk": "8feed21164bae5c5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "7327a107b120c67e"
       },
@@ -54,7 +56,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-story.jpg",
-      "otisk": "b768a480f38a3f53",
+      "otisk": "b180b11ffc181fc2",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "7327a107b120c67e"
       },
@@ -67,7 +69,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-stanislav-gross/images/cover-web.png",
-      "otisk": "c5ed7747f9b3a11d",
+      "otisk": "07479797fc851f04",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs": "7327a107b120c67e"
       },
@@ -80,7 +82,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-stanislav-gross/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T08:27:29.606Z",
+  "vyrenderovano": "2026-12-13T12:51:11.005Z",
   "clanek": "apps/web/app/clanek/_articles/profil-stanislav-gross/index.md",
   "titulekClanku": "Nejmladší český premiér a jeho „křišťálově čisté peníze“: po odchodu z politiky zázračně zbohatl, brzy krutě zemřel",
   "texty": {

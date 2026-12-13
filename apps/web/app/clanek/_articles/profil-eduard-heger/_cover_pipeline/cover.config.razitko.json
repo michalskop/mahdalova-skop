@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-eduard-heger/images/cover-homepage.jpg",
-      "otisk": "83fdbd8c89da48cc",
+      "otisk": "537bec52d04eac59",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-eduard-heger/_cover_pipeline/cover.config.cjs": "fac2f78958da4838"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-eduard-heger/images/cover-og.jpg",
-      "otisk": "38a541a6f3cf95a3",
+      "otisk": "f0bcb8f9c3d815e5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-eduard-heger/_cover_pipeline/cover.config.cjs": "fac2f78958da4838"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-eduard-heger/images/cover-square.jpg",
-      "otisk": "b6446c7ce2e523a3",
+      "otisk": "8a675e3d08b66c72",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-eduard-heger/_cover_pipeline/cover.config.cjs": "fac2f78958da4838"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-eduard-heger/images/cover-instagram.jpg",
-      "otisk": "44173910bd064a32",
+      "otisk": "248dc5d11dac1609",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-eduard-heger/_cover_pipeline/cover.config.cjs": "fac2f78958da4838"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-eduard-heger/images/cover-story.jpg",
-      "otisk": "2975018e4b43afbe",
+      "otisk": "5746b22cb0c67062",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-eduard-heger/_cover_pipeline/cover.config.cjs": "fac2f78958da4838"
       },
@@ -67,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-eduard-heger/images/cover-web.png",
-      "otisk": "76e759b7a781ee36",
+      "otisk": "5f51db60940cae9e",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-eduard-heger/_cover_pipeline/cover.config.cjs": "fac2f78958da4838"
       },
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-eduard-heger/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:44:15.759Z",
+  "vyrenderovano": "2026-12-13T12:45:37.903Z",
   "clanek": "apps/web/app/clanek/_articles/profil-eduard-heger/index.md",
   "titulekClanku": "Premiérské křeslo dostal od Matoviče a padl s ním. Dodnes ho dohánějí stíhačky pro Ukrajinu",
   "texty": {

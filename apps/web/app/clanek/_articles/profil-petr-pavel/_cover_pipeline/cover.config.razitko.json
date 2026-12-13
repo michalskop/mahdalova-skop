@@ -2,22 +2,20 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-homepage.jpg",
-      "otisk": "a8bbebc70d6c7f64",
+      "otisk": "7dd09a88bb4930e1",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-og.jpg",
-      "otisk": "c9c0b35fa570ccf4",
+      "otisk": "1de2af4395e19f55",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
@@ -30,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-square.jpg",
-      "otisk": "5bbfdddee60021e2",
+      "otisk": "c3b7ad20f2e09a33",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
@@ -45,7 +43,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-instagram.jpg",
-      "otisk": "6339f9794def4768",
+      "otisk": "d08574598762356d",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
@@ -58,7 +56,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-story.jpg",
-      "otisk": "abf14099f5b1f0f6",
+      "otisk": "32a258934757c68b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
@@ -71,7 +69,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-web.png",
-      "otisk": "fd51f6fd8491d3de",
+      "otisk": "990142e60bf68327",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
@@ -84,7 +82,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:48:14.226Z",
+  "vyrenderovano": "2026-12-13T12:50:36.435Z",
   "clanek": "apps/web/app/clanek/_articles/profil-petr-pavel/index.md",
   "titulekClanku": "V prezidentské volbě porazil Babiše. Sněmovna mu přehlasovává veta, ministra mu ale vnutit nedokázala",
   "texty": {

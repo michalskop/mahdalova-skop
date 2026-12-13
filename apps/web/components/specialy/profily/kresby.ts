@@ -170,9 +170,14 @@ const KRESBY_F22_SOUBOR: Record<string, string> = { 'michael-jackson': 'michael-
 const KRESBY_F22_ZRCADLO: Record<string, string> = { 'dolly-parton': 'dolly-parton-cela-v2', 'michelle-obama': 'michelle-obama-cela', 'andrej-babis': 'andrej-babis-cela' };
 
 /** Obrázek F2.2 ke kresbě profilu (jméno bez -vN), nebo undefined. slug = jméno souboru na CDN. */
+const KRESBY_F22_F5 = true;
 export function f22Kresba(k: Kresba): { slug: string; text: 'vlevo' | 'vpravo'; zrcadlo?: string } | undefined {
   const slug = k.kresba.replace(/-v\d+$/, '');
-  return KRESBY_F22[slug] ? { slug: KRESBY_F22_SOUBOR[slug] ?? slug, text: KRESBY_F22[slug], zrcadlo: KRESBY_F22_ZRCADLO[slug] } : undefined;
+  // sada F3.2 (Kateřina 13. 12. 2026): sítotisk z exportu DataTimes-F32.html beze změny (pastelové tahy s průhledností,
+  // dominantní barva na silnější mřížce) + nové portréty f5 se sjednoceným přiblížením: <slug>-f32.webp, u zrcadlových
+  // <slug>-f32-cela.webp (plátno 1620 px). KRESBY_F22_SOUBOR a hodnoty KRESBY_F22_ZRCADLO = předchozí soubory pro návrat.
+  if (!KRESBY_F22[slug]) return undefined;
+  return { slug: KRESBY_F22_F5 ? `${slug}-f32` : (KRESBY_F22_SOUBOR[slug] ?? slug), text: KRESBY_F22[slug], zrcadlo: KRESBY_F22_ZRCADLO[slug] && (KRESBY_F22_F5 ? `${slug}-f32-cela` : KRESBY_F22_ZRCADLO[slug]) };
 }
 
 /** Kresba s rovným ořezem ke kresbě profilu (jméno bez -vN), nebo undefined. */

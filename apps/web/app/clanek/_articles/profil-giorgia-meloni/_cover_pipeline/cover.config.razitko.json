@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-homepage.jpg",
-      "otisk": "0022efb78bbe9057",
+      "otisk": "90f483e444bfdc22",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-og.jpg",
-      "otisk": "8c9784576d54c487",
+      "otisk": "4fed8bdc28ba7e35",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-square.jpg",
-      "otisk": "b360a4115f35c657",
+      "otisk": "bdb8a07743671667",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-instagram.jpg",
-      "otisk": "e43c902a88b37292",
+      "otisk": "7e67839b6cb8749c",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-story.jpg",
-      "otisk": "03e579961e487a45",
+      "otisk": "badc3ffad29f58a0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
       },
@@ -67,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-web.png",
-      "otisk": "f49bd69de4b2e6fa",
+      "otisk": "96df91c4ac8219a7",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
       },
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:44:20.963Z",
+  "vyrenderovano": "2026-12-13T12:46:00.721Z",
   "clanek": "apps/web/app/clanek/_articles/profil-giorgia-meloni/index.md",
   "titulekClanku": "Její vláda patří k nejdelším v dějinách Itálie. Reformu justice i albánské tábory jí ale zastavili voliči a soudy",
   "texty": {

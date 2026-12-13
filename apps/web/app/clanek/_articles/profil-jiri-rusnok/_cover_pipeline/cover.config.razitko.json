@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-homepage.jpg",
-      "otisk": "2c841a69e3874aef",
+      "otisk": "2591a4f99467f547",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-og.jpg",
-      "otisk": "6f4804a459758aad",
+      "otisk": "8358c4254339a993",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-square.jpg",
-      "otisk": "3528952df4147d89",
+      "otisk": "04bbbf319094d979",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-instagram.jpg",
-      "otisk": "fc63f53fe4837367",
+      "otisk": "05a2e3a24aba3bc9",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-story.jpg",
-      "otisk": "22f1cc7eb260b0e5",
+      "otisk": "5fa516a355b9f6bc",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
       },
@@ -67,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-web.png",
-      "otisk": "92a824623ceea8d8",
+      "otisk": "0d54689e87e010aa",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
       },
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:45:10.150Z",
+  "vyrenderovano": "2026-12-13T12:47:08.519Z",
   "clanek": "apps/web/app/clanek/_articles/profil-jiri-rusnok/index.md",
   "titulekClanku": "Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vládnout. Jako guvernér pak zvedal úroky proti nejvyšší inflaci od devadesátých let",
   "texty": {

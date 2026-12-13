@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-homepage.jpg",
-      "otisk": "776d677d6d1fc050",
+      "otisk": "fc54ef6f8154fe52",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "c5c4d7caca6b6848"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-og.jpg",
-      "otisk": "b12052fdf14abad9",
+      "otisk": "fabf907af23c0404",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "c5c4d7caca6b6848"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-square.jpg",
-      "otisk": "51a761076b00f6cc",
+      "otisk": "094bcafb7babcc9c",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "c5c4d7caca6b6848"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-instagram.jpg",
-      "otisk": "cb8f5cd99cfb9185",
+      "otisk": "55d267967af103ec",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "c5c4d7caca6b6848"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-story.jpg",
-      "otisk": "ffa6c67b6e8088aa",
+      "otisk": "fff64cd0fcc0a659",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "c5c4d7caca6b6848"
       },
@@ -67,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-karin-kneissl/images/cover-web.png",
-      "otisk": "8f2368a9a8e6e679",
+      "otisk": "78bb65042c4f53fe",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs": "c5c4d7caca6b6848"
       },
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-karin-kneissl/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:46:04.098Z",
+  "vyrenderovano": "2026-12-13T12:47:56.270Z",
   "clanek": "apps/web/app/clanek/_articles/profil-karin-kneissl/index.md",
   "titulekClanku": "Rakouská ministryně tančila na své svatbě s Putinem. Nakonec přesídlila do Ruska, ale štěstí tam nenašla",
   "texty": {

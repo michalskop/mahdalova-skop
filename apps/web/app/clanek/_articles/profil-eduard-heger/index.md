@@ -8,12 +8,12 @@ excerpt: "Eduard Heger vedl Slovensko od dubna 2021 do května 2023, nejdřív j
 filter: ["kontext"]
 tags: ["profily", "Eduard Heger", "Slovensko", "Igor Matovič", "OĽaNO", "Demokrati", "Ukrajina", "MiG-29", "justice", "Robert Fico"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-eduard-heger/cover-homepage-v7.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-eduard-heger/cover-homepage-v7.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-eduard-heger/cover-og-v7.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-eduard-heger/cover-square-v7.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-eduard-heger/cover-instagram-v7.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-eduard-heger/cover-story-v7.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-eduard-heger/cover-homepage-v8.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-eduard-heger/cover-homepage-v8.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-eduard-heger/cover-og-v8.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-eduard-heger/cover-square-v8.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-eduard-heger/cover-instagram-v8.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/profil-eduard-heger/cover-story-v8.jpg"
 ---
 
 Generální prokurátor Slovenska Maroš Žilinka 30. října 2026 [zrušil rozhodnutí o zastavení trestního stíhání](https://www.startitup.sk/darovanie-migov-opat-vysetruju-zilinka-vytkol-povodnemu-postupu-zasadny-nedostatok/) v kauze darování stíhaček MiG-29 a částí protivzdušného systému KUB Ukrajině. Podle něj se před zastavením nezjistily všechny potřebné okolnosti. Případ převzala krajská prokuratura v Trenčíně a stíhání se znovu vede pro podezření ze zneužití pravomoci veřejného činitele a z porušení povinnosti při správě cizího majetku. Opětovné zahájení stíhání znamená další prověřování, ne potvrzení viny konkrétního člověka.

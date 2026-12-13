@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-homepage.jpg",
-      "otisk": "c60cae3865323d5a",
+      "otisk": "d910dde4897fb32a",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-og.jpg",
-      "otisk": "e264a294d8d3857e",
+      "otisk": "dadd353a7c4fadc3",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
       },
@@ -28,20 +28,22 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-square.jpg",
-      "otisk": "cff8131a8a29a14e",
+      "otisk": "27535cc38158c14b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-instagram.jpg",
-      "otisk": "5b3d6bc056465d86",
+      "otisk": "63941ef706384316",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
       },
@@ -54,7 +56,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-story.jpg",
-      "otisk": "98c2a5334e0fe43e",
+      "otisk": "688878f91d98e2f0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
       },
@@ -67,7 +69,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-web.png",
-      "otisk": "470f2a6eeda6733c",
+      "otisk": "703f1a96e8023abb",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
       },
@@ -80,7 +82,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:49:10.949Z",
+  "vyrenderovano": "2026-12-13T12:52:09.969Z",
   "clanek": "apps/web/app/clanek/_articles/profil-vladimir-spidla/index.md",
   "titulekClanku": "Vládl s většinou jediného hlasu a dovedl Česko do Evropské unie. Když se sociální demokraté spojili s komunisty, začal zakládat novou stranu",
   "texty": {

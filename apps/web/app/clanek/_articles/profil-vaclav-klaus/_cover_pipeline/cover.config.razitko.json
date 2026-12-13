@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-homepage.jpg",
-      "otisk": "1a9ea817ef48e684",
+      "otisk": "96bb8dd12fc36fe0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-og.jpg",
-      "otisk": "e8378039b4e1df6c",
+      "otisk": "b649dde3389899f7",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-square.jpg",
-      "otisk": "fa5f9e356471fb37",
+      "otisk": "191421e7faf082a6",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-instagram.jpg",
-      "otisk": "b2da711680011ef1",
+      "otisk": "9ee0ed6931a059a3",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-story.jpg",
-      "otisk": "f4e327bd665ca99a",
+      "otisk": "d0ebd40f47353d43",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
@@ -67,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-klaus/images/cover-web.png",
-      "otisk": "69aeb2a2bd87a962",
+      "otisk": "6b9519fd3f342476",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs": "87406d8194beddaf"
       },
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-vaclav-klaus/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:48:51.698Z",
+  "vyrenderovano": "2026-12-13T12:51:35.994Z",
   "clanek": "apps/web/app/clanek/_articles/profil-vaclav-klaus/index.md",
   "titulekClanku": "Postavil vlastní stranu a vedl první vládu samostatného Česka. Z Hradu odcházel s ústavní žalobou pro velezradu",
   "texty": {

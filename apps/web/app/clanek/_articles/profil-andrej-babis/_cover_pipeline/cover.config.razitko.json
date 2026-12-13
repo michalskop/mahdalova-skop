@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-homepage.jpg",
-      "otisk": "2c580e802fb2a5d4",
+      "otisk": "9baf36c682cb70a5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "27f90d62a1aa7a8d"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-og.jpg",
-      "otisk": "c74dc4441f0dab85",
+      "otisk": "9c40e45901a3fc20",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "27f90d62a1aa7a8d"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-square.jpg",
-      "otisk": "090ec073da697da8",
+      "otisk": "70510880de05c2eb",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "27f90d62a1aa7a8d"
       },
@@ -43,7 +43,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-instagram.jpg",
-      "otisk": "17bffe39d7c4f005",
+      "otisk": "bf6823a4d60b8ec5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "27f90d62a1aa7a8d"
       },
@@ -56,7 +56,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-story.jpg",
-      "otisk": "6de3037cd894aff8",
+      "otisk": "d838805def737d6d",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "27f90d62a1aa7a8d"
       },
@@ -69,7 +69,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-web.png",
-      "otisk": "c38e6aa144ee8cdd",
+      "otisk": "291e1c280ec417cc",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "27f90d62a1aa7a8d"
       },
@@ -82,7 +82,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T08:43:17.054Z",
+  "vyrenderovano": "2026-12-13T12:44:39.945Z",
   "clanek": "apps/web/app/clanek/_articles/profil-andrej-babis/index.md",
   "titulekClanku": "Do politiky vstoupil jako kritik politiků. Poslanecká imunita ho teď drží mimo soudní síň",
   "texty": {

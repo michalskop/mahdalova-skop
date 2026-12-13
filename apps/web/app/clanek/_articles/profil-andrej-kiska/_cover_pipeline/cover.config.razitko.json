@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-homepage.jpg",
-      "otisk": "9f8c96152ecd4572",
+      "otisk": "ad4ac257cd75a78b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-og.jpg",
-      "otisk": "ec56e43f7622d625",
+      "otisk": "12d3354bbd509cfd",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
@@ -28,22 +28,20 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-square.jpg",
-      "otisk": "3c2a2c694bed312c",
+      "otisk": "b22f3c17c6c7708f",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-instagram.jpg",
-      "otisk": "bfc9c8a6cb8f0182",
+      "otisk": "8fbf2f45c9004325",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
@@ -56,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-story.jpg",
-      "otisk": "3752b52f92c2b7ba",
+      "otisk": "0745118434abcbf7",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
@@ -69,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-web.png",
-      "otisk": "8b00df509614dfe0",
+      "otisk": "da44ba4b898bb941",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
@@ -82,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:43:37.439Z",
+  "vyrenderovano": "2026-12-13T12:44:51.724Z",
   "clanek": "apps/web/app/clanek/_articles/profil-andrej-kiska/index.md",
   "titulekClanku": "V prezidentské volbě porazil Fica a pět let mu dělal protiváhu. Pak ho soud pravomocně odsoudil za daňový podvod s vlastní kampaní",
   "texty": {

@@ -2,20 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-homepage.jpg",
-      "otisk": "3118941adb9cdab7",
+      "otisk": "8af3687f3acbbf15",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-og.jpg",
-      "otisk": "ed6122dd338503fc",
+      "otisk": "3bada8945c43dda5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
       },
@@ -28,20 +30,22 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-square.jpg",
-      "otisk": "f4333d8c1d747993",
+      "otisk": "c78a9fb9edabaea0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-instagram.jpg",
-      "otisk": "d3e04f1b7c9aaafe",
+      "otisk": "afb9e180ad5c0bd2",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
       },
@@ -54,7 +58,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-story.jpg",
-      "otisk": "3e05193fa63b23db",
+      "otisk": "0bcc4fc8f5baf5ec",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
       },
@@ -67,7 +71,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-web.png",
-      "otisk": "407d39329a732cd2",
+      "otisk": "769ed7fed910380b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
       },
@@ -80,7 +84,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:47:14.926Z",
+  "vyrenderovano": "2026-12-13T12:49:27.836Z",
   "clanek": "apps/web/app/clanek/_articles/profil-mirek-topolanek/index.md",
   "titulekClanku": "Vládl díky dvěma přeběhlíkům. Po odchodu z politiky skončil ve službách Křetínského",
   "texty": {

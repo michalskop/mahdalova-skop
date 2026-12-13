@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-homepage.jpg",
-      "otisk": "6fd5a4a13d93e00e",
+      "otisk": "d6e8d2d1e7e5a780",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-og.jpg",
-      "otisk": "605dd28394ef890e",
+      "otisk": "aaeafe0a791d29be",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
@@ -28,22 +28,20 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-square.jpg",
-      "otisk": "f2dd482903f0876d",
+      "otisk": "556adcf1dcec6ea0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-instagram.jpg",
-      "otisk": "0feb3ca988789cfc",
+      "otisk": "be1759974e0c4ae5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
@@ -56,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-story.jpg",
-      "otisk": "ffcbabc706437472",
+      "otisk": "3aa155118649d20d",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
@@ -69,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-web.png",
-      "otisk": "80003fd15088e07a",
+      "otisk": "3ce44b6ccf608a56",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
@@ -82,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:49:15.464Z",
+  "vyrenderovano": "2026-12-13T12:52:21.321Z",
   "clanek": "apps/web/app/clanek/_articles/profil-zuzana-caputova/index.md",
   "titulekClanku": "Jako první slovenská prezidentka brzdila Fica přes Ústavní soud. Zrušení speciální prokuratury ale nezastavila",
   "texty": {

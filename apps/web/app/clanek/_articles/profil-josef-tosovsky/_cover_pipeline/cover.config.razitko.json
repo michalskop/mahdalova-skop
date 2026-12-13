@@ -2,20 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-homepage.jpg",
-      "otisk": "da3fbd06054e90e0",
+      "otisk": "1ef3d3c31efb474b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-og.jpg",
-      "otisk": "edec8876cb87f0ea",
+      "otisk": "3899c2da69616173",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
@@ -28,20 +30,22 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-square.jpg",
-      "otisk": "710c754235374cfe",
+      "otisk": "f1b9606cccb27efa",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-instagram.jpg",
-      "otisk": "329cd0e926ea692a",
+      "otisk": "576f3f96d22eb781",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
@@ -54,7 +58,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-story.jpg",
-      "otisk": "0d295f5df9884b73",
+      "otisk": "8111f4c060be9602",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
@@ -67,7 +71,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-web.png",
-      "otisk": "c2fd2728bdea4ee7",
+      "otisk": "51abbf245f20ec81",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
@@ -80,7 +84,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:45:30.939Z",
+  "vyrenderovano": "2026-12-13T12:47:20.380Z",
   "clanek": "apps/web/app/clanek/_articles/profil-josef-tosovsky/index.md",
   "titulekClanku": "Jako premiér dokončil prodej IPB japonské Nomuře. Jeho centrální banka pak tutéž banku poslala do nucené správy",
   "texty": {

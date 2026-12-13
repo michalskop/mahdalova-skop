@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-homepage.jpg",
-      "otisk": "afd070747daa2133",
+      "otisk": "08ed9e9cbdca5fd0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "a9301792bbfb19a1"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-og.jpg",
-      "otisk": "491c9950d5a21fc9",
+      "otisk": "da4ff3cbe2bd89f5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "a9301792bbfb19a1"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-square.jpg",
-      "otisk": "977b25fc1d7ca462",
+      "otisk": "8883c9dc81cdcf26",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "a9301792bbfb19a1"
       },
@@ -43,7 +43,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-instagram.jpg",
-      "otisk": "3e1f6047470d03da",
+      "otisk": "69cc1f6ae8413a5f",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "a9301792bbfb19a1"
       },
@@ -56,7 +56,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-story.jpg",
-      "otisk": "7d6b89fae337f8e9",
+      "otisk": "e9daed7a634303fa",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "a9301792bbfb19a1"
       },
@@ -69,7 +69,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-web.png",
-      "otisk": "61ce706d6a8e6dec",
+      "otisk": "02814040e8a2e423",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "a9301792bbfb19a1"
       },
@@ -82,7 +82,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:48:13.632Z",
+  "vyrenderovano": "2026-12-13T12:50:25.264Z",
   "clanek": "apps/web/app/clanek/_articles/profil-petr-necas/index.md",
   "titulekClanku": "Do vlády šel se slibem boje proti korupci. Nakonec se stal prvním pravomocně odsouzeným českým expremiérem",
   "texty": {

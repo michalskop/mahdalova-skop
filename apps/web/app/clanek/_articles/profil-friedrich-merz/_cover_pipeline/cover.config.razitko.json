@@ -2,20 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-homepage.jpg",
-      "otisk": "48b888f8f64ef97d",
+      "otisk": "6ab7da121b98bde0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-og.jpg",
-      "otisk": "9c4739c0ba3019bc",
+      "otisk": "871576818a7c94f7",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
@@ -28,20 +30,22 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-square.jpg",
-      "otisk": "02621915bcc5b4e3",
+      "otisk": "af078acb23c1460a",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-instagram.jpg",
-      "otisk": "588db4d8e851ea88",
+      "otisk": "f70cc34fa1c664e1",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
@@ -54,7 +58,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-story.jpg",
-      "otisk": "4103e0b66e3c450f",
+      "otisk": "5e728fda90acd424",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
@@ -67,7 +71,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-web.png",
-      "otisk": "b3a9b867e894cbf1",
+      "otisk": "53597b89a2bd8af5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
@@ -80,7 +84,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:44:17.858Z",
+  "vyrenderovano": "2026-12-13T12:45:49.449Z",
   "clanek": "apps/web/app/clanek/_articles/profil-friedrich-merz/index.md",
   "titulekClanku": "K moci se dostal dvěma obraty, které dřív odmítal. Po roce je nejméně oblíbeným kancléřem, odkdy se to v Německu měří",
   "texty": {

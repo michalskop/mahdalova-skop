@@ -2,20 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-homepage.jpg",
-      "otisk": "75daa8578cef78a3",
+      "otisk": "a9d9797ab3eeed49",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-og.jpg",
-      "otisk": "13eeebfa033e9bee",
+      "otisk": "f25bdff1e22618dc",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
@@ -28,20 +30,22 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-square.jpg",
-      "otisk": "3c85b79a17711657",
+      "otisk": "ed3cf389943b9441",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-instagram.jpg",
-      "otisk": "6529af393686e09f",
+      "otisk": "334f7ef4b2676bf8",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
@@ -54,7 +58,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-story.jpg",
-      "otisk": "95fffa526ab58751",
+      "otisk": "3a58cbac360489a0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
@@ -67,7 +71,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-web.png",
-      "otisk": "b84d32d9ab1e2646",
+      "otisk": "7473cf3af7046b91",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
@@ -80,7 +84,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:46:42.748Z",
+  "vyrenderovano": "2026-12-13T12:48:41.877Z",
   "clanek": "apps/web/app/clanek/_articles/profil-michal-kovac/index.md",
   "titulekClanku": "Prezidentem ho zvolili Mečiarovi poslanci, on se pak Mečiarovi postavil. Jeho syna unesli a rozsudek dodnes nepadl",
   "texty": {

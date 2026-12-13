@@ -2,20 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-nicusor-dan/images/cover-homepage.jpg",
-      "otisk": "5c37a09c351e7280",
+      "otisk": "981b307e724430e5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-nicusor-dan/_cover_pipeline/cover.config.cjs": "92ca2f057ed37fda"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-nicusor-dan/images/cover-og.jpg",
-      "otisk": "f506fbee5b05dfb8",
+      "otisk": "0c013411fd274586",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-nicusor-dan/_cover_pipeline/cover.config.cjs": "92ca2f057ed37fda"
       },
@@ -28,20 +30,22 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-nicusor-dan/images/cover-square.jpg",
-      "otisk": "76ea74b8a7f4bc5f",
+      "otisk": "a015501df0ef6de4",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-nicusor-dan/_cover_pipeline/cover.config.cjs": "92ca2f057ed37fda"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-nicusor-dan/images/cover-instagram.jpg",
-      "otisk": "2860ae7ce60ba797",
+      "otisk": "56807c1c2776904c",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-nicusor-dan/_cover_pipeline/cover.config.cjs": "92ca2f057ed37fda"
       },
@@ -54,7 +58,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-nicusor-dan/images/cover-story.jpg",
-      "otisk": "95ccf3183d14cc65",
+      "otisk": "36704c6cdb0d5216",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-nicusor-dan/_cover_pipeline/cover.config.cjs": "92ca2f057ed37fda"
       },
@@ -67,7 +71,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-nicusor-dan/images/cover-web.png",
-      "otisk": "ef7c91f4b6fe26ff",
+      "otisk": "0011a665ac4ff76b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-nicusor-dan/_cover_pipeline/cover.config.cjs": "92ca2f057ed37fda"
       },
@@ -80,7 +84,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-nicusor-dan/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:47:37.983Z",
+  "vyrenderovano": "2026-12-13T12:49:39.312Z",
   "clanek": "apps/web/app/clanek/_articles/profil-nicusor-dan/index.md",
   "titulekClanku": "Vyhrál opakované prezidentské volby v Rumunsku. Slíbené vysvětlení, proč se ty první rušily, zatím nedodal",
   "texty": {

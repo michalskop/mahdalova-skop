@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-homepage.jpg",
-      "otisk": "88c908a19e01c271",
+      "otisk": "72311953c86991e2",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-og.jpg",
-      "otisk": "b755396482c48d35",
+      "otisk": "edc6c1d41b49da37",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-square.jpg",
-      "otisk": "74aa667e9721ec01",
+      "otisk": "57ea356fd81302e5",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-instagram.jpg",
-      "otisk": "db94abc3c42f9c6b",
+      "otisk": "37a4116e6a9bf27d",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-story.jpg",
-      "otisk": "ba0fd8239812e50e",
+      "otisk": "ba1bd2616620d2da",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
       },
@@ -67,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-web.png",
-      "otisk": "29b582e59491a78d",
+      "otisk": "1e0a22f3ec39a2ff",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
       },
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:44:38.511Z",
+  "vyrenderovano": "2026-12-13T12:46:11.835Z",
   "clanek": "apps/web/app/clanek/_articles/profil-igor-matovic/index.md",
   "titulekClanku": "Volby vyhrál jako bojovník s korupcí. Premiérem přestal být po tajném nákupu Sputniku",
   "texty": {

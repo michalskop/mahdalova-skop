@@ -2,20 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-homepage.jpg",
-      "otisk": "184d3fb292391dae",
+      "otisk": "8892a4149f0ed904",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-og.jpg",
-      "otisk": "995cc728391b50da",
+      "otisk": "7c019646a97bf1cd",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
@@ -28,20 +30,22 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-square.jpg",
-      "otisk": "3ce4b97a4f73bbbd",
+      "otisk": "d4936c4661271e58",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-instagram.jpg",
-      "otisk": "9aa956e976ab3860",
+      "otisk": "18f51541f0dcb868",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
@@ -54,7 +58,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-story.jpg",
-      "otisk": "74d1a98dd1a8e629",
+      "otisk": "7cf3f06b29fc1eda",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
@@ -67,7 +71,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-web.png",
-      "otisk": "efef56598573a537",
+      "otisk": "f11028c78e57e4e7",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
@@ -80,7 +84,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:45:10.063Z",
+  "vyrenderovano": "2026-12-13T12:46:57.240Z",
   "clanek": "apps/web/app/clanek/_articles/profil-jiri-paroubek/index.md",
   "titulekClanku": "Dovedl sociální demokraty k vítězství ve volbách. Po letech se postavil do čela malé strany, která si vzala jejich zkratku",
   "texty": {

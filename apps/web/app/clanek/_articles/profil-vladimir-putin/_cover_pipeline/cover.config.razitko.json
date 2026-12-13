@@ -2,20 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-homepage.jpg",
-      "otisk": "295198535aa6a47a",
+      "otisk": "7a60696dd3d58642",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-og.jpg",
-      "otisk": "040d1566e56001d8",
+      "otisk": "f2fd631c1c443208",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
       },
@@ -28,20 +30,22 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-square.jpg",
-      "otisk": "5c811a761c3aa256",
+      "otisk": "4e4ac347a017e54f",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-instagram.jpg",
-      "otisk": "ef1c354f6c30f5f1",
+      "otisk": "42a7702a92a777b2",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
       },
@@ -54,7 +58,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-story.jpg",
-      "otisk": "764cb5ebb52b5ead",
+      "otisk": "f75a383611a958e4",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
       },
@@ -67,7 +71,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-web.png",
-      "otisk": "523731b02e0d4133",
+      "otisk": "1f1c0f58fa3e721a",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
       },
@@ -80,7 +84,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T01:49:01.795Z",
+  "vyrenderovano": "2026-12-13T12:51:58.631Z",
   "clanek": "apps/web/app/clanek/_articles/profil-vladimir-putin/index.md",
   "titulekClanku": "Vládne Rusku od roku 1999. Ústavu si přepisoval a soupeře k volbám nepouštěl",
   "texty": {

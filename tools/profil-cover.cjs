@@ -121,8 +121,13 @@ function kresbaF22(slozka, o, slug) {
   // bez ořezu tahů vpravo – Dolly Parton 13. 12. 2026); sirka = šířka plátna vrstev (výchozí 1500, výška vždy 1200, levý okraj stejný)
   const V = o.f22Vrstvy ?? {};
   const uri = (d, soubor) => `data:image/png;base64,${fs.readFileSync(path.join(F22_DIR, d, `${soubor ?? slug}.png`)).toString('base64')}`;
-  const sit = uri('sitotisk', V.sitotisk), por = uri('portret', V.portret);
   const SIRKA = V.sirka ?? 1500;
+  // sada F3.2 (Kateřina 13. 12. 2026) má přednost před V.sitotisk / V.portret: sitotisk/<slug>-f32[-<šířka>].png = vrstva
+  // sítotisku z exportu DataTimes-F32.html beze změny, portret/<slug>-f5[-<šířka>].png = nový portrét se sjednoceným přiblížením
+  // (hlava ≈ 420 px, jen přiblížení do ×1,18, temeno a střed hlavy na místě); skripty v Profily/f22/skripty (render32.cjs, f5.py)
+  const suf = SIRKA === 1500 ? '' : `-${SIRKA}`, je = (d, n) => fs.existsSync(path.join(F22_DIR, d, `${n}.png`));
+  const sit = uri('sitotisk', je('sitotisk', `${slug}-f32${suf}`) ? `${slug}-f32${suf}` : V.sitotisk);
+  const por = uri('portret', je('portret', `${slug}-f5${suf}`) ? `${slug}-f5${suf}` : V.portret);
   let jmeno = '';
   try { jmeno = (fs.readFileSync(path.join(slozka, '..', 'index.md'), 'utf8').match(/^coverTitulek:\s*"?([^"\n]*)/m) || [])[1] || ''; } catch { /* bez článku */ }
   const format = {}, rozlozeni = {};
