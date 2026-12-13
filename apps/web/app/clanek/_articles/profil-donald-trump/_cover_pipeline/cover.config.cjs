@@ -15,7 +15,7 @@ module.exports = kresba(__dirname, {
   barva: 'karmin',
   zeme: 'USA',
   // vlastní barvy sítotisku (Kateřina 13. 12. 2026): tahy za ním baby růžové #ffb3c0 místo modrých
-  // ramena celá ze zdrojové kresby, bez šikmého a svislého ořezu buňky exportu F2.2 (Kateřina 13. 12. 2026: „neber mu ramena“)
-  f22Vrstvy: { sitotisk: 'donald-trump-barvy-siroky', portret: 'donald-trump-plny' },
+  // nová podkladová kresba od Kateřiny (13. 12. 2026), napasovaná na polohu hlavy staré; sítotisk beze změny
+  f22Vrstvy: { sitotisk: 'donald-trump-barvy-siroky', portret: 'donald-trump-nova' },
   uprava: { story: { S: 1000, x: 40, y: 660 }, instagram: { S: 1050, x: 160, y: 450 } }, // story: hlava níž, ať ji podtitulek nepřekrývá
 });

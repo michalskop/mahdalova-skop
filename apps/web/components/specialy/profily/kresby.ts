@@ -159,8 +159,8 @@ export const KRESBY_F22: Record<string, 'vlevo' | 'vpravo'> = { 'andrej-babis': 
 // opravené obrázky pod jiným jménem (CDN je neměnné): Jackson s krkem a límcem (Kateřina 13. 12. 2026);
 // vlastní barvy sítotisku (Kateřina 13. 12. 2026): Trump tahy baby růžové #ffb3c0; Gross vlevo zlatá #a47d03,
 // vpravo oranžová #fda668, jemná horní mřížka nugátová #a87d58 posunutá doprava a dolů;
-// Trump má ramena přímo ze zdrojové kresby (v2), ne useknutý podklad z buňky exportu (Kateřina 13. 12. 2026: „neber mu ramena“)
-const KRESBY_F22_SOUBOR: Record<string, string> = { 'michael-jackson': 'michael-jackson-krk', 'donald-trump': 'donald-trump-barvy-v2', 'stanislav-gross': 'stanislav-gross-barvy' };
+// Trump: nová podkladová kresba od Kateřiny (v3, Profily/kresby/donald-trump-v3.webp), napasovaná na polohu hlavy staré, sítotisk beze změny (13. 12. 2026)
+const KRESBY_F22_SOUBOR: Record<string, string> = { 'michael-jackson': 'michael-jackson-krk', 'donald-trump': 'donald-trump-barvy-v3', 'stanislav-gross': 'stanislav-gross-barvy' };
 
 // Hlavička jako přesné zrcadlo varianty „text vlevo“: obrázek vlevo, štítek, jméno, titulek i logo vpravo, zarovnané doprava,
 // pro osobnosti, které se dívají zleva doprava, ale kompozice F2.2 je má vpravo (Kateřina 13. 12. 2026: „prostě zrcadlově převrať“,
