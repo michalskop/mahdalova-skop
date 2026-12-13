@@ -15,6 +15,9 @@ module.exports = kresba(__dirname, {
   strana: STRANA,
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/dolly-parton.png',
   barva: 'ruzova',
+  // od 12. 12. 2026 jako ostatní: světlý papír, tečky The Nerve, kresba s rovným ořezem (rovny-orez/dolly-parton.png).
+  // Kresba nemá ramena (jen vlasy po bradu), ořez v2 je níž – víc vlasů a náušnice; po ramena až s novou kresbou.
+  skvrny: { posunA: [-0.28, 0.15] }, // růžové tečky do vlasů vlevo, ne přes obličej (hlava s velkými vlasy)
   zeme: 'USA',
   uprava: {
     // text vždy na čistém pozadí, bez podkladu (Kateřina 5. 12. 2026: „stejně jako Kneissl a ostatní“)

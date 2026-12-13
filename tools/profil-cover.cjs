@@ -16,6 +16,8 @@
 const fs = require('fs');
 const path = require('path');
 const { vrstva, podkres, ROZMERY } = require('./cover-tecky.cjs');
+// motivy sítotisku a výšky hlav kreseb – sdílené s hlavičkou profilu na webu
+const MOTIVY = require('../apps/web/components/specialy/profily/motivy.js');
 
 const NAVY = '#101432';
 // Barevná schémata řady (pozadí / akcent), COVERY-ZADANI-V2: navy má bílý titulek a jméno, karmínový štítek
@@ -81,6 +83,91 @@ function coverTitulek(slozka) {
   return String(fm.coverTitulek ?? fm.title ?? '');
 }
 
+
+// ---------------------------------------------------------------------------------------------------------------
+// Sada F2.2 „Výrazný tah“ (Kateřina 13. 12. 2026): sítotisk a kompozici navrhla Kateřina v exportu DataTimes-F22-export.html
+// (45 osobností, plátno 1500 × 1200, vrstvy sítotisk / portrét / jméno). Jméno z exportu (Roboto Slab) se nepoužívá –
+// štítek, jméno a logo sází generátor v našem písmu. Portrét z exportu (zvětšený z 608 px) je nahrazený ostrou původní
+// kresbou dosazenou na stejné místo (Profily/f22/portret/, skládá scratch skript sloz-f22.py podle registrace na buňky).
+// Vrstvy leží v Profily/f22/{sitotisk,portret}/<slug>.png (mimo git), strana kresby v Profily/f22/people.json.
+// Každý formát = celek 1500 × 1200 zmenšený a posunutý (a, x, y), text ve volném místě na straně, kam se dívá.
+const F22_DIR = process.env.F22 ?? 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/f22';
+// pro tvář vpravo (text vlevo); text vpravo = zrcadlo polohy celku (kresba sama se nikdy nezrcadlí)
+// OG (Kateřina 13. 12. 2026: „škoda nevyužít prostor, roztáhni portrét“): celek zvětšený, kresba u pravého okraje, spodek přes okraj
+const F22_OG_VLEVO = { a: 0.75, x: 387, y: -150 };
+// homepage s kresbou vlevo: jméno vlevo nahoře by šlo přes vlasy → celek o 8 % menší, hlava níž (Kateřina 13. 12. 2026)
+const F22_HP_VLEVO = { a: 0.92, x: 120, y: 96 }; // kresba vlevo v celku → posunout doprava, ať text vlevo nejde přes hlavu
+const F22_CELEK = { homepage: { a: 1, x: 0, y: 0 }, og: { a: 0.75, x: 64, y: -150 }, square: { a: 0.72, x: 0, y: 216 },
+  // Instagram 4:5 (Kateřina 13. 12. 2026: „zbytečně sesedlá, zasahuje pod logo“): kresba vycentrovaná, výš, spodek do ztracena
+  // Instagram výš, ať jsou vidět hrudníky; mlha až pod rameny (13. 12. 2026). Story: brada nad lištou Instagramu, ramena přes okraj
+  instagram: { a: 0.9, x: -328, y: 45, mlha: 150 }, story: { a: 1.2, x: -618, y: 290 } };
+// Kateřina 13. 12. 2026: štítek „PROFIL“ a jméno vždy vlevo nahoře, jméno a příjmení na jednom řádku, logo vždy vlevo dole
+// (story: logo pod jménem, spodek zakrývá rozhraní Instagramu)
+const F22_TEXT = { homepage: { x: 180, y: 130, sirka: 1140, t: 88 }, og: { x: 70, y: 70, sirka: 520, t: 46 },
+  square: { x: 70, y: 80, sirka: 940, t: 68 }, instagram: { x: 70, y: 120, sirka: 940, t: 76 }, story: { x: 80, y: 270, sirka: 920, t: 84 } };
+const F22_LOGO = { homepage: [180, 1150], og: [70, 600], square: [70, 1040], instagram: [70, 1300] };
+// bezpečné zóny jako u rovného ořezu (homepage text od x 180, pravý horní roh štítek rubriky)
+const F22_ZONA = { homepage: [180, 120, 1320, 1160], square: [70, 70, 1010, 1050], instagram: [70, 110, 1010, 1300], og: [70, 48, 1130, 606] };
+function kresbaF22(slozka, o, slug) {
+  const lide = JSON.parse(fs.readFileSync(path.join(F22_DIR, 'people.json'), 'utf8'));
+  const clovek = lide.find((p) => p.slug === slug);
+  const strana = clovek?.side === 'left' ? 'vpravo' : 'vlevo'; // strana TEXTU podle kompozice F2.2
+  const vpravo = strana === 'vpravo';
+  const uri = (d) => `data:image/png;base64,${fs.readFileSync(path.join(F22_DIR, d, `${slug}.png`)).toString('base64')}`;
+  const sit = uri('sitotisk'), por = uri('portret');
+  let jmeno = '';
+  try { jmeno = (fs.readFileSync(path.join(slozka, '..', 'index.md'), 'utf8').match(/^coverTitulek:\s*"?([^"\n]*)/m) || [])[1] || ''; } catch { /* bez článku */ }
+  const format = {}, rozlozeni = {};
+  for (const k of Object.keys(ROZMERY)) {
+    const [W] = ROZMERY[k];
+    const T = { ...F22_TEXT[k], ...(o.f22Text?.[k] ?? {}) };
+    format[k] = { t: T.t, sub: VELIKOST_KRESBA[k][1], ...(k === 'og' ? { kick: 15 } : { soubor: `cover-${k}.jpg` }), ...(F22_ZONA[k] ? { box: F22_ZONA[k] } : {}), ...(k === 'instagram' ? { logo: 54 } : {}), ...(o.format?.[k] ?? {}) }; // větší logo na Instagramu (Kateřina 13. 12. 2026)
+    const blok = { x: T.x, y: T.y, sirka: T.sirka };
+    if (k === 'story') { rozlozeni[k] = [{ prvky: ['kicker', 'titulek', 'logo'], ...blok }]; continue; }
+    const [lx, ly] = F22_LOGO[k];
+    rozlozeni[k] = [{ prvky: ['kicker', 'titulek'], ...blok }, { prvky: ['logo'], x: lx, y: ly, dole: true }];
+  }
+  const svg = vrstva((k) => {
+    const [W] = ROZMERY[k];
+    let C = { ...(vpravo && k === 'og' ? F22_OG_VLEVO : vpravo && k === 'homepage' ? F22_HP_VLEVO : F22_CELEK[k]) };
+    // homepage a čtverec (Kateřina 13. 12. 2026: „proč není vycentrovaný, zvětši ho až ke jménu“): hlava na střed formátu,
+    // celek zvětšený tak, aby temeno sahalo těsně pod jméno, kresba stojí na spodním okraji; portrét i sítotisk spolu
+    const CIL = { homepage: 300, square: 230 };
+    if (CIL[k] && clovek?.portret) {
+      const [, top] = clovek.portret, H0 = ROZMERY[k][1];
+      const a = Math.min(1.4, (H0 - CIL[k]) / (1200 - top));
+      C = { a, x: W / 2 - clovek.hlava_x * a, y: H0 - 1200 * a, abs: true };
+    }
+    C = { ...C, ...(o.f22Celek?.[k] ?? {}) };
+    // OG s kresbou vlevo: celek vpravo jako u ostatních, ať text vlevo nahoře nejde přes hlavu
+    const w = 1500 * C.a, h = 1200 * C.a, x = C.abs ? C.x : vpravo && k !== 'og' ? W - w - C.x : C.x;
+    // homepage: pravý horní roh kryje štítek rubriky na kartách → sítotisk tam do ztracena
+    // sítotisk se rozpustí pod štítkem a jménem (text vlevo nahoře) a na homepage v pravém horním rohu (štítek rubriky)
+    const H0 = ROZMERY[k][1], T = { ...F22_TEXT[k], ...(o.f22Text?.[k] ?? {}) };
+    const tw = Math.min(T.sirka, jmeno.length * T.t * 0.58) + 80, th = T.t * 1.9 + (k === 'story' ? T.t * 0.8 : 0);
+    const roh = `<defs><filter id="f22b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="${(T.t * 0.45).toFixed(0)}"/></filter>
+      ${k === 'homepage' ? '<radialGradient id="f22r" gradientUnits="userSpaceOnUse" cx="1500" cy="0" r="620"><stop offset=".5" stop-color="#000"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>' : ''}
+      <mask id="f22m" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H0}"><rect width="${W}" height="${H0}" fill="#fff"/>
+      <rect x="${T.x - 40}" y="${T.y - 30}" width="${tw.toFixed(0)}" height="${th.toFixed(0)}" rx="${T.t}" fill="#000" filter="url(#f22b)"/>
+      ${k === 'homepage' ? `<circle cx="1500" cy="0" r="620" fill="url(#f22r)"/>` : ''}</mask></defs>`;
+    // story: celek je výš než spodní okraj (brada nad lištou Instagramu) → spodek kresby i teček se rozpustí do papíru
+    const dno = C.y + h, zv = dno < ROZMERY[k][1] - 2;
+    const spodek = zv ? `<defs><linearGradient id="f22zg" gradientUnits="userSpaceOnUse" x1="0" y1="${(dno - (C.mlha ?? 280)).toFixed(1)}" x2="0" y2="${dno.toFixed(1)}"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+      <mask id="f22z" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${ROZMERY[k][1]}"><rect width="${W}" height="${ROZMERY[k][1]}" fill="url(#f22zg)"/></mask></defs>` : '';
+    const img = (href, m) => `<image href="${href}" x="${x.toFixed(1)}" y="${C.y.toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" preserveAspectRatio="none"${m ? ` mask="url(#${m})"` : ''}/>`;
+    const sitImg = zv ? `<g mask="url(#f22z)">${img(sit, 'f22m')}</g>` : img(sit, 'f22m');
+    return `${roh}${spodek}${sitImg}${img(por, zv ? 'f22z' : '')}`;
+  });
+  return {
+    vystup: path.join(slozka, '..', 'images'),
+    kicker: { cervene: 'Profil', dal: o.zeme }, // jednotné číslo (Kateřina 13. 12. 2026)
+    logo: 'vlevo', og: 'siroky', ogScrim: false, format, rozlozeni,
+    kontrola: { prekryv: ['podtitulek', 'logo'], duvod: 'Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením' },
+    barvy: { halo: PAPIR, glowA: PAPIR, glowB: PAPIR, glowC: PAPIR, kick: NAVY, kickCervena: '#de1743', stitek: '#de1743', titulek: NAVY, sub: NAVY },
+    svetly: { pozadi: PAPIR, text: NAVY },
+    motiv: { typ: 'svg', opacityOg: 1, svg },
+  };
+}
 /**
  * @param {string} slozka __dirname konfigurace (_cover_pipeline)
  * @param {object} o
@@ -273,12 +360,14 @@ const POLE = {
 };
 // Kresba s rovným ořezem: S = šířka kresby, x = levý okraj pro text vlevo (výška z poměru stran PNG, spodek na okraji).
 // Pravý horní roh homepage (x ≥ 950, y ≤ 280) zůstává volný pro štítek rubriky; OG obličej ve středním čtverci 630.
+// FACE = vzdálenost oko–brada jako podíl šířky S formátu; BRADA_OD_SPODU = brada nad spodním okrajem (podíl S)
+const FACE = 0.205, BRADA_OD_SPODU = 0.28;
 const KRESBA_ROVNE = {
   // od 12. 12. 2026 (bez podtitulku, tečky podle The Nerve) postava blíž ke středu, ať má rastr místo z obou stran
-  homepage: { S: 1040, x: 400 },
+  homepage: { S: 980, x: 430 }, // ořez v2 (víc ramen, kresba vyšší) – menší, ať hlava nevleze pod jméno
   square: { S: 880, x: 150 },
   instagram: { S: 960, x: 110 },
-  story: { S: 1080, x: 0, hlava: 0.02 },
+  story: { S: 1300, x: 0, hlava: 0.02, brada: 0.4 }, // brada nad lištou Instagramu (spodních 340 px), obličej větší
   og: { S: 620, x: 510 },
 };
 // Pole teček pro rovný ořez (text vlevo, kresba vpravo dole): plochy kolem postavy, ne pod textem ani v rohu štítku.
@@ -340,10 +429,12 @@ function skvrna({ cx, cy, L, Wd, osa, mrizka, krok, rMax, barva, rnd, konec = 0.
     const d = Math.pow(Math.abs(u / (L / 2)) ** tvar + Math.abs(v / (Wd / 2)) ** tvar, 1 / tvar) / okraj;
     if (d >= 1) continue;
     const t = u / L + 0.5; // 0 velké … 1 drobné
-    const bok = Math.pow(1 - d * d, 0.4); // oválná skvrna do ztracena: k okraji se tečky plynule zmenšují (Kateřina 12. 12.)
+    // oválná skvrna do ztracena: vnitřek plný, vnější ~55 % poloměru se tečky plynule zmenšují až na nulu, takže obrys
+    // je kulatý a měkký – ne useknutý ani kosočtverečný podle mřížky (Kateřina 12. 12.: „zakulatit, víc do ztracena“)
+    const g = Math.max(0, Math.min(1, (1 - d) / 0.55)), bok = g * g * (3 - 2 * g);
     const vz = volno ? volno(x, y) : 1; // volný ovál kolem obličeje: tečky u něj plynule mizí
     const r = rMax * (1 - konec * t) * bok * vz * (0.94 + rnd() * 0.12);
-    if (r < krok * 0.1) continue;
+    if (r < rMax * 0.07) continue;
     if (jen && !jen(x, y)) continue;
     out.push(`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}"/>`);
   }
@@ -374,17 +465,19 @@ function skvrnyKresby({ x0, y0, S, h, strana, pozadi, seed, k, W, H, o = {} }) {
   const deg = (d) => (d * Math.PI) / 180;
   const sacko = (x, y) => y > brada + hs * 0.25; // přes sako, obličej a krk čisté
   const kv = 0.9 + rnd() * 0.2; // každý profil trochu jinak
+  const ROZ = 1.3; // skvrny větší o vnější řady do ztracena (okraj se zmenšuje k nule, plná plocha zůstává jako dřív)
   // (3) jasný sloupec z boku hlavy dolů na sako (u The Nerve magenta) – osa od velkých (dole) k menším (nahoře)
-  const A = { cx: hx + ven * hs * 0.74 + (o.posunA?.[0] ?? 0) * hs, cy: hy + hs * (0.5 + (o.posunA?.[1] ?? 0)), L: hs * 2.05 * kv, Wd: hs * 0.62, osa: deg(-90 + ven * 14),
+  const A = { cx: hx + ven * hs * 0.74 + (o.posunA?.[0] ?? 0) * hs, cy: hy + hs * (0.5 + (o.posunA?.[1] ?? 0)), L: hs * 2.05 * kv * ROZ, Wd: hs * 0.62 * ROZ, osa: deg(-90 + ven * 14),
     mrizka: deg(0), krok: 27 * u, rMax: 11.5 * u, barva: svit, konec: 0.45 };
-  // (2) drobné inkoustové tečky nad hlavou na straně týlu, zmenšují se nahoru
-  const B = { cx: hx + ven * hs * 0.42, cy: hy - hs * 0.5, L: hs * 1.05, Wd: hs * 0.42, osa: deg(-90 + ven * 22),
+  // (2) drobné inkoustové tečky nad hlavou na straně týlu, zmenšují se nahoru – vedle hlavy, navazují na horní konec
+  //     barevného sloupce (Kateřina 12. 12. 2026: nad temenem vypadaly jako „orlí péro, co roste z hlavy“)
+  const B = { cx: hx + ven * hs * 0.95, cy: Math.max(hy - hs * 0.42, hs * 0.62 + 20 * u), L: hs * 1.05 * ROZ, Wd: hs * 0.5 * ROZ, osa: deg(-90 + ven * 38),
     mrizka: deg(45), krok: 19 * u, rMax: 7 * u, barva: NAVY, rnd, konec: 0.8 };
   // (1) velké inkoustové tečky od ramene k uchu na straně textu, zmenšují se nahoru a ven
-  const C = { cx: hx - ven * hs * 0.82, cy: hy + hs * 0.95, L: hs * 1.55 * kv, Wd: hs * 0.75, osa: deg(-90 - ven * 30),
+  const C = { cx: hx - ven * hs * 0.82, cy: hy + hs * 0.95, L: hs * 1.55 * kv * ROZ, Wd: hs * 0.75 * ROZ, osa: deg(-90 - ven * 30),
     mrizka: deg(45), krok: 26 * u, rMax: 11 * u, barva: NAVY, rnd, konec: 0.6 };
   // (4) žluté tečky přes sako na straně textu
-  const D = { cx: hx - ven * hs * 0.55, cy: Math.min(H - hs * 0.3, brada + hs * 0.95), L: hs * 0.9, Wd: hs * 0.5, osa: deg(-90 - ven * 40),
+  const D = { cx: hx - ven * hs * 0.55, cy: Math.min(H - hs * 0.3, brada + hs * 0.95), L: hs * 0.9 * ROZ, Wd: hs * 0.5 * ROZ, osa: deg(-90 - ven * 40),
     mrizka: deg(75), krok: 23 * u, rMax: 8 * u, barva: '#ffcf02', rnd, konec: 0.5 };
   const stitek = k === 'homepage' ? (x, y) => !(x > 930 && y < 310) : null; // pravý horní roh = štítek rubriky na kartách
   if (stitek) B.jen = stitek;
@@ -450,6 +543,9 @@ function sitotisk({ W, H, strana, pozadi, akcent, seed, k, rovny = false, hlava 
  *                    uprava { formát: { S, x, y } } – doladění kresby v jednom formátu
  */
 function kresba(slozka, o) {
+  // sada F2.2 má přednost, když pro osobnost existují vrstvy (o.f22 = false vrátí starou kompozici, o.f22 = 'slug' jiné jméno)
+  const f22 = typeof o.f22 === 'string' ? o.f22 : path.basename(o.kresba, '.png').replace(/-v\d+$/, '');
+  if (o.f22 !== false && !process.env.BEZ_F22 && fs.existsSync(path.join(F22_DIR, 'portret', `${f22}.png`))) return kresbaF22(slozka, o, f22);
   const strana = o.strana === 'vpravo' ? 'vpravo' : 'vlevo';
   const [pozadi, akcent] = Array.isArray(o.barva) ? o.barva : BARVY[o.barva];
   // Kresby s rovným ořezem (Kateřina 11. 12. 2026, balík „45 skic rovný ořez“): celý hrudník useknutý rovně dole,
@@ -517,7 +613,7 @@ function kresba(slozka, o) {
   // Instagram 4:5 nad ořezem mřížky profilu (dolních 80 px), story na hraně bezpečné zóny (1580)
   const LOGO_ROH = { homepage: [180, 1160], square: [70, 1050], instagram: [70, 1268], story: [80, 1570], og: [70, 606] };
   // bezpečná zóna dole jen o tolik níž, kolik potřebuje logo (horní okraj a boky beze změny)
-  const ZONA = { homepage: [180, 120, 1320, 1160], square: [70, 70, 1010, 1050], instagram: [70, 110, 1010, 1268], og: [70, 48, 1130, 606] };
+  const ZONA = { homepage: [180, 120, 1320, 1160], square: [70, 70, 1010, 1050], instagram: [70, 110, 1010, 1300], og: [70, 48, 1130, 606] };
   if (rovny && o.podtitulek !== true) for (const k of Object.keys(rozlozeni)) {
     const text = rozlozeni[k].find((b) => b.prvky.includes('titulek'));
     // story: spodních 340 px zakrývá rozhraní Instagramu, logo by tam leželo přes obličej – ve story pod jménem nahoře
@@ -541,12 +637,33 @@ function kresba(slozka, o) {
     // svislý přechod od hrudníku dolů × eliptický přechod, který ztlumí i konce ramen; obličej zůstává plně viditelný.
     const y0 = p.y + p.S * ZTRACENI[0], y1 = p.y + p.S * ZTRACENI[1];
     if (rovny) {
-      const R = { ...KRESBA_ROVNE[k], ...(o.upravaRovne?.[k] ?? {}) };
-      const h = R.S * pomer, xr = k === 'story' ? (W - R.S) / 2 : strana === 'vpravo' ? W - R.x - R.S : R.x;
-      const top = H - h; // hlava kreseb s rovným ořezem: střed ~0,33 výšky, krk ~0,68 výšky, šířka hlavy ~0,45 šířky kresby
-      // o.krk = strana obrázku s rastrem (dříve strana pop teček), o.rastr = { strana, uhel } – doladění podle kompozice
-      const sk = sitotiskZap ? skvrnyKresby({ x0: xr, y0: top, S: R.S, h, strana, pozadi, akcent, seed: seedZ(path.basename(o.kresba)), k, W, H, o: { ...(o.skvrny ?? {}), ...(o.skvrny?.[k] ?? {}) } }) : { za: '', pred: '' };
-      return `${sk.za}<image href="${uri}" x="${xr.toFixed(1)}" y="${(H - h + 1).toFixed(1)}" width="${R.S}" height="${h.toFixed(1)}" preserveAspectRatio="none"/>${sk.pred}`;
+      const R0 = { ...KRESBA_ROVNE[k], ...(o.upravaRovne?.[k] ?? {}) };
+      // Jednotná hlava (Kateřina 12. 12. 2026: „Nečas je níž než Fiala, Kováč má o třetinu větší hlavu než Jackson“):
+      // měřítko podle vzdálenosti oko–brada (MOTIVY.HLAVY, odečteno z kresby) a brada všech ve stejné výšce.
+      // Co přesahuje spodní okraj, ořízne plátno rovně; kresba, která by nedosáhla dolů, se dole rozpustí do papíru.
+      const jmeno = path.basename(rovnaCesta, '.png');
+      const [oko, brada] = MOTIVY.HLAVY[jmeno] ?? MOTIVY.HLAVA_VYCHOZI;
+      const sc = (FACE / (brada - oko)) * (R0.meritko ?? o.meritko ?? 1);
+      const Sp = R0.S * sc, h = Sp * pomer;
+      const stred = k === 'story' ? W / 2 : strana === 'vpravo' ? W - R0.x - R0.S / 2 : R0.x + R0.S / 2;
+      const xr = stred - Sp / 2;
+      const bradaY = H - (R0.brada ?? BRADA_OD_SPODU) * R0.S - (R0.vys ?? o.vys ?? 0) * R0.S;
+      const top = bradaY - brada * Sp;
+      const zv = top + h < H - 2; // kresba končí nad spodním okrajem → spodek do ztracena
+      const seed = seedZ(path.basename(o.kresba));
+      const sk = { za: '', pred: '' };
+      if (sitotiskZap) {
+        const u = Math.min(W, H) / 1000;
+        const so = { ...(o.skvrny ?? {}), ...(o.skvrny?.[k] ?? {}) };
+        if (k === 'homepage') so.jen = (x, y) => !(x > 930 && y < 310); // pravý horní roh = štítek rubriky na kartách
+        for (const g of MOTIVY.motivKresby({ x0: xr, y0: top, S: Sp, h, strana, pozadi, seed, u, kresba: jmeno, H, o: { motiv: o.motiv, ...so } })) {
+          const svg = `<g class="rastr" fill="${g.barva}">${g.tecky.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g>`;
+          sk[g.za ? 'za' : 'pred'] += svg;
+        }
+      }
+      const obr = `<image href="${uri}" x="${xr.toFixed(1)}" y="${(top + 1).toFixed(1)}" width="${Sp.toFixed(1)}" height="${h.toFixed(1)}" preserveAspectRatio="none"${zv ? ` mask="url(#kzd${k})"` : ''}/>`;
+      const maska = zv ? `<defs><linearGradient id="kzdg${k}" gradientUnits="userSpaceOnUse" x1="0" y1="${(top + h * 0.8).toFixed(1)}" x2="0" y2="${(top + h).toFixed(1)}"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="kzd${k}" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="url(#kzdg${k})"/></mask></defs>` : '';
+      return `${sk.za}${maska}${obr}${sk.pred}`;
     }
     const pop = sitotiskZap ? sitotisk({ W, H, strana, pozadi, akcent, seed: seedZ(path.basename(o.kresba)), k }) : { za: '', pred: '' };
     return `${pop.za}<defs><radialGradient id="kz${k}" gradientUnits="userSpaceOnUse" cx="${cx}" cy="${cy}" r="${p.S * 0.62}"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>

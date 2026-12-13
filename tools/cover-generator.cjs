@@ -800,9 +800,16 @@ if (require.main === module) (async () => {
     await page.evaluate(() => {
       const pole = [...document.querySelectorAll('.kick,.nad,h1,.sub,.leg,.logoObal,.logo')].flatMap((el) => [...el.getClientRects()]);
       if (!pole.length) return;
+      // kuličky blízko textu se plynule zmenšují (pás 70 px), těsně u něj zmizí – okraj pole je oblý, ne vyříznutý
       for (const kr of document.querySelectorAll('g.rastr circle')) {
-        const b = kr.getBoundingClientRect(), o = 14;
-        if (pole.some((r) => b.right > r.left - o && b.left < r.right + o && b.bottom > r.top - o && b.top < r.bottom + o)) kr.remove();
+        const b = kr.getBoundingClientRect(), o = 14, pas = 70;
+        const sx = (b.left + b.right) / 2, sy = (b.top + b.bottom) / 2, rr = (b.right - b.left) / 2;
+        const vzd = Math.min(...pole.map((r) => Math.hypot(Math.max(r.left - sx, 0, sx - r.right), Math.max(r.top - sy, 0, sy - r.bottom)))) - rr;
+        if (vzd < o) { kr.remove(); continue; }
+        if (vzd < o + pas) {
+          const q = (vzd - o) / pas, rn = Number(kr.getAttribute('r')) * q;
+          if (rn < 0.6) kr.remove(); else kr.setAttribute('r', rn.toFixed(1));
+        }
       }
     });
     // c.format.<klíč>.soubor = jiný název výstupu (fotografické covery: 'cover-homepage.jpg' → JPEG místo PNG)

@@ -269,6 +269,17 @@ na oko zbývá motiv, sdělení a celkový dojem:
 
 **Ponaučení z oprav (zapisovat sem, ať se chyby neopakují; co platí obecně, přenést do kapitoly *Kompozice podle
 formátu*):**
+- *13. 12. 2026 – Profily F2.2: kompozice převzatá z návrhu nesedí na jiné rozvržení textu.* Export F2.2 měl kresbu na kraji kvůli jménu vedle ní; když jméno přešlo nahoru vlevo, Kateřina: „proč není vycentrovaný, zvětši ho až ke jménu“. Homepage a čtverec proto počítají celek z naměřeného okraje kresby (`people.json` → `portret`, `hlava_x`): hlava na střed formátu, temeno těsně pod jméno, kresba stojí na spodním okraji. Instagram 4:5: logo patří ke spodnímu okraji (y 1300) a portrét se sítotiskem nahoru (y 45), logo větší (54), mlha až pod rameny (150 px), jinak lidé „sesednou“ a nemají hrudník. Kresba useknutá už v exportu (Jackson bez krku) se skládá z celé původní kresby (`sloz-f22.py` → `ZVLAST`), krátké busty se doplní spodkem z exportu. Opravený webový obrázek jde na CDN pod novým jménem (`KRESBY_F22_SOUBOR`).
+- *12. 12. 2026 – Profily: velikost a výška hlav měřením, pět motivů teček.* Kateřina z homepage: „Nečas je níž než Fiala
+  a Pavel, Kováč má o třetinu větší hlavu než Jackson, Mečiar je utopený, není to bysta po ramena“ a „tvary teček jsou
+  furt klon jednoho tvaru“. Příčiny: (1) kresby byly ukotvené spodkem a škálované šířkou, takže výška a velikost hlavy
+  závisela na tom, jak je kdo nakreslený; (2) první rovný ořez řezal těsně pod rameny; (3) jeden recept skvrn pro všechny,
+  tečky u okraje poloviční (useknutý okraj, kosočtverec podle mřížky), pod logem vyřezané obdélníkem. Oprava: ořez v2
+  níž (`Profily/kresby/rovny-orez-v2.py`), oči a brada v `motivy.js → HLAVY`, generátor škáluje podle oko–brada
+  a staví bradu do jedné výšky (`FACE`, `BRADA_OD_SPODU` v `profil-cover.cjs`); motivy nerve/kruh/mesic/pas/dvojice
+  podle jména; okraj skvrny smoothstep k nule; kuličky u textu a loga se plynule zmenšují (`cover-generator.cjs`).
+  Automatické měření hlavy podle šířky siluety selhává u dlouhých vlasů a OpenCV tu nemá detektor obličeje – oči
+  a bradu odečíst z mřížky po 5 % ručně.
 - *12. 12. 2026 – Profily: tečky podle The Nerve, jen jméno a logo, titulky jako příběh.* Vzor je portrét Stewarta
   Leeho na titulce thenerve.news (Kateřina: „pro portréty výrazně vhodnější“ než naše Svobodná média; „my to máme proti
   nim hrozně chudý“). `skvrnyKresby()` v `tools/profil-cover.cjs` (web: `skvrnyHlavicky()` v `sitotisk.ts`, stejný

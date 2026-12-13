@@ -15,8 +15,8 @@ import { ibmPlexSans, ibmPlexSerif } from '@/app/fonts';
 import { fixCzechTypography } from '@/lib/remark-czech-typography';
 import { PROFILY, PROFILY_HREF } from './profily';
 import { PROFIL_D as D, bodyLinie, mix } from './archiv';
-import { BARVY_LISTU, BARVY_PROFILU, KRESBY_BASE, KRESBY_ROVNE_BASE, rovnaKresba, type Kresba } from './kresby';
-import { seedZ, skvrnyHlavicky } from './sitotisk';
+import { BARVY_LISTU, BARVY_PROFILU, KRESBY_BASE, KRESBY_F22_BASE, KRESBY_ROVNE_BASE, f22Kresba, rovnaKresba, type Kresba } from './kresby';
+import { seedZ, motivHlavicky } from './sitotisk';
 
 const PAPIR = '#f8f6f0'; // naše béžová (papír coverů)
 const NAVY = '#101432';
@@ -31,7 +31,10 @@ const N = PROFILY.length + ARCHIV;
 
 type Props = { kresba: Kresba; jmeno: string; titulek: string; zeme?: string };
 
-export default function ProfilHero({ kresba, jmeno, titulek }: Props) {
+export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Props) {
+  // sada F2.2 (13. 12. 2026): hotový obrázek se sítotiskem jako na coverech, strana textu podle jeho kompozice
+  const f22 = f22Kresba(kresbaVstup);
+  const kresba = f22 ? { ...kresbaVstup, text: f22.text } : kresbaVstup;
   const [bg, akcent] = BARVY_PROFILU[kresba.barva];
   // listy v jiném odstínu než štítek a jméno (akcent), ať nesplývají
   const [listBarva, listJa] = BARVY_LISTU[kresba.barva];
@@ -44,10 +47,12 @@ export default function ProfilHero({ kresba, jmeno, titulek }: Props) {
   const rovna = rovnaKresba(kresba);
   // starší kresba bez rovného ořezu (Dolly Parton – jen hlava, Musk, Lula, Sarkozy, Bolsonarovi): čtverec 627 px, jen svatozář,
   // pop tečky „přes rameno“ by u kresby bez ramen padly na bradu
-  const obr = rovna ? { src: `${KRESBY_ROVNE_BASE}${rovna.jmeno}.webp`, pomer: rovna.pomer } : { src: `${KRESBY_BASE}${kresba.kresba}.webp`, pomer: 1 };
+  const obr = f22 ? { src: `${KRESBY_F22_BASE}${f22.slug}.webp`, pomer: 0.8 } : rovna ? { src: `${KRESBY_ROVNE_BASE}${rovna.jmeno}.webp`, pomer: rovna.pomer } : { src: `${KRESBY_BASE}${kresba.kresba}.webp`, pomer: 1 };
   const vyskaR = Math.round(NAD + 1000 * obr.pomer);
   // tečky podle The Nerve (12. 12. 2026), stejně jako covery – všechny před kresbou, obličej v oválu volný
-  const skvrny = skvrnyHlavicky(1000, NAD, 1000 * obr.pomer, kresba.text, bg, seedZ(`${kresba.kresba}.png`), kresba.sitotisk?.posunA);
+  // seed = jméno kresby jako v cover.config (Michelle a Dolly tam mají kresbu bez -v2), ať je motiv stejný jako na coveru
+  const skvrny = f22 ? [] : motivHlavicky(1000, NAD, 1000 * obr.pomer, kresba.text, bg, seedZ(`${kresba.kresba.replace(/-v2$/, '')}.png`),
+    rovna?.jmeno ?? kresba.kresba, { posunA: kresba.sitotisk?.posunA, motiv: kresba.sitotisk?.motiv, zluta: kresba.sitotisk?.zluta, posunZ: kresba.sitotisk?.posunZ });
   // Busta s rovným ořezem = béžový papír jako na coverech (Kateřina 12. 12. 2026: „béžový bylo lepší, bysta posazená až dolů“):
   // tmavé písmo, barva osobnosti jen ve štítku, jménu, listu archivu a tečkách. Řada listů jde pod titulek, ať busta sedí na dolní hraně.
   const papir = true; // béžový papír u všech profilů (Kateřina 12. 12. 2026)
@@ -171,6 +176,69 @@ export default function ProfilHero({ kresba, jmeno, titulek }: Props) {
       </div>
   );
 
+  // Sada F2.2 (Kateřina 13. 12. 2026): pořadí štítek „Profil“ (→ stránka všech profilů) – jméno a příjmení na jednom řádku –
+  // portrét se sítotiskem a logem DataTimes.cz vlevo dole – titulek. Na počítači titulek vpravo vedle obrázku, na mobilu pod ním.
+  // Obrázek zvětšený o 20 % od strany kresby (Kateřina 13. 12. 2026: „škoda nevyužít prostor“), štítek a jméno v řádku nad ním vlevo (přes obrázek by šly přes vlasy).
+  if (f22) {
+    return (
+      <section className="ph22" data-dohleda={f22.text === 'vlevo' ? 'vlevo' : 'vpravo'} aria-label={`Profil: ${jmeno}`} style={{ ['--ph-akcent' as string]: bg, ['--ph-puvod' as string]: f22.text === 'vpravo' ? 'left bottom' : 'right bottom' }}>
+        <style dangerouslySetInnerHTML={{ __html: `
+          .ph22{position:relative;display:grid;grid-template-columns:minmax(0,62%) minmax(0,1fr);grid-template-areas:'hlava hlava' 'obraz titulek';column-gap:36px;align-items:center;background:${PAPIR};color:${NAVY};border-radius:6px;overflow:hidden;padding:0 40px 0 0}
+          .ph22-hlava{grid-area:hlava;padding:26px 0 4px 32px}
+          /* kresba se dívá doleva (Kneissl…): obrázek vpravo, štítek, jméno a titulek vlevo – dívá se na text (Kateřina 13. 12. 2026) */
+          .ph22[data-dohleda=vlevo]{grid-template-columns:minmax(0,1fr) minmax(0,62%);grid-template-areas:'hlava obraz' 'titulek obraz';padding:0 0 0 40px;row-gap:14px}
+          .ph22[data-dohleda=vlevo] .ph22-hlava{padding:0;align-self:end}
+          .ph22[data-dohleda=vlevo] .ph22-titulek{align-self:start}
+          .ph22-logo2{display:none}
+          .ph22[data-dohleda=vlevo] .ph22-obraz .ph22-logo{display:none}
+          .ph22[data-dohleda=vlevo] .ph22-logo2{display:flex;position:absolute;left:40px;bottom:22px}
+          .ph22-stitek{display:inline-block;font-weight:500;font-size:12px;line-height:1;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:4px;background:${NAVY};color:#fff;text-decoration:none;margin-bottom:12px}
+          .ph22-stitek:hover{background:var(--ph-akcent)}
+          .ph22-stitek:focus-visible{outline:2px solid var(--ph-akcent);outline-offset:2px}
+          .ph22-jmeno{font-weight:700;font-size:clamp(24px,2.4vw,32px);line-height:1.15;margin:0;color:var(--ph-akcent);white-space:nowrap}
+          .ph22-obraz{grid-area:obraz;position:relative;line-height:0;overflow:hidden;aspect-ratio:5/4}
+          .ph22-obraz>img{width:100%;height:auto;display:block;transform:scale(1.2);transform-origin:var(--ph-puvod,left bottom)}
+          .ph22-logo{position:absolute;left:32px;bottom:18px;display:flex;align-items:center;gap:9px;font-weight:700;font-size:18px;line-height:1;color:${NAVY};text-shadow:0 0 6px ${PAPIR},0 0 3px ${PAPIR},0 0 1px ${PAPIR}}
+          .ph22-logo img{width:28px;height:28px}
+          .ph22-logo::before{content:'';position:absolute;inset:-16px -26px;z-index:-1;background:radial-gradient(ellipse at center,${PAPIR}f0 0%,${PAPIR}c0 50%,${PAPIR}00 74%)}
+          .ph22-logo{isolation:isolate}
+          .ph22-titulek{grid-area:titulek;font-weight:700;font-size:clamp(28px,3.1vw,42px);line-height:1.12;margin:0 0 28px;text-wrap:balance;color:${NAVY}}
+          @media (max-width:768px){
+            .ph22,.ph22[data-dohleda=vlevo]{grid-template-columns:1fr;grid-template-areas:'hlava' 'obraz' 'titulek';padding:0 22px;row-gap:0}
+            .ph22[data-dohleda=vlevo] .ph22-hlava{padding:18px 0 2px}
+            .ph22[data-dohleda=vlevo] .ph22-obraz .ph22-logo{display:flex}
+            .ph22[data-dohleda=vlevo] .ph22-logo2{display:none}
+            .ph22-obraz{margin:0 -22px}
+            .ph22-hlava{padding:18px 0 2px}
+            .ph22-logo{left:22px;bottom:12px;font-size:16px}
+            .ph22-logo img{width:24px;height:24px}
+            .ph22-titulek{font-size:clamp(24px,7vw,32px);margin:18px 0 26px}
+          }
+        ` }} />
+        <div className="ph22-hlava" style={{ fontFamily: ibmPlexSans.style.fontFamily }}>
+          <a className="ph22-stitek" href={PROFILY_HREF}>Profil</a>
+          <p className="ph22-jmeno" style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>{jmeno}</p>
+        </div>
+        <div className="ph22-obraz">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={obr.src} alt={`Kresba: ${jmeno}`} width={1200} height={960} />
+          <div className="ph22-logo" style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/datatimes-donut.svg" alt="" />
+            DataTimes.cz
+          </div>
+        </div>
+        <h1 className="ph22-titulek" style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>{fixCzechTypography(titulek)}</h1>
+        {/* kresba vpravo: logo vlevo dole v textovém sloupci (na mobilu zůstává v obrázku) */}
+        <div className="ph22-logo ph22-logo2" aria-hidden style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/images/datatimes-donut.svg" alt="" />
+          DataTimes.cz
+        </div>
+      </section>
+    );
+  }
+
   return (
     <section
       className="profil-hero"
@@ -250,9 +318,14 @@ export default function ProfilHero({ kresba, jmeno, titulek }: Props) {
         <div className="ph-kresba">
           {papir ? (
             <svg className="ph-busta" viewBox={`0 0 1000 ${vyskaR}`} preserveAspectRatio="xMidYMax meet" role="img" aria-label={`Kresba: ${jmeno}`}>
+              {/* motiv sítotisku: část pod kresbou (vykoukne kolem siluety), část přes vlasy a sako, obličej volný */}
+              {skvrny.filter((g) => g.za).map((g, j) => (
+                <g key={`za${j}`} fill={g.barva}>
+                  {g.tecky.map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} />)}
+                </g>
+              ))}
               <image href={obr.src} x={0} y={NAD} width={1000} height={1000 * obr.pomer} preserveAspectRatio="none" />
-              {/* tečky podle The Nerve přes kresbu (vlasy, ramena), obličej volný */}
-              {skvrny.map((g, j) => (
+              {skvrny.filter((g) => !g.za).map((g, j) => (
                 <g key={j} fill={g.barva}>
                   {g.tecky.map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} />)}
                 </g>

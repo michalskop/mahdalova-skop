@@ -257,24 +257,54 @@ Konfigurace článku (`_cover_pipeline/animace.config.cjs`) převezme štítek, 
 (stav 12. 12. 2026, schválila Kateřina). Technické detaily a historie oprav: `tools/COVER-EDITOR.md` → *Ponaučení z oprav*.
 
 ### 10.1 Kresba
-- Tužková kresba osobnosti, černobílá, **transparentní PNG s rovným ořezem**: busta po hrudník, useknutá rovně dole,
-  ramena dost pod kravatu nebo límec. Uložit do `Desktop/Mahdalova & Skop/Profily/kresby/rovny-orez/<jmeno-prijmeni>.png`
-  (mimo git). Kresba jen s hlavou bez ramen se na řadu nehodí.
+- Tužková kresba osobnosti, černobílá, transparentní PNG. Z původní kresby (`Profily/kresby/<jmeno>.png`) se dělá
+  **rovný ořez v2** skriptem `Profily/kresby/rovny-orez-v2.py`: řez níž pod nejširším místem ramen (85 % cesty k
+  dolnímu konci kresby), výsledek `Profily/kresby/rovny-orez-v2/<jmeno>.png` (mimo git). Busta je tak po ramena
+  i pod ně; co přesahuje spodní okraj coveru, ořízne plátno rovně (Kateřina 12. 12. 2026: „bysta po ramena, klidně
+  až pod ramena“). První rovný ořez (`rovny-orez/`, zip „45 skic“) byl těsně pod rameny a postavy „tonuly“.
+- Do `motivy.js` → `HLAVY` zapsat výšku očí a brady (podíl šířky kresby od horního okraje; odečíst z mřížky po 5 %).
+  Podle toho generátor srovná **velikost hlavy (oko–brada) a výšku brady** u všech profilů – nikdo není níž ani
+  s větší hlavou než ostatní. Měřítko se doladí jen výjimečně (`meritko` v configu).
 - Kresbu nikdy nezrcadlit. Opravená kresba dostane nové jméno (`-v2`), CDN je neměnné.
 - Chybu v kresbě (odstávající pramen, díra v oblečení) neopravovat dokreslováním látky v Pythonu – vypadá to „prožrané
   od molů“. Buď kresbu nechat přegenerovat, nebo chybu odstranit bez nových pixelů (viz Michelle Obama v COVER-EDITOR).
+- Kresba jen s hlavou bez ramen (Dolly Parton) se na řadu hodí jen nouzově – po ramena je potřeba nová kresba.
 
-### 10.2 Pop-art sítotisk podle The Nerve
-- Vzor: portrét Stewarta Leeho na titulce thenerve.news – černobílá postava na světlém papíře a kolem hlavy skvrny
-  rastru v několika barvách. Naše covery Svobodná média (retro televize) jsou jen vedlejší inspirace.
+### 10.2 Sada F2.2 „Výrazný tah“ (platí od 13. 12. 2026)
+- Sítotisk a kompozici navrhla Kateřina v exportu `Downloads/DataTimes-F22-export.html` (generátor v prohlížeči,
+  45 osobností, plátno 1500 × 1200, vrstvy sítotisk / portrét / jméno; barvy z palety). Tečkové bloky, štětcový tah,
+  kresba stojí na spodní hraně, text na straně, kam se dívá.
+- Jméno z exportu (Roboto Slab) se **nepoužívá** – štítek, jméno a logo sází náš generátor v IBM Plex Serif.
+- Portrét z exportu je zvětšený z buňky 608 px a je měkký; nahrazuje se **ostrou původní kresbou** dosazenou přesně
+  na stejné místo (registrace na buňky spritu, skládání: vrstvy `Profily/f22/{sitotisk,portret,art}/<slug>.png`,
+  strana v `Profily/f22/people.json`, mimo git). 11 kreseb existuje jen v 627 px (Sobotka, Gašparovič, Radičová,
+  Paroubek, Moravčík, Harris, Kneissl, Ódor, Kováč, Schuster, Mečiar) – lepší kresby by bylo dobré dodat.
+- Covery: `tools/profil-cover.cjs` → `kresbaF22()` (má přednost, když vrstvy existují; `f22: false` vrátí starší
+  kompozici). Každý formát = celek 1500 × 1200 zmenšený a posunutý (`F22_CELEK`), text `F22_TEXT`, logo `F22_LOGO`;
+  na homepage se sítotisk v pravém horním rohu (štítek rubriky) rozpustí, story má celek výš (brada nad lištou
+  Instagramu) a spodek do ztracena. U kresby vlevo jde logo do pravého dolního rohu mimo sako.
+- Text na coverech (Kateřina 13. 12. 2026): štítek **„PROFIL • ZEMĚ“** (jednotné číslo) a jméno a příjmení **na jednom
+  řádku vždy vlevo nahoře**, logo **vždy vlevo dole** (jen ve story pod jménem – spodek zakrývá Instagram). Pod textem
+  se sítotisk rozpustí. OG: celek zvětšený (`a` 0,75), kresba u pravého okraje – žádné prázdné místo.
+- Web: hlavička profilu ukazuje stejný obrázek (`shared/profily/f22-v2/<slug>.webp`, `KRESBY_F22` v `kresby.ts`):
+  štítek „Profil“ (odkaz na stránku všech profilů) a jméno na jednom řádku vlevo nahoře, pod nimi obrázek zvětšený
+  o 20 % od strany kresby, logo vlevo dole, titulek vedle tak, aby se na něj kresba dívala (kresba vlevo → titulek vpravo, kresba vpravo → titulek vlevo; na mobilu pod obrázkem).
+- Nová osobnost: dodat ji do exportu F2.2, vyexportovat vrstvy, dosadit ostrou kresbu, doplnit `KRESBY_F22`.
+
+### 10.2b Starší motivy (do 12. 12. 2026, záložní kompozice bez F2.2)
+- Vzor: portrét Stewarta Leeho na titulce thenerve.news, dále risograf (přesazené kruhy) a Lichtensteinův rastr
+  (přechod velikosti teček). Naše covery Svobodná média (retro televize) jsou jen vedlejší inspirace.
 - Papír `#f8f6f0`, písmo navy `#101432`. Barvy teček **jen z palety**: inkoustová navy `#101432`, žlutá `#ffcf02`
   a jasný odstín barvy osobnosti (barva podle strany, viz 10.4; jasný stupeň téže škály, tabulka `SVIT`).
-- Čtyři skupiny teček: velké inkoustové od ramene k uchu na straně textu, drobné inkoustové ve sloupci nad hlavou,
-  sloupec v barvě osobnosti z boku hlavy dolů přes sako, žluté přes sako. Každá barva má jinou mřížku (0°, 45°, 75°).
-- Skvrny jsou **ovály do ztracena**, nikdy hranaté ani s rovným předělem. Smí přes vlasy a ramena, obličej zůstává
-  v čistém oválu. Žádné klikyháky a čmáranice.
-- Generuje to `tools/profil-cover.cjs` → `skvrnyKresby()`; hlavička na webu `apps/web/components/specialy/profily/
-  sitotisk.ts` → `skvrnyHlavicky()` se stejným výpočtem. Při změně upravit obojí.
+- Tvary nesmí být klon jednoho tvaru (Kateřina 12. 12. 2026). Každý profil dostane podle jména jeden z pěti motivů:
+  **nerve** (sloupec barvy u týlu, inkoust u ramene a vedle hlavy, žlutá na saku), **kruh** (pop-art kotouč za hlavou),
+  **mesic** (půlměsíc kolem týla), **pas** (diagonální pás s přechodem velikosti teček), **dvojice** (dva přesazené
+  kruhy jako risograf). Motiv jde vynutit `motiv: '…'` v configu (a `sitotisk.motiv` v `kresby.ts`).
+- Tvary jsou kulaté a **do ztracena**: tečky se k okraji zmenšují až na nulu, kolem textu a loga plynule mizí.
+  Nikdy hranaté, useknuté ani „orlí péro“ rostoucí z temene. Motivy „za“ leží pod kresbou (vykouknou kolem siluety),
+  „před“ smí přes vlasy a sako; obličej zůstává v čistém oválu. Každá barva má jinou mřížku.
+- Jediný zdroj výpočtu: `apps/web/components/specialy/profily/motivy.js` (CommonJS) – používá ho generátor coverů
+  (`tools/profil-cover.cjs`) i hlavička na webu (`sitotisk.ts` → `ProfilHero`), takže cover a web mají stejný motiv.
 
 ### 10.3 Cover: málo textu
 - Na coveru jen **štítek** (PROFILY • země), **jméno** (`coverTitulek`) a **logo DataTimes.cz vlevo dole** (na výšce
@@ -282,7 +312,7 @@ Konfigurace článku (`_cover_pipeline/animace.config.cjs`) převezme štítek, 
   jménem nahoře, protože spodních 340 px zakrývá rozhraní Instagramu a logo by leželo přes obličej.
   Žádný podtitulek ani „message“ – všechno podstatné nese titulek článku.
 - Text tam, kam se kresba dívá (rozhoduje natočení hlavy). Postava stojí spodkem na dolním okraji, víc ke středu,
-  aby měly tečky místo z obou stran.
+  aby měly tečky místo z obou stran. Brada je u všech ve stejné výšce (ve story nad lištou Instagramu).
 - Všech pět formátů (homepage, OG, čtverec, Instagram 4:5, story) vyrábí generátor; před nasazením vždy plachta všech
   profilů po formátech jako náhled pro Kateřinu.
 
@@ -300,7 +330,8 @@ Konfigurace článku (`_cover_pipeline/animace.config.cjs`) převezme štítek, 
 
 ### 10.6 Postup pro nový profil
 1. Zeptat se na slug a rubriku (viz CLAUDE.md), napsat článek podle redakčního manuálu, titulek podle 10.5.
-2. Kresbu s rovným ořezem uložit podle 10.1, WebP 900 px nahrát na CDN `shared/profily/kresby-rovne/<jméno>.webp`.
+2. Kresbu oříznout `rovny-orez-v2.py <podíl> <jméno>` (10.1), do `motivy.js` → `HLAVY` zapsat oči a bradu,
+   WebP 900 px nahrát na CDN `shared/profily/kresby-rovne-v2/<jméno>.webp`.
 3. Do `kresby.ts` doplnit profil (`KRESBY`: kresba, barva, strana textu) a poměr stran do `KRESBY_ROVNE`.
 4. `_cover_pipeline/cover.config.cjs` podle vzoru jiného profilu (`kresba()`, `strana`, `barva`, `zeme`).
 5. Náhled: `node tools/cover-generator.cjs --vystup <složka> <config>`, plachta, schválení, pak ostrý render, covery

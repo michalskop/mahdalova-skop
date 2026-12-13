@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-homepage.jpg",
-      "otisk": "31619eeb57c41c64",
+      "otisk": "d6dbf6550a81c7da",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -10,12 +10,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-og.jpg",
-      "otisk": "5496efb815c17be1",
+      "otisk": "001b8425020c6aeb",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -23,12 +23,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-square.jpg",
-      "otisk": "a2fd7f62a6d0a690",
+      "otisk": "6307c4e2d3405ce2",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -36,12 +36,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-instagram.jpg",
-      "otisk": "8f358fb333df7728",
+      "otisk": "a9800a24f89b329a",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -49,27 +49,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-story.jpg",
-      "otisk": "73a8c0109c53aec7",
-      "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
-      },
-      "kontrola": {
-        "chyby": [],
-        "upozorneni": [
-          "prázdný pás 422 px (y 533–955): motiv má využít výšku mezi textem a logem"
-        ],
-        "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
-      }
-    },
-    "web": {
-      "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-web.png",
-      "otisk": "ed94c5771a13c8df",
+      "otisk": "0e4ecfda9b5e2f74",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -77,16 +62,29 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej; logo vždy vlevo dole i přes rameno (12. 12. 2026), čitelné díky obrysu písmen"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-web.png",
+      "otisk": "3c546372098a55c1",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-12T01:56:01.410Z",
+  "vyrenderovano": "2026-12-13T01:48:41.232Z",
   "clanek": "apps/web/app/clanek/_articles/profil-vaclav-havel/index.md",
   "titulekClanku": "Do prezidentského úřadu přišel z disentu. Spory o moc se stranami vyhrával u Ústavního soudu",
   "texty": {
-    "stitek": "Profily • Česko",
+    "stitek": "Profil • Česko",
     "nadtitulek": "",
     "titulek": "Václav Havel",
     "podtitulek": "Do prezidentského úřadu přišel z disentu. Spory o moc se stranami vyhrával u Ústavního soudu"
