@@ -270,7 +270,7 @@ Konfigurace článku (`_cover_pipeline/animace.config.cjs`) převezme štítek, 
   od molů“. Buď kresbu nechat přegenerovat, nebo chybu odstranit bez nových pixelů (viz Michelle Obama v COVER-EDITOR).
 - Kresba jen s hlavou bez ramen (Dolly Parton) se na řadu hodí jen nouzově – po ramena je potřeba nová kresba.
 
-### 10.2 Sada F2.2 „Výrazný tah“ (platí od 13. 12. 2026)
+### 10.2 Sada F2.2 „Výrazný tah“ (13. 12. 2026 dopoledne; od odpoledne nahrazena F3.2 + f5, viz 10.2a)
 - Sítotisk a kompozici navrhla Kateřina v exportu `Downloads/DataTimes-F22-export.html` (generátor v prohlížeči,
   45 osobností, plátno 1500 × 1200, vrstvy sítotisk / portrét / jméno; barvy z palety). Tečkové bloky, štětcový tah,
   kresba stojí na spodní hraně, text na straně, kam se dívá.
@@ -290,6 +290,48 @@ Konfigurace článku (`_cover_pipeline/animace.config.cjs`) převezme štítek, 
   štítek „Profil“ (odkaz na stránku všech profilů) a jméno na jednom řádku vlevo nahoře, pod nimi obrázek zvětšený
   o 20 % od strany kresby, logo vlevo dole, titulek vedle tak, aby se na něj kresba dívala (kresba vlevo → titulek vpravo, kresba vpravo → titulek vlevo; na mobilu pod obrázkem).
 - Nová osobnost: dodat ji do exportu F2.2, vyexportovat vrstvy, dosadit ostrou kresbu, doplnit `KRESBY_F22`.
+
+### 10.2a Sada F3.2 + portréty f5 (platí od 13. 12. 2026 odpoledne, schválila Kateřina)
+Aktuální stav řady a **postup pro každý další portrét**. Sítotisk a portrét jsou dvě oddělené vrstvy a mění se zvlášť.
+
+**Sítotisk (pop-art mřížky a tahy) = vrstva z exportu F3.2, nikdy se neupravuje ručně.**
+- Zdroj: `Downloads/DataTimes-F32.html` (generátor Kateřiny, funkce `bg()`, barvy `inks`/`shades`). Tahy kreslí
+  barvou s průhledností 27 % (pastelové cik-cak linie), dominantní barva je na silnější mřížce.
+- Vždy vzít **nejnovější export** ve Stažených (podle času), ne starší F2.2 – Kateřina: „měnily se jenom portréty,
+  neměnily se ty pop-art mřížky“. Když si nejsem jistá, která verze je poslední, zeptat se dřív, než cokoli skládám.
+- Vrstva se vykreslí kódem exportu beze změny: `Profily/f22/skripty/render32.cjs` → `Profily/f22/sitotisk/<slug>-f32.png`
+  (1500 × 1200). Barvy, tvary ani polohu mřížek neměnit; jiné barvy jen na výslovné přání, a to v kódu exportu
+  (`inks`/`shades`), nikdy přebarvením pixelů.
+
+**Portrét = nová kresba od Kateřiny (`Downloads/<slug>-f5.png`, 1500 × 1200, průhledné pozadí, temeno ≈ y 315).**
+- Kresbu nikdy nepřekreslovat, nedokreslovat, nezrcadlit ani neořezávat. Ramena a tahy končí tam, kde je nakreslil
+  zdroj – žádný podklad z buňky exportu, žádné šikmé ani svislé useknutí (Trump: „Neber mu ramena“).
+- Přiblížení sjednotit: šířka hlavy ≈ 420 px, `k = 420 / šířka hlavy`, **jen přiblížit** (1,00–1,18), kolem temene
+  a středu hlavy, takže vůči sítotisku sedí stejně → `Profily/f22/portret/<slug>-f5.png`.
+- Nová kresba od Kateřiny = vyměnit jen portrét, sítotisk nechat; napasovat na polohu hlavy předchozí kresby.
+
+**Strana textu a zrcadlo.**
+- Titulek je tam, kam se osobnost dívá. **Směr pohledu zkontrolovat u všech kreseb najednou** (arch výřezů obličejů
+  proti `KRESBY_F22`), ne jen u té, na kterou se přišlo; přehazovat jen jednoznačné případy, u pohledu zpříma se zeptat.
+- Když kompozice F2.2 dává kresbu vpravo, ale osobnost kouká doprava (Dolly Parton, Michelle Obama, Andrej Babiš),
+  zrcadlí se **jen poloha**: kresba vlevo, štítek, jméno, titulek i logo vpravo a zarovnané doprava (`KRESBY_F22_ZRCADLO`,
+  v configu coveru `zrcadlo: true`, `f22Vrstvy.sirka: 1620`, `f22Text.homepage.y: 300`, `f22Celek`). Kresba se nepřetáčí.
+- Zrcadlová hlavička přesahuje pod titulek, proto se sítotisk vykreslí na **širší plátno 1620 px** (stejný kód, jen
+  širší canvas) – tahy končí svými konci, nikdy se uměle nedotahují ani neusekávají. Prvních 1500 px musí být na pixel
+  stejných jako běžná vrstva.
+
+**Výstupy a nasazení.**
+- Web: `shared/profily/f22-v2/<slug>-f32.webp` (1200 × 960), zrcadlové `<slug>-f32-cela.webp` (1296 × 960);
+  přepínač `KRESBY_F22_F5` v `kresby.ts`. Covery: `tools/profil-cover.cjs` bere `sitotisk/<slug>-f32[-1620].png`
+  a `portret/<slug>-f5[-1620].png` automaticky, když existují.
+- **Před nasazením vždy náhledy Kateřině** (arch všech profilů, pak covery po formátech) a nasadit až po „publikuj“.
+  Covery na CDN pod novou verzí (`-vN+1`), URL do frontmatteru, build, push do `main`.
+- Soubory na Desktopu (`Profily/f22/…`) se nepřepisují – nová verze = nové jméno.
+
+**Další portrét krok za krokem:** (1) Kateřina dodá `<slug>-f5.png` a osobnost doplní do exportu F3.2;
+(2) `render32.cjs` → vrstva sítotisku; (3) přiblížení hlavy na ≈ 420 px → `portret/<slug>-f5.png`; (4) kontrola
+pohledu a strany textu (`KRESBY_F22`, případně zrcadlo s plátnem 1620 px); (5) arch náhledu Kateřině; (6) po
+schválení WebP na CDN, covery generátorem, nové verze do frontmatteru; (7) build, push na pokyn, úklid.
 
 ### 10.2b Starší motivy (do 12. 12. 2026, záložní kompozice bez F2.2)
 - Vzor: portrét Stewarta Leeho na titulce thenerve.news, dále risograf (přesazené kruhy) a Lichtensteinův rastr
