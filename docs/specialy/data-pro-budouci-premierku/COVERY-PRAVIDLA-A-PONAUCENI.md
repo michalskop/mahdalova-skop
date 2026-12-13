@@ -39,6 +39,15 @@ Sepsáno 6. 12. 2026 po revizi covery kapitoly 4 (Regionální propasti). Připo
 - **Čísla a popisky se nesmí překrývat** s mapou ani mezi sebou a nesmí utéct z plátna. Popisky se musí hlídat na všech formátech, hlavně na story (1080×1920) a OG (1200×630, bezpečná zóna střed 630 px).
 - Odstupňování barev drží rozdíly (nejhorší, horší, průměr, lepší). Nezvýrazňuj jen dva regiony, když data máme pro víc.
 - Cover vždy zkontroluj zmenšený na velikost kachle (na dálku čitelné?).
+- **Barvy na mapě: jedna intuitivní stupnice** (kap. 3, 9. 12. 2026). Žádná směs žluté a červené, kde čtenář neví, co je nejhorší. Tlumená fialová → sytě červená (čím horší, tím teplejší), Česko jen bílým obrysem, bez popisku „Česko“.
+- **Mapu přibliž na srovnávané země** (Polsko a Česko, ne celá Evropa) a roztáhni ji přes celou plochu. Smí zajet pod titulek; čitelnost drží tmavý přechod pod textem, ne stín písma.
+- **Inspirace KATAPULT** (rešerše `_DataTimes - identita, vizuál, kampaně/KATAPULT-INSPIRACE.html`). Na coverech DPBP používáme:
+  - titulek je tvrzení, ne téma;
+  - **jedno zvýrazněné slovo v barevném rámečku**, ve stejné barvě jako to, k čemu se v grafice vztahuje (rámeček tak funguje jako legenda);
+  - zdroj drobně vpravo dole, logo vlevo dole;
+  - čísla přímo u tvarů (konec řady, vedle mřížky), žádné osy;
+  - mapa bez podkladu: holé plochy, jedna oblast svítí.
+  - Na zvýraznění nikdy nedávej stín písma (`text-shadow`), slovo se rozpije.
 
 ## Kontrolní seznam před odevzdáním
 
