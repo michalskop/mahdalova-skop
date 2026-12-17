@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-homepage.jpg",
-      "otisk": "b44814da3abdd639",
+      "otisk": "523ad720b2102cc8",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-og.jpg",
-      "otisk": "6cb7451c955d730f",
+      "otisk": "450eda6d515933a1",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-square.jpg",
-      "otisk": "fb0194a53f7dea8e",
+      "otisk": "02343c1c516c7d69",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-instagram.jpg",
-      "otisk": "96d9368183509e9f",
+      "otisk": "60e8a17d665e361b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-story.jpg",
-      "otisk": "8874453a6a4de965",
+      "otisk": "0e4e7db9e7560a28",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
@@ -67,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-andrej-kiska/images/cover-web.png",
-      "otisk": "1addca6012a3dc28",
+      "otisk": "124f80f07841c474",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs": "f45b6f37e9047479"
       },
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-andrej-kiska/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-17T07:29:32.073Z",
+  "vyrenderovano": "2026-12-17T09:55:07.093Z",
   "clanek": "apps/web/app/clanek/_articles/profil-andrej-kiska/index.md",
   "titulekClanku": "V prezidentské volbě porazil Fica a pět let mu dělal protiváhu. Pak ho soud pravomocně odsoudil za daňový podvod s vlastní kampaní",
   "texty": {

@@ -330,8 +330,8 @@ Aktuální stav řady a **postup pro každý další portrét**. Sítotisk a por
   nezařízl o okraj.
 
 **Výstupy a nasazení.**
-- Web: `shared/profily/f22-v2/<slug>-f32-2100.webp` (1680 × 960) u všech; změněný portrét = nové jméno souboru a úprava
-  `f22Kresba()` v `kresby.ts`. Covery: `tools/profil-cover.cjs` bere `sitotisk/<slug>-f32-2100.png`,
+- Web: `shared/profily/f22-v2/<slug>-f32-2100.webp` (1680 × 960) u všech; změněný portrét = nové jméno souboru
+  (`…-2100-v2.webp`) a přípona v `KRESBY_F22_VERZE` v `kresby.ts`. Covery: `tools/profil-cover.cjs` bere `sitotisk/<slug>-f32-2100.png`,
   `portret/<slug>-f5-2100.png` a `people-f5.json` automaticky, když existují.
 - **Před nasazením vždy náhledy Kateřině** (arch všech profilů, pak covery po formátech) a nasadit až po „publikuj“.
   Covery na CDN pod novou verzí (`-vN+1`), URL do frontmatteru, build, push do `main`.
