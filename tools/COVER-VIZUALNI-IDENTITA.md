@@ -337,6 +337,8 @@ Aktuální stav řady a **postup pro každý další portrét**. Sítotisk a por
   Covery na CDN pod novou verzí (`-vN+1`), URL do frontmatteru, build, push do `main`.
   **Push není nasazení:** build na Cloudflare může spadnout, i když lokálně prošel (6f94f83f, web zůstal 4 dny starý).
   „Hotovo“ hlásit až po kontrole `gh api repos/<repo>/commits/<sha>/check-runs` a verzí coverů na živém webu.
+  Build na Cloudflare občas spadne náhodně (13. a 17. 12. 2026, lokálně prošel; přesný důvod je jen v logu na Cloudflare):
+  spustit znovu tlačítkem Retry deployment v Cloudflare, nebo dalším commitem.
 - Soubory na Desktopu (`Profily/f22/…`) se nepřepisují – nová verze = nové jméno.
 
 **Další portrét krok za krokem:** (1) Kateřina dodá `<slug>-f5.png` a osobnost doplní do exportu F3.2;
