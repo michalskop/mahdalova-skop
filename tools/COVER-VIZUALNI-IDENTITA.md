@@ -330,8 +330,14 @@ Aktuální stav řady a **postup pro každý další portrét**. Sítotisk a por
   nezařízl o okraj.
 
 **Výstupy a nasazení.**
-- Web: `shared/profily/f22-v2/<slug>-f32-2100.webp` (1680 × 960) u všech; změněný portrét = nové jméno souboru
-  (`…-2100-v2.webp`) a přípona v `KRESBY_F22_VERZE` v `kresby.ts`. Covery: `tools/profil-cover.cjs` bere `sitotisk/<slug>-f32-2100.png`,
+- Web: `shared/profily/f22-v2/<slug>-f32-2100-logo-v2.webp` (1680 × 960) u všech, vyrábí `f22/skripty/logo-hlavicky.py`.
+  **Logo je vpálené v obrázku** i s papírem `#f8f6f0` (Kateřina 17. 12. 2026: při kopírování obrázku musí jít logo s ním), vlevo dole
+  v rámu, nikdy jako HTML vrstva a nikdy na oválném podkladu. Vždy s pevným obrysem u každého písmene: na tmavém saku bílé písmo
+  s inkoustovým obrysem (i když konec nápisu přechází na košili), kde nápis začíná na světlém, tmavé písmo se světlým obrysem
+  (Petr Pavel, Meloni, Babiš, Barack Obama…). Seznam, který určila Kateřina, je v `logo-hlavicky.py` → `BILE`; u nového portrétu
+  ukázat náhled. Změna `KRESBY_F22_POSUN` = znovu vyrobit obrázek s logem. Změněný portrét = nové jméno souboru a přípona
+  do `KRESBY_F22_VERZE` v `kresby.ts`. Nakloněnou kresbu (jedno rameno vysoko a rovně) narovnat v `f5.py` → `NATOCENI` (Gašparovič 5°).
+  Covery: `tools/profil-cover.cjs` bere `sitotisk/<slug>-f32-2100.png`,
   `portret/<slug>-f5-2100.png` a `people-f5.json` automaticky, když existují.
 - **Před nasazením vždy náhledy Kateřině** (arch všech profilů, pak covery po formátech) a nasadit až po „publikuj“.
   Covery na CDN pod novou verzí (`-vN+1`), URL do frontmatteru, build, push do `main`.

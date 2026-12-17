@@ -193,33 +193,21 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
           .ph22[data-dohleda=zrcadlo]{grid-template-areas:'obraz hlava' 'obraz titulek';padding:0 40px 0 0;row-gap:14px;text-align:right}
           .ph22[data-dohleda=zrcadlo] .ph22-hlava{padding:0;align-self:end}
           .ph22[data-dohleda=zrcadlo] .ph22-titulek{align-self:start}
-          .ph22[data-dohleda=zrcadlo] .ph22-obraz .ph22-logo{display:none}
           /* obrázek = plátno 2100 × 1200, rám 5:4 je jeho střed; přesahuje pod titulek, text leží nad ním (nic se neodsekává) */
           .ph22-hlava,.ph22-titulek{position:relative;z-index:1}
-          .ph22 .ph22-logo2{display:none}
-          .ph22[data-dohleda=zrcadlo] .ph22-logo2{display:flex;position:absolute;left:auto;right:40px;bottom:22px;z-index:1}
-          .ph22[data-dohleda=vlevo] .ph22-obraz .ph22-logo{display:none}
-          .ph22[data-dohleda=vlevo] .ph22-logo2{display:flex;position:absolute;left:40px;bottom:22px}
           .ph22-stitek{display:inline-block;font-weight:500;font-size:12px;line-height:1;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:4px;background:${NAVY};color:#fff;text-decoration:none;margin-bottom:12px}
           .ph22-stitek:hover{background:var(--ph-akcent)}
           .ph22-stitek:focus-visible{outline:2px solid var(--ph-akcent);outline-offset:2px}
           .ph22-jmeno{font-weight:700;font-size:clamp(24px,2.4vw,32px);line-height:1.15;margin:0;color:var(--ph-akcent);white-space:nowrap}
           .ph22-obraz{grid-area:obraz;position:relative;line-height:0;aspect-ratio:5/4;clip-path:inset(0 -3000px)}
+          /* logo DataTimes.cz je vpálené v obrázku (vlevo dole v rámu), aby šlo s ním i při kopírování – Kateřina 17. 12. 2026 */
           .ph22-obraz>img{width:140%;max-width:none;height:auto;display:block;transform:scale(1.2);transform-origin:var(--ph-puvod)}
-          .ph22-logo{position:absolute;left:32px;bottom:18px;display:flex;align-items:center;gap:9px;font-weight:700;font-size:18px;line-height:1;color:${NAVY};text-shadow:0 0 6px ${PAPIR},0 0 3px ${PAPIR},0 0 1px ${PAPIR}}
-          .ph22-logo img{width:28px;height:28px}
-          .ph22-logo::before{content:'';position:absolute;inset:-16px -26px;z-index:-1;background:radial-gradient(ellipse at center,${PAPIR}f0 0%,${PAPIR}c0 50%,${PAPIR}00 74%)}
-          .ph22-logo{isolation:isolate}
           .ph22-titulek{grid-area:titulek;font-weight:700;font-size:clamp(28px,3.1vw,42px);line-height:1.12;margin:0 0 28px;text-wrap:balance;color:${NAVY}}
           @media (max-width:768px){
             .ph22,.ph22[data-dohleda=vlevo],.ph22[data-dohleda=zrcadlo]{grid-template-columns:1fr;grid-template-areas:'hlava' 'obraz' 'titulek';padding:0 22px;row-gap:0;text-align:left}
             .ph22[data-dohleda=vlevo] .ph22-hlava,.ph22[data-dohleda=zrcadlo] .ph22-hlava{padding:18px 0 2px}
-            .ph22[data-dohleda=vlevo] .ph22-obraz .ph22-logo,.ph22[data-dohleda=zrcadlo] .ph22-obraz .ph22-logo{display:flex}
-            .ph22[data-dohleda=vlevo] .ph22-logo2,.ph22[data-dohleda=zrcadlo] .ph22-logo2{display:none}
             .ph22-obraz{margin:0 -22px}
             .ph22-hlava{padding:18px 0 2px}
-            .ph22-logo{left:22px;bottom:12px;font-size:16px}
-            .ph22-logo img{width:24px;height:24px}
             .ph22-titulek{font-size:clamp(24px,7vw,32px);margin:18px 0 26px}
           }
         ` }} />
@@ -230,19 +218,8 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
         <div className="ph22-obraz">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={f22.zrcadlo ? `${KRESBY_F22_BASE}${f22.zrcadlo}.webp` : obr.src} alt={`Kresba: ${jmeno}`} width={1680} height={960} style={{ marginLeft: `${-20 + f22.posun}%` }} />
-          <div className="ph22-logo" style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/datatimes-donut.svg" alt="" />
-            DataTimes.cz
-          </div>
         </div>
         <h1 className="ph22-titulek" style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>{fixCzechTypography(titulek)}</h1>
-        {/* kresba vpravo: logo vlevo dole v textovém sloupci, u zrcadla vpravo dole (na mobilu zůstává v obrázku) */}
-        <div className="ph22-logo ph22-logo2" aria-hidden style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/datatimes-donut.svg" alt="" />
-          DataTimes.cz
-        </div>
       </section>
     );
   }

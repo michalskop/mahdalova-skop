@@ -172,8 +172,9 @@ const KRESBY_F22_ZRCADLO: Record<string, string> = { 'dolly-parton': 'dolly-part
 // Posun obrázku v hlavičce v % šířky rámu, aby se tahy na vnějším okraji neusekly (Kateřina 17. 12. 2026)
 const KRESBY_F22_POSUN: Record<string, number> = { 'andrej-kiska': 1.9, 'barack-obama': 9.4, 'bohuslav-sobotka': -3.9, 'donald-trump': 1.9, 'eduard-heger': -9.4, 'friedrich-merz': -3.6, 'giorgia-meloni': -7.5, 'igor-matovic': -2.0, 'ivan-gasparovic': 9.4, 'ivana-tykac': -3.6, 'iveta-radicova': -7.5, 'jan-fischer': -1.8, 'jiri-paroubek': -9.4, 'josef-tosovsky': -7.5, 'jozef-moravcik': 1.9, 'kamala-harris': -9.4, 'karin-kneissl': -3.5, 'karol-nawrocki': -7.5, 'ludovit-odor': -1.9, 'michael-jackson': -9.4, 'michal-kovac': -3.8, 'mikulas-dzurinda': 1.9, 'milos-zeman': -9.4, 'mirek-topolanek': 3.9, 'nicusor-dan': -7.5, 'pavel-tykac': -1.9, 'peter-pellegrini': -9.4, 'peter-thiel': -3.5, 'petr-fiala': 7.6, 'petr-necas': 20, 'petr-pavel': 9.4, 'robert-fico': -3.8, 'rudolf-schuster': -7.5, 'stanislav-gross': 1.9, 'stephen-miller': -9.4, 'vaclav-havel': -3.8, 'vaclav-klaus': -7.5, 'vladimir-meciar': -2.0, 'vladimir-putin': -9.4, 'vladimir-spidla': 3.6, 'zuzana-caputova': 7.6 };
 
-// Změněný portrét = nový soubor na CDN (neměnné): přípona za <slug>-f32-2100. Gašparovič a Kiska přiblížení, ořez u uzlu kravaty (Kateřina 17. 12. 2026)
-const KRESBY_F22_VERZE: Record<string, string> = { 'ivan-gasparovic': '-v2', 'andrej-kiska': '-v2' };
+// Logo DataTimes.cz i papír #f8f6f0 jsou od 17. 12. 2026 vpálené přímo v obrázku (Kateřina: při kopírování musí jít s ním):
+// <slug>-f32-2100-logo-v2.webp, vyrábí Profily/f22/skripty/logo-hlavicky.py. Změněný portrét = nový soubor (CDN je neměnné), přípona sem, např. 'petr-pavel': '-b'.
+const KRESBY_F22_VERZE: Record<string, string> = {};
 
 /** Obrázek F2.2 ke kresbě profilu (jméno bez -vN), nebo undefined. slug = jméno souboru na CDN. */
 const KRESBY_F22_F5 = true;
@@ -185,7 +186,7 @@ export function f22Kresba(k: Kresba): { slug: string; text: 'vlevo' | 'vpravo'; 
   // takže tahy, mřížky ani ramena nejsou useknuté. KRESBY_F22_SOUBOR a hodnoty KRESBY_F22_ZRCADLO = předchozí soubory pro návrat.
   if (!KRESBY_F22[slug]) return undefined;
   const verze = KRESBY_F22_VERZE[slug] ?? '';
-  return { posun: KRESBY_F22_POSUN[slug] ?? 0, slug: KRESBY_F22_F5 ? `${slug}-f32-2100${verze}` : (KRESBY_F22_SOUBOR[slug] ?? slug), text: KRESBY_F22[slug], zrcadlo: KRESBY_F22_ZRCADLO[slug] && (KRESBY_F22_F5 ? `${slug}-f32-2100${verze}` : KRESBY_F22_ZRCADLO[slug]) };
+  return { posun: KRESBY_F22_POSUN[slug] ?? 0, slug: KRESBY_F22_F5 ? `${slug}-f32-2100-logo-v2${verze}` : (KRESBY_F22_SOUBOR[slug] ?? slug), text: KRESBY_F22[slug], zrcadlo: KRESBY_F22_ZRCADLO[slug] && (KRESBY_F22_F5 ? `${slug}-f32-2100-logo-v2${verze}` : KRESBY_F22_ZRCADLO[slug]) };
 }
 
 /** Kresba s rovným ořezem ke kresbě profilu (jméno bez -vN), nebo undefined. */
