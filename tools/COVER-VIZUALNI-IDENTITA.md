@@ -315,7 +315,10 @@ Aktuální stav řady a **postup pro každý další portrét**. Sítotisk a por
   proti `KRESBY_F22`), ne jen u té, na kterou se přišlo; přehazovat jen jednoznačné případy, u pohledu zpříma se zeptat.
 - Když kompozice F2.2 dává kresbu vpravo, ale osobnost kouká doprava (Dolly Parton, Michelle Obama, Andrej Babiš),
   zrcadlí se **jen poloha**: kresba vlevo, štítek, jméno, titulek i logo vpravo a zarovnané doprava (`KRESBY_F22_ZRCADLO`,
-  v configu coveru `zrcadlo: true`, `f22Vrstvy.sirka: 1620`, `f22Text.homepage.y: 300`, `f22Celek`). Kresba se nepřetáčí.
+  v configu coveru `zrcadlo: true`, `f22Vrstvy.sirka: 1620`, `f22Celek`). Kresba se nepřetáčí.
+- Zrcadlové covery mají **stejné měřítko a stejnou výšku jména jako ostatní** (homepage `a: 1`, `y: 0`, střed hlavy
+  x ≈ 609, jméno na výchozím y 130). Nikdy je nezmenšovat kvůli rohu pro štítek rubriky – Kateřina 13. 12. 2026:
+  „strašně malý hlavy“. Před nasazením je dát na arch vedle běžného profilu a porovnat velikost obličeje.
 - Zrcadlová hlavička přesahuje pod titulek, proto se sítotisk vykreslí na **širší plátno 1620 px** (stejný kód, jen
   širší canvas) – tahy končí svými konci, nikdy se uměle nedotahují ani neusekávají. Prvních 1500 px musí být na pixel
   stejných jako běžná vrstva.
@@ -326,6 +329,8 @@ Aktuální stav řady a **postup pro každý další portrét**. Sítotisk a por
   a `portret/<slug>-f5[-1620].png` automaticky, když existují.
 - **Před nasazením vždy náhledy Kateřině** (arch všech profilů, pak covery po formátech) a nasadit až po „publikuj“.
   Covery na CDN pod novou verzí (`-vN+1`), URL do frontmatteru, build, push do `main`.
+  **Push není nasazení:** build na Cloudflare může spadnout, i když lokálně prošel (6f94f83f, web zůstal 4 dny starý).
+  „Hotovo“ hlásit až po kontrole `gh api repos/<repo>/commits/<sha>/check-runs` a verzí coverů na živém webu.
 - Soubory na Desktopu (`Profily/f22/…`) se nepřepisují – nová verze = nové jméno.
 
 **Další portrét krok za krokem:** (1) Kateřina dodá `<slug>-f5.png` a osobnost doplní do exportu F3.2;
