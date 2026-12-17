@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-barack-obama/images/cover-homepage.jpg",
-      "otisk": "1a3f440f386497c0",
+      "otisk": "7dbd49c168a627ea",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-barack-obama/_cover_pipeline/cover.config.cjs": "89adfdc4c138876d"
       },
@@ -17,7 +17,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-barack-obama/images/cover-og.jpg",
-      "otisk": "5f3cd8553e644298",
+      "otisk": "bf1339a3948f1594",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-barack-obama/_cover_pipeline/cover.config.cjs": "89adfdc4c138876d"
       },
@@ -30,7 +30,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-barack-obama/images/cover-square.jpg",
-      "otisk": "0ba9b3eae40b917c",
+      "otisk": "314fbd57fca174c9",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-barack-obama/_cover_pipeline/cover.config.cjs": "89adfdc4c138876d"
       },
@@ -43,7 +43,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-barack-obama/images/cover-instagram.jpg",
-      "otisk": "4aae1e7836d1e0cc",
+      "otisk": "257ce09b0ba49e4b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-barack-obama/_cover_pipeline/cover.config.cjs": "89adfdc4c138876d"
       },
@@ -69,7 +69,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-barack-obama/images/cover-web.png",
-      "otisk": "ac6a36af82125162",
+      "otisk": "93655af8c11950ad",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-barack-obama/_cover_pipeline/cover.config.cjs": "89adfdc4c138876d"
       },
@@ -82,7 +82,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-barack-obama/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:45:03.241Z",
+  "vyrenderovano": "2026-12-17T07:29:49.619Z",
   "clanek": "apps/web/app/clanek/_articles/profil-barack-obama/index.md",
   "titulekClanku": "Do Bílého domu ho vynesl slib, že spojí rozdělenou Ameriku. Odcházel oblíbený, ale po něm přišel muž, který zpochybňoval jeho rodný list",
   "texty": {

@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-jozef-moravcik/images/cover-homepage.jpg",
-      "otisk": "991c0e4cd47e65cd",
+      "otisk": "9b4119c08a1c540f",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "6ceda18daffbf457"
+        "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "a5f33888722a69d5"
       },
       "kontrola": {
         "chyby": [],
@@ -17,9 +17,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-jozef-moravcik/images/cover-og.jpg",
-      "otisk": "4da71bda78849e9d",
+      "otisk": "377f84431de90a92",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "6ceda18daffbf457"
+        "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "a5f33888722a69d5"
       },
       "kontrola": {
         "chyby": [],
@@ -30,9 +30,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-jozef-moravcik/images/cover-square.jpg",
-      "otisk": "553845a3e4ed16ce",
+      "otisk": "46d773ac933ee57c",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "6ceda18daffbf457"
+        "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "a5f33888722a69d5"
       },
       "kontrola": {
         "chyby": [],
@@ -45,9 +45,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-jozef-moravcik/images/cover-instagram.jpg",
-      "otisk": "b42308ec2b1561b3",
+      "otisk": "8e509386ee588133",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "6ceda18daffbf457"
+        "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "a5f33888722a69d5"
       },
       "kontrola": {
         "chyby": [],
@@ -58,9 +58,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-jozef-moravcik/images/cover-story.jpg",
-      "otisk": "e406761b14825304",
+      "otisk": "dc8d7d6b8bfb9e3f",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "6ceda18daffbf457"
+        "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "a5f33888722a69d5"
       },
       "kontrola": {
         "chyby": [],
@@ -71,9 +71,9 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-jozef-moravcik/images/cover-web.png",
-      "otisk": "99918abe71998251",
+      "otisk": "d69477665b9d7d4d",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "6ceda18daffbf457"
+        "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs": "a5f33888722a69d5"
       },
       "kontrola": {
         "chyby": [],
@@ -84,7 +84,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-jozef-moravcik/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:47:32.811Z",
+  "vyrenderovano": "2026-12-17T07:36:45.455Z",
   "clanek": "apps/web/app/clanek/_articles/profil-jozef-moravcik/index.md",
   "titulekClanku": "Pomohl sesadit Mečiara a převzal po něm vládu. O devět měsíců později mu ji vracel zpátky",
   "texty": {

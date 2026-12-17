@@ -121,11 +121,17 @@ function kresbaF22(slozka, o, slug) {
   // bez ořezu tahů vpravo – Dolly Parton 13. 12. 2026); sirka = šířka plátna vrstev (výchozí 1500, výška vždy 1200, levý okraj stejný)
   const V = o.f22Vrstvy ?? {};
   const uri = (d, soubor) => `data:image/png;base64,${fs.readFileSync(path.join(F22_DIR, d, `${soubor ?? slug}.png`)).toString('base64')}`;
-  const SIRKA = V.sirka ?? 1500;
+  const je = (d, n) => fs.existsSync(path.join(F22_DIR, d, `${n}.png`));
+  // společné plátno 2100 × 1200 (původní rám 1500 začíná na x = 300): tahy, mřížky ani ramena se nikde neuseknou
+  // (Kateřina 17. 12. 2026: „mají tu vlnovku jakoby odřízlou a to nechceme“); poloha ostatních profilů se tím nemění
+  const siroke = je('sitotisk', `${slug}-f32-2100`) && je('portret', `${slug}-f5-2100`);
+  const SIRKA = siroke ? 2100 : V.sirka ?? 1500, LEVO = siroke ? 300 : 0;
+  // skutečné temeno a střed hlavy nových portrétů; používá je o.f22Hlava a zrcadlo (people.json má rozměry starých kreseb)
+  const P = siroke ? JSON.parse(fs.readFileSync(path.join(F22_DIR, 'people-f5.json'), 'utf8'))[slug] : null;
   // sada F3.2 (Kateřina 13. 12. 2026) má přednost před V.sitotisk / V.portret: sitotisk/<slug>-f32[-<šířka>].png = vrstva
   // sítotisku z exportu DataTimes-F32.html beze změny, portret/<slug>-f5[-<šířka>].png = nový portrét se sjednoceným přiblížením
   // (hlava ≈ 420 px, jen přiblížení do ×1,18, temeno a střed hlavy na místě); skripty v Profily/f22/skripty (render32.cjs, f5.py)
-  const suf = SIRKA === 1500 ? '' : `-${SIRKA}`, je = (d, n) => fs.existsSync(path.join(F22_DIR, d, `${n}.png`));
+  const suf = SIRKA === 1500 ? '' : `-${SIRKA}`;
   const sit = uri('sitotisk', je('sitotisk', `${slug}-f32${suf}`) ? `${slug}-f32${suf}` : V.sitotisk);
   const por = uri('portret', je('portret', `${slug}-f5${suf}`) ? `${slug}-f5${suf}` : V.portret);
   let jmeno = '';
@@ -151,11 +157,18 @@ function kresbaF22(slozka, o, slug) {
       const a = Math.min(1.4, (H0 - CIL[k]) / (1200 - top));
       C = { a, x: W / 2 - clovek.hlava_x * a, y: H0 - 1200 * a, abs: true };
     }
+    // o.f22Hlava = { x, temeno } v souřadnicích homepage 1500 × 1200: kam přijde střed hlavy a temeno (čtverec se odvodí)
+    if (o.f22Hlava && P && CIL[k]) {
+      const H0 = ROZMERY[k][1], t = k === 'homepage' ? o.f22Hlava.temeno : o.f22Hlava.temeno * CIL.square / CIL.homepage;
+      const a = (H0 - t) / (1200 - P.temeno);
+      C = { a, x: (o.f22Hlava.x * W) / 1500 - P.hlava_x * a, y: H0 - 1200 * a, abs: true, hotovo: true };
+    }
     C = { ...C, ...(o.f22Celek?.[k] ?? {}) };
     // OG s kresbou vlevo: celek vpravo jako u ostatních, ať text vlevo nahoře nejde přes hlavu
     const w = 1500 * C.a, h = 1200 * C.a, x0 = C.abs ? C.x : vpravo && k !== 'og' ? W - w - C.x : C.x;
     // zrcadlo: hlava na zrcadlové místo formátu (W − poloha hlavy), obrázek se neotáčí
-    const x = zrc && clovek?.hlava_x && !o.f22Celek?.[k] ? W - 2 * (x0 + clovek.hlava_x * C.a) + x0 : x0;
+    const hx = P?.hlava_x ?? clovek?.hlava_x;
+    const x = zrc && hx && !C.hotovo && !o.f22Celek?.[k] ? W - 2 * (x0 + hx * C.a) + x0 : x0;
     // homepage: pravý horní roh kryje štítek rubriky na kartách → sítotisk tam do ztracena
     // sítotisk se rozpustí pod štítkem a jménem (text vlevo nahoře) a na homepage v pravém horním rohu (štítek rubriky)
     const H0 = ROZMERY[k][1], T = { ...F22_TEXT[k], ...(o.f22Text?.[k] ?? {}) };
@@ -169,7 +182,7 @@ function kresbaF22(slozka, o, slug) {
     const dno = C.y + h, zv = dno < ROZMERY[k][1] - 2;
     const spodek = zv ? `<defs><linearGradient id="f22zg" gradientUnits="userSpaceOnUse" x1="0" y1="${(dno - (C.mlha ?? 280)).toFixed(1)}" x2="0" y2="${dno.toFixed(1)}"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
       <mask id="f22z" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${ROZMERY[k][1]}"><rect width="${W}" height="${ROZMERY[k][1]}" fill="url(#f22zg)"/></mask></defs>` : '';
-    const img = (href, m) => `<image href="${href}" x="${x.toFixed(1)}" y="${C.y.toFixed(1)}" width="${(w * SIRKA / 1500).toFixed(1)}" height="${h.toFixed(1)}" preserveAspectRatio="none"${m ? ` mask="url(#${m})"` : ''}/>`;
+    const img = (href, m) => `<image href="${href}" x="${(x - LEVO * C.a).toFixed(1)}" y="${C.y.toFixed(1)}" width="${(w * SIRKA / 1500).toFixed(1)}" height="${h.toFixed(1)}" preserveAspectRatio="none"${m ? ` mask="url(#${m})"` : ''}/>`;
     const sitImg = zv ? `<g mask="url(#f22z)">${img(sit, 'f22m')}</g>` : img(sit, 'f22m');
     return `${roh}${spodek}${sitImg}${img(por, zv ? 'f22z' : '')}`;
   });

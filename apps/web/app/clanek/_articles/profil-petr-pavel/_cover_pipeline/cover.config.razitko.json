@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-homepage.jpg",
-      "otisk": "7dd09a88bb4930e1",
+      "otisk": "ee707296739101f2",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-og.jpg",
-      "otisk": "1de2af4395e19f55",
+      "otisk": "5b2452ca453e8b34",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-square.jpg",
-      "otisk": "c3b7ad20f2e09a33",
+      "otisk": "360c2f29c08e0bcf",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
@@ -43,7 +43,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-instagram.jpg",
-      "otisk": "d08574598762356d",
+      "otisk": "f41b0b32a504f7cc",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
@@ -56,7 +56,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-story.jpg",
-      "otisk": "32a258934757c68b",
+      "otisk": "4ed91c4b1464775d",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
@@ -69,7 +69,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-pavel/images/cover-web.png",
-      "otisk": "990142e60bf68327",
+      "otisk": "cda6a4e768d434ba",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs": "b4f502097cd06413"
       },
@@ -82,7 +82,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-petr-pavel/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:50:36.435Z",
+  "vyrenderovano": "2026-12-17T08:00:01.129Z",
   "clanek": "apps/web/app/clanek/_articles/profil-petr-pavel/index.md",
   "titulekClanku": "V prezidentské volbě porazil Babiše. Sněmovna mu přehlasovává veta, ministra mu ale vnutit nedokázala",
   "texty": {

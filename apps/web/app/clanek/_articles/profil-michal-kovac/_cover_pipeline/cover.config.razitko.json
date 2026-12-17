@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-homepage.jpg",
-      "otisk": "a9d9797ab3eeed49",
+      "otisk": "7785826e8409c89b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
@@ -17,7 +17,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-og.jpg",
-      "otisk": "f25bdff1e22618dc",
+      "otisk": "2b607641eec5a27b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
@@ -30,7 +30,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-square.jpg",
-      "otisk": "ed3cf389943b9441",
+      "otisk": "99e40395cfe7f22b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
@@ -45,7 +45,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-instagram.jpg",
-      "otisk": "334f7ef4b2676bf8",
+      "otisk": "b004c9141310f46d",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
@@ -58,7 +58,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-story.jpg",
-      "otisk": "3a58cbac360489a0",
+      "otisk": "f97cc6c9d56faa79",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
@@ -71,7 +71,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-michal-kovac/images/cover-web.png",
-      "otisk": "7473cf3af7046b91",
+      "otisk": "3ad2bb2b36df502c",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs": "2c1712f1a40f9141"
       },
@@ -84,7 +84,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-michal-kovac/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:48:41.877Z",
+  "vyrenderovano": "2026-12-17T07:32:35.515Z",
   "clanek": "apps/web/app/clanek/_articles/profil-michal-kovac/index.md",
   "titulekClanku": "Prezidentem ho zvolili Mečiarovi poslanci, on se pak Mečiarovi postavil. Jeho syna unesli a rozsudek dodnes nepadl",
   "texty": {

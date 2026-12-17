@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-homepage.jpg",
-      "otisk": "cbd36ee9e4234cbb",
+      "otisk": "03a1d519fdf6d48d",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "888042b5b6a5d442"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-og.jpg",
-      "otisk": "0a87c3ce2c97aba3",
+      "otisk": "71d1e7cb5f0f82b4",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "888042b5b6a5d442"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-square.jpg",
-      "otisk": "31f2714c7046154a",
+      "otisk": "c0350ed2313dfe7b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "888042b5b6a5d442"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-instagram.jpg",
-      "otisk": "56e0e36e1d29e275",
+      "otisk": "278b27b1452aeb15",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "888042b5b6a5d442"
       },
@@ -67,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-iveta-radicova/images/cover-web.png",
-      "otisk": "a8774a5c69f4a198",
+      "otisk": "aae1a838bc21ccce",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs": "888042b5b6a5d442"
       },
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-iveta-radicova/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:46:34.068Z",
+  "vyrenderovano": "2026-12-17T07:31:21.499Z",
   "clanek": "apps/web/app/clanek/_articles/profil-iveta-radicova/index.md",
   "titulekClanku": "Spojila pomoc eurozóně s důvěrou své vládě. Vlastní koalice ji nechala padnout",
   "texty": {

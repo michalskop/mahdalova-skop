@@ -8,12 +8,12 @@ excerpt: "Karol Nawrocki vetoval za první rok v úřadu 41 zákonů, které sch
 filter: ["kontext"]
 tags: ["profily", "Karol Nawrocki", "Polsko", "prezident", "PiS", "Donald Tusk", "veto", "nezávislost justice", "Ukrajina", "Donald Trump"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-karol-nawrocki/cover-homepage-v8.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-karol-nawrocki/cover-homepage-v8.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-karol-nawrocki/cover-og-v8.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-karol-nawrocki/cover-square-v8.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-karol-nawrocki/cover-instagram-v8.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-karol-nawrocki/cover-story-v8.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-karol-nawrocki/cover-homepage-v9.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-karol-nawrocki/cover-homepage-v9.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-karol-nawrocki/cover-og-v9.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-karol-nawrocki/cover-square-v9.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-karol-nawrocki/cover-instagram-v9.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/08/profil-karol-nawrocki/cover-story-v9.jpg"
 ---
 
 Polský prezident Karol Nawrocki vetoval za první rok v úřadu 41 zákonů a dva další poslal před podpisem Ústavnímu tribunálu. [Spočítal to Euronews k výročí přísahy 6. srpna 2026](https://de.euronews.com/2026/08/07/praesident-veto-nawrockis-polen-bilanz-nach-einem-jahr-im-amt). Rekord předchůdců překonal už v červnu: Aleksander Kwaśniewski vetoval za deset let 35 zákonů, Andrzej Duda za dvě období 19. Nawrockému [na to stačilo deset měsíců](https://notesfrompoland.com/2026/06/12/nawrocki-issues-record-37th-veto-more-than-any-other-president-in-polish-history/). Kancelář prezidenta odpovídá, že podepsal přes dvě stě zákonů a vetuje jen ty, které jsou podle něj špatně napsané nebo poškozují občany.

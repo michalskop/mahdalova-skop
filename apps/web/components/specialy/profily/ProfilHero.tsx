@@ -181,7 +181,7 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
   // Obrázek zvětšený o 20 % od strany kresby (Kateřina 13. 12. 2026: „škoda nevyužít prostor“), štítek a jméno v řádku nad ním vlevo (přes obrázek by šly přes vlasy).
   if (f22) {
     return (
-      <section className="ph22" data-dohleda={f22.text === 'vlevo' ? 'vlevo' : f22.zrcadlo ? 'zrcadlo' : 'vpravo'} aria-label={`Profil: ${jmeno}`} style={{ ['--ph-akcent' as string]: bg, ['--ph-puvod' as string]: f22.text === 'vpravo' && !f22.zrcadlo ? 'left bottom' : 'right bottom' }}>
+      <section className="ph22" data-dohleda={f22.text === 'vlevo' ? 'vlevo' : f22.zrcadlo ? 'zrcadlo' : 'vpravo'} aria-label={`Profil: ${jmeno}`} style={{ ['--ph-akcent' as string]: bg, ['--ph-puvod' as string]: f22.text === 'vpravo' && !f22.zrcadlo ? '14.286% 100%' : '85.714% 100%' }}>
         <style dangerouslySetInnerHTML={{ __html: `
           .ph22{position:relative;display:grid;grid-template-columns:minmax(0,62%) minmax(0,1fr);grid-template-areas:'hlava hlava' 'obraz titulek';column-gap:36px;align-items:center;background:${PAPIR};color:${NAVY};border-radius:6px;overflow:hidden;padding:0 40px 0 0}
           .ph22-hlava{grid-area:hlava;padding:26px 0 4px 32px}
@@ -194,14 +194,9 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
           .ph22[data-dohleda=zrcadlo] .ph22-hlava{padding:0;align-self:end}
           .ph22[data-dohleda=zrcadlo] .ph22-titulek{align-self:start}
           .ph22[data-dohleda=zrcadlo] .ph22-obraz .ph22-logo{display:none}
-          /* zrcadlo: obrázek bez ořezu vpravo (…-cela.webp, 1296 × 960: sítotisk znovu vykreslený kódem exportu F2.2 na širší plátno,
-             prvních 1200 px = původní obrázek, fialové tahy dál až k vlastním zaobleným koncům, nic dokreslené). Přesahuje pod titulek,
-             text leží ve vrstvě nad ním (Kateřina 13. 12. 2026: „neodsekávat, linka 100% jako byla“).
-             v2 (13. 12. 2026): Dolly ve vlastních barvách sítotisku – nahoře tyrkys #33b9d9, vpravo žlutá #ffcf02, vlevo gradient #ff1a4a → #8b0e2b, tahy #bb3a5d */
-          .ph22[data-dohleda=zrcadlo] .ph22-obraz{overflow:visible;clip-path:inset(0 -3000px 0 0)}
-          .ph22[data-dohleda=zrcadlo] .ph22-obraz>img{width:108%;max-width:none;transform-origin:92.593% 100%}
-          .ph22[data-dohleda=zrcadlo] .ph22-hlava,.ph22[data-dohleda=zrcadlo] .ph22-titulek{position:relative;z-index:1}
-          .ph22-logo2{display:none}
+          /* obrázek = plátno 2100 × 1200, rám 5:4 je jeho střed; přesahuje pod titulek, text leží nad ním (nic se neodsekává) */
+          .ph22-hlava,.ph22-titulek{position:relative;z-index:1}
+          .ph22 .ph22-logo2{display:none}
           .ph22[data-dohleda=zrcadlo] .ph22-logo2{display:flex;position:absolute;left:auto;right:40px;bottom:22px;z-index:1}
           .ph22[data-dohleda=vlevo] .ph22-obraz .ph22-logo{display:none}
           .ph22[data-dohleda=vlevo] .ph22-logo2{display:flex;position:absolute;left:40px;bottom:22px}
@@ -209,8 +204,8 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
           .ph22-stitek:hover{background:var(--ph-akcent)}
           .ph22-stitek:focus-visible{outline:2px solid var(--ph-akcent);outline-offset:2px}
           .ph22-jmeno{font-weight:700;font-size:clamp(24px,2.4vw,32px);line-height:1.15;margin:0;color:var(--ph-akcent);white-space:nowrap}
-          .ph22-obraz{grid-area:obraz;position:relative;line-height:0;overflow:hidden;aspect-ratio:5/4}
-          .ph22-obraz>img{width:100%;height:auto;display:block;transform:scale(1.2);transform-origin:var(--ph-puvod,left bottom)}
+          .ph22-obraz{grid-area:obraz;position:relative;line-height:0;aspect-ratio:5/4;clip-path:inset(0 -3000px)}
+          .ph22-obraz>img{width:140%;max-width:none;height:auto;display:block;transform:scale(1.2);transform-origin:var(--ph-puvod)}
           .ph22-logo{position:absolute;left:32px;bottom:18px;display:flex;align-items:center;gap:9px;font-weight:700;font-size:18px;line-height:1;color:${NAVY};text-shadow:0 0 6px ${PAPIR},0 0 3px ${PAPIR},0 0 1px ${PAPIR}}
           .ph22-logo img{width:28px;height:28px}
           .ph22-logo::before{content:'';position:absolute;inset:-16px -26px;z-index:-1;background:radial-gradient(ellipse at center,${PAPIR}f0 0%,${PAPIR}c0 50%,${PAPIR}00 74%)}
@@ -221,8 +216,6 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
             .ph22[data-dohleda=vlevo] .ph22-hlava,.ph22[data-dohleda=zrcadlo] .ph22-hlava{padding:18px 0 2px}
             .ph22[data-dohleda=vlevo] .ph22-obraz .ph22-logo,.ph22[data-dohleda=zrcadlo] .ph22-obraz .ph22-logo{display:flex}
             .ph22[data-dohleda=vlevo] .ph22-logo2,.ph22[data-dohleda=zrcadlo] .ph22-logo2{display:none}
-            .ph22[data-dohleda=zrcadlo] .ph22-obraz{overflow:hidden;clip-path:none}
-            .ph22[data-dohleda=zrcadlo] .ph22-obraz>img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:0 100%;transform-origin:right bottom}
             .ph22-obraz{margin:0 -22px}
             .ph22-hlava{padding:18px 0 2px}
             .ph22-logo{left:22px;bottom:12px;font-size:16px}
@@ -236,7 +229,7 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
         </div>
         <div className="ph22-obraz">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={f22.zrcadlo ? `${KRESBY_F22_BASE}${f22.zrcadlo}.webp` : obr.src} alt={`Kresba: ${jmeno}`} width={f22.zrcadlo ? 1296 : 1200} height={960} />
+          <img src={f22.zrcadlo ? `${KRESBY_F22_BASE}${f22.zrcadlo}.webp` : obr.src} alt={`Kresba: ${jmeno}`} width={1680} height={960} style={{ marginLeft: `${-20 + f22.posun}%` }} />
           <div className="ph22-logo" style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/images/datatimes-donut.svg" alt="" />

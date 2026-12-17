@@ -2,22 +2,25 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-homepage.jpg",
-      "otisk": "08ed9e9cbdca5fd0",
+      "otisk": "38f7ff18363fd249",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "a9301792bbfb19a1"
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "51b62cde794ac956"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [],
+        "upozorneni": [
+          "štítek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje",
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
         "upravy": [],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-og.jpg",
-      "otisk": "da4ff3cbe2bd89f5",
+      "otisk": "20e4de36dd9420b8",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "a9301792bbfb19a1"
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "51b62cde794ac956"
       },
       "kontrola": {
         "chyby": [],
@@ -28,24 +31,22 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-square.jpg",
-      "otisk": "8883c9dc81cdcf26",
+      "otisk": "d3b9446db9767386",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "a9301792bbfb19a1"
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "51b62cde794ac956"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-instagram.jpg",
-      "otisk": "69cc1f6ae8413a5f",
+      "otisk": "5c5c0261abf17706",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "a9301792bbfb19a1"
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "51b62cde794ac956"
       },
       "kontrola": {
         "chyby": [],
@@ -56,9 +57,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-story.jpg",
-      "otisk": "e9daed7a634303fa",
+      "otisk": "14c4d693bdbb4284",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "a9301792bbfb19a1"
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "51b62cde794ac956"
       },
       "kontrola": {
         "chyby": [],
@@ -69,9 +70,9 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-web.png",
-      "otisk": "02814040e8a2e423",
+      "otisk": "0f1fb08fda93dee7",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "a9301792bbfb19a1"
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "51b62cde794ac956"
       },
       "kontrola": {
         "chyby": [],
@@ -82,7 +83,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:50:25.264Z",
+  "vyrenderovano": "2026-12-17T07:37:14.877Z",
   "clanek": "apps/web/app/clanek/_articles/profil-petr-necas/index.md",
   "titulekClanku": "Do vlády šel se slibem boje proti korupci. Nakonec se stal prvním pravomocně odsouzeným českým expremiérem",
   "texty": {

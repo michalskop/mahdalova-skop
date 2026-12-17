@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-homepage.jpg",
-      "otisk": "8892a4149f0ed904",
+      "otisk": "2c681f07c5ed5080",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
@@ -17,7 +17,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-og.jpg",
-      "otisk": "7c019646a97bf1cd",
+      "otisk": "ad39edc81be52d15",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
@@ -30,7 +30,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-square.jpg",
-      "otisk": "d4936c4661271e58",
+      "otisk": "d1c7d8e6fc9e275a",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
@@ -45,7 +45,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-instagram.jpg",
-      "otisk": "18f51541f0dcb868",
+      "otisk": "5abd90db2e6b175e",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
@@ -71,7 +71,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-paroubek/images/cover-web.png",
-      "otisk": "f11028c78e57e4e7",
+      "otisk": "6d15f3559e41d5d3",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs": "ec0346c4024a315a"
       },
@@ -84,7 +84,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-jiri-paroubek/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:46:57.240Z",
+  "vyrenderovano": "2026-12-17T07:31:31.942Z",
   "clanek": "apps/web/app/clanek/_articles/profil-jiri-paroubek/index.md",
   "titulekClanku": "Dovedl sociální demokraty k vítězství ve volbách. Po letech se postavil do čela malé strany, která si vzala jejich zkratku",
   "texty": {

@@ -8,12 +8,12 @@ excerpt: "Barack Obama prosadil zdravotní reformu, po které ubylo 20 milionů 
 filter: ["kontext"]
 tags: ["profily", "Barack Obama", "USA", "Demokratická strana", "prezidentské volby", "Obamacare", "drony", "Guantánamo", "migrace", "Donald Trump"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-barack-obama/cover-homepage-v8.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-barack-obama/cover-homepage-v8.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-barack-obama/cover-og-v8.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-barack-obama/cover-square-v8.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-barack-obama/cover-instagram-v8.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-barack-obama/cover-story-v8.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-barack-obama/cover-homepage-v9.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-barack-obama/cover-homepage-v9.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-barack-obama/cover-og-v9.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-barack-obama/cover-square-v9.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-barack-obama/cover-instagram-v9.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/01/profil-barack-obama/cover-story-v9.jpg"
 ---
 
 Tři dny před volbami guvernérů vystoupil Barack Obama 1. listopadu 2025 v Norfolku ve Virginii za demokratickou kandidátku Abigail Spanberger a večer v Newarku za Mikie Sherrill, kandidátku v New Jersey. „Teď už je jasné, o co jde,“ řekl ve Virginii. „O nebezpečích pro naši demokracii nemusíme spekulovat.“ Prezidentu Donaldu Trumpovi podle [agentury AP](https://www.yahoo.com/news/articles/obama-rally-democrats-virginia-jersey-040525664.html) vyčítal bezzákonnost a „autokratické sklony“. Voliče, kteří Trumpa v roce 2024 volili kvůli drahotě, nekáral.

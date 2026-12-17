@@ -14,4 +14,7 @@ module.exports = kresba(__dirname, {
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/jiri-rusnok.png',
   barva: 'smaragd',
   zeme: 'Česko',
+  // Kateřina 17. 12. 2026: hlava i tělo míří doprava → jméno vpravo, kresba se nepřetáčí
+  zrcadlo: true,
+  f22Hlava: { x: 640, temeno: 285 },
 });

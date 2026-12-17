@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-homepage.jpg",
-      "otisk": "27cc571295dadae9",
+      "otisk": "8fff5d7003377abe",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-og.jpg",
-      "otisk": "1cf0d3bf82961097",
+      "otisk": "070896d077ca75ca",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-square.jpg",
-      "otisk": "5cc0c5f4dec31066",
+      "otisk": "810381d221a9b135",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-instagram.jpg",
-      "otisk": "3e61b0e318f9f3bb",
+      "otisk": "b68005475b428e48",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-story.jpg",
-      "otisk": "d08731e65e54fd6a",
+      "otisk": "8c5d9573c9628eb4",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -67,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-vaclav-havel/images/cover-web.png",
-      "otisk": "77e65fe8b28f0161",
+      "otisk": "e3109bd07f8212aa",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs": "4449aa6d1443118a"
       },
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-vaclav-havel/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:51:22.383Z",
+  "vyrenderovano": "2026-12-17T07:59:48.281Z",
   "clanek": "apps/web/app/clanek/_articles/profil-vaclav-havel/index.md",
   "titulekClanku": "Do prezidentského úřadu přišel z disentu. Spory o moc se stranami vyhrával u Ústavního soudu",
   "texty": {

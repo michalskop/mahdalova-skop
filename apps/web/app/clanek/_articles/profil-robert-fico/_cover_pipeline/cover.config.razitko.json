@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-homepage.jpg",
-      "otisk": "26486248b7946e29",
+      "otisk": "bdb53bfbab360796",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-og.jpg",
-      "otisk": "d6f19385b5919cc0",
+      "otisk": "e697cdbc94832e4b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-square.jpg",
-      "otisk": "ec3de689033e4df1",
+      "otisk": "d3a8f7194145e9fa",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-instagram.jpg",
-      "otisk": "72dca05e8a095e5e",
+      "otisk": "52b6310ef932be34",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-story.jpg",
-      "otisk": "c963be17870e30e6",
+      "otisk": "e293ea0bf0620104",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
       },
@@ -67,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-robert-fico/images/cover-web.png",
-      "otisk": "e68b9ee25cc2462f",
+      "otisk": "1099a622531dcb29",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs": "99272b2d2a605042"
       },
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-robert-fico/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:50:48.046Z",
+  "vyrenderovano": "2026-12-17T07:34:00.177Z",
   "clanek": "apps/web/app/clanek/_articles/profil-robert-fico/index.md",
   "titulekClanku": "Po vraždě novináře musel z vlády odejít. Po návratu zrušil úřad, který dozoroval jeho obvinění",
   "texty": {

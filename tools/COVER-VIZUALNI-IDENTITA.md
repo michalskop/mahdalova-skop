@@ -306,8 +306,13 @@ Aktuální stav řady a **postup pro každý další portrét**. Sítotisk a por
 **Portrét = nová kresba od Kateřiny (`Downloads/<slug>-f5.png`, 1500 × 1200, průhledné pozadí, temeno ≈ y 315).**
 - Kresbu nikdy nepřekreslovat, nedokreslovat, nezrcadlit ani neořezávat. Ramena a tahy končí tam, kde je nakreslil
   zdroj – žádný podklad z buňky exportu, žádné šikmé ani svislé useknutí (Trump: „Neber mu ramena“).
-- Přiblížení sjednotit: šířka hlavy ≈ 420 px, `k = 420 / šířka hlavy`, **jen přiblížit** (1,00–1,18), kolem temene
-  a středu hlavy, takže vůči sítotisku sedí stejně → `Profily/f22/portret/<slug>-f5.png`.
+- **Velikost podle obličeje, ne podle šířky hlavy s vlasy** (Kateřina 17. 12. 2026; vlasy zkreslily Dolly a Jacksona):
+  temeno ke jménu (homepage y ≈ 285), obličej velký jako u sousedů a **ořez dole končí u uzlu kravaty** (smí se do něj
+  lehce zaříznout). Přibližuje se na úkor spodku a ramen, nikdy hlavy. Sousedé ve výpisu mají mít uzel kravaty
+  (u žen bradu) zhruba ve stejné výšce. Hodnoty `RUCNE` a `TEMENO` v `Profily/f22/skripty/f5.py`; výchozí je 420 / šířka hlavy.
+- Vždy z původního `<slug>-f5.png`, v jednom kroku, nikdy z dřívějšího výstupu nebo coveru.
+- Podklad, který končí hned pod límcem (Jackson, Zeman), nejde oddálit bez posunutí temene pod jméno → požádat
+  Kateřinu o kresbu s rameny a kravatou.
 - Nová kresba od Kateřiny = vyměnit jen portrét, sítotisk nechat; napasovat na polohu hlavy předchozí kresby.
 
 **Strana textu a zrcadlo.**
@@ -316,17 +321,18 @@ Aktuální stav řady a **postup pro každý další portrét**. Sítotisk a por
 - Když kompozice F2.2 dává kresbu vpravo, ale osobnost kouká doprava (Dolly Parton, Michelle Obama, Andrej Babiš),
   zrcadlí se **jen poloha**: kresba vlevo, štítek, jméno, titulek i logo vpravo a zarovnané doprava (`KRESBY_F22_ZRCADLO`,
   v configu coveru `zrcadlo: true`, `f22Vrstvy.sirka: 1620`, `f22Celek`). Kresba se nepřetáčí.
-- Zrcadlové covery mají **stejné měřítko a stejnou výšku jména jako ostatní** (homepage `a: 1`, `y: 0`, střed hlavy
-  x ≈ 609, jméno na výchozím y 130). Nikdy je nezmenšovat kvůli rohu pro štítek rubriky – Kateřina 13. 12. 2026:
-  „strašně malý hlavy“. Před nasazením je dát na arch vedle běžného profilu a porovnat velikost obličeje.
-- Zrcadlová hlavička přesahuje pod titulek, proto se sítotisk vykreslí na **širší plátno 1620 px** (stejný kód, jen
-  širší canvas) – tahy končí svými konci, nikdy se uměle nedotahují ani neusekávají. Prvních 1500 px musí být na pixel
-  stejných jako běžná vrstva.
+- Zrcadlové covery mají stejné měřítko i výšku jména jako ostatní: `f22Hlava: { x: 640, temeno: 285 }` (střed hlavy a temeno
+  na homepage 1500 × 1200, čtverec se odvodí). Nikdy je nezmenšovat kvůli rohu pro štítek rubriky. Stejným klíčem se
+  centruje kdokoli, komu by se rameno mačkalo na okraj (`x: 750`).
+- Rozhoduje pohled, a když jde zpříma, natočení hlavy a těla (Nečas, Rusnok → jméno vpravo).
+- **Nic se neusekává:** sítotisk i portrét jsou na společném plátně 2100 × 1200 (původní rám 1500 začíná na x = 300), aby tahy,
+  mřížky i ramena končily vlastními konci. V hlavičce článku posouvá obrázek `KRESBY_F22_POSUN` (% rámu), aby se tah
+  nezařízl o okraj.
 
 **Výstupy a nasazení.**
-- Web: `shared/profily/f22-v2/<slug>-f32.webp` (1200 × 960), zrcadlové `<slug>-f32-cela.webp` (1296 × 960);
-  přepínač `KRESBY_F22_F5` v `kresby.ts`. Covery: `tools/profil-cover.cjs` bere `sitotisk/<slug>-f32[-1620].png`
-  a `portret/<slug>-f5[-1620].png` automaticky, když existují.
+- Web: `shared/profily/f22-v2/<slug>-f32-2100.webp` (1680 × 960) u všech; změněný portrét = nové jméno souboru a úprava
+  `f22Kresba()` v `kresby.ts`. Covery: `tools/profil-cover.cjs` bere `sitotisk/<slug>-f32-2100.png`,
+  `portret/<slug>-f5-2100.png` a `people-f5.json` automaticky, když existují.
 - **Před nasazením vždy náhledy Kateřině** (arch všech profilů, pak covery po formátech) a nasadit až po „publikuj“.
   Covery na CDN pod novou verzí (`-vN+1`), URL do frontmatteru, build, push do `main`.
   **Push není nasazení:** build na Cloudflare může spadnout, i když lokálně prošel (6f94f83f, web zůstal 4 dny starý).
@@ -334,8 +340,8 @@ Aktuální stav řady a **postup pro každý další portrét**. Sítotisk a por
 - Soubory na Desktopu (`Profily/f22/…`) se nepřepisují – nová verze = nové jméno.
 
 **Další portrét krok za krokem:** (1) Kateřina dodá `<slug>-f5.png` a osobnost doplní do exportu F3.2;
-(2) `render32.cjs` → vrstva sítotisku; (3) přiblížení hlavy na ≈ 420 px → `portret/<slug>-f5.png`; (4) kontrola
-pohledu a strany textu (`KRESBY_F22`, případně zrcadlo s plátnem 1620 px); (5) arch náhledu Kateřině; (6) po
+(2) `render32.cjs` a `render32-2100.cjs` → vrstva sítotisku; (3) `f5.py <sítotisk> <art> <slug>` → portrét na plátně 2100,
+přiblížení podle obličeje a uzlu kravaty; (4) kontrola pohledu a strany textu (`KRESBY_F22`, případně zrcadlo); (5) arch náhledu Kateřině; (6) po
 schválení WebP na CDN, covery generátorem, nové verze do frontmatteru; (7) build, push na pokyn, úklid.
 
 ### 10.2b Starší motivy (do 12. 12. 2026, záložní kompozice bez F2.2)

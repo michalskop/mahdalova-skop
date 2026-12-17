@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-fiala/images/cover-homepage.jpg",
-      "otisk": "d3113169856bd81d",
+      "otisk": "79800fe0a96033b6",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-fiala/_cover_pipeline/cover.config.cjs": "ddf5533e23da181d"
       },
@@ -15,7 +15,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-fiala/images/cover-og.jpg",
-      "otisk": "8dd656cccae7860b",
+      "otisk": "b28e1632a7282ef1",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-fiala/_cover_pipeline/cover.config.cjs": "ddf5533e23da181d"
       },
@@ -28,7 +28,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-fiala/images/cover-square.jpg",
-      "otisk": "f42ad278199e0090",
+      "otisk": "b17583284e2dabff",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-fiala/_cover_pipeline/cover.config.cjs": "ddf5533e23da181d"
       },
@@ -41,7 +41,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-fiala/images/cover-instagram.jpg",
-      "otisk": "aad06fdba7bc9648",
+      "otisk": "9d597b802d8c8fec",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-fiala/_cover_pipeline/cover.config.cjs": "ddf5533e23da181d"
       },
@@ -54,7 +54,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-fiala/images/cover-story.jpg",
-      "otisk": "08049fb90e98504a",
+      "otisk": "276d67c42ead5dae",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-fiala/_cover_pipeline/cover.config.cjs": "ddf5533e23da181d"
       },
@@ -67,7 +67,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-petr-fiala/images/cover-web.png",
-      "otisk": "2882fff3b67b0629",
+      "otisk": "bc83cae28409a5bc",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-petr-fiala/_cover_pipeline/cover.config.cjs": "ddf5533e23da181d"
       },
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-petr-fiala/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:50:13.786Z",
+  "vyrenderovano": "2026-12-17T07:59:36.040Z",
   "clanek": "apps/web/app/clanek/_articles/profil-petr-fiala/index.md",
   "titulekClanku": "Porazil Babiše a vládl v době války a drahoty. Po čtyřech letech mu Babiš vládu zase vzal",
   "texty": {

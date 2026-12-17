@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-homepage.jpg",
-      "otisk": "7a60696dd3d58642",
+      "otisk": "85cfb5fd2e358a29",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
       },
@@ -17,7 +17,7 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-og.jpg",
-      "otisk": "f2fd631c1c443208",
+      "otisk": "2a38661f3723c75b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
       },
@@ -30,7 +30,7 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-square.jpg",
-      "otisk": "4e4ac347a017e54f",
+      "otisk": "2fd2c5de8b0853ea",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
       },
@@ -45,7 +45,7 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-instagram.jpg",
-      "otisk": "42a7702a92a777b2",
+      "otisk": "ddaab20dec483691",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
       },
@@ -58,7 +58,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-story.jpg",
-      "otisk": "f75a383611a958e4",
+      "otisk": "b69e8501df772e86",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
       },
@@ -71,7 +71,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-putin/images/cover-web.png",
-      "otisk": "1f1c0f58fa3e721a",
+      "otisk": "5c0b881c414dcc2d",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs": "65a3f9153f7d8604"
       },
@@ -84,7 +84,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-vladimir-putin/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:51:58.631Z",
+  "vyrenderovano": "2026-12-17T07:57:57.002Z",
   "clanek": "apps/web/app/clanek/_articles/profil-vladimir-putin/index.md",
   "titulekClanku": "Vládne Rusku od roku 1999. Ústavu si přepisoval a soupeře k volbám nepouštěl",
   "texty": {

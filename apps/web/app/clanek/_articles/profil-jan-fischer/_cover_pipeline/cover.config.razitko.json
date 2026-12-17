@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-jan-fischer/images/cover-homepage.jpg",
-      "otisk": "c22829f4a780ded7",
+      "otisk": "02ab53aebb03b8d4",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "16c3cd22f470b78d"
+        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "526645f92ef3c308"
       },
       "kontrola": {
         "chyby": [],
@@ -15,9 +15,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-jan-fischer/images/cover-og.jpg",
-      "otisk": "9d09d05bc37b7a07",
+      "otisk": "85126c94d8553109",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "16c3cd22f470b78d"
+        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "526645f92ef3c308"
       },
       "kontrola": {
         "chyby": [],
@@ -28,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-jan-fischer/images/cover-square.jpg",
-      "otisk": "6c8ec81218720854",
+      "otisk": "d0dda33530932238",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "16c3cd22f470b78d"
+        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "526645f92ef3c308"
       },
       "kontrola": {
         "chyby": [],
@@ -41,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-jan-fischer/images/cover-instagram.jpg",
-      "otisk": "c3610da0d9875c93",
+      "otisk": "40f3e575dfa1ac6a",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "16c3cd22f470b78d"
+        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "526645f92ef3c308"
       },
       "kontrola": {
         "chyby": [],
@@ -54,9 +54,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-jan-fischer/images/cover-story.jpg",
-      "otisk": "e978d454543c4f67",
+      "otisk": "291391b1a6ffc977",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "16c3cd22f470b78d"
+        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "526645f92ef3c308"
       },
       "kontrola": {
         "chyby": [],
@@ -67,9 +67,9 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-jan-fischer/images/cover-web.png",
-      "otisk": "40878e4b0cb74888",
+      "otisk": "5c1be309b1ba0b8c",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "16c3cd22f470b78d"
+        "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs": "526645f92ef3c308"
       },
       "kontrola": {
         "chyby": [],
@@ -80,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-jan-fischer/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:46:45.505Z",
+  "vyrenderovano": "2026-12-17T07:36:59.584Z",
   "clanek": "apps/web/app/clanek/_articles/profil-jan-fischer/index.md",
   "titulekClanku": "Premiérem se stal jako nestranný statistik, na kterém se shodli Topolánek s Paroubkem. Po odchodu z politiky radil Korejcům, kteří chtěli stavět Dukovany",
   "texty": {

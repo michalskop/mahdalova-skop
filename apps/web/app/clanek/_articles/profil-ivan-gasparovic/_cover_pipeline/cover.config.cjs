@@ -13,4 +13,6 @@ module.exports = kresba(__dirname, {
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/ivan-gasparovic.png',
   barva: 'karmin',
   zeme: 'Slovensko',
+  // Kateřina 17. 12. 2026: temeno až ke jménu, rameno i tahy celé
+  f22Hlava: { x: 780, temeno: 285 },
 });

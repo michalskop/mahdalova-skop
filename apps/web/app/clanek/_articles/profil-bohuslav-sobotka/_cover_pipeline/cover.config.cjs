@@ -13,4 +13,6 @@ module.exports = kresba(__dirname, {
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/bohuslav-sobotka.png',
   barva: 'cihlova',
   zeme: 'Česko',
+  // Kateřina 17. 12. 2026: posadit níž (zvednutá ramena), na střed
+  f22Hlava: { x: 750, temeno: 310 },
 });

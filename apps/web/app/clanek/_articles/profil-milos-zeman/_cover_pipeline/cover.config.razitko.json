@@ -2,24 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-homepage.jpg",
-      "otisk": "e9e208dba363f5c2",
+      "otisk": "081bc13c6eefdf03",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "c858dbb269fd3011"
+        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "a1c94c17df8d4376"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-og.jpg",
-      "otisk": "e06136525980308a",
+      "otisk": "170dcfa6d92e1903",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "c858dbb269fd3011"
+        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "a1c94c17df8d4376"
       },
       "kontrola": {
         "chyby": [],
@@ -30,24 +28,22 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-square.jpg",
-      "otisk": "37ed6bd1cc74852b",
+      "otisk": "ec09acf001d4510f",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "c858dbb269fd3011"
+        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "a1c94c17df8d4376"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-instagram.jpg",
-      "otisk": "56b7a229394ae8ab",
+      "otisk": "d5fa193a40adf365",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "c858dbb269fd3011"
+        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "a1c94c17df8d4376"
       },
       "kontrola": {
         "chyby": [],
@@ -58,9 +54,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-story.jpg",
-      "otisk": "b1cc694a5b91b1fc",
+      "otisk": "18f153f47afbcd2c",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "c858dbb269fd3011"
+        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "a1c94c17df8d4376"
       },
       "kontrola": {
         "chyby": [],
@@ -71,9 +67,9 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-web.png",
-      "otisk": "b72f8022d5b99150",
+      "otisk": "49f4cbbe36889368",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "c858dbb269fd3011"
+        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "a1c94c17df8d4376"
       },
       "kontrola": {
         "chyby": [],
@@ -84,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:49:16.248Z",
+  "vyrenderovano": "2026-12-17T07:58:36.452Z",
   "clanek": "apps/web/app/clanek/_articles/profil-milos-zeman/index.md",
   "titulekClanku": "Premiérem se stal díky dohodě s největším soupeřem. Jako prezident natahoval pravomoci až k hraně ústavy",
   "texty": {

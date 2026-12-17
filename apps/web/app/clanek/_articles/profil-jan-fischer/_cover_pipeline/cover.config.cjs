@@ -14,5 +14,7 @@ module.exports = kresba(__dirname, {
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/jan-fischer.png',
   barva: 'zelena',
   zeme: 'Česko',
+  // Kateřina 17. 12. 2026: jen vycentrovat, nezvětšovat
+  f22Hlava: { x: 750, temeno: 290 },
   uprava: { story: { S: 920, x: 160, y: 620 } }, // story: světlé sako by leželo pod logem – kresba menší a víc vpravo
 });

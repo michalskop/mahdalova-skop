@@ -2,24 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-homepage.jpg",
-      "otisk": "5de9628bff3ee34b",
+      "otisk": "bd685ae12a7a707f",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "c4e68c67970b3d81"
+        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "b39ea1506dbded2c"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-og.jpg",
-      "otisk": "123990c7f053377a",
+      "otisk": "ae55dbcae1afa77e",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "c4e68c67970b3d81"
+        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "b39ea1506dbded2c"
       },
       "kontrola": {
         "chyby": [],
@@ -30,24 +28,22 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-square.jpg",
-      "otisk": "ff2931a93b7b0b58",
+      "otisk": "43d0aecf500b8a31",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "c4e68c67970b3d81"
+        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "b39ea1506dbded2c"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "titulek: stín kolem písmen (leží na světlé části motivu)"
-        ],
+        "upravy": [],
         "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-instagram.jpg",
-      "otisk": "0376f142ace75175",
+      "otisk": "85f19615604009fb",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "c4e68c67970b3d81"
+        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "b39ea1506dbded2c"
       },
       "kontrola": {
         "chyby": [],
@@ -58,9 +54,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-story.jpg",
-      "otisk": "dd4b1266a572a371",
+      "otisk": "962513ea67e8c52a",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "c4e68c67970b3d81"
+        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "b39ea1506dbded2c"
       },
       "kontrola": {
         "chyby": [],
@@ -71,9 +67,9 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/profil-rudolf-schuster/images/cover-web.png",
-      "otisk": "377f26d342e83e76",
+      "otisk": "4de62d93de214b20",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "c4e68c67970b3d81"
+        "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs": "b39ea1506dbded2c"
       },
       "kontrola": {
         "chyby": [],
@@ -84,7 +80,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-rudolf-schuster/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-13T12:51:00.050Z",
+  "vyrenderovano": "2026-12-17T08:00:38.578Z",
   "clanek": "apps/web/app/clanek/_articles/profil-rudolf-schuster/index.md",
   "titulekClanku": "Do prezidentské volby šel s podporou vlády a porazil Mečiara. Jako prezident se pak s vládou rozešel",
   "texty": {

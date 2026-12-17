@@ -154,7 +154,7 @@ export const KRESBY_ROVNE: Record<string, number> = {
 // Sada F2.2 „Výrazný tah“ (Kateřina 13. 12. 2026): hotový obrázek sítotisk + ostrá kresba 1500 × 1200 (stejný jako na coverech),
 // WebP 1200 px na CDN shared/profily/f22-v2/<slug>.webp (v2: busty doplněné až dolů). Hodnota = strana TEXTU podle kompozice (kresba je na druhé straně).
 export const KRESBY_F22_BASE = process.env.NEXT_PUBLIC_KRESBY_F22_BASE ?? 'https://media.datatimes.org/shared/profily/f22-v2/';
-export const KRESBY_F22: Record<string, 'vlevo' | 'vpravo'> = { 'andrej-babis': 'vpravo', 'andrej-kiska': 'vpravo', 'barack-obama': 'vpravo', 'bohuslav-sobotka': 'vlevo', 'dolly-parton': 'vpravo', 'donald-trump': 'vpravo', 'eduard-heger': 'vlevo', 'friedrich-merz': 'vlevo', 'giorgia-meloni': 'vlevo', 'igor-matovic': 'vlevo', 'ivan-gasparovic': 'vpravo', 'ivana-tykac': 'vlevo', 'iveta-radicova': 'vlevo', 'jan-fischer': 'vlevo', 'jiri-paroubek': 'vlevo', 'jiri-rusnok': 'vlevo', 'josef-tosovsky': 'vlevo', 'jozef-moravcik': 'vpravo', 'kamala-harris': 'vlevo', 'karin-kneissl': 'vlevo', 'karol-nawrocki': 'vlevo', 'ludovit-odor': 'vlevo', 'michael-jackson': 'vlevo', 'michal-kovac': 'vlevo', 'michelle-obama': 'vpravo', 'mikulas-dzurinda': 'vpravo', 'milos-zeman': 'vlevo', 'mirek-topolanek': 'vpravo', 'nicusor-dan': 'vlevo', 'pavel-tykac': 'vlevo', 'peter-pellegrini': 'vlevo', 'peter-thiel': 'vlevo', 'petr-fiala': 'vpravo', 'petr-necas': 'vpravo', 'petr-pavel': 'vpravo', 'robert-fico': 'vlevo', 'rudolf-schuster': 'vlevo', 'stanislav-gross': 'vpravo', 'stephen-miller': 'vlevo', 'vaclav-havel': 'vlevo', 'vaclav-klaus': 'vlevo', 'vladimir-meciar': 'vlevo', 'vladimir-putin': 'vlevo', 'vladimir-spidla': 'vpravo', 'zuzana-caputova': 'vpravo' };
+export const KRESBY_F22: Record<string, 'vlevo' | 'vpravo'> = { 'andrej-babis': 'vpravo', 'andrej-kiska': 'vpravo', 'barack-obama': 'vpravo', 'bohuslav-sobotka': 'vlevo', 'dolly-parton': 'vpravo', 'donald-trump': 'vpravo', 'eduard-heger': 'vlevo', 'friedrich-merz': 'vlevo', 'giorgia-meloni': 'vlevo', 'igor-matovic': 'vlevo', 'ivan-gasparovic': 'vpravo', 'ivana-tykac': 'vlevo', 'iveta-radicova': 'vlevo', 'jan-fischer': 'vlevo', 'jiri-paroubek': 'vlevo', 'jiri-rusnok': 'vpravo', 'josef-tosovsky': 'vlevo', 'jozef-moravcik': 'vpravo', 'kamala-harris': 'vlevo', 'karin-kneissl': 'vlevo', 'karol-nawrocki': 'vlevo', 'ludovit-odor': 'vlevo', 'michael-jackson': 'vlevo', 'michal-kovac': 'vlevo', 'michelle-obama': 'vpravo', 'mikulas-dzurinda': 'vpravo', 'milos-zeman': 'vlevo', 'mirek-topolanek': 'vpravo', 'nicusor-dan': 'vlevo', 'pavel-tykac': 'vlevo', 'peter-pellegrini': 'vlevo', 'peter-thiel': 'vlevo', 'petr-fiala': 'vpravo', 'petr-necas': 'vpravo', 'petr-pavel': 'vpravo', 'robert-fico': 'vlevo', 'rudolf-schuster': 'vlevo', 'stanislav-gross': 'vpravo', 'stephen-miller': 'vlevo', 'vaclav-havel': 'vlevo', 'vaclav-klaus': 'vlevo', 'vladimir-meciar': 'vlevo', 'vladimir-putin': 'vlevo', 'vladimir-spidla': 'vpravo', 'zuzana-caputova': 'vpravo' };
 
 // opravené obrázky pod jiným jménem (CDN je neměnné): Jackson s krkem a límcem (Kateřina 13. 12. 2026);
 // vlastní barvy sítotisku (Kateřina 13. 12. 2026): Trump tahy baby růžové #ffb3c0; Gross vlevo zlatá #a47d03,
@@ -167,17 +167,21 @@ const KRESBY_F22_SOUBOR: Record<string, string> = { 'michael-jackson': 'michael-
 // kresba se nepřetáčí). Hodnota = soubor na CDN bez ořezu vpravo: sítotisk vykreslený kódem exportu na plátno 1620 px
 // (WebP 1296 × 960, prvních 1200 px = původní obrázek), tahy končí vlastními konci – ProfilHero ho nechá přesahovat pod titulek.
 // Kontrola směru pohledu všech 45 kreseb 13. 12. 2026: jednoznačně jen Dolly a Michelle Obama; Babiš (dívá se doprava) schválen Kateřinou týž den.
-const KRESBY_F22_ZRCADLO: Record<string, string> = { 'dolly-parton': 'dolly-parton-cela-v2', 'michelle-obama': 'michelle-obama-cela', 'andrej-babis': 'andrej-babis-cela' };
+const KRESBY_F22_ZRCADLO: Record<string, string> = { 'dolly-parton': 'dolly-parton-cela-v2', 'michelle-obama': 'michelle-obama-cela', 'andrej-babis': 'andrej-babis-cela', 'petr-necas': 'petr-necas', 'jiri-rusnok': 'jiri-rusnok' }; // Nečas a Rusnok: hlava i tělo míří doprava (Kateřina 17. 12. 2026)
+
+// Posun obrázku v hlavičce v % šířky rámu, aby se tahy na vnějším okraji neusekly (Kateřina 17. 12. 2026)
+const KRESBY_F22_POSUN: Record<string, number> = { 'andrej-kiska': 1.9, 'barack-obama': 9.4, 'bohuslav-sobotka': -3.9, 'donald-trump': 1.9, 'eduard-heger': -9.4, 'friedrich-merz': -3.6, 'giorgia-meloni': -7.5, 'igor-matovic': -2.0, 'ivan-gasparovic': 9.4, 'ivana-tykac': -3.6, 'iveta-radicova': -7.5, 'jan-fischer': -1.8, 'jiri-paroubek': -9.4, 'josef-tosovsky': -7.5, 'jozef-moravcik': 1.9, 'kamala-harris': -9.4, 'karin-kneissl': -3.5, 'karol-nawrocki': -7.5, 'ludovit-odor': -1.9, 'michael-jackson': -9.4, 'michal-kovac': -3.8, 'mikulas-dzurinda': 1.9, 'milos-zeman': -9.4, 'mirek-topolanek': 3.9, 'nicusor-dan': -7.5, 'pavel-tykac': -1.9, 'peter-pellegrini': -9.4, 'peter-thiel': -3.5, 'petr-fiala': 7.6, 'petr-necas': 20, 'petr-pavel': 9.4, 'robert-fico': -3.8, 'rudolf-schuster': -7.5, 'stanislav-gross': 1.9, 'stephen-miller': -9.4, 'vaclav-havel': -3.8, 'vaclav-klaus': -7.5, 'vladimir-meciar': -2.0, 'vladimir-putin': -9.4, 'vladimir-spidla': 3.6, 'zuzana-caputova': 7.6 };
 
 /** Obrázek F2.2 ke kresbě profilu (jméno bez -vN), nebo undefined. slug = jméno souboru na CDN. */
 const KRESBY_F22_F5 = true;
-export function f22Kresba(k: Kresba): { slug: string; text: 'vlevo' | 'vpravo'; zrcadlo?: string } | undefined {
+export function f22Kresba(k: Kresba): { slug: string; text: 'vlevo' | 'vpravo'; zrcadlo?: string; posun: number } | undefined {
   const slug = k.kresba.replace(/-v\d+$/, '');
   // sada F3.2 (Kateřina 13. 12. 2026): sítotisk z exportu DataTimes-F32.html beze změny (pastelové tahy s průhledností,
   // dominantní barva na silnější mřížce) + nové portréty f5 se sjednoceným přiblížením: <slug>-f32.webp, u zrcadlových
-  // <slug>-f32-cela.webp (plátno 1620 px). KRESBY_F22_SOUBOR a hodnoty KRESBY_F22_ZRCADLO = předchozí soubory pro návrat.
+  // Od 17. 12. 2026 <slug>-f32-2100.webp u všech: plátno 2100 × 1200 (WebP 1680 × 960), původní rám 1500 začíná na x = 300,
+  // takže tahy, mřížky ani ramena nejsou useknuté. KRESBY_F22_SOUBOR a hodnoty KRESBY_F22_ZRCADLO = předchozí soubory pro návrat.
   if (!KRESBY_F22[slug]) return undefined;
-  return { slug: KRESBY_F22_F5 ? `${slug}-f32` : (KRESBY_F22_SOUBOR[slug] ?? slug), text: KRESBY_F22[slug], zrcadlo: KRESBY_F22_ZRCADLO[slug] && (KRESBY_F22_F5 ? `${slug}-f32-cela` : KRESBY_F22_ZRCADLO[slug]) };
+  return { posun: KRESBY_F22_POSUN[slug] ?? 0, slug: KRESBY_F22_F5 ? `${slug}-f32-2100` : (KRESBY_F22_SOUBOR[slug] ?? slug), text: KRESBY_F22[slug], zrcadlo: KRESBY_F22_ZRCADLO[slug] && (KRESBY_F22_F5 ? `${slug}-f32-2100` : KRESBY_F22_ZRCADLO[slug]) };
 }
 
 /** Kresba s rovným ořezem ke kresbě profilu (jméno bez -vN), nebo undefined. */
