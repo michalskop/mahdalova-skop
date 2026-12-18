@@ -1,5 +1,5 @@
 {
- "_source": "Poslanecká sněmovna, tisk 235/0 a 235/2 (vyměřovací základ × 13,5 %); stav k 29. 10. 2026",
+ "_source": "Poslanecká sněmovna, tisk 235/0 a 235/2 (vyměřovací základ × 13,5 %); zákon schválen 4. 11. a 26. 11. 2026, prezident podepsal 7. 12. 2026",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
  "description": "Měsíční platba státu za státního pojištěnce",
  "width": 450,
@@ -52,9 +52,9 @@
     "zdroj": "vládní návrh"
    },
    {
-    "rok": "2027 (návrh výboru)",
+    "rok": "2027 (schváleno)",
     "platba": 2368,
-    "zdroj": "doporučení výboru"
+    "zdroj": "schváleno"
    }
   ]
  },
@@ -88,7 +88,7 @@
       "domain": [
        "platné",
        "vládní návrh",
-       "doporučení výboru"
+       "schváleno"
       ],
       "range": [
        "#bcbcb0",
@@ -143,7 +143,7 @@
   }
  },
  "title": {
-  "text": "Stát platí za státního pojištěnce 2 188 Kč měsíčně  od 2027 chce vláda 2 479 Kč",
+  "text": "Stát platí za státního pojištěnce 2 188 Kč měsíčně, od 2027 to bude 2 368 Kč (vláda chtěla 2 479)",
   "subtitle": "Měsíční platba státu za osobu (13,5 % z vyměřovacího základu), hodnoty na konci roku"
  }
 }

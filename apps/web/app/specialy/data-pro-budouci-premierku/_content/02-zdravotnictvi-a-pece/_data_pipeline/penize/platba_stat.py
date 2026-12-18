@@ -63,9 +63,9 @@ def main():
             pozdni[rok] = r['mesicne']
     values = [{'rok': k, 'platba': v, 'zdroj': 'platné'} for k, v in sorted(pozdni.items())]
     values.append({'rok': '2027 (vládní návrh)', 'platba': out['vladni_navrh_mesicne_2027'], 'zdroj': 'vládní návrh'})
-    values.append({'rok': '2027 (návrh výboru)', 'platba': out['pozmenovaci_navrh_mesicne_2027'], 'zdroj': 'doporučení výboru'})
+    values.append({'rok': '2027 (schváleno)', 'platba': out['pozmenovaci_navrh_mesicne_2027'], 'zdroj': 'schváleno'})
     graf = {
-        '_source': 'Poslanecká sněmovna, tisk 235/0 a 235/2 (vyměřovací základ × 13,5 %); stav k 29. 10. 2026',
+        '_source': 'Poslanecká sněmovna, tisk 235/0 a 235/2 (vyměřovací základ × 13,5 %); zákon schválen 4. 11. a 26. 11. 2026, prezident podepsal 7. 12. 2026',
         '$schema': 'https://vega.github.io/schema/vega-lite/v5.json',
         'description': 'Měsíční platba státu za státního pojištěnce',
         'width': 450, 'height': 260, 'background': '#fdfbf7',
@@ -76,7 +76,7 @@ def main():
              'encoding': {'x': {'field': 'rok', 'type': 'nominal', 'title': None, 'sort': None, 'axis': {'labelAngle': -30}},
                           'y': {'field': 'platba', 'type': 'quantitative', 'title': 'Měsíční platba za osobu, Kč'},
                           'color': {'field': 'zdroj', 'type': 'nominal', 'legend': None,
-                                    'scale': {'domain': ['platné', 'vládní návrh', 'doporučení výboru'], 'range': ['#bcbcb0', '#de1743', '#6267a3']}}}},
+                                    'scale': {'domain': ['platné', 'vládní návrh', 'schváleno'], 'range': ['#bcbcb0', '#de1743', '#6267a3']}}}},
             {'mark': {'type': 'text', 'dy': -6, 'fontSize': 10, 'color': '#272a59'},
              'encoding': {'x': {'field': 'rok', 'type': 'nominal', 'sort': None},
                           'y': {'field': 'platba', 'type': 'quantitative'},
@@ -86,7 +86,7 @@ def main():
                    'title': {'font': 'Roboto Slab', 'fontWeight': 'bold', 'fontSize': 13, 'anchor': 'start', 'color': '#272a59',
                              'subtitleFont': 'Work Sans', 'subtitleFontSize': 10, 'subtitleColor': '#6267a3'},
                    'axis': {'titleColor': '#6267a3'}},
-        'title': {'text': f'Stát platí za státního pojištěnce {pozdni["2026"]:,} Kč měsíčně, od 2027 chce vláda {out["vladni_navrh_mesicne_2027"]:,} Kč'.replace(',', ' '),
+        'title': {'text': f'Stát platí za státního pojištěnce {pozdni["2026"]:,} Kč měsíčně, od 2027 to bude {out["pozmenovaci_navrh_mesicne_2027"]:,} Kč (vláda chtěla {out["vladni_navrh_mesicne_2027"]:,})'.replace(',', ' '),
                   'subtitle': 'Měsíční platba státu za osobu (13,5 % z vyměřovacího základu), hodnoty na konci roku'},
     }
     with open(os.path.join(a.grafy, 'CHART_PLATBA_STAT.json'), 'w', encoding='utf-8') as f:
