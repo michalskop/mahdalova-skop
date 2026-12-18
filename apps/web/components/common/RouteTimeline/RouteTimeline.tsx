@@ -6,7 +6,7 @@
  * Alternative to the classic Timeline: cards alternate left / right, a thin
  * scroll-driven line (ScrollRoute) winds freely between them and runs through
  * a donut logo next to each card's title. Logos are grey until the line
- * reaches them, then light up and turn once; every logo also turns 360° on
+ * reaches them, then light up for the rest of the visit and turn once; every logo also turns 360° on
  * hover. Optionally (`lightUpCards`, off by default) the cards do the same:
  * their content waits dimmed and grey and lights up together with its logo.
  * A choice per use – it suits the KVIFF special, not /o-nas. The line ends in a final donut that does the same.
@@ -91,6 +91,9 @@ export default function RouteTimeline({
 }: RouteTimelineProps) {
   const sectionRef = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(-1);
+  // Furthest stop reached during this visit: what is lit stays lit when the
+  // reader scrolls back up (until the page is reloaded).
+  const [furthest, setFurthest] = useState(-1);
   const [arrived, setArrived] = useState(0);
   // Turns made by the arriving line, per stop.
   const [turns, setTurns] = useState<number[]>(() => items.map(() => 0));
@@ -202,6 +205,7 @@ export default function RouteTimeline({
     const previous = reachedRef.current;
     reachedRef.current = index;
     setActive(Math.max(0, index));
+    setFurthest((previousFurthest) => Math.max(previousFurthest, index, 0));
     // Every stop the line has just drawn itself into turns once.
     if (drawn && index > previous) {
       setTurns((counts) => counts.map((count, i) => (i > previous && i <= index ? count + 1 : count)));
@@ -242,7 +246,7 @@ export default function RouteTimeline({
       {items.map((item, index) => (
         <SpinningLogo
           key={item.id}
-          lit={index <= active}
+          lit={index <= furthest}
           spinSignal={turns[index]}
           duration={1600}
           className={`${styles.stop} ${index === active ? styles.stopActive : ''}`}
@@ -270,7 +274,7 @@ export default function RouteTimeline({
           data-route-card={index}
           data-side={item.side}
           className={`${styles.milestone} ${styles[item.side]} ${
-            index <= active ? styles.milestoneReached : ''
+            index <= furthest ? styles.milestoneReached : ''
           }`}
           style={{ '--milestone-y': `${layout.centers[index]}px` } as CSSProperties}
         >
