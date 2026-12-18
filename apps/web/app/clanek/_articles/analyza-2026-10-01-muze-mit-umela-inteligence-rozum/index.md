@@ -1,5 +1,5 @@
 ---
-title: "Šance, že AI má vědomí, prý roste. Číslo ale víc vypovídá o výchozím předpokladu než o strojích"
+title: "Může mít umělá inteligence vědomí? Nikdo to zatím neumí spolehlivě změřit"
 date: "2026-10-01"
 time: "17:55"
 author: "Kateřina Mahdalová"

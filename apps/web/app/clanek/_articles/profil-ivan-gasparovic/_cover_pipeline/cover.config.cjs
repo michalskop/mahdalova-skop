@@ -6,11 +6,13 @@
 const path = require('path');
 const { kresba } = require(path.join(__dirname, '..', '..', '..', '..', '..', '..', '..', 'tools', 'profil-cover.cjs'));
 
-const STRANA = 'vlevo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se doleva nebo přímo) | 'vpravo' (kresba vlevo)
+const STRANA = 'vpravo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se doleva nebo přímo) | 'vpravo' (kresba vlevo)
 
 module.exports = kresba(__dirname, {
   strana: STRANA,
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/ivan-gasparovic.png',
   barva: 'karmin',
   zeme: 'Slovensko',
+  // Kateřina 17. 12. 2026: temeno až ke jménu, rameno i tahy celé
+  f22Hlava: { x: 780, temeno: 285 },
 });

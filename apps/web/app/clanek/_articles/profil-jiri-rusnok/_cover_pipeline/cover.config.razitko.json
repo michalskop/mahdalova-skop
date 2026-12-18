@@ -2,80 +2,94 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-homepage.jpg",
-      "otisk": "525b4f51065b1b41",
+      "otisk": "9d2d243788f36dbb",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
+        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "3ec289212e031993"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [],
+        "upozorneni": [
+          "štítek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje",
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-og.jpg",
-      "otisk": "079edd50d39da3cf",
+      "otisk": "8ae5ad4a6c2ca604",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
+        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "3ec289212e031993"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-square.jpg",
-      "otisk": "ccdac613fd8c4644",
+      "otisk": "997362c8f5583b2b",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
+        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "3ec289212e031993"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-instagram.jpg",
-      "otisk": "8f47453de9b1eba9",
+      "otisk": "e159215efc56a225",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
+        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "3ec289212e031993"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-story.jpg",
-      "otisk": "9bd4fae88710d903",
+      "otisk": "3bbde1dd36a15a1c",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "2b8bf80669f3c013"
+        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "3ec289212e031993"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "podtitulek: podklad pod textem (leží na světlé části motivu)"
-        ],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jiri-rusnok/images/cover-web.png",
+      "otisk": "06d1ee8af6bfc690",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs": "3ec289212e031993"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-jiri-rusnok/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-06T00:59:15.187Z",
+  "vyrenderovano": "2026-12-17T07:59:12.654Z",
   "clanek": "apps/web/app/clanek/_articles/profil-jiri-rusnok/index.md",
-  "titulekClanku": "Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vládnout. Jako guvernér pak zvedl sazby na 7 %",
+  "titulekClanku": "Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vládnout. Jako guvernér pak zvedal úroky proti nejvyšší inflaci od devadesátých let",
   "texty": {
-    "stitek": "Profily • Česko",
+    "stitek": "Profil • Česko",
     "nadtitulek": "",
     "titulek": "Jiří Rusnok",
-    "podtitulek": "Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vládnout. Jako guvernér pak zvedl sazby na 7 %"
+    "podtitulek": "Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vládnout. Jako guvernér pak zvedal úroky proti nejvyšší inflaci od devadesátých let"
   }
 }

@@ -11,6 +11,11 @@ const STRANA = 'vpravo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se d
 module.exports = kresba(__dirname, {
   strana: STRANA,
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/petr-necas.png',
+  // neutrální busta při projevu s celými rameny (Downloads „Grafitová busta Petra Nečase při projevu“, 5. 12. 2026), ne zamračená
+  kresbaRovna: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/rovny-orez-v2/petr-necas-v2.png',
   barva: 'navy2',
   zeme: 'Česko',
+  // Kateřina 17. 12. 2026: hlava i tělo míří doprava → jméno vpravo, kresba se nepřetáčí
+  zrcadlo: true,
+  f22Hlava: { x: 640, temeno: 285 },
 });

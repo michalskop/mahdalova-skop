@@ -2,22 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-homepage.jpg",
-      "otisk": "4141248386da64ee",
+      "otisk": "c7da72a46d34480f",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 12 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
         ],
-        "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-og.jpg",
-      "otisk": "3f0330769cd49ceb",
+      "otisk": "e6443c3a4535a0fb",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
@@ -25,25 +25,27 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-square.jpg",
-      "otisk": "e974071740bbbdd1",
+      "otisk": "fabc9c98cfaab698",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-instagram.jpg",
-      "otisk": "700baac78ed967fe",
+      "otisk": "8d8d38ce58b83bd7",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
@@ -51,12 +53,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-story.jpg",
-      "otisk": "5437e93266bad1f8",
+      "otisk": "3e841c9834282459",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
       },
@@ -64,16 +66,29 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-josef-tosovsky/images/cover-web.png",
+      "otisk": "0c781d0ad6b32256",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs": "2a9f4b9819ffa867"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-josef-tosovsky/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-06T00:56:14.402Z",
+  "vyrenderovano": "2026-12-17T08:01:37.785Z",
   "clanek": "apps/web/app/clanek/_articles/profil-josef-tosovsky/index.md",
   "titulekClanku": "Jako premiér dokončil prodej IPB japonské Nomuře. Jeho centrální banka pak tutéž banku poslala do nucené správy",
   "texty": {
-    "stitek": "Profily • Česko",
+    "stitek": "Profil • Česko",
     "nadtitulek": "",
     "titulek": "Josef Tošovský",
     "podtitulek": "Jako premiér dokončil prodej IPB japonské Nomuře. Jeho centrální banka pak tutéž banku poslala do nucené správy"

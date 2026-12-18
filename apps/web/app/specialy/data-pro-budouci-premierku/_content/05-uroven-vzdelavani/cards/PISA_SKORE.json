@@ -3,9 +3,9 @@
   "number": "27",
   "unit": "%",
   "perUnit": "",
-  "label": "Patnáctiletých nezvládá základ čtení",
-  "sublabel": "Patnáctiletých nezvládá základ čtení",
-  "context": "V šetření PISA 2025 nezvládlo základní úroveň čtení 27 % českých patnáctiletých, před třemi lety to bylo 21 %. Průměr zemí OECD je 31 %. Co propad způsobilo, z dat nevyplývá.",
+  "label": "Zhruba každý čtvrtý patnáctiletý nezvládá základ čtení",
+  "sublabel": "Zhruba každý čtvrtý patnáctiletý nezvládá základ čtení",
+  "context": "V testu PISA 2025 nezvládlo základní úroveň čtení 27 % českých patnáctiletých, před třemi lety to bylo 21 %, tedy zhruba každý pátý. Průměr zemí OECD je 31 %. Co propad způsobilo, z dat nevyplývá.",
   "source": "OECD PISA 2025, ČŠI",
   "accent": "#de1743"
 }

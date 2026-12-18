@@ -2,20 +2,24 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-ludovit-odor/images/cover-homepage.jpg",
-      "otisk": "703fc6416c9a11bc",
+      "otisk": "65959485affe5f17",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs": "f89970bba7342fe2"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [],
-        "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "upozorneni": [
+          "motiv zabírá 3 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        ],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-ludovit-odor/images/cover-og.jpg",
-      "otisk": "616f75deb1f389e0",
+      "otisk": "e03f2d7c30314bf6",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs": "f89970bba7342fe2"
       },
@@ -23,25 +27,27 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-ludovit-odor/images/cover-square.jpg",
-      "otisk": "645938bf34c8cf8f",
+      "otisk": "ed5334c351a4ac4b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs": "f89970bba7342fe2"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-ludovit-odor/images/cover-instagram.jpg",
-      "otisk": "b44335a1603ec3cd",
+      "otisk": "7a23979638cf983e",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs": "f89970bba7342fe2"
       },
@@ -49,12 +55,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-ludovit-odor/images/cover-story.jpg",
-      "otisk": "660fdc6946e3c9e9",
+      "otisk": "37f72bd8dcb13006",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs": "f89970bba7342fe2"
       },
@@ -62,16 +68,29 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ludovit-odor/images/cover-web.png",
+      "otisk": "fddd1759cab2a933",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs": "f89970bba7342fe2"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-ludovit-odor/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T12:42:04.905Z",
+  "vyrenderovano": "2026-12-17T08:00:25.702Z",
   "clanek": "apps/web/app/clanek/_articles/profil-ludovit-odor/index.md",
   "titulekClanku": "Jeho úřednické vládě poslanci nedali důvěru. O rok později dostal v eurovolbách nejvíc kroužků ze všech kandidátů",
   "texty": {
-    "stitek": "Profily • Slovensko",
+    "stitek": "Profil • Slovensko",
     "nadtitulek": "",
     "titulek": "Ľudovít Ódor",
     "podtitulek": "Jeho úřednické vládě poslanci nedali důvěru. O rok později dostal v eurovolbách nejvíc kroužků ze všech kandidátů"

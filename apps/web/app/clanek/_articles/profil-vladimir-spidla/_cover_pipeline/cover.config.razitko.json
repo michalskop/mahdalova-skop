@@ -2,22 +2,20 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-homepage.jpg",
-      "otisk": "ea925e1f06297037",
+      "otisk": "b5caa50327c20a0a",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 10 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
-        ],
+        "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-og.jpg",
-      "otisk": "7eb0ac80113b5797",
+      "otisk": "1f57edad06968380",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
       },
@@ -25,25 +23,27 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-square.jpg",
-      "otisk": "c5f510073e4e9c78",
+      "otisk": "800193f625b7c395",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-instagram.jpg",
-      "otisk": "4d7bc476b7f842f0",
+      "otisk": "6a380efcf75ce11b",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
       },
@@ -51,12 +51,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-story.jpg",
-      "otisk": "51cfb332467d868a",
+      "otisk": "31e03b19d576c5f4",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
       },
@@ -64,16 +64,29 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vladimir-spidla/images/cover-web.png",
+      "otisk": "816fb85c940784ab",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs": "774d8bd822f7ed77"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-vladimir-spidla/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-06T01:00:22.471Z",
+  "vyrenderovano": "2026-12-17T07:58:49.654Z",
   "clanek": "apps/web/app/clanek/_articles/profil-vladimir-spidla/index.md",
   "titulekClanku": "Vládl s většinou jediného hlasu a dovedl Česko do Evropské unie. Když se sociální demokraté spojili s komunisty, začal zakládat novou stranu",
   "texty": {
-    "stitek": "Profily • Česko",
+    "stitek": "Profil • Česko",
     "nadtitulek": "",
     "titulek": "Vladimír Špidla",
     "podtitulek": "Vládl s většinou jediného hlasu a dovedl Česko do Evropské unie. Když se sociální demokraté spojili s komunisty, začal zakládat novou stranu"

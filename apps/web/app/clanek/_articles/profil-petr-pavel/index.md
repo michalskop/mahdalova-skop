@@ -1,19 +1,19 @@
 ---
-title: "Babiše porazil o 959 tisíc hlasů. Pět jeho vet Sněmovna přehlasovala, ministra mu ale vnutit nedokázala"
+title: "V prezidentské volbě porazil Babiše. Sněmovna mu přehlasovává veta, ministra mu ale vnutit nedokázala"
 coverTitulek: "Petr Pavel"
-coverPodtitulek: "Babiše porazil o 959 tisíc hlasů. Pět jeho vet Sněmovna přehlasovala, ministra mu ale vnutit nedokázala"
+coverPodtitulek: "V prezidentské volbě porazil Babiše. Sněmovna mu přehlasovává veta, ministra mu ale vnutit nedokázala"
 date: "2026-11-18"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Bývalý člen KSČ a frekventant školy komunistické vojenské rozvědky se v roce 2023 stal prezidentem s 58,32 % hlasů. Do poloviny listopadu 2026 vetoval pět zákonů a Sněmovna všechna veta přehlasovala. Prosadil se tam, kde poslední slovo nemá nikdo jiný: u jmenování ministrů."
 filter: ["kontext"]
 tags: ["profily", "Petr Pavel", "Česko", "prezident", "veto", "Andrej Babiš", "Filip Turek", "Petr Macinka", "KSČ", "Ústavní soud"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-story.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-homepage-v9.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-homepage-v9.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-og-v9.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-square-v9.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-instagram-v9.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/profil-petr-pavel/cover-story-v9.jpg"
 ---
 
 Sněmovna 14. října 2026 přehlasovala dvě veta prezidenta Petra Pavla najednou. Koalice ANO, SPD a Motoristů znovu schválila zákon o státních zaměstnancích, který usnadňuje výměnu úředníků, a s ním novelu, která prezidentovi bere pravomoc pověřovat a odvolávat vedoucí stálých misí u mezinárodních organizací. Pro bylo [104 poslanců, potřeba bylo 101](https://www.e15.cz/domaci/politika/propousteni-uredniku-bude-jednodussi-poslanci-prehlasovali-prezidentovo-veto-1436557). Pavel změnu své pravomoci [označil za „zjevně protiústavní“](https://tn.nova.cz/zpravodajstvi/clanek/659028-snemovna-prehlasovala-pavlova-veta-a-omezila-mu-pravomoci). Předseda Senátu Miloš Vystrčil (ODS) o čtyři dny později oznámil, že senátoři [připraví stížnost k Ústavnímu soudu](https://www.ceskatelevize.cz/clanek/domaci/senatori-pripravi-stiznost-na-sluzebni-zakon-k-ustavnimu-soudu-rekl-vystrcil-378754). V pátek 23. října pak 38 senátorů a přes 50 opozičních poslanců [navrhlo Ústavnímu soudu](https://www.seznamzpravy.cz/clanek/318853) zrušit tu část zákona, která prezidentovi bere pravomoc vůči vedoucím stálých misí.

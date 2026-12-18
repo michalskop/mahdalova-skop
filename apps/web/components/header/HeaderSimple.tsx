@@ -29,6 +29,8 @@ const specialsLinks = [
   { href: '/specialy/komunalni-a-senatni-volby-2026', label: 'Komunální a senátní volby 2026' },
   { href: '/specialy/data-pro-budouci-premierku', label: 'Data pro budoucí premiérku' },
   { href: '/specialy/svobodna-media', label: 'Svobodná média' },
+  // řada Profily pod Svobodnými médii, před Karlovými Vary (Kateřina 13. 12. 2026)
+  { href: '/specialy/profily', label: 'Profily' },
   { href: '/specialy/kviff', label: 'Festival Karlovy Vary v datech' },
   { href: '/specialy/investigace', label: 'M & Š investigace' },
   { href: '/specialy/klima', label: 'Data o klimatu' },

@@ -88,6 +88,8 @@ interface ArticleProps {
   textColor?: string;       // Optional text color
   withContainer?: boolean;  // Optional flag to control Container wrapper
   withSupportBanner?: boolean; // Full-width donate strip below the article (default true)
+  readingMinutes?: number; // NÁHLED facelift: doba čtení v byline
+  leadBig?: boolean; // NÁHLED facelift: první odstavec větším písmem (ČT Art)
   hideTitle?: boolean; // H1 už je v hero hlavičce nad článkem (řada Profily – ProfilHero); title zůstává pro sdílení
 }
 
@@ -105,7 +107,9 @@ export function ArticleRenderer({
   textColor,
   withContainer = true,  // Default to true for backward compatibility
   withSupportBanner = true,
-  hideTitle = false
+  hideTitle = false,
+  readingMinutes,
+  leadBig = false
 }: ArticleProps) {
 
   const theme = useMantineTheme();
@@ -322,7 +326,7 @@ export function ArticleRenderer({
     ),
     
     p: ({ children }) => (
-      <Text component="div" mb="md" size="lg" fz={ARTICLE_BODY_FONT_SIZE} c={textColor}>
+      <Text component="div" className="md-p" mb="md" size="lg" fz={ARTICLE_BODY_FONT_SIZE} c={textColor}>
         {children}
       </Text>
     ),
@@ -529,7 +533,7 @@ export function ArticleRenderer({
       shadow="0"
       p="md"
       pt="xl"
-      className='markdown-content'
+      className={leadBig ? 'markdown-content article-lead-big' : 'markdown-content'}
       c="brandNavy.9"
       styles={{
         root: {
@@ -565,6 +569,7 @@ export function ArticleRenderer({
             date={date}
             shareUrl={shareUrl ?? ''}
             shareTitle={title ?? ''}
+            readingMinutes={readingMinutes}
           />
         ) : date ? (
           <>

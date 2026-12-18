@@ -13,4 +13,7 @@ module.exports = kresba(__dirname, {
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/stanislav-gross.png',
   barva: 'oranzova',
   zeme: 'Česko',
+  // vlastní barvy sítotisku (Kateřina 13. 12. 2026): vlevo nad hlavou zlatá #a47d03, vpravo oranžová #fda668,
+  // jemná horní mřížka nugátová #a87d58 posunutá doprava a dolů
+  f22Vrstvy: { sitotisk: 'stanislav-gross-barvy-siroky' },
 });

@@ -14,5 +14,7 @@ module.exports = kresba(__dirname, {
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/michael-jackson-v4.png',
   barva: 'losos',
   zeme: 'USA',
+  // Kateřina 17. 12. 2026: přiblížit a posunout, temeno až ke jménu
+  f22Hlava: { x: 720, temeno: 285 },
   uprava: { story: { S: 1000, x: 40, y: 660 }, homepage: { S: 1000, x: 580, y: 260 } }, // story: hlava níž pod podtitulek; homepage: vlasy mimo roh štítku rubriky
 });

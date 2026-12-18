@@ -1,19 +1,19 @@
 ---
-title: "Porazil Babiše o necelý bod. Po čtyřech letech vlády s ním prohrál o víc než jedenáct"
+title: "Porazil Babiše a vládl v době války a drahoty. Po čtyřech letech mu Babiš vládu zase vzal"
 coverTitulek: "Petr Fiala"
-coverPodtitulek: "Porazil Babiše o necelý bod. Po čtyřech letech vlády s ním prohrál o víc než jedenáct"
+coverPodtitulek: "Porazil Babiše a vládl v době války a drahoty. Po čtyřech letech mu Babiš vládu zase vzal"
 date: "2026-07-13"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Petr Fiala dovedl ODS ze 7,7 % v roce 2013 do čela vlády. Jeho kabinet vládl v době války na Ukrajině a inflace přes 14 %, odvolal vicepremiéra Bartoše a čelil bitcoinové kauze ministerstva spravedlnosti. Po prohraných volbách 2025 skončil v čele ODS a zůstal řadovým poslancem."
 filter: ["kontext"]
 tags: ["profily", "Petr Fiala", "Česko", "ODS", "SPOLU", "Andrej Babiš", "vláda", "bitcoinová kauza", "Ukrajina", "premiéři"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-homepage.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-homepage.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-square.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-instagram.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-story.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-homepage-v9.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-homepage-v9.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-og-v9.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-square-v9.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-instagram-v9.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/07/profil-petr-fiala/cover-story-v9.jpg"
 ---
 
 Petr Fiala je od ledna 2026 členem sněmovního [výboru pro vědu, vzdělávání, mládež a sport](https://www.psp.cz/sqw/detail.sqw?id=6074&o=10) a jeho podvýboru pro vědu a vysoké školy. Do 15. prosince 2025 byl předsedou vlády. Dnes je řadovým poslancem ODS a na sociálních sítích se trefuje do svého nástupce Andreje Babiše. „Profesor Nutella zdraví soudruha Bureše do Průhonic,“ napsal na jaře 2026. Podle [Novinek](https://www.novinky.cz/clanek/domaci-fiala-radi-na-sitich-a-chce-to-i-po-zbytku-ods-podle-odborniku-spis-skodi-40575212) tím narážel na Babišovu minulost spojovanou se StB a na vlastní přešlap s cenou Nutelly.

@@ -2,80 +2,89 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-homepage.jpg",
-      "otisk": "0d8be6c9627c0ad5",
+      "otisk": "636a0d95090e3e75",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "9ff17af157188df4"
+        "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 13 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
-        ],
+        "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-og.jpg",
-      "otisk": "6edd1915e1641573",
+      "otisk": "213660bd27b19e19",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "9ff17af157188df4"
+        "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-square.jpg",
-      "otisk": "05623acf32d87ec0",
+      "otisk": "6ce3f1e133b7b49d",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "9ff17af157188df4"
+        "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-instagram.jpg",
-      "otisk": "a785d08d8f1a1828",
+      "otisk": "cb3e9efdec8a8711",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "9ff17af157188df4"
+        "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-story.jpg",
-      "otisk": "9c14d7581dfe31fe",
+      "otisk": "3aa155118649d20d",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "9ff17af157188df4"
+        "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [
-          "podtitulek: podklad pod textem (leží na světlé části motivu)"
-        ],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-zuzana-caputova/images/cover-web.png",
+      "otisk": "2c3aac1c3d81cb0c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs": "35ee34de269e1b77"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-zuzana-caputova/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-06T01:25:12.915Z",
+  "vyrenderovano": "2026-12-17T07:35:01.619Z",
   "clanek": "apps/web/app/clanek/_articles/profil-zuzana-caputova/index.md",
   "titulekClanku": "Jako první slovenská prezidentka brzdila Fica přes Ústavní soud. Zrušení speciální prokuratury ale nezastavila",
   "texty": {
-    "stitek": "Profily • Slovensko",
+    "stitek": "Profil • Slovensko",
     "nadtitulek": "",
     "titulek": "Zuzana Čaputová",
     "podtitulek": "Jako první slovenská prezidentka brzdila Fica přes Ústavní soud. Zrušení speciální prokuratury ale nezastavila"

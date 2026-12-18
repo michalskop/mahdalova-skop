@@ -2,78 +2,91 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-meciar/images/cover-homepage.jpg",
-      "otisk": "8763d27fbf18170f",
+      "otisk": "c860adc2956ea8a7",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "ace6589ca9ce6cee"
+        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "31dd5ffdd29aef11"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 10 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
         ],
-        "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-meciar/images/cover-og.jpg",
-      "otisk": "cc9fc68dc0b3eca5",
+      "otisk": "ec197014cf637e45",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "ace6589ca9ce6cee"
+        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "31dd5ffdd29aef11"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-meciar/images/cover-square.jpg",
-      "otisk": "6be13e5e85c6b5eb",
+      "otisk": "bdfd621c8f14c17a",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "ace6589ca9ce6cee"
+        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "31dd5ffdd29aef11"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-meciar/images/cover-instagram.jpg",
-      "otisk": "55afc7fb1f8e073f",
+      "otisk": "8d33634a708aaf7b",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "ace6589ca9ce6cee"
+        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "31dd5ffdd29aef11"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-vladimir-meciar/images/cover-story.jpg",
-      "otisk": "6fabce3e71fe4296",
+      "otisk": "c2df34e26cdb5ed9",
       "vstupy": {
-        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "ace6589ca9ce6cee"
+        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "31dd5ffdd29aef11"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-vladimir-meciar/images/cover-web.png",
+      "otisk": "8e8d83fa566fdbdc",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs": "31dd5ffdd29aef11"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-vladimir-meciar/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-05T12:42:16.704Z",
+  "vyrenderovano": "2026-12-17T07:26:55.531Z",
   "clanek": "apps/web/app/clanek/_articles/profil-vladimir-meciar/index.md",
   "titulekClanku": "Dohodl s Klausem rozdělení Československa. Jako zastupující prezident pak amnestoval únos prezidentova syna",
   "texty": {
-    "stitek": "Profily • Slovensko",
+    "stitek": "Profil • Slovensko",
     "nadtitulek": "",
     "titulek": "Vladimír Mečiar",
     "podtitulek": "Dohodl s Klausem rozdělení Československa. Jako zastupující prezident pak amnestoval únos prezidentova syna"

@@ -1,19 +1,19 @@
 ---
-title: "Vyhodil Babiše z vlády. O pět měsíců později dostalo ANO ve volbách čtyřikrát víc hlasů než jeho ČSSD"
+title: "Vyhodil Babiše z vlády. Babiš pak volby vyhrál a ČSSD skončila šestá"
 coverTitulek: "Bohuslav Sobotka"
-coverPodtitulek: "Vyhodil Babiše z vlády. O pět měsíců později dostalo ANO ve volbách čtyřikrát víc hlasů než jeho ČSSD"
+coverPodtitulek: "Vyhodil Babiše z vlády. Babiš pak volby vyhrál a ČSSD skončila šestá"
 date: "2026-05-18"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Bohuslav Sobotka vedl v letech 2014–2017 vládu, za které vznikl registr smluv a zákaz dotací a veřejných zakázek pro firmy členů vlády. Ministra financí Andreje Babiše nechal v květnu 2017 odvolat, v říjnových volbách pak ANO získalo 29,64 % a ČSSD 7,27 %. Sobotka z politiky odešel v roce 2018 a pracuje ve firmě na zdravotnickou techniku."
 filter: ["kontext"]
 tags: ["profily", "Bohuslav Sobotka", "Česko", "ČSSD", "Andrej Babiš", "Miloš Zeman", "střet zájmů", "vláda", "OKD", "premiéři"]
 promoted: 1
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-homepage-v4.jpg"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-homepage-v4.jpg"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-og-v5.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-square-v4.jpg"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-instagram-v4.jpg"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-story-v4.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-homepage-v13.jpg"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-homepage-v13.jpg"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-og-v13.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-square-v13.jpg"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-instagram-v13.jpg"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/05/profil-bohuslav-sobotka/cover-story-v13.jpg"
 ---
 
 Andrej Babiš je od prosince 2025 znovu předsedou české vlády. Muž, který ho v květnu 2017 jako premiér nechal odvolat z ministerstva financí, se z veřejného života stáhl před osmi lety. Bohuslav Sobotka podle [Blesku z března 2026](https://www.blesk.cz/clanek/830907) pracuje jako manažer v české firmě BTL, která vyrábí zdravotnickou techniku, a sám zdůrazňuje, že jde o soukromý sektor bez lobbingu.

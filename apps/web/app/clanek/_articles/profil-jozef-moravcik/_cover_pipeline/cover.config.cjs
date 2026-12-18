@@ -17,4 +17,6 @@ module.exports = { pod: POD, ...kresba(__dirname, {
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/jozef-moravcik.png',
   barva: 'kralovska',
   zeme: 'Slovensko',
+  // Kateřina 17. 12. 2026: níž a přiblížit, ramena a kravata na úrovni Fica a Dzurindy
+  f22Hlava: { x: 800, temeno: 290 },
 }) };

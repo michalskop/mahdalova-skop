@@ -2,22 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-homepage.jpg",
-      "otisk": "2ce424b43b9cbfaf",
+      "otisk": "3eb7b18cfc97c3a6",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 12 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
         ],
-        "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-og.jpg",
-      "otisk": "394d06e770d1929a",
+      "otisk": "9a34f157f341a68f",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
@@ -25,25 +25,27 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-square.jpg",
-      "otisk": "a190d5b2683327b3",
+      "otisk": "a37f0ebee70bb243",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-instagram.jpg",
-      "otisk": "9dcf3e17b276fd12",
+      "otisk": "09cdb99431a2a683",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
@@ -51,12 +53,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-story.jpg",
-      "otisk": "76678ae1d9385733",
+      "otisk": "b05792eff861214c",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
       },
@@ -64,18 +66,31 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-friedrich-merz/images/cover-web.png",
+      "otisk": "ba4c2ae76a54ff3b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs": "6c625f243c1583ae"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-friedrich-merz/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-06T01:33:30.031Z",
+  "vyrenderovano": "2026-12-17T08:00:51.391Z",
   "clanek": "apps/web/app/clanek/_articles/profil-friedrich-merz/index.md",
-  "titulekClanku": "K moci se dostal dvěma obraty, které dřív odmítal. Po roce s ním byla spokojená jen šestina Němců",
+  "titulekClanku": "K moci se dostal dvěma obraty, které dřív odmítal. Po roce je nejméně oblíbeným kancléřem, odkdy se to v Německu měří",
   "texty": {
-    "stitek": "Profily • Německo",
+    "stitek": "Profil • Německo",
     "nadtitulek": "",
     "titulek": "Friedrich Merz",
-    "podtitulek": "K moci se dostal dvěma obraty, které dřív odmítal. Po roce s ním byla spokojená jen šestina Němců"
+    "podtitulek": "K moci se dostal dvěma obraty, které dřív odmítal. Po roce je nejméně oblíbeným kancléřem, odkdy se to v Německu měří"
   }
 }

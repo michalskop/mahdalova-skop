@@ -2,22 +2,22 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-homepage.jpg",
-      "otisk": "b2f17a838bf1075e",
+      "otisk": "d5a0176aafb3989e",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
       },
       "kontrola": {
         "chyby": [],
-        "upozorneni": [
-          "motiv zabírá 12 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
         ],
-        "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-og.jpg",
-      "otisk": "8e8c7052e7aba945",
+      "otisk": "0e8a015470faa47d",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
       },
@@ -25,25 +25,27 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-square.jpg",
-      "otisk": "02fddc213ebc31b1",
+      "otisk": "2f75db13b6865ed0",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-instagram.jpg",
-      "otisk": "a284a17ad5bc9f10",
+      "otisk": "c6467f9acec3d91f",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
       },
@@ -51,12 +53,12 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-story.jpg",
-      "otisk": "de6f9bb023e9915f",
+      "otisk": "77cf9151881b3bcd",
       "vstupy": {
         "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
       },
@@ -64,16 +66,29 @@
         "chyby": [],
         "upozorneni": [],
         "upravy": [],
-        "vyjimka": "Profily – kreslené karty (Kateřina 30. 11.): kresba co největší, krátký příběh smí přes ramena kresby, ne přes obličej"
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-karol-nawrocki/images/cover-web.png",
+      "otisk": "759bf77971af4388",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs": "440aad3386a777a0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
       }
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-karol-nawrocki/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-06T01:38:22.406Z",
+  "vyrenderovano": "2026-12-17T07:32:13.204Z",
   "clanek": "apps/web/app/clanek/_articles/profil-karol-nawrocki/index.md",
   "titulekClanku": "Prezidentem se stal bez stranické knížky a jediné volené funkce. Za první rok vetoval víc zákonů než kterýkoli polský prezident za celé působení",
   "texty": {
-    "stitek": "Profily • Polsko",
+    "stitek": "Profil • Polsko",
     "nadtitulek": "",
     "titulek": "Karol Nawrocki",
     "podtitulek": "Prezidentem se stal bez stranické knížky a jediné volené funkce. Za první rok vetoval víc zákonů než kterýkoli polský prezident za celé působení"

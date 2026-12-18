@@ -7,12 +7,12 @@
 const path = require('path');
 const { kresba } = require(path.join(__dirname, '..', '..', '..', '..', '..', '..', '..', 'tools', 'profil-cover.cjs'));
 
-const STRANA = 'vlevo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se doleva nebo přímo) | 'vpravo' (kresba vlevo)
+const STRANA = 'vpravo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se doleva nebo přímo) | 'vpravo' (kresba vlevo)
 
 module.exports = kresba(__dirname, {
   strana: STRANA,
   kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/zuzana-caputova.png',
   barva: 'purpur',
   zeme: 'Slovensko',
-  uprava: { square: { S: 960, x: 300, y: 300 } }, // čtverec: hlava níž, ať ji podtitulek nepřekrývá
+  uprava: { square: { S: 960, x: 300, y: 300 }, instagram: { S: 1000, x: 380, y: 380 }, story: { S: 1000, x: 40, y: 480 } }, // čtverec: hlava níž, ať ji podtitulek nepřekrývá; story: logo mimo světlou halenku
 });
