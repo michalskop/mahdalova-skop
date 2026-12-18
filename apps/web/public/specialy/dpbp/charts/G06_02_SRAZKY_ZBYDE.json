@@ -1,0 +1,39 @@
+{
+ "_source": "Výpočet DataTimes podle pravidel pro srážky ze mzdy 2026 ([Ministerstvo spravedlnosti](https://exekuce.justice.cz/vypocet-srazek-ze-mzdy/), nařízení vlády č. 548/2025 Sb.); skript _content/06-ekonomicka-nerovnost/_data_pipeline/skript_srazky-priklad.py. Nezapočítává ztrátu dávek.",
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "description": "Kolik z přidaných 10 000 Kč čisté mzdy zůstane člověku v exekuci",
+ "width": 450,
+ "height": 170,
+ "title": {
+  "text": "Z přidaných 10 tisíc mu zůstanou dvě třetiny, nebo jen třetina",
+  "subtitle": "Kolik z 10 000 Kč čisté mzdy navíc zůstane člověku bez vyživovaných osob, pravidla 2026"
+ },
+ "data": {
+  "values": [
+   {"skupina": "Bez exekuce", "zbyde": 10000, "label": "10 000 Kč", "poradi": 1},
+   {"skupina": "Běžná exekuce", "zbyde": 6667, "label": "6 667 Kč", "poradi": 2},
+   {"skupina": "4 a více exekucí nebo oddlužení", "zbyde": 3333, "label": "3 333 Kč", "poradi": 3}
+  ]
+ },
+ "layer": [
+  {
+   "mark": {"type": "bar", "cornerRadiusEnd": 3, "height": 34},
+   "encoding": {
+    "x": {"field": "zbyde", "type": "quantitative", "title": null, "scale": {"domain": [0, 10000]}, "axis": {"grid": false, "domain": false, "ticks": false, "labels": false}},
+    "y": {"field": "skupina", "type": "nominal", "title": null, "sort": {"field": "poradi"}, "axis": {"domain": false, "ticks": false, "labelPadding": 8, "labelLimit": 230}},
+    "color": {"field": "skupina", "type": "nominal", "legend": null, "scale": {"domain": ["Bez exekuce", "Běžná exekuce", "4 a více exekucí nebo oddlužení"], "range": ["#d4d4c8", "#e9788e", "#de1743"]}},
+    "tooltip": [{"field": "skupina", "title": "Situace"}, {"field": "label", "title": "Zůstane z 10 000 Kč"}]
+   }
+  },
+  {
+   "mark": {"type": "text", "align": "right", "baseline": "middle", "dx": -8, "fontSize": 12, "fontWeight": "bold"},
+   "encoding": {
+    "x": {"field": "zbyde", "type": "quantitative", "scale": {"domain": [0, 10000]}},
+    "y": {"field": "skupina", "type": "nominal", "sort": {"field": "poradi"}},
+    "text": {"field": "label"},
+    "color": {"condition": {"test": "datum.poradi == 3", "value": "#ffffff"}, "value": "#1a1a1a"}
+   }
+  }
+ ],
+ "config": {"view": {"stroke": "transparent"}}
+}

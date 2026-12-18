@@ -1,11 +1,11 @@
 {
   "id": "MZDY",
-  "number": "40",
+  "number": "21",
   "unit": "%",
   "perUnit": "",
-  "label": "Domácností pod evropským příjmovým prahem",
-  "sublabel": "Domácností pod evropským příjmovým prahem",
-  "context": "Jde o příjmový přepočet: česká relativní chudoba se měří vůči českému mediánu. Při použití jednotného evropského prahu by pod něj spadly přes dvě pětiny českých domácností. Majetkové bohatství je jiná metrika.",
-  "source": "Conven / PAQ Research, Eurostat EU-SILC",
+  "label": "Lidí v Česku je pod evropskou hranicí chudoby",
+  "sublabel": "Lidí v Česku je pod evropskou hranicí chudoby",
+  "context": "Evropská hranice je 60 % příjmu prostřední domácnosti v celé EU po přepočtu na ceny. Pod ní je podle PAQ Research asi pětina lidí (rok 2023, 21,7 %), v průměru EU 19 %. Podle české hranice je chudobou ohroženo jen 9,6 % lidí (2025). Dřívější údaj „40 %“ se nepodařilo doložit.",
+  "source": "PAQ Research (EU-SILC 2023), Eurostat, ČSÚ 2025",
   "accent": "#de1743"
 }
