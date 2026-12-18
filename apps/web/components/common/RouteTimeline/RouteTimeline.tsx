@@ -7,7 +7,9 @@
  * scroll-driven line (ScrollRoute) winds freely between them and runs through
  * a donut logo next to each card's title. Logos are grey until the line
  * reaches them, then light up and turn once; every logo also turns 360° on
- * hover. The line ends in a final donut that does the same.
+ * hover. Optionally (`lightUpCards`, off by default) the cards do the same:
+ * their content waits dimmed and grey and lights up together with its logo.
+ * A choice per use – it suits the KVIFF special, not /o-nas. The line ends in a final donut that does the same.
  *
  * - Items carry their own card content (any ReactNode with an <h3> title –
  *   the stop sits level with the first <h3>, else with the card's middle).
@@ -47,6 +49,8 @@ type RouteTimelineProps = {
   onArrive?: () => void;
   /** Shape of the line; leave out for the default. */
   winding?: Winding;
+  /** Cards wait dimmed and grey until the line reaches them (off by default). */
+  lightUpCards?: boolean;
   /** Vertical gap between cards in px (the line crosses through it). */
   gap?: number;
   className?: string;
@@ -80,6 +84,7 @@ export default function RouteTimeline({
   tail = 'node',
   onArrive,
   winding,
+  lightUpCards = false,
   gap = 72,
   className,
   style,
@@ -208,7 +213,7 @@ export default function RouteTimeline({
   return (
     <div
       ref={sectionRef}
-      className={`${styles.timeline} ${className ?? ''}`}
+      className={`${styles.timeline} ${lightUpCards ? styles.lightUpCards : ''} ${className ?? ''}`}
       style={{ height: sectionHeight, ...style }}
     >
       <ScrollRoute
@@ -271,7 +276,7 @@ export default function RouteTimeline({
         >
           <div className={`${styles.card} ${item.cardClassName ?? ''}`}>
             <span className={styles.cardFrame} aria-hidden="true" />
-            {item.content}
+            <div className={styles.cardBody}>{item.content}</div>
           </div>
         </article>
       ))}
