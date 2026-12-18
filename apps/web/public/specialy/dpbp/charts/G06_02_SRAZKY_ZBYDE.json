@@ -1,5 +1,5 @@
 {
- "_source": "Výpočet DataTimes podle pravidel pro srážky ze mzdy 2026 ([Ministerstvo spravedlnosti](https://exekuce.justice.cz/vypocet-srazek-ze-mzdy/), nařízení vlády č. 548/2025 Sb.); skript _content/06-ekonomicka-nerovnost/_data_pipeline/skript_srazky-priklad.py. Nezapočítává ztrátu dávek.",
+ "_source": "Výpočet DataTimes podle pravidel pro srážky ze mzdy 2026 ([Ministerstvo spravedlnosti](https://exekuce.justice.cz/vypocet-srazek-ze-mzdy/), nařízení vlády č. 548/2025 Sb.). Nezapočítává ztrátu dávek.",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
  "description": "Kolik z přidaných 10 000 Kč čisté mzdy zůstane člověku v exekuci",
  "width": 450,
