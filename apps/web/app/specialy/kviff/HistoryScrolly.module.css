@@ -5,7 +5,13 @@
   --route-purple: #522a7a;
   --route-purple-dark: #1f102e;
   --route-gold: var(--mantine-color-brandYellow-8);
-  --scroll-route-ink: var(--route-purple);
+  /* Line and donuts in the festival's colours: gold like the frames,
+     the logo amethyst / gold / yellow instead of red / orange / yellow. */
+  --scroll-route-ink: var(--route-gold);
+  --scroll-route-width: 2.5;
+  --donut-red: var(--route-purple);
+  --donut-orange: var(--route-gold);
+  --donut-yellow: var(--mantine-color-brandYellow-5);
   --route-timeline-frame: var(--route-gold);
   --route-timeline-title: var(--route-purple-dark);
   --route-timeline-accent: var(--route-purple);
