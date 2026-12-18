@@ -86,6 +86,7 @@ export default function RouteTimelineFromYaml({ content, slug }: RouteTimelineFr
         items={items}
         winding={content.winding}
         lightUpCards={content.lightUpCards}
+        holdLine={content.holdLine}
         className={styles.timeline}
         style={{ marginBottom: 32 }}
       />

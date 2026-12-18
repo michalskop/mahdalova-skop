@@ -172,5 +172,5 @@ const items: RouteTimelineItem[] = milestones.map((milestone) => ({
 
 /** History of KVIFF as the shared wavy RouteTimeline, in the festival's purple. */
 export default function HistoryScrolly() {
-  return <RouteTimeline items={items} lightUpCards className={styles.timeline} />;
+  return <RouteTimeline items={items} lightUpCards holdLine className={styles.timeline} />;
 }

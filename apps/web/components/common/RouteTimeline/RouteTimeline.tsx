@@ -51,6 +51,9 @@ type RouteTimelineProps = {
   winding?: Winding;
   /** Cards wait dimmed and grey until the line reaches them (off by default). */
   lightUpCards?: boolean;
+  /** The line marks how far the reader got: no drawing back on scroll up
+   * until it has reached the end once (off by default). */
+  holdLine?: boolean;
   /** Vertical gap between cards in px (the line crosses through it). */
   gap?: number;
   className?: string;
@@ -85,6 +88,7 @@ export default function RouteTimeline({
   onArrive,
   winding,
   lightUpCards = false,
+  holdLine = false,
   gap = 72,
   className,
   style,
@@ -234,6 +238,7 @@ export default function RouteTimeline({
         tail={routeTail}
         fadeLength={FADE_LENGTH}
         arriveBefore={END_TUCK}
+        holdUntilEnd={holdLine}
         stopRadius={layout.mobile ? 17 : 20}
         onReach={handleReach}
         onArrive={() => {
