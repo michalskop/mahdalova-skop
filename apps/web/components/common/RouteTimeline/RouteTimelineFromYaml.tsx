@@ -82,7 +82,12 @@ export default function RouteTimelineFromYaml({ content, slug }: RouteTimelineFr
           {content.subtitle ? <p>{fixCzechTypography(content.subtitle)}</p> : null}
         </header>
       ) : null}
-      <RouteTimeline items={items} className={styles.timeline} style={{ marginBottom: 32 }} />
+      <RouteTimeline
+        items={items}
+        winding={content.winding}
+        className={styles.timeline}
+        style={{ marginBottom: 32 }}
+      />
     </section>
   );
 }

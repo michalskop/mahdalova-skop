@@ -1,4 +1,4 @@
-/* RouteTimeline – cards alternating around a wavy scroll-drawn line.
+/* RouteTimeline – cards alternating around a winding scroll-drawn line.
 
    Theming: set these custom properties on the `className` passed to the
    component (they are read with fallbacks, never defined here, so the
@@ -9,7 +9,7 @@
    --route-timeline-title       card titles (h3)
    --route-timeline-card-width  card width on desktop
    --route-timeline-card-bg / --route-timeline-card-border   card surface
-   --scroll-route-ink / --scroll-route-track   the line itself (ScrollRoute) */
+   --scroll-route-ink / --scroll-route-width   the line itself (ScrollRoute) */
 
 .timeline {
   margin: 24px auto 120px;
@@ -115,8 +115,8 @@
   text-underline-offset: 2px;
 }
 
-/* Keep in sync with MOBILE_BREAKPOINT in ScrollRoute.tsx. */
-@media (max-width: 820px) {
+/* Keep in sync with MOBILE_BREAKPOINT in RouteTimeline.tsx. */
+@media (max-width: 640px) {
   .timeline {
     margin: 12px 0 100px;
   }

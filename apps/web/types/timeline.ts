@@ -59,5 +59,7 @@ export interface TimelineContent {
   barReferenceLabel?: string;
   /** RouteTimeline only: colour theme (e.g. 'trikolora' – Czech tricolour from the palette). */
   theme?: 'trikolora';
+  /** RouteTimeline only: shape of the line (seed, amplitude, wavelength; 1 = default). */
+  winding?: { seed?: number; amplitude?: number; wavelength?: number };
   events: TimelineEvent[];
 }

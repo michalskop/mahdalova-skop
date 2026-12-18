@@ -643,15 +643,16 @@ Data comes from a `scrollytelling.yaml` file next to the article's `index.md`. L
 ---
 
 ### `RouteTimeline` – vlnovka (`apps/web`)
-The wavy alternative to `Timeline` and the base for its modernisation. Cards alternate left / right; a scroll-drawn ink line (`ScrollRoute`) waves between them through a donut-logo stop beside each card's title. Live on `/o-nas` and `/specialy/kviff` (historie).
+The wavy alternative to `Timeline` and the base for its modernisation. Cards alternate left / right; a thin scroll-drawn line (`ScrollRoute`) winds freely between them through a donut-logo stop beside each card's title. Live on `/o-nas`, `/podporte-nas`, `/specialy/kviff` (historie) and in articles and profiles.
 
-Files: `apps/web/components/common/RouteTimeline/` – `RouteTimeline.tsx` (layout + line + stops), `SpinningLogo.tsx` (donut stop), `RouteTimelineFromYaml.tsx` (article adapter); the line itself is `components/common/ScrollRoute/`.
+Files: `apps/web/components/common/RouteTimeline/` – `RouteTimeline.tsx` (layout + line + stops), `SpinningLogo.tsx` (donut stop), `RouteTimelineFromYaml.tsx` (article adapter); the line itself is `components/common/ScrollRoute/` (`windingRoute.ts` = its shape).
 
 ```md
 <!-- In an article – same YAML as <Timeline> (date, title, summary/description, thumb, link/linkText) -->
 <RouteTimeline yamlFile="timeline.yaml" />
 <!-- Optional colour theme in the YAML root: `theme: trikolora` – Czech tricolour from the palette
-     (brandRoyalBlue.7 line, brand.6 frame, white cards); for statesman / state-history topics. -->
+     (brandRoyalBlue.7 line, brand.6 frame, white cards); for statesman / state-history topics.
+     Optional shape of the line in the YAML root: `winding: { seed: 3, amplitude: 1.4, wavelength: 0.8 }` -->
 ```
 
 ```tsx
@@ -663,15 +664,18 @@ import RouteTimeline from '@/components/common/RouteTimeline/RouteTimeline';
   className={styles.timeline}   // theme via custom properties, see below
   endSelector="[data-route-end]" // optional: run into a logo elsewhere on the page (/o-nas)
   tail="node"                    // own end donut (default) | "fade"
+  winding={{ seed: 3 }}          // optional: shape of the line, see below
 />
 ```
 
+**The line (approved by Kateřina 2026-12-17, replaces the thick regular wave):** 2 px, no track under it, a few soft waves, no two alike. Thickness and tempo are fixed defaults; only the winding is tuned per topic – it may be part of the story. `seed` = another line of the same character, `amplitude` = width of the waves, `wavelength` = their spacing (1 = default). Lessons from the drafts: tight zigzags and loops are too much, and the line must not move „like mercury" – its tempo equals the hover turn of the donut (1.6 s, soft start, soft stop, no overshoot).
+
 Behaviour (keep it when extending):
-- **Every stop turns 360° on mouse hover** (turns add up, never spin back); the end donut lights up and turns once when the line arrives, and on hover again. Use `SpinningLogo` (`lit`, `spinSignal`) for any other spinning donut.
+- **Every stop turns 360° once when the line arrives and on every mouse hover** (turns add up, never spin back); so does the end donut. Use `SpinningLogo` (`lit`, `spinSignal`) for any other spinning donut.
 - Stops are grey until the line reaches their rim; a reached card gets the gold frame.
-- The line is built in real px from measured cards (never a stretched SVG / `preserveAspectRatio="none"` – that desynchronises the drawn length), every segment enters a stop vertically, the head eases towards its target each frame.
+- The line is built in real px from measured cards (never a stretched SVG / `preserveAspectRatio="none"` – that desynchronises the drawn length), every segment enters a stop vertically. Beside a card the line stays in the free half and changes sides through the gap between cards, so it does not disappear behind them – keep `gap` ≥ 72 px.
 - Stop x defaults: left card → 0.7, right card → 0.3 of the width (mobile: to the card's edge); override per item with `x` / `xMobile` when the cards are narrower.
-- Theming (set on `className`, read with fallbacks): `--route-timeline-bg` (must equal the background under the timeline – the stop discs hide the line), `--route-timeline-frame`, `--route-timeline-title`, `--route-timeline-accent`, `--route-timeline-card-width`, `--scroll-route-ink`, `--scroll-route-track`. Card typography uses `:where()` so consumer classes always win.
+- Theming (set on `className`, read with fallbacks): `--route-timeline-bg` (must equal the background under the timeline – the stop discs hide the line), `--route-timeline-frame`, `--route-timeline-title`, `--route-timeline-accent`, `--route-timeline-card-width`, `--scroll-route-ink`, `--scroll-route-width`. Card typography uses `:where()` so consumer classes always win.
 
 When to use: narrative timelines up to ~12 stops with a paragraph each. Dense, filterable overviews (calendars, dozens of events) stay on the classic `Timeline` until it is modernised on top of this component.
 

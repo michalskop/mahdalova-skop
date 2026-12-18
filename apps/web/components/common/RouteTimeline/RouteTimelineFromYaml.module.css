@@ -85,7 +85,6 @@
   --route-timeline-card-border: var(--mantine-color-brandNavy-7);
   --route-timeline-frame: var(--mantine-color-brand-6);
   --scroll-route-ink: var(--mantine-color-background-0);
-  --scroll-route-track: var(--mantine-color-brandNavy-6);
   /* the article's own link rule reads this variable */
   --article-link-color: var(--mantine-color-background-1);
 }
