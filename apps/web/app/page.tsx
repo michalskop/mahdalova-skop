@@ -57,8 +57,7 @@ export default async function HomePage() {
   // Podcastů, čistě podle data od nejnovějšího (bez ručního `promoted`).
   const inRubric = (a: { filter?: string | string[] }, name: string) =>
     ([] as string[]).concat(a.filter ?? []).some((f) => f.toLowerCase() === name);
-  // 16: hlavní článek + 2 vedle + řada 3 + 6 v Dalších článcích + až 4 náhradní titulky,
-  // které TopVox doplní, když je pravý sloupec (newsletter + Slunečnice) delší (DoplneniDalsich)
+  // 16: lead + 2 beside it + row of 3 + 10 headlines for Další články (CSS shows those that fit)
   const articles = notSpecial(
     (await getArticles(1000)).filter(
       (a) => !a.tags?.includes("volby") && !inRubric(a, "kontext") && !inRubric(a, "podcast")
