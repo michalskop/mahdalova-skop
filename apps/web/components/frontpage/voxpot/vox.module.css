@@ -132,14 +132,30 @@
   container: dalsi / inline-size; /* široký box (tablet): u titulků i autoři, datum, doba čtení */
   background: var(--mantine-color-background-3);
   border-radius: 4px;
-  padding: 16px 16px 6px;
+  padding: 16px;
+}
+/* The column never sets the height of the block: it is size-contained, the articles on the left
+   give the height. The box takes what the newsletter and the support card leave free; headlines
+   that do not fit whole wrap into a second flex column, which is clipped. No measuring script. */
+@media (min-width: 768px) {
+  .sideBox { display: flex; flex-direction: column; flex: 1 1 0; min-height: 0; }
+  .sideList { display: flex; flex-flow: column wrap; column-gap: 24px; justify-content: space-between; align-content: flex-start; flex: 1 1 0; min-height: 0; overflow: clip; }
+}
+@media (min-width: 992px) {
+  .side { display: flex; flex-direction: column; contain: size; contain-intrinsic-height: 900px; }
 }
 /* nadpis „Další články“ = tlačítko na archiv: modrý text (stejná modrá jako podtržení titulků),
    po najetí béžový text v modrém obdélníčku jen kolem nápisu */
+/* heading set into a horizontal line like the section headings (Speciály, Volby) */
 .sideHead {
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--rule);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 4px;
+  color: var(--mantine-color-brandRoyalBlue-5);
 }
+.sideHead::before,
+.sideHead::after { content: ''; flex: 1; border-top: 1px solid currentColor; }
 .sideLabel {
   display: inline-flex;
   align-items: center;
@@ -163,9 +179,8 @@
   background: var(--mantine-color-brandRoyalBlue-5);
   color: var(--mantine-color-background-3);
 }
-.sideItem { padding: calc(12px + var(--doplnit, 0px) / 2) 0; } /* --doplnit: DoplneniDalsich */
-/* čárkovaná linka mezi položkami (nad každou kromě první), ať poslední viditelná – i když
-   jsou náhradní titulky schované – nemá linku pod sebou */
+.sideItem { width: 100%; padding: 12px 0; }
+/* čárkovaná linka mezi položkami: nad každou kromě první, ať poslední viditelná nemá linku pod sebou */
 .sideItem + .sideItem { border-top: 1px dashed #cfc8b6; }
 /* štítek tématu ve stejném rámečku jako u karet vlevo, bez puntíku */
 .sideItem .chip { display: inline-block; max-width: 100%; }
@@ -189,6 +204,7 @@
   /* tablet: Další články a newsletter vedle sebe, ne pod sebou */
   /* sloupce lícují dole: support banner (Slunečnice) se natáhne na výšku Dalších článků,
      ať jsou titulky jakkoli dlouhé; když je naopak delší pravý sloupec, natáhne se béžový box */
+  .sideBox { contain: size; contain-intrinsic-height: 480px; }
   .side { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 28px; align-items: stretch; }
   .side .nlBox { margin-top: 0; }
   .sidePravy { display: flex; flex-direction: column; }
@@ -201,6 +217,8 @@
   .mid { flex-direction: column; }
   .row { grid-template-columns: 1fr; }
   .side { grid-template-columns: 1fr; gap: 0; }
+  .sideBox { contain: none; container: dalsi / inline-size; }
+  .sideItem:nth-child(n + 6) { display: none; } /* phone: five headlines, the rest is in the archive */
   .sidePravy .kp { flex: none; }
   .side .nlBox { margin-top: 16px; }
 }
