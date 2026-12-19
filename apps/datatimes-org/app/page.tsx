@@ -19,7 +19,13 @@ export default async function HomePage() {
   // getArticles sorts newest first (date + hidden `time`).
   const all = await getArticles(1000);
   const elections = all.filter((a) => a.tags?.includes(ELECTIONS_TAG)).slice(0, 8);
-  const europe = all.filter((a) => !a.tags?.includes(ELECTIONS_TAG)).slice(0, 8);
+  // Each band shows one large card and three small ones. Articles that did not
+  // fit into the elections band top up "Europe in data", so it never has a gap.
+  const shownElections = new Set(elections.slice(0, 4).map((a) => a.slug));
+  const europe = [
+    ...all.filter((a) => !a.tags?.includes(ELECTIONS_TAG)),
+    ...all.filter((a) => a.tags?.includes(ELECTIONS_TAG) && !shownElections.has(a.slug)),
+  ].slice(0, 4);
 
   // The large card on the left gets follow-on text from the article body so
   // the excerpt fills the card height (see FeaturedHero).

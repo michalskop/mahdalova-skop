@@ -66,6 +66,9 @@ interface ArticleProps {
   textColor?: string;       // Optional text color
   withContainer?: boolean;  // Optional flag to control Container wrapper
   withSupportBanner?: boolean; // Full-width donate strip below the article (default true)
+  readingMinutes?: number; // NÁHLED facelift: doba čtení v byline
+  leadBig?: boolean; // NÁHLED facelift: první odstavec větším písmem (ČT Art)
+  hideTitle?: boolean; // H1 už je v hero hlavičce nad článkem (řada Profily – ProfilHero); title zůstává pro sdílení
 }
 
 export function ArticleRenderer({ 
@@ -81,7 +84,10 @@ export function ArticleRenderer({
   backgroundColor,
   textColor,
   withContainer = true,  // Default to true for backward compatibility
-  withSupportBanner = true
+  withSupportBanner = true,
+  hideTitle = false,
+  readingMinutes,
+  leadBig = false
 }: ArticleProps) {
 
   const theme = useMantineTheme();
@@ -295,7 +301,7 @@ export function ArticleRenderer({
     ),
     
     p: ({ children }) => (
-      <Text component="div" mb="md" size="lg" fz={ARTICLE_BODY_FONT_SIZE} c={textColor}>
+      <Text component="div" className="md-p" mb="md" size="lg" fz={ARTICLE_BODY_FONT_SIZE} c={textColor}>
         {children}
       </Text>
     ),
@@ -363,16 +369,18 @@ export function ArticleRenderer({
 
     ScrollyTelling: (props) => {
       const { yamlFile, ...rest } = props as any;
-      // Now we can use the pre-loaded content directly
-      if (!scrollyContent) {
+      // scrollytelling.yaml = výchozí; další soubory jsou ve scope.scrollyData (víc scrollytellingů v jednom článku)
+      const extra = (mdxSource.scope as any)?.scrollyData as Record<string, any> | undefined;
+      const data = (yamlFile && extra?.[yamlFile]) || scrollyContent;
+      if (!data) {
         return <div className="text-red-500">Scrollytelling content not found</div>;
       }
 
       return (
         <ScrollyTelling
-          steps={scrollyContent.steps}
-          defaultContent={scrollyContent.defaultContent}
-          textAlignment={scrollyContent.textAlignment}
+          steps={data.steps}
+          defaultContent={data.defaultContent}
+          textAlignment={data.textAlignment}
           className="my-8"
           slug={slug}
           {...rest}
@@ -431,11 +439,14 @@ export function ArticleRenderer({
 
     // S titulkem (title/subtitle/source) se vložené HTML – typicky statický SVG graf – zabalí do ChartCard
     // (stejný rámeček, logo a zdroj jako ostatní grafy); bez titulku zůstává holý embed (mapy, iframy).
-    HtmlEmbed: ({ file, title, subtitle, source, ...rest }) => {
+    // `wide` = graf vyčnívá z textového sloupce do okrajů na obě strany (sdílené --dt-bleed-pull jako fotky;
+    // na mobilu se nic nemění). Pro grafy, kterým sloupec nestačí (Sankey v článku o koalicích, 5. 11. 2026).
+    HtmlEmbed: ({ file, title, subtitle, source, wide, ...rest }) => {
       const htmlEmbedData = (mdxSource.scope as any)?.htmlEmbedData as Record<string, string> | undefined;
       const htmlContent = file ? htmlEmbedData?.[file] : undefined;
       const embed = <HtmlEmbed file={file} slug={slug} htmlContent={htmlContent} {...rest} />;
-      return title || subtitle || source ? <ChartCard title={title} subtitle={subtitle} source={source}>{embed}</ChartCard> : embed;
+      const out = title || subtitle || source ? <ChartCard title={title} subtitle={subtitle} source={source}>{embed}</ChartCard> : embed;
+      return wide ? <div className="dt-wide">{out}</div> : out;
     },
 
     AttendanceSwarm: ({ dataFile, title, subtitle, source }: { dataFile?: string; title?: string; subtitle?: string; source?: string }) => {
@@ -477,7 +488,7 @@ export function ArticleRenderer({
       shadow="0"
       p="md"
       pt="xl"
-      className='markdown-content'
+      className={leadBig ? 'markdown-content article-lead-big' : 'markdown-content'}
       c="brandNavy.9"
       styles={{
         root: {
@@ -486,7 +497,7 @@ export function ArticleRenderer({
       }}
     >
       <Stack gap="md">
-        {title && (
+        {title && !hideTitle && (
           <Title
             order={1}
             size="h1"
