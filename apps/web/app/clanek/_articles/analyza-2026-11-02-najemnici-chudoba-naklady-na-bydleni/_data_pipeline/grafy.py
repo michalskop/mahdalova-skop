@@ -129,8 +129,8 @@ x1 = {"type": "quantitative", "scale": {"domain": [0, 40]},
 tt1 = [{"field": "zeme", "title": "Země"}, {"field": "t_v", "title": "Vlastníci"}, {"field": "t_n", "title": "Nájemníci"}]
 cz_o, cz_r = li("OWN", "CZ")[0], li("RENT", "CZ")[0]
 g1 = spec(
-    f"Nájemníci jsou v Česku ohroženi chudobou {{{cz(cz_r / cz_o)}krát|{CRIMSON}}} častěji než {{vlastníci|{BLUE}}}",
-    f"Podíl lidí ohrožených příjmovou chudobou v %, EU-SILC {ROK}; {{vlastníci bytu či domu|{BLUE}}}, {{nájemníci|{CRIMSON}}}. "
+    f"{{Nájemníci|{CRIMSON}}} jsou v Česku ohroženi chudobou {cz(cz_r / cz_o)}krát častěji než {{vlastníci|{BLUE}}}",
+    f"Podíl lidí ohrožených příjmovou chudobou v %, EU-SILC {ROK}; vlastníci bytu či domu a nájemníci. "
     "Hranice chudoby je 60 % mediánu příjmu v každé zemi zvlášť",
     v1, [
         {"mark": {"type": "rule", "strokeWidth": 2.5, "color": GREY},
@@ -195,6 +195,7 @@ y3 = {"field": "podil", "type": "quantitative", "scale": {"domain": [0, 50]},
 col3 = {"field": "kde", "type": "nominal", "legend": None,
         "scale": {"domain": ["Česko", "Průměr EU", "Španělsko"], "range": [CRIMSON, INK, BLUE]}}
 konce = "datum.rok == 2015 || datum.rok == 2025"
+POD = "datum.kde == 'Průměr EU' || (datum.kde == 'Česko' && datum.rok == 2025)"
 g3 = spec(
     f"V {{Česku|{CRIMSON}}} zátěž nájemníků po roce 2019 znovu stoupla, v {{průměru EU|{INK}}} a ve {{Španělsku|{BLUE}}} klesá",
     "Podíl lidí v tržním nájmu, kteří za bydlení dávají přes 40 % disponibilního příjmu, v %, EU-SILC 2015–2025. "
@@ -205,8 +206,11 @@ g3 = spec(
                       "tooltip": [{"field": "kde", "title": "Kde"}, {"field": "rok", "title": "Rok"}, {"field": "t", "title": "Nad 40 % příjmu"}]}},
         {"mark": {"type": "circle", "size": 55, "opacity": 1}, "transform": [{"filter": konce}],
          "encoding": {"x": x3, "y": y3, "color": col3}},
-        {"mark": {"type": "text", "dy": -12, "fontSize": 11, "fontWeight": 700}, "transform": [{"filter": konce}],
-         "encoding": {"x": x3, "y": y3, "color": col3, "text": {"field": "podil", "format": ".1f"}}},
+        # popisky nad čarou, jen unie a poslední bod Česka pod čarou, ať se čísla na konci nepřekrývají
+        *[{"mark": {"type": "text", "dy": dy, "fontSize": 11, "fontWeight": 700},
+           "transform": [{"filter": konce}, {"filter": f}],
+           "encoding": {"x": x3, "y": y3, "color": col3, "text": {"field": "podil", "format": ".1f"}}}
+          for dy, f in ((-12, "!(" + POD + ")"), (14, POD))],
     ], height=260,
     source="[Eurostat ilc_lvho07c](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07c/default/table?lang=en)")
 

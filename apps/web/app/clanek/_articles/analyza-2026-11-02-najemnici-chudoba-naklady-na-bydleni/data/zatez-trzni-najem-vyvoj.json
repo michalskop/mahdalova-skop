@@ -391,6 +391,97 @@
    "transform": [
     {
      "filter": "datum.rok == 2015 || datum.rok == 2025"
+    },
+    {
+     "filter": "!(datum.kde == 'Průměr EU' || (datum.kde == 'Česko' && datum.rok == 2025))"
+    }
+   ],
+   "encoding": {
+    "x": {
+     "field": "rok",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       2014.6,
+       2025.6
+      ]
+     },
+     "axis": {
+      "title": null,
+      "format": "d",
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "values": [
+       2015,
+       2019,
+       2022,
+       2025
+      ]
+     }
+    },
+    "y": {
+     "field": "podil",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       50
+      ]
+     },
+     "axis": {
+      "title": null,
+      "grid": true,
+      "gridColor": "#d4d4c8",
+      "domain": false,
+      "ticks": false,
+      "values": [
+       0,
+       10,
+       20,
+       30,
+       40,
+       50
+      ],
+      "labelExpr": "datum.value + ' %'"
+     }
+    },
+    "color": {
+     "field": "kde",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "Česko",
+       "Průměr EU",
+       "Španělsko"
+      ],
+      "range": [
+       "#de1743",
+       "#101432",
+       "#6267a3"
+      ]
+     }
+    },
+    "text": {
+     "field": "podil",
+     "format": ".1f"
+    }
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "dy": 14,
+    "fontSize": 11,
+    "fontWeight": 700
+   },
+   "transform": [
+    {
+     "filter": "datum.rok == 2015 || datum.rok == 2025"
+    },
+    {
+     "filter": "datum.kde == 'Průměr EU' || (datum.kde == 'Česko' && datum.rok == 2025)"
     }
    ],
    "encoding": {

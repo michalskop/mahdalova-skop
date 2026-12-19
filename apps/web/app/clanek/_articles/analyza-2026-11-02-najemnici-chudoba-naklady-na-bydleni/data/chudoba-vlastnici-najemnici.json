@@ -1,8 +1,8 @@
 {
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
  "title": {
-  "text": "Nájemníci jsou v Česku ohroženi chudobou {3,2krát|#de1743} častěji než {vlastníci|#6267a3}",
-  "subtitle": "Podíl lidí ohrožených příjmovou chudobou v %, EU-SILC 2025; {vlastníci bytu či domu|#6267a3}, {nájemníci|#de1743}. Hranice chudoby je 60 % mediánu příjmu v každé zemi zvlášť"
+  "text": "{Nájemníci|#de1743} jsou v Česku ohroženi chudobou 3,2krát častěji než {vlastníci|#6267a3}",
+  "subtitle": "Podíl lidí ohrožených příjmovou chudobou v %, EU-SILC 2025; vlastníci bytu či domu a nájemníci. Hranice chudoby je 60 % mediánu příjmu v každé zemi zvlášť"
  },
  "width": "container",
  "config": {
