@@ -15,6 +15,7 @@ import { Mast, TopNY, Row4NY, SplitNY } from '@/components/frontpage/newyorker/H
 import QuotesNY from '@/components/frontpage/newyorker/QuotesNY';
 import TopVox from '@/components/frontpage/voxpot/TopVox';
 import ListaDne from '@/components/frontpage/ListaDne';
+import SectionVideo from '@/components/video/SectionVideo';
 
 // NÁHLED faceliftu (12/2026), přepínač v lib/facelift.ts:
 //  'ct'       – bloky rubrik s nadpisem nahoře, karty bez rámečků (inspirace ČT Art)
@@ -132,6 +133,7 @@ export default async function HomePage() {
         <TopVox articles={withLead(art(articles))} topics={dt ? [] : topics}
           newsletterUrl={dt ? 'https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088' : undefined} />
         <SpecialsHero sectionLink="/specialy" variant="ny" />
+        {dt ? <SectionVideo /> : null}
         {/* 'datatimes': newsletter je kompaktní karta v pravém sloupci nahoře, ne široký pás */}
         {dt ? null : <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/>}
         {electionsArt}

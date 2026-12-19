@@ -672,6 +672,9 @@ import RouteTimeline from '@/components/common/RouteTimeline/RouteTimeline';
 
 Behaviour (keep it when extending):
 - **Every stop turns 360° once when the line arrives and on every mouse hover** (turns add up, never spin back); so does the end donut. Use `SpinningLogo` (`lit`, `spinSignal`) for any other spinning donut.
+- **Cards lighting up is a choice per use, off by default** (`lightUpCards`, YAML `lightUpCards: true`): unreached card content waits dimmed and grey and lights up with its logo. Kateřina 2026-12-18: suits the KVIFF special, not /o-nas – ask each time.
+- **What is lit stays lit for the visit** (logos and cards, also when scrolling back up); a reload starts again from grey.
+- **Line as a bookmark is a choice per use, off by default** (`holdLine`, YAML `holdLine: true`; on for KVIFF): until the reader reaches the end once, the line never draws back – it marks where they got to. After the end it follows the scroll again; logos and cards stay lit.
 - Stops are grey until the line reaches their rim; a reached card gets the gold frame.
 - The line is built in real px from measured cards (never a stretched SVG / `preserveAspectRatio="none"` – that desynchronises the drawn length), every segment enters a stop vertically. Beside a card the line stays in the free half and changes sides through the gap between cards, so it does not disappear behind them – keep `gap` ≥ 72 px.
 - Stop x defaults: left card → 0.7, right card → 0.3 of the width (mobile: to the card's edge); override per item with `x` / `xMobile` when the cards are narrower.
