@@ -9,6 +9,7 @@
    --route-timeline-title       card titles (h3)
    --route-timeline-card-width  card width on desktop
    --route-timeline-card-bg / --route-timeline-card-border   card surface
+   --route-timeline-unlit-opacity   with lightUpCards: content of a card not reached yet (0.45)
    --scroll-route-ink / --scroll-route-width   the line itself (ScrollRoute) */
 
 .timeline {
@@ -89,6 +90,26 @@
   opacity: 1;
 }
 
+/* Opt-in (`lightUpCards`, e.g. KVIFF; not /o-nas): card content waits dimmed
+   and grey ("not lit yet") and lights up together with its logo when the line
+   arrives. Only the content fades, the card surface stays opaque so the line
+   never shows through. */
+.cardBody {
+  transition: opacity 700ms ease, filter 700ms ease;
+}
+
+.lightUpCards .milestone:not(.milestoneReached) .cardBody {
+  filter: grayscale(1);
+  opacity: var(--route-timeline-unlit-opacity, 0.45);
+}
+
+@media print {
+  .lightUpCards .milestone:not(.milestoneReached) .cardBody {
+    filter: none;
+    opacity: 1;
+  }
+}
+
 /* Base typography of the card content – zero specificity (:where), so the
    consumer's own classes always win. */
 :where(.card) h3 {
@@ -149,6 +170,7 @@
 @media (prefers-reduced-motion: reduce) {
   .stop,
   .card,
+  .cardBody,
   .cardFrame {
     transition: none;
   }
