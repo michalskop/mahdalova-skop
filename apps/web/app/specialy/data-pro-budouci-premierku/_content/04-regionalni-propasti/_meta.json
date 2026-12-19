@@ -14,19 +14,21 @@
   },
   "introChart": "G09_01_REGION_GAP",
   "intro": {
-    "title": "Ústecko a Karlovarsko stojí na 61 % evropského průměru. Deset let se to nehne",
-    "textBefore": "Ústecký a Karlovarský kraj – ve statistice vedené dohromady jako region Severozápad – vytvoří na obyvatele 61 % průměru EU. Od roku 2014 se to prakticky nepohnulo, i když průměr celé ČR se k unii posunul. Praha přitom drží dvojnásobek unijního průměru.",
-    "textAfter": "Nejčastější číslo v debatě o regionech je pražských 27 % českého HDP. To ale neznamená, že Praha odčerpává bohatství regionů – velkou část tvoří sídla firem a denní dojížďka statisíců lidí, kteří výkon vytvářejí jinde a v Praze se jen účtuje. Kde periferie opravdu zaostávají, ukážou spíš exekuce a účty za energie než krajské HDP.",
-    "textClosing": "Itálie se stejnou propastí mezi severem a jihem zápasí sto padesát let a nezavřely ji ani obří dotace. Německo a Slovinsko ukazují dvě jiné cesty, jak rozdíly aktivně stlačovat – a co z nich by v Česku fungovalo, rozebírají texty níže."
+    "title": "Na severozápadě se na jednoho člověka vyrobí jen 61 % toho, co v Evropě v průměru. Za deset let se to nezměnilo",
+    "textBefore": "Ústecký a Karlovarský kraj – ve statistice vedené dohromady jako region Severozápad – se na jednoho obyvatele vyrobí zboží a služeb jen za 61 % toho, co činí průměr EU. Od roku 2014 se to prakticky nepohnulo, i když průměr celé ČR se k unii posunul. Praha přitom drží dvojnásobek unijního průměru.",
+    "textAfter": "Nejčastější číslo v debatě o regionech je pražských 27 % českého HDP. Samo o sobě ale neříká, že Praha bere bohatství ostatním: statistika přiřazuje výkon podle místa práce a do Prahy dojíždí přes 220 tisíc lidí. V příjmech domácností jsou rozdíly mnohem menší. Kde jsou potíže nejhlubší, ukazují spíš exekuce v jednotlivých obcích než krajské HDP.",
+    "textClosing": "Itálie se s rozdílem mezi severem a jihem potýká od sjednocení a Německo i po desetiletích přerozdělování má východ pod úrovní západu. Slovinsko má menší regionální rozdíly než Česko, ale od roku 2000 se mu rozevírají. Co z toho lze přenést a co z dat nevíme, rozebírají texty níže."
   },
   "tiles": [
-    { "slug": "explainer-regionalni-mezera", "topic": "Explainer" },
-    { "slug": "svet-italie-sever-jih", "topic": "Svět" },
-    { "slug": "04-nemecko-vyrovnavani", "topic": "Evropa" },
-    { "slug": "01-regiony", "topic": "Analýza" },
-    { "slug": "02-exekuce-mapa", "topic": "Analýza" },
-    { "slug": "03-energeticka-chudoba", "topic": "Analýza" },
-    { "slug": "05-overili-27-procent-hdp", "topic": "Investigace" },
-    { "slug": "06-slovinsko-konvergence", "topic": "Komparace" }
+    { "slug": "explainer-regionalni-mezera", "topic": "Explainer", "image": "/specialy/dpbp/og/04-regionalni-propasti/explainer-regionalni-mezera/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "svet-italie-nemecko", "topic": "Svět", "image": "/specialy/dpbp/og/04-regionalni-propasti/svet-italie-nemecko/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "01-regiony", "topic": "Analýza", "image": "/specialy/dpbp/og/04-regionalni-propasti/01-regiony/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "07-chudoba-a-vylouceni", "topic": "Analýza", "image": "/specialy/dpbp/og/04-regionalni-propasti/07-chudoba-a-vylouceni/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "02-exekuce-mapa", "topic": "Analýza", "image": "/specialy/dpbp/og/04-regionalni-propasti/02-exekuce-mapa/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "03-energeticka-chudoba", "topic": "Analýza", "image": "/specialy/dpbp/og/04-regionalni-propasti/03-energeticka-chudoba/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "08-sluzby-na-dosah", "topic": "Analýza", "image": "/specialy/dpbp/og/04-regionalni-propasti/08-sluzby-na-dosah/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "09-penize-pro-regiony", "topic": "Analýza", "image": "/specialy/dpbp/og/04-regionalni-propasti/09-penize-pro-regiony/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "10-overili-exekuce-volby", "topic": "Investigace", "image": "/specialy/dpbp/og/04-regionalni-propasti/10-overili-exekuce-volby/cover-og.jpg", "imageAspect": "1200 / 630" },
+    { "slug": "06-slovinsko-konvergence", "topic": "Komparace", "image": "/specialy/dpbp/og/04-regionalni-propasti/06-slovinsko-konvergence/cover-og.jpg", "imageAspect": "1200 / 630" }
   ]
 }

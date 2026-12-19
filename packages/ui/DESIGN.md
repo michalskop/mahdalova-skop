@@ -29,6 +29,16 @@ and insert non-breaking spaces so that **one-letter prepositions/conjunctions**
 orphaned at a line edge (`( ` → `(&nbsp;`, ` )` → `&nbsp;)`). Only mdast `text`
 nodes are touched — code, raw HTML and URLs are left alone. These are hard
 rules: never ship copy with a dangling one-letter word or a lone bracket.
+Since 2026-11-14 the plugin also binds a **number to `%`/`‰`** („12,9 %“ wrapped
+before „%“ on mobile) and **thousands groups written with plain spaces**
+(„1 131 197“ never breaks inside the number; two years side by side stay apart).
+
+**Lesson (2026-11-14, Czech flag in the 1989 × 2026 special):** draw a flag as an
+exact shape (inline SVG / SVG data URI: white and red stripes, blue triangle from
+the hoist to the centre), never by stacking CSS gradients – two half-height
+gradients produced a wrong blue block instead of the wedge.
+A tricolour stripe (white–crimson–blue) placed on the light page background needs a thin
+ink edge under it, otherwise the white third disappears.
 
 ### Article layout (`apps/web`)
 
@@ -633,15 +643,16 @@ Data comes from a `scrollytelling.yaml` file next to the article's `index.md`. L
 ---
 
 ### `RouteTimeline` – vlnovka (`apps/web`)
-The wavy alternative to `Timeline` and the base for its modernisation. Cards alternate left / right; a scroll-drawn ink line (`ScrollRoute`) waves between them through a donut-logo stop beside each card's title. Live on `/o-nas` and `/specialy/kviff` (historie).
+The wavy alternative to `Timeline` and the base for its modernisation. Cards alternate left / right; a thin scroll-drawn line (`ScrollRoute`) winds freely between them through a donut-logo stop beside each card's title. Live on `/o-nas`, `/podporte-nas`, `/specialy/kviff` (historie) and in articles and profiles.
 
-Files: `apps/web/components/common/RouteTimeline/` – `RouteTimeline.tsx` (layout + line + stops), `SpinningLogo.tsx` (donut stop), `RouteTimelineFromYaml.tsx` (article adapter); the line itself is `components/common/ScrollRoute/`.
+Files: `apps/web/components/common/RouteTimeline/` – `RouteTimeline.tsx` (layout + line + stops), `SpinningLogo.tsx` (donut stop), `RouteTimelineFromYaml.tsx` (article adapter); the line itself is `components/common/ScrollRoute/` (`windingRoute.ts` = its shape).
 
 ```md
 <!-- In an article – same YAML as <Timeline> (date, title, summary/description, thumb, link/linkText) -->
 <RouteTimeline yamlFile="timeline.yaml" />
 <!-- Optional colour theme in the YAML root: `theme: trikolora` – Czech tricolour from the palette
-     (brandRoyalBlue.7 line, brand.6 frame, white cards); for statesman / state-history topics. -->
+     (brandRoyalBlue.7 line, brand.6 frame, white cards); for statesman / state-history topics.
+     Optional shape of the line in the YAML root: `winding: { seed: 3, amplitude: 1.4, wavelength: 0.8 }` -->
 ```
 
 ```tsx
@@ -653,15 +664,21 @@ import RouteTimeline from '@/components/common/RouteTimeline/RouteTimeline';
   className={styles.timeline}   // theme via custom properties, see below
   endSelector="[data-route-end]" // optional: run into a logo elsewhere on the page (/o-nas)
   tail="node"                    // own end donut (default) | "fade"
+  winding={{ seed: 3 }}          // optional: shape of the line, see below
 />
 ```
 
+**The line (approved by Kateřina 2026-12-17, replaces the thick regular wave):** 2 px, no track under it, a few soft waves, no two alike. Thickness and tempo are fixed defaults; only the winding is tuned per topic – it may be part of the story. `seed` = another line of the same character, `amplitude` = width of the waves, `wavelength` = their spacing (1 = default). Lessons from the drafts: tight zigzags and loops are too much, and the line must not move „like mercury" – its tempo equals the hover turn of the donut (1.6 s, soft start, soft stop, no overshoot).
+
 Behaviour (keep it when extending):
-- **Every stop turns 360° on mouse hover** (turns add up, never spin back); the end donut lights up and turns once when the line arrives, and on hover again. Use `SpinningLogo` (`lit`, `spinSignal`) for any other spinning donut.
+- **Every stop turns 360° once when the line arrives and on every mouse hover** (turns add up, never spin back); so does the end donut. Use `SpinningLogo` (`lit`, `spinSignal`) for any other spinning donut.
+- **Cards lighting up is a choice per use, off by default** (`lightUpCards`, YAML `lightUpCards: true`): unreached card content waits dimmed and grey and lights up with its logo. Kateřina 2026-12-18: suits the KVIFF special, not /o-nas – ask each time.
+- **What is lit stays lit for the visit** (logos and cards, also when scrolling back up); a reload starts again from grey.
+- **Line as a bookmark is a choice per use, off by default** (`holdLine`, YAML `holdLine: true`; on for KVIFF): until the reader reaches the end once, the line never draws back – it marks where they got to. After the end it follows the scroll again; logos and cards stay lit.
 - Stops are grey until the line reaches their rim; a reached card gets the gold frame.
-- The line is built in real px from measured cards (never a stretched SVG / `preserveAspectRatio="none"` – that desynchronises the drawn length), every segment enters a stop vertically, the head eases towards its target each frame.
+- The line is built in real px from measured cards (never a stretched SVG / `preserveAspectRatio="none"` – that desynchronises the drawn length), every segment enters a stop vertically. Beside a card the line stays in the free half and changes sides through the gap between cards, so it does not disappear behind them – keep `gap` ≥ 72 px.
 - Stop x defaults: left card → 0.7, right card → 0.3 of the width (mobile: to the card's edge); override per item with `x` / `xMobile` when the cards are narrower.
-- Theming (set on `className`, read with fallbacks): `--route-timeline-bg` (must equal the background under the timeline – the stop discs hide the line), `--route-timeline-frame`, `--route-timeline-title`, `--route-timeline-accent`, `--route-timeline-card-width`, `--scroll-route-ink`, `--scroll-route-track`. Card typography uses `:where()` so consumer classes always win.
+- Theming (set on `className`, read with fallbacks): `--route-timeline-bg` (must equal the background under the timeline – the stop discs hide the line), `--route-timeline-frame`, `--route-timeline-title`, `--route-timeline-accent`, `--route-timeline-card-width`, `--scroll-route-ink`, `--scroll-route-width`. Card typography uses `:where()` so consumer classes always win.
 
 When to use: narrative timelines up to ~12 stops with a paragraph each. Dense, filterable overviews (calendars, dozens of events) stay on the classic `Timeline` until it is modernised on top of this component.
 
@@ -675,6 +692,13 @@ import { TagList } from '@repo/ui/components/TagList';
 
 <TagList tags={['Data', 'Volby']} size="sm" />
 ```
+
+**Centred in the 800px article column (2026-10-31).** The list sits in
+`Container maw={800}` and the badges are centred (`justify="center"`). The old
+default `Container` (960 px) was wider than the reading column, so under an
+article the tags started left of the text and of the „Sledujte DataTimes" bar
+below them (at the page edge on narrower windows). Keep it in the same column
+as the elements around it.
 
 ---
 
@@ -834,6 +858,119 @@ File: `apps/web/components/clanek/PreferredSource.tsx` (+ `.module.css`).
 - Hover: subtle `scale(1.015)`; disabled under `prefers-reduced-motion`.
   Marked `data-pagefind-ignore` so it doesn't pollute search.
 
+### Interaktivní prvky speciálu 1989 × 2026 (`apps/web`)
+
+Reader-interactive pieces for the special „Jací jsme byli, jací jsme – 1989 × 2026“,
+usable in any chapter (and any article). Files: `apps/web/components/specialy/jaciJsme/`
+(`Tipovacka.tsx`, `PosuvnikTehdyDnes.tsx`, `OdNarozeni.tsx`, shared `spolecne.tsx`).
+Registered in `ArticleRenderer`; the JSON is read at build time by `lib/articleData.ts`
+(`scope.jaciJsmeData`, keyed by `dataFile`) exactly like `ObceHodnotaMap`.
+
+```md
+<Tipovacka dataFile="data/tip-trestne-ciny.json" />
+<PosuvnikTehdyDnes dataFile="data/posuvnik-podily.json" />
+<OdNarozeni dataFile="data/od-narozeni.json" />
+```
+
+- **Look:** all three sit in `ChartCard` (title/subtitle from JSON, DataTimes.cz logo, footer
+  „autoři“ + „data“ from `zdroj`, which takes `[text](url)` links). Colours: tehdy `#6267a3`,
+  dnes `#de1743`, ink `#101432`, card `#f8f6f0`. Fonts via CSS variables only: Roboto Condensed
+  `var(--font-roboto-condensed)` for numbers/labels, IBM Plex Sans for questions and sentences
+  via `var(--mantine-font-family-headings)` (`--font-ibm-plex-sans` is **not** set on `<body>`,
+  a `var()` on it silently falls back to Roboto Condensed). Czech numbers through `num()` in
+  `spolecne.tsx` (nbsp thousands, decimal comma, nbsp before units); JSON texts go through
+  `fixCzechTypography`. Values > 55 % of the track are labelled inside the bar, otherwise
+  after it on a cream backing (a marker line never runs through the number).
+- **Data:** generate every JSON with a script in the article's `_data_pipeline/` from its
+  computed outputs, never type numbers by hand. Reference:
+  `analyza-2026-11-17-jaci-jsme-byli-jaci-jsme-1989-a-dnes/_data_pipeline/05_interaktivni.py`.
+- **Tipovacka** – „Tipněte si, než to ukážeme“: question, range slider + text field for the
+  guess, button **Ukázat** reveals three bars (tehdy / váš tip as a hatched outline / dnes), a
+  verdict (within 5 % = „Trefa!“, otherwise by how much and %) and the explanation. The tip
+  stays visible, slider locks, **Zkusit znovu** resets. Nothing is stored. JSON:
+  `{ title, subtitle?, otazka, jednotka, min, max, krok?, vychozi?, desetinna?,
+  tehdy: {rok, hodnota, popisek?}, dnes: {rok, hodnota, popisek?}, vysvetleni?, zdroj }`.
+  Put it **before** the paragraph that gives the answer; give the 1989 value in the question
+  as an anchor (nobody can guess an absolute count cold).
+- **PosuvnikTehdyDnes** – bars that pour from the 1989 values to today's while dragging; the
+  bar colour blends tehdy → dnes, the big year crossfades, buttons `1989` / `2025` play the
+  transition (instant under `prefers-reduced-motion`), a thin tehdy-coloured tick keeps the 1989
+  value visible. Screen readers get a hidden table with both states. JSON:
+  `{ title, subtitle, jednotka, max?, desetinna?, popisek_tehdy, popisek_dnes,
+  polozky: [{nazev, tehdy, dnes, rok_tehdy?, rok_dnes?, pozn?}], zdroj }` – row years that
+  differ from the labels (census 1991/2021) are printed after the name. Use `max: 100` for
+  shares so the scale doesn't change meaning.
+- **OdNarozeni** – „Česko od vašeho narození“: year input (number field + slider,
+  `rok_min`–`rok_max`, default `vychozi`), then one tile per indicator: value in the birth year
+  × the latest year, change, a mini line of the whole series with both years marked. Before a
+  series starts it uses the first year and says so („nejstarší údaj“ + one sentence above the
+  tiles); after it ends, the latest. JSON:
+  `{ title, subtitle, rok_min, rok_max, vychozi, ukazatele: [{nazev, jednotka, desetinna,
+  porovnani: "rozdil"|"pomer", jednotka_rozdil?, rada: {"1989": 68.139, …}, zdroj, pozn?}], zdroj }`.
+  `rozdil` prints „+9,4 roku“ (for `%` in „p. b.“), `pomer` „1,9krát víc“ / „o 40 % méně“.
+  Unit `"Kčs/Kč"` switches to Kčs up to 1992. Keep full precision in `rada` (rounding the series
+  first made 77,5 − 68,1 show as 9,3 instead of 9,4). Nominal money series need a `pozn`
+  pointing to the real-wage tile. Optional `podle_veku` adds the section „Lidé ve vašem věku
+  tehdy × dnes“ under the tiles: from the reader's age this year it picks the age group and shows
+  the same age at two censuses (two bars per indicator + change in p. b.):
+  `podle_veku: { title?, rok_tehdy: 1991, rok_dnes: 2021, skupiny: [{od, do, nazev,
+  ukazatele: [{nazev, tehdy, dnes, pozn?}]}], pozn?, zdroj? }` (shares in %). Outside the groups'
+  range it says which ages are covered. Generated by `06_stejne_stari.py` (run after
+  `05_interaktivni.py`, it adds the key to `od-narozeni.json`).
+- **OkresyMalemapy** – small multiples of districts (Zeit „A Nation Divided“ / Le Monde „9
+  cartes“): per indicator a pair of maps 1991 | 2021 (side by side, stacked under 520 px card
+  width), one **shared** stepped scale per indicator from the sequential brand ramp
+  (`#fff4f6 … #8b0e2b`, 7 classes; never red × green), legend under the pair, a one-line
+  finding (`zjisteni`) above and the comparability caveat (`proc`) below. Hover/tap an okres →
+  it is outlined in **all** maps and the tooltip (§10: colour strip with the okres name, ink
+  rows) shows both years and the change in p. b.; it is clamped inside the map. Hidden table per
+  indicator for screen readers. Geometry = today's 77 okresy (RÚIAN `OKRESY_P`, S-JTSK,
+  simplified to ~250 kB GeoJSON, id = LAU1 code) stored as `okresy-geo.json` at the article
+  root (copied to `public/` by `copyImages.js`; after adding it while `next dev` runs, copy it
+  by hand) and fetched from the URL in `geo`. `<OkresyMalemapy dataFile="data/okresy-1991-2021.json" />`;
+  JSON: `{ title, subtitle, zdroj, poznamka?, geo, roky: ["1991","2021"], okresy: {LAU1: název},
+  pozn_okres?: {LAU1: text}, ukazatele: [{id, nazev, popis?, zjisteni?, proc?, jednotka,
+  desetinna?, cr: [t, d], skala: {hranice: [...], barvy: [...]}, hodnoty: {LAU1: [t, d]}}] }`.
+  Rule (Le Monde): an indicator goes in only if ČSÚ published it for okresy in both censuses
+  with a comparable question – say why in `proc`. Jeseník (since 1996) gets the 1991 value of
+  old Šumperk; spread measures run on 76 okresy. Generated by `07_okresy.py`.
+- **Demonstrace1989Map** – animated bubble map of demonstrations 9. 11. – 26. 12. 1989 on
+  today's territory, day by day (`Demonstrace1989Map.tsx`; chapter Svoboda). Big date
+  (IBM Plex Sans 34/26 px) + weekday on top, one status line („Tento den: N obcí, z toho s počtem
+  účastníků M · od 9. listopadu celkem K obcí“), map, then controls **under** the map on every
+  width: ink button **Přehrát / Pauza** (44 px) + range slider of days (`accent-color` brand,
+  ticks 9. 11. / 17. 11. / 1. 12. / 26. 12.). Marks: event with a number = `#de1743` bubble,
+  fill-opacity 0.55, stroke brand.8 `#a81134`, **area ∝ participants** (sqrt scale, `rMax` =
+  7,5 % of map width for the largest value in the data, min. radius 2,5 px); a range uses its
+  upper bound. Event without a number = uniform `#6267a3` dot with a white ring. Earlier days
+  stay as a faint trace – per municipality only the **largest** event so far (fill 0.1, stroke
+  0.4; dashed when the town also has an event today), number-less towns as a 35 % blue dot – so
+  the spread is visible without piling up Prague's daily circles. Today's 4 largest events (2 on
+  mobile) are labelled „Praha 800 000“ on a cream halo, colliding labels are skipped. Tooltip
+  (§10 look; strip = mark colour, beige `#d4d4c8` with ink text for a trace): date · type,
+  „Účastníků“ (or „počet pramen neuvádí“), the source wording „v prameni: „…““, **who
+  estimated** („podle odhadu: policie (StB a VB) – denní situační zpráva FMV / opozice –
+  Informační servis NTS / historik Jiří Suk / ÚSTR“), other numeric estimates of the same event
+  from other sources („jiný odhad“), short source. Placed above the cursor, below it when there
+  is no room, clamped to the map (checked by script on 12 days × all marks at 311 and 704 px: 0
+  marks covered). Hit area ≥ 10 px radius; tap outside closes. Autoplay once when the map is
+  50 % in view (650 ms/day, 1,8 s hold on 17. 11. and on the day of the largest event); any
+  click/drag stops autoplay for good. `prefers-reduced-motion`: no autoplay, no pop-in
+  animation, the map opens on the **last day** with the full trace. Mobile (< 560 px): the map
+  bleeds over the card's 16 px padding to the full card width. Land `#e9e9dd`, white kraj
+  lines, outline `#bcbcb0`; no OSM basemap (country-wide view without zoom). Note under the map
+  from `poznamka` (`[text](url)` links allowed), hidden table of all events for screen readers.
+  `<Demonstrace1989Map dataFile="data/demonstrace-1989.json" />`; JSON (geometry included, ~115 kB):
+  `{ title, subtitle, zdroj, poznamka, dny: ["1989-11-09", …], kdo: {FMV|IS|USD|USTR: label},
+  obce: {kód obce: {n, x, y, kraj}}` (S-JTSK EPSG:5514) `, akce: [{d: index dne, o: kód obce,
+  min, max, v (size value or null), text, kdo, typ, zdroj, jine?: [{kdo, min, max, text,
+  zdroj}]}], kraje: FeatureCollection (S-JTSK), obrys: MultiLineString }`. Generated by
+  `analyza-2026-11-17-jaci-jsme-svoboda/_data_pipeline/demonstrace.py` from the archive CSV
+  `historie/demonstrace-1989/20261114/demonstrace_1989.csv` (rows `pro_mapu = 1`, one per day ×
+  municipality; numbers never filled in) and the kraj borders of the shared `obce-geo.json`
+  (Douglas–Peucker 600 m). Rule: never sum estimates from different sides, always say who
+  estimated, and say in the note that the town list is incomplete.
+
 ---
 
 ## Utility: `getArticles`
@@ -899,7 +1036,7 @@ Every real article (not a special landing page) should have:
 2. **A mid-article `<SupportBanner float="left" />`** placed in a text-heavy paragraph (not next to an infographic/chart/table). The full-width end banner is automatic — don't add it by hand.
 3. Any side asides (`infobox … right`, „Napsali jsme" `position="right"`, `<Figure side="right">`) use the shared bleed — nothing else to set.
 4. The Google „Chci víc DataTimes.cz ve zprávách Googlu" button (`PreferredSource`) is automatic in the byline — nothing to add.
-5. **The full cover set, always all five files** — `cover-homepage` 1500×1200 (`coverImage` + `homepageImage`), `cover-og.jpg` 1200×630 ≤ 300 kB with title + logo in the central 630×630 square (`ogImage`), `cover-square` 1080×1080 (`squareImage`), `cover-instagram` 1080×1350, `cover-story` 1080×1920; plus a crop contact sheet shown before publishing. Safe zones and the model generator: `tools/COVER-EDITOR.md` → *Sada pro web a sociální sítě*.
+5. **The full cover set, always all five files** — `cover-homepage` 1500×1200 (`coverImage` + `homepageImage`), `cover-og.jpg` 1200×630 ≤ 300 kB composed across the full width – text left from x 70, motif right; the central-square rule was dropped on 2026-12-11 (`ogImage`), `cover-square` 1080×1080 (`squareImage`), `cover-instagram` 1080×1350, `cover-story` 1080×1920; plus a crop contact sheet shown before publishing. Safe zones and the model generator: `tools/COVER-EDITOR.md` → *Sada pro web a sociální sítě*.
 
 ### Don't
 - Don't hardcode hex colours in new components – always use theme tokens
@@ -1031,12 +1168,27 @@ The animation uses `easeInOut` via `requestAnimationFrame` – scroll-snap is te
 
 | | `apps/web` | `apps/datajournalism.studio` |
 |-|------------|------------------------------|
-| Font | IBM Plex Serif (body) + IBM Plex Sans (headings) | Work Sans (sans-serif) |
+| Font | IBM Plex Serif (body) + IBM Plex Sans (headings) | same (since 30 Oct 2026; was Work Sans) |
 | Article path | `/clanek/[slug]` | `/a/[slug]` |
 | Articles dir | `app/clanek/_articles/` | `app/a/_articles/` |
 | Matomo siteId | `4` | `5` |
-| Date locale | `cs-CZ` | `en-US` |
+| Date locale | `cs-CZ` | `en-GB` |
 | ScrollyTelling base | `/clanek/_articles` | `/a/_articles` |
+
+Since 30 Oct 2026 DJS reuses the DataTimes.cz shell in English (header, footer,
+FeaturedHero homepage bands, ArticleByline with portraits + share icons, 800px
+reading column, bleed tokens and SupportBanner in `app/globals.css`). Shared-UI
+rules for English sites, so the Czech look never leaks into English text:
+- **Dates:** `ArticleCard` and `RelatedArticles` format via `lib/formatCardDate.ts`
+  – `cs-*` keeps „30. 10. 2026", any other locale gets "30 October 2026"
+  (numeric en-GB "30/10/2026" is ambiguous). Always pass `locale` on English sites.
+- **Typography:** `RelatedArticles` applies `fixCzechTypography` only for `cs-*`
+  locales (Czech nbsp rules after single-letter words must not touch English).
+  `KeyNumbers` still applies it unconditionally (number nbsp rules are useful in
+  English too; the single-letter rule is a known minor leftover).
+- **FollowBar:** `label` (default „Sledujte DataTimes:") and `exclude` props; DJS
+  passes `label="Follow DataTimes:" exclude={["Google"]}` (the Google News link
+  searches the Czech domain). No `PreferredSource` button on English sites.
 
 ---
 
@@ -1046,6 +1198,15 @@ The animation uses `easeInOut` via `requestAnimationFrame` – scroll-snap is te
 - **Tečkový motiv jen jako podkres** (bílé tečky, opacity ~0,2) – nikdy ne tečky v barvě strany místo ploch. Tečková mapa je styl coverů, ne čitelné mapy obvodů.
 - **Barva podle senátorského klubu se musí dát doložit:** obhájce = jeho klub podle senat.cz (ověřit skriptem, např. `_data_pipeline/kluby_kontrola.py`), nový senátor = „klub zatím neznámý“ a barva podle kandidátky. V tooltipu klub a kandidátku vždy odděleně, koaliční zkratky ČSÚ („KDUODSSTANPiTOP“) nikdy, jen vypsané strany.
 - Jedno logo na graf (ChartCard), žádné druhé logo uvnitř mapy.
+- **Podkladová mapa pod každou d3 mapou obcí či okrsků** – sdílená vrstva `apps/web/components/charts/OsmPodklad.tsx` (`<OsmPodklad>` dovnitř přibližované `<g transform>`, `<OsmAttribution>` pod mapu; použito v `OkrskyKvMapa`, `BrazilMunicipalMap`). Mapa celé země potřebuje přibližování (a skok na vyhledanou obec), jinak podklad nemá co ukázat. Technika: rastrové dlaždice OpenStreetMap složené do stejné d3 Mercatorovy projekce (svět = 2π·scale, roh dlaždice 0/0/0 = translate − π·scale), podklad SVG filtrem do tlumené šedi (saturace 0,3), okrsky `mix-blend-mode: multiply` s `fillOpacity` ~0,8, takže silnice, lesy, voda a názvy prosvítají a barva kandidátky zůstane. Pod mapou vždy „Podkladová mapa © přispěvatelé OpenStreetMap“ s odkazem.
+
+- **Barvy kandidátů = barvy jejich stran, ne státní vlajky** (Kateřina 30. 10. 2026, Brazílie: Lula PT → brandCoralRed, Flávio Bolsonaro PL → brandRoyalBlue místo dřívější žluté × zelené z vlajky). Má-li strana víc barev, vybrat tu, která s barvou soupeře projde testem barvosleposti (ne červená × zelená). **Posun nebo změna mezi koly je jiná veličina** a dostane vlastní divergentní škálu mimo barvy kandidátů (Brazílie: fialová brandAmethyst = získal, oranžová brandOrange = ztratil), jinak čtenář splete „ztratil“ s „vyhrál soupeř“.
+
+*Ponaučení (5. 12. 2026, hydratace v SVG a inline stylech):* hodnoty počítané přes `Math.pow`/`Math.sin` se na serveru (Node) a v prohlížeči mohou lišit v poslední číslici (`0.5947889682251433` × `…434`) a React pak hlásí chybu hydratace; čísla, která jdou do atributů SVG (`opacity`, `d`, souřadnice), před vykreslením zaokrouhlit (např. na tisíciny). Podobně znak `>` v `<style>{`…`}</style>` React escapuje – CSS vkládat přes `dangerouslySetInnerHTML` (ProfilHero, archiv profilů).
+
+*Ponaučení (30. 10. 2026, podkladová mapa okrsků):* dlaždice CARTO (Positron, Voyager) od roku 2026 bez API klíče vracejí jen obrázek „API KEY REQUIRED“; ZTM ČÚZK (`ZTM_WM`) je pro podklad přeplněná kódy obcí a katastrálními hranicemi.
+
+*Ponaučení (6. 11. 2026, USA mapy okresů a obvodů):* tooltip ručně psaných map (`HtmlEmbed`) se dával nad kurzor a při nedostatku místa jen „přilepil“ na horní okraj (`Math.max(0, y - h - 10)`), takže na mobilu zakryl obvod, na který čtenář ukazuje (243 ze 435 obvodů). Pravidlo: tooltip nad kurzor, a když nahoře není místo, **pod** kurzor (`top < 0 ? y + 18 : top`), nikdy přes ukazovaný prvek; na dotyku se zavírá klepnutím mimo mapu (`document` click mimo `svg`). Ověřit skriptem: projet všechny prvky mapy na šířce 375 i 1280 px a spočítat, kolikrát střed prvku leží uvnitř tooltipu (má být 0).
 
 *Ponaučení (17. 10. 2026, Senát 2. kolo):* první verze mapy vítězů měla dominantní tečky a obvody se slévaly; tooltip míchal klub s kandidátkou, takže nebylo poznat, proč má obhájce (Grulich, kandidátka KDU-ČSL, ODS, STAN, Piráti, TOP 09 a LES) barvu klubu ODS a TOP 09.
 
@@ -1097,3 +1258,27 @@ const projection = geoNaturalEarth1()
 - Mapa musí podporovat tažení myší i jedním prstem (`Pointer Events`, `touchAction: 'none'`) a mít omezený posun, aby ji uživatel nemohl zcela ztratit.
 - Převod souřadnic ukazatele počítá s `WORLD_MAP_VIEWPORT.top` a `WORLD_MAP_VIEWPORT.height`; nepoužívat rozměry celého původního SVG.
 - Projektové barvy, bubliny, popisky, tooltipy a datové vrstvy zůstávají odpovědností konkrétní vizualizace.
+
+## Homepage – poučení z faceliftu (prosinec 2026)
+
+- **Tlačítko v banneru podpory** (Kateřina 12. 12. 2026): obrysové `.cta` má podklad v barvě karty (`var(--bg)`) a
+  `z-index: 2`, ne průhledný – ve formátu se slunečnicí leží přes tečky a nápis by se ztratil, dokud na něj nenajede myš.
+- **Blok Výběr nahoře** (Kateřina 11. 12. 2026): Další články končí zhruba na úrovni hlavního článku a dvojice vedle
+  (linka nad řadou tří karet) – `DoplneniDalsich` na desktopu ukáže jen tolik titulků (min. 3), aby box přesáhl linku
+  nejvýš o 24 px. Pod nimi newsletter a natrvalo Slunečnice (`KampanPodpora`, už nečeká na zavření okna); obojí končí
+  zhruba se spodní trojicí, až pak Speciály. Přesné lícování s linkou není nutné.
+- **Obrázky karet**: web bere `homepageImage` (cover-web bez titulku, s logem), sítě `ogImage` – nikdy naopak.
+- **Nadpisy rubrik** (`.verzalky` v `apps/web/components/frontpage/art/art.module.css`): text, tenký rámeček
+  i vodorovná linka v barvě rubriky (`--rubrika`; u Speciálů linka přes `--rubrika-linka`), bez kostičky;
+  po najetí plný podklad v barvě rubriky a béžový text (Kateřina 11. 12. 2026).
+- **Další články**: nejdřív titulek, pod ním štítek, autoři, datum; délka čtení jen v širokém boxu (tablet).
+  Titulky `text-wrap: pretty`, ne `balance` – řádek má doběhnout do plné šířky.
+- **Zakotvená Slunečnice** (výzva k podpoře, `KampanPodpora` + `.kotva` v `SupportPopup.module.css`): od šířky
+  karty 480 px naležato (text vlevo do 58 %, slunečnice vpravo, výška podle textu), užší karta 4 : 5. Popisek
+  „Zde bude další díl“ nesmí nikdy zasahovat do textu; do teček slunečnice smí, jen když zůstane čitelný.
+  Mediální dotaz v `vox.module.css` (512 px) musí sedět s kontejnerovým dotazem karty (480 px + okraje),
+  jinak se v mezeře potká krátká karta s rozvržením na výšku a popisek vleze do textu.
+  Šipka k prázdné tečce je dlouhá a plochá (nemá se „krčit“, místa je dost); v úzké kartě (pod 320 px) jsou
+  odsazení popisku i velikost šipky v `cqw`, aby popisek lícoval vlevo s textem karty v každé šířce.
+- **Pevné mezery v textech komponent:** za jednopísmennými předložkami a spojkami (v, k, s, z, o, u, a, i)
+  vždy U+00A0 i v napevno psaných textech v TSX – fixCzechTypography na ně nedosáhne.

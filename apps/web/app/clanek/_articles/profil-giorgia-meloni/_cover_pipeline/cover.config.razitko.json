@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-homepage.jpg",
+      "otisk": "d0d37dc90eba39f9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-og.jpg",
+      "otisk": "dab56642ee01fec0",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-square.jpg",
+      "otisk": "24e004c4d87d777d",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-instagram.jpg",
+      "otisk": "2986b2e12a17753b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-story.jpg",
+      "otisk": "badc3ffad29f58a0",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-giorgia-meloni/images/cover-web.png",
+      "otisk": "62ae717c41e0c8c3",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs": "47c9bae22d5e8f63"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-giorgia-meloni/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-17T07:30:50.791Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-giorgia-meloni/index.md",
+  "titulekClanku": "Její vláda patří k nejdelším v dějinách Itálie. Reformu justice i albánské tábory jí ale zastavili voliči a soudy",
+  "texty": {
+    "stitek": "Profil • Itálie",
+    "nadtitulek": "",
+    "titulek": "Giorgia Meloni",
+    "podtitulek": "Její vláda patří k nejdelším v dějinách Itálie. Reformu justice i albánské tábory jí ale zastavili voliči a soudy"
+  }
+}

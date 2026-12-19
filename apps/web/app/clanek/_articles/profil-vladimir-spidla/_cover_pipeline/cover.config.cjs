@@ -1,0 +1,18 @@
+// Sada coverů – PW_PATH=<repo>/node_modules/playwright node tools/cover-generator.cjs <tento soubor>
+// Řada Profily, kreslená karta (Kateřina 30. 11. 2026): cover = profilová karta s tužkovou kresbou na barvě osobnosti.
+// Kompozice je společná v tools/profil-cover.cjs → kresba(). Jméno = coverTitulek, krátký příběh = coverPodtitulek
+// (obojí ve frontmatteru, konfigurace texty neopakuje). Text tam, kam se kresba dívá; kresbu nikdy nezrcadlit.
+// Kresba: Desktop/Mahdalova & Skop/Profily/kresby/vladimir-spidla.png (transparentní PNG, mimo git; nová kresba 6. 12. 2026).
+// Barva podle strany: ČSSD (premiér 2002–2004) = oranžová; odstín oříšková (Gross, Sobotka, Paroubek a Zeman mají jiné).
+const path = require('path');
+const { kresba } = require(path.join(__dirname, '..', '..', '..', '..', '..', '..', '..', 'tools', 'profil-cover.cjs'));
+
+const STRANA = 'vlevo'; // strana TEXTU: 'vlevo' (kresba vpravo – dívá se doleva nebo přímo) | 'vpravo' (kresba vlevo)
+
+module.exports = kresba(__dirname, {
+  strana: STRANA,
+  kresba: 'C:/Users/datov/Desktop/Mahdalova & Skop/Profily/kresby/vladimir-spidla.png',
+  barva: 'oriskova',
+  zeme: 'Česko',
+  uprava: { square: { S: 960, x: 300, y: 300 }, story: { S: 1000, x: 40, y: 650 } }, // dlouhý podtitulek: hlava níž, ať ji text nepřekrývá
+});

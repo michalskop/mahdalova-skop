@@ -1,0 +1,406 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Hluk při projevech poslankyň byl nejčastější {v letech 2020 a 2021|#f76800}",
+    "subtitle": "Kolikrát častěji stenografka zapsala hluk v sále do projevu poslankyně než do srovnatelného projevu poslance (1 = stejně často). Poměr je počítaný na projev, nezávisí na počtu poslankyň. Čára = 95% interval, šedě rozdíl není průkazný. 2017/18 = listopad 2017 až prosinec 2018, *2026 do 4. 12."
+  },
+  "width": "container",
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "rok": "2017/18",
+        "pomer": 1.53,
+        "lo": 1.06,
+        "hi": 2.29,
+        "t": "1,53×",
+        "ci": "1,06–2,29",
+        "pruk": "průkazně častěji",
+        "zeny": "5,2 %",
+        "muzi": "3,5 %"
+      },
+      {
+        "rok": "2019",
+        "pomer": 1.66,
+        "lo": 1.11,
+        "hi": 2.58,
+        "t": "1,66×",
+        "ci": "1,11–2,58",
+        "pruk": "průkazně častěji",
+        "zeny": "7,7 %",
+        "muzi": "5,0 %"
+      },
+      {
+        "rok": "2020",
+        "pomer": 2.27,
+        "lo": 1.46,
+        "hi": 4.07,
+        "t": "2,27×",
+        "ci": "1,46–4,07",
+        "pruk": "průkazně častěji",
+        "zeny": "6,3 %",
+        "muzi": "3,1 %"
+      },
+      {
+        "rok": "2021",
+        "pomer": 2.55,
+        "lo": 1.31,
+        "hi": 5.35,
+        "t": "2,55×",
+        "ci": "1,31–5,35",
+        "pruk": "průkazně častěji",
+        "zeny": "4,0 %",
+        "muzi": "1,9 %"
+      },
+      {
+        "rok": "2022",
+        "pomer": 1.2,
+        "lo": 0.71,
+        "hi": 2.03,
+        "t": "1,20×",
+        "ci": "0,71–2,03",
+        "pruk": "rozdíl není průkazný",
+        "zeny": "3,8 %",
+        "muzi": "3,4 %"
+      },
+      {
+        "rok": "2023",
+        "pomer": 0.92,
+        "lo": 0.47,
+        "hi": 1.58,
+        "t": "0,92×",
+        "ci": "0,47–1,58",
+        "pruk": "rozdíl není průkazný",
+        "zeny": "2,2 %",
+        "muzi": "2,6 %"
+      },
+      {
+        "rok": "2024",
+        "pomer": 1.28,
+        "lo": 0.74,
+        "hi": 2.22,
+        "t": "1,28×",
+        "ci": "0,74–2,22",
+        "pruk": "rozdíl není průkazný",
+        "zeny": "2,9 %",
+        "muzi": "2,5 %"
+      },
+      {
+        "rok": "2025",
+        "pomer": 1.42,
+        "lo": 0.5,
+        "hi": 3.21,
+        "t": "1,42×",
+        "ci": "0,50–3,21",
+        "pruk": "rozdíl není průkazný",
+        "zeny": "3,0 %",
+        "muzi": "2,2 %"
+      },
+      {
+        "rok": "2026*",
+        "pomer": 1.13,
+        "lo": 0.71,
+        "hi": 1.79,
+        "t": "1,13×",
+        "ci": "0,71–1,79",
+        "pruk": "rozdíl není průkazný",
+        "zeny": "4,8 %",
+        "muzi": "4,0 %"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#101432",
+        "strokeDash": [
+          3,
+          3
+        ]
+      },
+      "encoding": {
+        "y": {
+          "datum": 1,
+          "scale": {
+            "type": "log",
+            "domain": [
+              0.4,
+              6
+            ]
+          },
+          "axis": {
+            "title": "poměr k poslancům (1 = stejně často)",
+            "grid": false,
+            "domain": false,
+            "ticks": false,
+            "values": [
+              0.5,
+              1,
+              2,
+              4
+            ],
+            "labelExpr": "replace(format(datum.value, '.2~f'), '.', ',') + '×'"
+          },
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "rule",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "rok",
+          "type": "ordinal",
+          "sort": null,
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12
+          }
+        },
+        "y": {
+          "field": "lo",
+          "type": "quantitative",
+          "scale": {
+            "type": "log",
+            "domain": [
+              0.4,
+              6
+            ]
+          },
+          "axis": {
+            "title": "poměr k poslancům (1 = stejně často)",
+            "grid": false,
+            "domain": false,
+            "ticks": false,
+            "values": [
+              0.5,
+              1,
+              2,
+              4
+            ],
+            "labelExpr": "replace(format(datum.value, '.2~f'), '.', ',') + '×'"
+          }
+        },
+        "y2": {
+          "field": "hi"
+        },
+        "color": {
+          "field": "pruk",
+          "type": "nominal",
+          "legend": null,
+          "scale": {
+            "domain": [
+              "průkazně častěji",
+              "rozdíl není průkazný"
+            ],
+            "range": [
+              "#f76800",
+              "#8a8a80"
+            ]
+          }
+        },
+        "tooltip": [
+          {
+            "field": "rok",
+            "title": "Rok"
+          },
+          {
+            "field": "t",
+            "title": "Poslankyně oproti poslancům"
+          },
+          {
+            "field": "ci",
+            "title": "95% interval"
+          },
+          {
+            "field": "zeny",
+            "title": "Projevy poslankyň s hlukem"
+          },
+          {
+            "field": "muzi",
+            "title": "Projevy poslanců s hlukem"
+          },
+          {
+            "field": "pruk",
+            "title": "Závěr"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "size": 130,
+        "opacity": 1
+      },
+      "encoding": {
+        "x": {
+          "field": "rok",
+          "type": "ordinal",
+          "sort": null,
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12
+          }
+        },
+        "y": {
+          "field": "pomer",
+          "type": "quantitative",
+          "scale": {
+            "type": "log",
+            "domain": [
+              0.4,
+              6
+            ]
+          },
+          "axis": {
+            "title": "poměr k poslancům (1 = stejně často)",
+            "grid": false,
+            "domain": false,
+            "ticks": false,
+            "values": [
+              0.5,
+              1,
+              2,
+              4
+            ],
+            "labelExpr": "replace(format(datum.value, '.2~f'), '.', ',') + '×'"
+          }
+        },
+        "color": {
+          "field": "pruk",
+          "type": "nominal",
+          "legend": null,
+          "scale": {
+            "domain": [
+              "průkazně častěji",
+              "rozdíl není průkazný"
+            ],
+            "range": [
+              "#f76800",
+              "#8a8a80"
+            ]
+          }
+        },
+        "tooltip": [
+          {
+            "field": "rok",
+            "title": "Rok"
+          },
+          {
+            "field": "t",
+            "title": "Poslankyně oproti poslancům"
+          },
+          {
+            "field": "ci",
+            "title": "95% interval"
+          },
+          {
+            "field": "zeny",
+            "title": "Projevy poslankyň s hlukem"
+          },
+          {
+            "field": "muzi",
+            "title": "Projevy poslanců s hlukem"
+          },
+          {
+            "field": "pruk",
+            "title": "Závěr"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dx": 22,
+        "fontSize": 11,
+        "fontWeight": 700,
+        "color": "#101432"
+      },
+      "encoding": {
+        "x": {
+          "field": "rok",
+          "type": "ordinal",
+          "sort": null,
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12
+          }
+        },
+        "y": {
+          "field": "pomer",
+          "type": "quantitative",
+          "scale": {
+            "type": "log",
+            "domain": [
+              0.4,
+              6
+            ]
+          },
+          "axis": {
+            "title": "poměr k poslancům (1 = stejně často)",
+            "grid": false,
+            "domain": false,
+            "ticks": false,
+            "values": [
+              0.5,
+              1,
+              2,
+              4
+            ],
+            "labelExpr": "replace(format(datum.value, '.2~f'), '.', ',') + '×'"
+          }
+        },
+        "text": {
+          "field": "t"
+        },
+        "tooltip": [
+          {
+            "field": "rok",
+            "title": "Rok"
+          },
+          {
+            "field": "t",
+            "title": "Poslankyně oproti poslancům"
+          },
+          {
+            "field": "ci",
+            "title": "95% interval"
+          },
+          {
+            "field": "zeny",
+            "title": "Projevy poslankyň s hlukem"
+          },
+          {
+            "field": "muzi",
+            "title": "Projevy poslanců s hlukem"
+          },
+          {
+            "field": "pruk",
+            "title": "Závěr"
+          }
+        ]
+      }
+    }
+  ],
+  "_source": "Stenozáznamy schůzí Poslanecké sněmovny 2017–2026 a otevřená data [psp.cz](https://www.psp.cz/sqw/hp.sqw?k=1300), výpočet DataTimes.cz",
+  "height": 300
+}

@@ -3,6 +3,8 @@ import { Box, Group, Stack, Title, Paper, SimpleGrid, Container } from '@mantine
 import type { Metadata } from 'next';
 import { Arrow } from '@repo/ui/components/Arrow';
 import SupportBanner from '@/components/common/SupportBanner';
+import DlazdiceSpecialu from '@/components/specialy/jaciJsme/DlazdiceSpecialu';
+import ProfilyKarta from '@/components/specialy/profily/ProfilyKarta';
 
 export const metadata: Metadata = {
   title: 'Speciály',
@@ -19,7 +21,39 @@ export const metadata: Metadata = {
 const BG = '#044d5e';
 const WHITE = '#ffffff';
 
-const TILES = [
+const TILES: Array<{ href: string; title: string; description?: string; bg: string; external: boolean; logo: string; coverImage?: string; roky?: boolean; profily?: boolean }> = [
+  {
+    // Řada Profily: interaktivní karta „archiv profilů“ (components/specialy/profily), pod myší jména osobností.
+    href: '/specialy/profily',
+    title: 'Profily',
+    description: 'Kritické profily mocných',
+    bg: '#351040',
+    external: false,
+    logo: 'profily',
+    profily: true,
+  },
+  {
+    href: '/specialy/jaci-jsme-byli-jaci-jsme-1989-2026',
+    title: 'Jací jsme byli, jací jsme',
+    description: 'Česko 1989 × 2026 ve 13 kapitolách: od rodiny a zdraví po svobodu',
+    bg: '#101432',
+    external: false,
+    logo: 'flag',
+    // stejná dlaždice jako v karuselu na titulce (SpecialsHero): dlazdice-v4 + animované letopočty
+    coverImage: 'https://media.datatimes.org/datatimes-cz/articles/2026/11/jaci-jsme-byli-jaci-jsme-1989-2026/dlazdice-v4.png',
+    roky: true,
+  },
+  {
+    // Statická scrolly prezentace (apps/web/public/specialy/cvut-gis-day-2026/index.html), přednáška GIS Day FSv ČVUT 18. 11. 2026.
+    // Je i v karuselu na titulce (SpecialsHero), tam mezi Svobodnými médii a Komunálními volbami.
+    href: '/specialy/cvut-gis-day-2026/',
+    title: 'Volební noc (v Česku volební odpoledne)',
+    description: 'Velikost okrsků, pořadí sčítání a princip volební predikce',
+    bg: '#101432',
+    external: false,
+    logo: 'flag',
+    coverImage: 'https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/karta-v5.png',
+  },
   {
     href: '/specialy/komunalni-a-senatni-volby-2026',
     title: 'Komunální a senátní volby 2026',
@@ -89,6 +123,17 @@ const TILES = [
 ];
 
 function renderSpecialTitle(title: string) {
+  // závorka na konci titulku jde vcelku na další řádek: „Volební noc“ / „(v Česku volební odpoledne)“
+  const zavorka = /^(.+?) (\([^()]+\))$/.exec(title);
+  if (zavorka) {
+    return (
+      <>
+        {zavorka[1]}
+        <br />
+        {zavorka[2]}
+      </>
+    );
+  }
   if (title !== 'Festival Karlovy Vary v datech') return title;
 
   return (
@@ -102,7 +147,7 @@ function renderSpecialTitle(title: string) {
 }
 
 /* ── Tile ─────────────────────────────────────────────────────────── */
-function SpecialPageTile({ href, title, bg, external, coverImage }: typeof TILES[0]) {
+function SpecialPageTile({ href, title, bg, external, coverImage, roky, profily }: typeof TILES[number]) {
   return (
     <a
       href={href}
@@ -119,13 +164,17 @@ function SpecialPageTile({ href, title, bg, external, coverImage }: typeof TILES
         background: bg,
         transition: 'transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94)',
         cursor: 'pointer',
+        containerType: 'inline-size',
       }}
     >
       {coverImage && (
         <div style={{ position: 'absolute', inset: 0, backgroundImage: `url(${coverImage})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
       )}
-      <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.1) 50%, transparent 100%)' }} />
-      <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, padding: '14px 20px 18px', minHeight: 72, display: 'flex', alignItems: 'flex-start' }}>
+      {profily && <ProfilyKarta />}
+      <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', background: 'linear-gradient(to top, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.1) 50%, transparent 100%)' }} />
+      {/* Speciál 1989 × 2026: animované letopočty jako v karuselu na titulce */}
+      {roky && <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}><DlazdiceSpecialu /></div>}
+      <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, padding: '14px 20px 18px', minHeight: 72, display: 'flex', alignItems: 'flex-start', pointerEvents: 'none' }}>
         <Title order={3} style={{
           color: WHITE,
           fontFamily: "'Roboto Slab', Georgia, serif",

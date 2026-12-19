@@ -1,0 +1,99 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-homepage.jpg",
+      "otisk": "64d2a15a763dc912",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "d174209987343a42"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "štítek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje",
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-og.jpg",
+      "otisk": "02b5192361f7ba05",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "d174209987343a42"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-square.jpg",
+      "otisk": "7a1f8889efca4b9f",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "d174209987343a42"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-instagram.jpg",
+      "otisk": "719d9f164b8b417a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "d174209987343a42"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-story.jpg",
+      "otisk": "56f0752fc74a4893",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "d174209987343a42"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/images/cover-web.png",
+      "otisk": "356d0cf2d136f898",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs": "d174209987343a42"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-17T07:36:32.289Z",
+  "clanek": "apps/web/app/clanek/_articles/kontext-2026-08-27-dolly-parton/index.md",
+  "titulekClanku": "Vyrostla s otcem, který neuměl číst. Dětem pak posílala stovky milionů knih",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Dolly Parton",
+    "podtitulek": "Vyrostla s otcem, který neuměl číst. Dětem pak posílala stovky milionů knih"
+  }
+}

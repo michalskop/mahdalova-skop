@@ -1,0 +1,108 @@
+/* Videa: karty „Data v pohybu“, přehrávač a video ve článku. */
+.nahled {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--mantine-color-brandNavy-9);
+  cursor: pointer;
+}
+.vyska { aspect-ratio: 9 / 16; }
+.sirka { aspect-ratio: 16 / 9; }
+.nahled img,
+.nahled video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.nahled video { opacity: 0; }
+.nahled video[data-hraje] { opacity: 1; }
+.nahled:focus-visible { outline: 3px solid var(--mantine-color-brandAmethyst-7); outline-offset: 2px; }
+.play {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 11px;
+  border-radius: 4px;
+  background: rgba(16, 20, 50, 0.88);
+  color: #fff;
+  font: 600 14px/1 var(--mantine-font-family-headings);
+}
+.play svg { width: 14px; height: 14px; fill: currentColor; }
+
+/* řada na homepage: všechny karty stejně vysoké, 2× na výšku + 1× na šířku vyplní 1168 px */
+.rada {
+  --v: 388px;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  padding: 4px 3px 14px;
+  margin: -4px -3px 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rubrika) transparent;
+}
+.karta { flex: none; width: calc(var(--v) * 9 / 16); scroll-snap-align: start; scroll-margin-left: 3px; }
+.kartaSirka { width: calc(var(--v) * 16 / 9); }
+.titulek {
+  margin: 10px 0 0;
+  font: 600 1.05rem/1.3 var(--mantine-font-family-headings);
+  color: var(--mantine-color-brandNavy-9);
+  text-wrap: balance;
+}
+.mrizka { --v: 388px; display: flex; flex-wrap: wrap; gap: 32px 20px; }
+
+/* přehrávač */
+.dialog { margin: auto; padding: 0; border: 0; background: none; color: #fff; max-width: 96vw; max-height: 100dvh; overflow: visible; }
+.dialog::backdrop { background: rgba(8, 10, 28, 0.93); }
+.prehravac { display: flex; align-items: center; gap: 32px; }
+.prehravac video { display: block; height: min(84dvh, 860px); aspect-ratio: 9 / 16; border-radius: 4px; background: var(--mantine-color-brandNavy-9); }
+.prehravacSirka { flex-direction: column; align-items: stretch; gap: 14px; }
+.prehravacSirka video { height: auto; width: min(1000px, 94vw, 120dvh); aspect-ratio: 16 / 9; }
+.popis { width: 270px; }
+.prehravacSirka .popis { width: auto; }
+.popisTitulek { margin: 0 0 10px; font: 600 1.5rem/1.25 var(--mantine-font-family-headings); }
+.popisText { margin: 0 0 10px; color: #c9cde6; line-height: 1.5; }
+.zdroj { margin: 0 0 16px; color: #c9cde6; font-size: 14px; }
+.odkaz { display: inline-block; padding: 11px 16px; border-radius: 4px; background: #fff; color: var(--mantine-color-brandNavy-9); font: 600 15px/1.3 var(--mantine-font-family-headings); text-decoration: none; }
+.odkaz:hover { text-decoration: underline; text-underline-offset: 3px; }
+.zavrit {
+  position: fixed;
+  top: 12px;
+  right: 14px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 4px;
+  background: rgba(16, 20, 50, 0.85);
+  color: #fff;
+  font: 500 15px/1 var(--mantine-font-family-headings);
+  cursor: pointer;
+}
+.odkaz:focus-visible,
+.zavrit:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+/* ve článku */
+.vedle { float: right; clear: right; width: 270px; margin: 6px 0 var(--dt-bleed-gap-y, 0.95rem) 28px; }
+.pres { margin: 1.25rem 0 1.5rem; }
+.vClanku { display: block; width: 100%; border-radius: 4px; background: var(--mantine-color-brandNavy-9); }
+.popisek { margin-top: 0.5rem; font-size: 0.85rem; line-height: 1.4; color: var(--mantine-color-brandNavy-9); }
+.popisek span { display: block; margin-top: 2px; font-size: 0.8rem; color: #5a564d; }
+
+@media (max-width: 768px) {
+  .rada { --v: 400px; }
+  .kartaSirka { width: 78vw; }
+  .mrizka { justify-content: center; }
+  .mrizka .karta { width: min(100%, 280px); }
+  .mrizka .kartaSirka { width: 100%; }
+  .prehravac { flex-direction: column; gap: 12px; }
+  .prehravac video { height: min(68dvh, 163vw); }
+  .prehravacSirka video { height: auto; }
+  .popis { width: 88vw; }
+  .popisTitulek { font-size: 1.15rem; margin-bottom: 6px; }
+  .popisText { display: none; }
+  .zdroj { margin-bottom: 10px; }
+  .vedle { float: none; width: min(270px, 72vw); margin: 1.25rem auto; }
+}

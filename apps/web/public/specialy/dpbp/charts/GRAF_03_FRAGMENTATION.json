@@ -10,18 +10,23 @@
   "values": [
    {
     "kategorie": "Obce s 1 školou",
-    "pocet": 2371,
+    "pocet": 2356,
     "skoly": "1 škola"
    },
    {
-    "kategorie": "Obce se 2-5 školami",
-    "pocet": 204,
-    "skoly": "2-5 škol"
+    "kategorie": "Obce se 2 školami",
+    "pocet": 121,
+    "skoly": "2 školy"
    },
    {
-    "kategorie": "Velká města (>5 škol)",
-    "pocet": 60,
-    "skoly": "více než 5 škol"
+    "kategorie": "Obce se 3 školami",
+    "pocet": 45,
+    "skoly": "3 školy"
+   },
+   {
+    "kategorie": "Obce se 4 a více školami",
+    "pocet": 113,
+    "skoly": "4 a více škol"
    }
   ]
  },
@@ -32,8 +37,9 @@
    "type": "nominal",
    "sort": [
     "Obce s 1 školou",
-    "Obce se 2-5 školami",
-    "Velká města (>5 škol)"
+    "Obce se 2 školami",
+    "Obce se 3 školami",
+    "Obce se 4 a více školami"
    ],
    "title": null,
    "axis": {
@@ -53,6 +59,7 @@
     "range": [
      "#de1743",
      "#6267a3",
+     "#272a59",
      "#272a59"
     ]
    },
@@ -78,7 +85,7 @@
    }
   }
  ],
- "_source": "PAQ Research - Mapa vzdělávání / MŠMT",
+ "_source": "PAQ Research, data o zřizovatelích základních škol 2022/23 (sekundární zpracování)",
  "usermeta": {
   "description": "90 % zřizovatelů v ČR spravuje pouze jednu jedinou školu, což vede k obrovské administrativní zátěži ředitelů."
  }

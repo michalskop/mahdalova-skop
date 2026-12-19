@@ -1,0 +1,99 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-homepage.jpg",
+      "otisk": "a2789ad08ab8ed53",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "e4933b531a0d1100"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "štítek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje",
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-og.jpg",
+      "otisk": "d7ac451519c4d0bc",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "e4933b531a0d1100"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-square.jpg",
+      "otisk": "b53201a9601203aa",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "e4933b531a0d1100"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-instagram.jpg",
+      "otisk": "704386050df6f509",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "e4933b531a0d1100"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-story.jpg",
+      "otisk": "622a3da4b4b0daa9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "e4933b531a0d1100"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-andrej-babis/images/cover-web.png",
+      "otisk": "a85e943be9ec6801",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs": "e4933b531a0d1100"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-andrej-babis/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-17T07:59:24.201Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-andrej-babis/index.md",
+  "titulekClanku": "Do politiky vstoupil jako kritik politiků. Poslanecká imunita ho teď drží mimo soudní síň",
+  "texty": {
+    "stitek": "Profil • Česko",
+    "nadtitulek": "",
+    "titulek": "Andrej Babiš",
+    "podtitulek": "Do politiky vstoupil jako kritik politiků. Poslanecká imunita ho teď drží mimo soudní síň"
+  }
+}

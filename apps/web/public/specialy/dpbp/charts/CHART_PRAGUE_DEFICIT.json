@@ -1,10 +1,10 @@
 {
- "_source": "Data Brno, Bytový trh v Brně k roku 2025 / Deloitte Property Index 2025",
+ "_source": "Deloitte Property Index 2026",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Srovnání dostupnosti bytů v Praze, Brně a Ostravě podle počtu ročních průměrných platů",
+ "description": "Srovnání dostupnosti nových bytů v Praze a Brně podle počtu hrubých ročních mezd",
  "title": {
   "text": "Bytová krize není jen Praha",
-  "subtitle": "Počet ročních průměrných platů potřebných ke koupi bytu v roce 2025"
+  "subtitle": "Počet hrubých ročních mezd potřebných na nový byt 70 m² v roce 2026"
  },
  "width": 450,
  "height": 260,
@@ -16,21 +16,15 @@
  "data": {
   "values": [
    {
-    "city": "Ostrava",
-    "value": 10.9,
-    "label": "10,9",
-    "group": "Srovnání"
-   },
-   {
     "city": "Brno",
-    "value": 14.0,
-    "label": "14,0",
+    "value": 15.0,
+    "label": "15,0",
     "group": "Metropolitní tlak"
    },
    {
     "city": "Praha",
-    "value": 15.0,
-    "label": "15,0",
+    "value": 16.9,
+    "label": "16,9",
     "group": "Praha"
    }
   ]
@@ -48,7 +42,6 @@
      "type": "nominal",
      "title": null,
      "sort": [
-      "Ostrava",
       "Brno",
       "Praha"
      ]
@@ -56,11 +49,11 @@
     "x": {
      "field": "value",
      "type": "quantitative",
-     "title": "Roční průměrné platy",
+     "title": "Hrubé roční mzdy",
      "scale": {
       "domain": [
        0,
-       16
+       20
       ]
      },
      "axis": {
@@ -100,7 +93,6 @@
      "field": "city",
      "type": "nominal",
      "sort": [
-      "Ostrava",
       "Brno",
       "Praha"
      ]

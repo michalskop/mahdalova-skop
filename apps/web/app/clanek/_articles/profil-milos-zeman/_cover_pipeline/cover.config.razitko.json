@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-homepage.jpg",
+      "otisk": "081bc13c6eefdf03",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "a1c94c17df8d4376"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-og.jpg",
+      "otisk": "170dcfa6d92e1903",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "a1c94c17df8d4376"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-square.jpg",
+      "otisk": "ec09acf001d4510f",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "a1c94c17df8d4376"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-instagram.jpg",
+      "otisk": "d5fa193a40adf365",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "a1c94c17df8d4376"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-story.jpg",
+      "otisk": "18f153f47afbcd2c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "a1c94c17df8d4376"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-milos-zeman/images/cover-web.png",
+      "otisk": "49f4cbbe36889368",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs": "a1c94c17df8d4376"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-milos-zeman/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-17T07:58:36.452Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-milos-zeman/index.md",
+  "titulekClanku": "Premiérem se stal díky dohodě s největším soupeřem. Jako prezident natahoval pravomoci až k hraně ústavy",
+  "texty": {
+    "stitek": "Profil • Česko",
+    "nadtitulek": "",
+    "titulek": "Miloš Zeman",
+    "podtitulek": "Premiérem se stal díky dohodě s největším soupeřem. Jako prezident natahoval pravomoci až k hraně ústavy"
+  }
+}

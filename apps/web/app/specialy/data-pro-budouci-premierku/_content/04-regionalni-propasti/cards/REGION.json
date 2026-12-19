@@ -5,7 +5,7 @@
   "perUnit": "",
   "label": "Tolik dělá HDP Severozápadu na obyvatele z průměru EU",
   "sublabel": "Tolik dělá HDP Severozápadu na obyvatele z průměru EU – a od roku 2014 se to nehne",
-  "context": "Severozápad = Ústecký a Karlovarský kraj (statistický region NUTS 2). HDP na obyvatele v paritě kupní síly proti průměru EU27; data jsou jen za oba kraje dohromady.",
+  "context": "Severozápad = Ústecký a Karlovarský kraj (statistický region NUTS 2). HDP na obyvatele v paritě kupní síly proti průměru EU27. Zvlášť vychází Karlovarský kraj na 56 % a Ústecký na 63 %.",
   "source": "Eurostat: regionální HDP na obyvatele v PPS (tgs00006), 2024",
   "accent": "#de1743"
 }

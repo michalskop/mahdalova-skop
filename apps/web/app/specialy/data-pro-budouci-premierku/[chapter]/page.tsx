@@ -370,21 +370,6 @@ export default function ChapterPage({ params }: { params: { chapter: string } })
         {/* Sekce dlaždic */}
         {(onePagerFm || tiles.length > 0) && (
           <Box style={{ paddingTop: 20 }}>
-            <Box style={{ marginBottom: 20 }}>
-              <Title order={2} style={{
-                fontFamily: 'var(--font-roboto-slab), Georgia, serif',
-                fontSize: '1.5rem',
-                fontWeight: 700,
-                color: readableAccent(meta.accent),
-                marginBottom: 8,
-              }}>
-                Co v této kapitole najdete
-              </Title>
-              <Text style={{ fontSize: 14.5, color: '#5a564d', lineHeight: 1.55, maxWidth: '64ch' }}>
-                Osm hlavních textů vede od vysvětlení demografických ukazatelů přes české dopady až k možnostem politiky. Pod nimi najdete navazující analýzy, které jednotlivé části rozvíjejí.
-              </Text>
-            </Box>
-
             {onePagerFm && meta.onePager && (
               <Box style={{ marginBottom: 18 }}>
                 <DpbpArticleCard
@@ -393,9 +378,9 @@ export default function ChapterPage({ params }: { params: { chapter: string } })
                   excerpt={onePagerFm.excerpt}
                   author={onePagerFm.author}
                   primaryChartSpec={null}
-                  image={onePagerFm?.logo ?? meta.onePager?.logo ?? undefined}
+                  image={onePagerFm?.coverImage ?? onePagerFm?.logo ?? meta.onePager?.logo ?? undefined}
                   accent={meta.accent}
-                  type="Souhrn kapitoly"
+                  type="Přehled"
                 />
               </Box>
             )}

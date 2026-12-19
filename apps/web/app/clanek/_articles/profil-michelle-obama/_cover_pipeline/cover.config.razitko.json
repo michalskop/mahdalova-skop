@@ -1,0 +1,99 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-homepage.jpg",
+      "otisk": "9dde9956d854286f",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "e8280ed597ea14fd"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "štítek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje",
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-og.jpg",
+      "otisk": "6313657dcb50cfd4",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "e8280ed597ea14fd"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-square.jpg",
+      "otisk": "86470918b29ffa21",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "e8280ed597ea14fd"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-instagram.jpg",
+      "otisk": "7850373a6e23f8ef",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "e8280ed597ea14fd"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-story.jpg",
+      "otisk": "675dcd9d61897d48",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "e8280ed597ea14fd"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-michelle-obama/images/cover-web.png",
+      "otisk": "00b7f048e7ec9aa7",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs": "e8280ed597ea14fd"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-michelle-obama/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-17T07:58:11.559Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-michelle-obama/index.md",
+  "titulekClanku": "Podle průzkumů by s přehledem porazila Trumpa. Do Bílého domu se ale vracet nechce",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Michelle Obama",
+    "podtitulek": "Podle průzkumů by s přehledem porazila Trumpa. Do Bílého domu se ale vracet nechce"
+  }
+}

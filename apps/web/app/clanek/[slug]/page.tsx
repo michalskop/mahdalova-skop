@@ -9,10 +9,20 @@ import { FollowBar } from '@/components/common/FollowBar';
 import { notFound } from 'next/navigation';
 import { Box, Container } from '@mantine/core';
 import SubscribeNewsletter from '@/components/common/SubscribeNewsletter';
+import NewsletterSlideIn from '@/components/common/NewsletterSlideIn';
 import ArticleRating from '@/components/common/ArticleRating';
 import { ArticleJsonLd } from '@/components/seo/ArticleJsonLd';
 import { resolveArticleOgImage } from '@/lib/coverMetadata';
 import { getAuthorKeys } from '@/lib/schema';
+import ProfilHero from '@/components/specialy/profily/ProfilHero';
+import { kresbaProSlug } from '@/components/specialy/profily/kresby';
+import { JACI_JSME_ZDROJE } from '@/lib/jaciJsme';
+import ArticleHeroArt from '@/components/clanek/ArticleHeroArt';
+import ArticleHeroK from '@/components/clanek/ArticleHeroK';
+import ArticleHeroNY from '@/components/clanek/ArticleHeroNY';
+import { FACELIFT, CLANEK_CT } from '@/lib/facelift';
+import { readingMinutes } from '@/lib/readingTime';
+
 
 
 interface PageProps {
@@ -73,6 +83,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 const EXCLUDED_SLUGS = [
   'data-pro-budouci-premierku-02-demografie',
   'data-pro-budouci-premierku-02-demografie-plodnost',
+  // kapitoly speciálu „Jací jsme byli, jací jsme“ – kanonicky pod /specialy/jaci-jsme-byli-jaci-jsme-1989-2026/
+  ...JACI_JSME_ZDROJE,
 ];
 
 export async function generateStaticParams() {
@@ -80,7 +92,8 @@ export async function generateStaticParams() {
   try {
     const articles = fs.readdirSync(articlesDirectory, { withFileTypes: true });
     const slugs = articles
-      .filter(dirent => dirent.isDirectory() && !EXCLUDED_SLUGS.includes(dirent.name))
+      .filter(dirent => dirent.isDirectory() && !EXCLUDED_SLUGS.includes(dirent.name)
+        && fs.existsSync(path.join(articlesDirectory, dirent.name, 'index.md')))
       .map(dirent => ({ slug: dirent.name }));
     return slugs;
   } catch (error) {
@@ -96,6 +109,10 @@ export default async function ArticlePage({ params }: PageProps) {
     const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.mahdalova-skop.cz';
     const articleUrl = `${baseUrl}/clanek/${params.slug}`;
     
+    // řada Profily: kreslená karta osobnosti jako hero hlavička (jen když má článek kresbu a kreslený cover: coverTitulek = jméno, coverPodtitulek = příběh)
+    const kresba = kresbaProSlug(params.slug);
+    // titulek článku je pak H1 v hero hlavičce a pod ní se neopakuje; krátký příběh (coverPodtitulek) jen na coverech
+    const profilHero = Boolean(kresba && article.coverTitulek && article.coverPodtitulek);
     const imageUrl = resolveArticleOgImage(article.ogImage || article.coverImage, params.slug, baseUrl).url;
 
     return (
@@ -111,8 +128,30 @@ export default async function ArticlePage({ params }: PageProps) {
           tags={article.tags}
           authorKeys={getAuthorKeys(article.author)}
         />
+        {profilHero ? (
+          <Container size="lg" maw="1200px" w="100%" px={0} pt="md" m="0 auto">
+            <ProfilHero kresba={kresba!} jmeno={article.coverTitulek!} titulek={article.title} />
+          </Container>
+        ) : null}
         <div data-pagefind-body>
-          <ArticleRenderer {...article} slug={params.slug} shareUrl={articleUrl} />
+          {/* NÁHLED faceliftu, přepínač v lib/facelift.ts */}
+          {!profilHero && FACELIFT === 'newyorker' ? (
+            <ArticleHeroNY title={article.title} excerpt={article.excerpt} author={article.author}
+              date={article.date} readingMinutes={readingMinutes(article.content)} tags={article.tags} />
+          ) : null}
+          {!profilHero && FACELIFT === 'kleanity' ? (
+            <ArticleHeroK title={article.title} coverImage={article.coverImage} author={article.author}
+              date={article.date} readingMinutes={readingMinutes(article.content)} tags={article.tags} />
+          ) : null}
+          {!profilHero && CLANEK_CT ? (
+            <ArticleHeroArt title={article.title} filter={article.filter ?? undefined} tags={article.tags} />
+          ) : null}
+          <div className={FACELIFT === 'kleanity' ? 'facelift-k' : FACELIFT === 'newyorker' ? 'facelift-ny' : undefined}>
+            <ArticleRenderer {...article} slug={params.slug} shareUrl={articleUrl}
+              hideTitle={FACELIFT !== 'off' || Boolean(profilHero)}
+              readingMinutes={CLANEK_CT ? readingMinutes(article.content) : undefined}
+              leadBig={CLANEK_CT} />
+          </div>
         </div>
         <Box my="lg">
           <TagList tags={article.tags} />
@@ -148,6 +187,7 @@ export default async function ArticlePage({ params }: PageProps) {
             >
           <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088' position='center' />
         </Container>
+        <NewsletterSlideIn actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088' />
       </div>
     );
   } catch (error) {

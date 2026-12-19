@@ -1,0 +1,95 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-homepage.jpg",
+      "otisk": "38f7ff18363fd249",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "51b62cde794ac956"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "štítek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje",
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-og.jpg",
+      "otisk": "20e4de36dd9420b8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "51b62cde794ac956"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-square.jpg",
+      "otisk": "d3b9446db9767386",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "51b62cde794ac956"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-instagram.jpg",
+      "otisk": "5c5c0261abf17706",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "51b62cde794ac956"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-story.jpg",
+      "otisk": "14c4d693bdbb4284",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "51b62cde794ac956"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-petr-necas/images/cover-web.png",
+      "otisk": "0f1fb08fda93dee7",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs": "51b62cde794ac956"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-petr-necas/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-17T07:37:14.877Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-petr-necas/index.md",
+  "titulekClanku": "Do vlády šel se slibem boje proti korupci. Nakonec se stal prvním pravomocně odsouzeným českým expremiérem",
+  "texty": {
+    "stitek": "Profil • Česko",
+    "nadtitulek": "",
+    "titulek": "Petr Nečas",
+    "podtitulek": "Do vlády šel se slibem boje proti korupci. Nakonec se stal prvním pravomocně odsouzeným českým expremiérem"
+  }
+}

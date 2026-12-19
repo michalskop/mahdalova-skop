@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-homepage.jpg",
+      "otisk": "dc6f0f4ee7d62f78",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "af9153af4ab44993"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-og.jpg",
+      "otisk": "1857158fb0f21a22",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "af9153af4ab44993"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-square.jpg",
+      "otisk": "b2da7b412f8c01ff",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "af9153af4ab44993"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-instagram.jpg",
+      "otisk": "e81501caa69e334f",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "af9153af4ab44993"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-story.jpg",
+      "otisk": "91fc5b80e5eb8bdd",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "af9153af4ab44993"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-michael-jackson/images/cover-web.png",
+      "otisk": "42863fa43bd46549",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs": "af9153af4ab44993"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-michael-jackson/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-17T07:36:19.722Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-michael-jackson/index.md",
+  "titulekClanku": "Nahrál nejprodávanější album historie. Porota ho zprostila obvinění ze zneužívání dětí, jeho dědicové dnes spory o ně vedou přes smlouvy a arbitráže",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Michael Jackson",
+    "podtitulek": "Nahrál nejprodávanější album historie. Porota ho zprostila obvinění ze zneužívání dětí, jeho dědicové dnes spory o ně vedou přes smlouvy a arbitráže"
+  }
+}

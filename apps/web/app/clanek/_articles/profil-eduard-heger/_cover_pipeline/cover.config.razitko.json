@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-eduard-heger/images/cover-homepage.jpg",
+      "otisk": "907a818e29ccb173",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-eduard-heger/_cover_pipeline/cover.config.cjs": "fac2f78958da4838"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-eduard-heger/images/cover-og.jpg",
+      "otisk": "401720ca6bdd2f6d",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-eduard-heger/_cover_pipeline/cover.config.cjs": "fac2f78958da4838"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-eduard-heger/images/cover-square.jpg",
+      "otisk": "6e5e6676acbb00a2",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-eduard-heger/_cover_pipeline/cover.config.cjs": "fac2f78958da4838"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-eduard-heger/images/cover-instagram.jpg",
+      "otisk": "2b1b6f77fe71503c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-eduard-heger/_cover_pipeline/cover.config.cjs": "fac2f78958da4838"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-eduard-heger/images/cover-story.jpg",
+      "otisk": "5746b22cb0c67062",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-eduard-heger/_cover_pipeline/cover.config.cjs": "fac2f78958da4838"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-eduard-heger/images/cover-web.png",
+      "otisk": "b485b4a9a16c9f63",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-eduard-heger/_cover_pipeline/cover.config.cjs": "fac2f78958da4838"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-eduard-heger/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-17T07:30:07.286Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-eduard-heger/index.md",
+  "titulekClanku": "Premiérské křeslo dostal od Matoviče a padl s ním. Dodnes ho dohánějí stíhačky pro Ukrajinu",
+  "texty": {
+    "stitek": "Profil • Slovensko",
+    "nadtitulek": "",
+    "titulek": "Eduard Heger",
+    "podtitulek": "Premiérské křeslo dostal od Matoviče a padl s ním. Dodnes ho dohánějí stíhačky pro Ukrajinu"
+  }
+}

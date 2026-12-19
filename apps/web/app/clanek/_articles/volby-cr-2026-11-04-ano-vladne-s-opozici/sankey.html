@@ -1,0 +1,82 @@
+<div class="dt-sankey" data-alt="Sankeyův diagram: kdo s kým vládne v 23 dohodnutých koalicích. ANO nejčastěji s místními hnutími (6) a s ODS (5), opoziční strany spolu častěji (STAN a TOP 09 10, ODS se STAN, lidovci a TOP 09 po 9)." style="width:100%;min-height:500px"></div>
+<script>
+(function(){
+var D={"uzly": [{"n": "ANO", "b": "#272a59", "tok": 24, "k": 10, "m": ["Havířov", "Karlovy Vary", "Karviná", "Kladno", "Mladá Boleslav", "Most", "Ostrava", "Plzeň", "Přerov", "Teplice"]}, {"n": "KDU-ČSL", "b": "#ffcf02", "tok": 51, "k": 13, "m": ["Brno", "Frýdek-Místek", "Havířov", "Hradec Králové", "Jablonec n. N.", "Jihlava", "Olomouc", "Pardubice", "Plzeň", "Přerov", "Teplice", "Třinec", "Zlín"]}, {"n": "ODS", "b": "#5e66d5", "tok": 52, "k": 15, "m": ["Brno", "Děčín", "Frýdek-Místek", "Havířov", "Jablonec n. N.", "Jihlava", "Karlovy Vary", "Kladno", "Mladá Boleslav", "Opava", "Pardubice", "Prostějov", "Přerov", "Třinec", "Zlín"]}, {"n": "Piráti", "b": "#111111", "tok": 34, "k": 8, "m": ["Brno", "Hradec Králové", "Jablonec n. N.", "Liberec", "Olomouc", "Pardubice", "Teplice", "Zlín"]}, {"n": "SOCDEM", "b": "#f76800", "tok": 1, "k": 1, "m": ["Karviná"]}, {"n": "STAN", "b": "#ff1a4a", "tok": 50, "k": 13, "m": ["Brno", "Děčín", "Frýdek-Místek", "Havířov", "Hradec Králové", "Jihlava", "Mladá Boleslav", "Olomouc", "Ostrava", "Pardubice", "Plzeň", "Prostějov", "Zlín"]}, {"n": "TOP 09", "b": "#812840", "tok": 47, "k": 11, "m": ["Brno", "Frýdek-Místek", "Havířov", "Hradec Králové", "Jihlava", "Mladá Boleslav", "Olomouc", "Pardubice", "Prostějov", "Třinec", "Zlín"]}, {"n": "Zelení", "b": "#639e0a", "tok": 29, "k": 8, "m": ["Brno", "Hradec Králové", "Jablonec n. N.", "Liberec", "Olomouc", "Opava", "Prostějov", "Teplice"]}, {"n": "místní hnutí", "b": "#c3c6d8", "tok": 54, "k": 16, "m": ["Brno", "Děčín", "Frýdek-Místek", "Havířov", "Jablonec n. N.", "Karlovy Vary", "Kladno", "Liberec", "Mladá Boleslav", "Most", "Olomouc", "Opava", "Ostrava", "Pardubice", "Třinec", "Zlín"]}], "vazby": [{"s": "ANO", "t": "KDU-ČSL", "v": 4, "m": ["Havířov", "Plzeň", "Přerov", "Teplice"]}, {"s": "ANO", "t": "ODS", "v": 5, "m": ["Havířov", "Karlovy Vary", "Kladno", "Mladá Boleslav", "Přerov"]}, {"s": "ANO", "t": "Piráti", "v": 1, "m": ["Teplice"]}, {"s": "ANO", "t": "SOCDEM", "v": 1, "m": ["Karviná"]}, {"s": "ANO", "t": "STAN", "v": 4, "m": ["Havířov", "Mladá Boleslav", "Ostrava", "Plzeň"]}, {"s": "ANO", "t": "TOP 09", "v": 2, "m": ["Havířov", "Mladá Boleslav"]}, {"s": "ANO", "t": "Zelení", "v": 1, "m": ["Teplice"]}, {"s": "ANO", "t": "místní hnutí", "v": 6, "m": ["Havířov", "Karlovy Vary", "Kladno", "Mladá Boleslav", "Most", "Ostrava"]}, {"s": "KDU-ČSL", "t": "ANO", "v": 4, "m": ["Havířov", "Plzeň", "Přerov", "Teplice"]}, {"s": "KDU-ČSL", "t": "ODS", "v": 9, "m": ["Brno", "Frýdek-Místek", "Havířov", "Jablonec n. N.", "Jihlava", "Pardubice", "Přerov", "Třinec", "Zlín"]}, {"s": "KDU-ČSL", "t": "Piráti", "v": 7, "m": ["Brno", "Hradec Králové", "Jablonec n. N.", "Olomouc", "Pardubice", "Teplice", "Zlín"]}, {"s": "KDU-ČSL", "t": "STAN", "v": 9, "m": ["Brno", "Frýdek-Místek", "Havířov", "Hradec Králové", "Jihlava", "Olomouc", "Pardubice", "Plzeň", "Zlín"]}, {"s": "KDU-ČSL", "t": "TOP 09", "v": 9, "m": ["Brno", "Frýdek-Místek", "Havířov", "Hradec Králové", "Jihlava", "Olomouc", "Pardubice", "Třinec", "Zlín"]}, {"s": "KDU-ČSL", "t": "Zelení", "v": 5, "m": ["Brno", "Hradec Králové", "Jablonec n. N.", "Olomouc", "Teplice"]}, {"s": "KDU-ČSL", "t": "místní hnutí", "v": 8, "m": ["Brno", "Frýdek-Místek", "Havířov", "Jablonec n. N.", "Olomouc", "Pardubice", "Třinec", "Zlín"]}, {"s": "ODS", "t": "ANO", "v": 5, "m": ["Havířov", "Karlovy Vary", "Kladno", "Mladá Boleslav", "Přerov"]}, {"s": "ODS", "t": "KDU-ČSL", "v": 9, "m": ["Brno", "Frýdek-Místek", "Havířov", "Jablonec n. N.", "Jihlava", "Pardubice", "Přerov", "Třinec", "Zlín"]}, {"s": "ODS", "t": "Piráti", "v": 4, "m": ["Brno", "Jablonec n. N.", "Pardubice", "Zlín"]}, {"s": "ODS", "t": "STAN", "v": 9, "m": ["Brno", "Děčín", "Frýdek-Místek", "Havířov", "Jihlava", "Mladá Boleslav", "Pardubice", "Prostějov", "Zlín"]}, {"s": "ODS", "t": "TOP 09", "v": 9, "m": ["Brno", "Frýdek-Místek", "Havířov", "Jihlava", "Mladá Boleslav", "Pardubice", "Prostějov", "Třinec", "Zlín"]}, {"s": "ODS", "t": "Zelení", "v": 4, "m": ["Brno", "Jablonec n. N.", "Opava", "Prostějov"]}, {"s": "ODS", "t": "místní hnutí", "v": 12, "m": ["Brno", "Děčín", "Frýdek-Místek", "Havířov", "Jablonec n. N.", "Karlovy Vary", "Kladno", "Mladá Boleslav", "Opava", "Pardubice", "Třinec", "Zlín"]}, {"s": "Piráti", "t": "ANO", "v": 1, "m": ["Teplice"]}, {"s": "Piráti", "t": "KDU-ČSL", "v": 7, "m": ["Brno", "Hradec Králové", "Jablonec n. N.", "Olomouc", "Pardubice", "Teplice", "Zlín"]}, {"s": "Piráti", "t": "ODS", "v": 4, "m": ["Brno", "Jablonec n. N.", "Pardubice", "Zlín"]}, {"s": "Piráti", "t": "STAN", "v": 5, "m": ["Brno", "Hradec Králové", "Olomouc", "Pardubice", "Zlín"]}, {"s": "Piráti", "t": "TOP 09", "v": 5, "m": ["Brno", "Hradec Králové", "Olomouc", "Pardubice", "Zlín"]}, {"s": "Piráti", "t": "Zelení", "v": 6, "m": ["Brno", "Hradec Králové", "Jablonec n. N.", "Liberec", "Olomouc", "Teplice"]}, {"s": "Piráti", "t": "místní hnutí", "v": 6, "m": ["Brno", "Jablonec n. N.", "Liberec", "Olomouc", "Pardubice", "Zlín"]}, {"s": "SOCDEM", "t": "ANO", "v": 1, "m": ["Karviná"]}, {"s": "STAN", "t": "ANO", "v": 4, "m": ["Havířov", "Mladá Boleslav", "Ostrava", "Plzeň"]}, {"s": "STAN", "t": "KDU-ČSL", "v": 9, "m": ["Brno", "Frýdek-Místek", "Havířov", "Hradec Králové", "Jihlava", "Olomouc", "Pardubice", "Plzeň", "Zlín"]}, {"s": "STAN", "t": "ODS", "v": 9, "m": ["Brno", "Děčín", "Frýdek-Místek", "Havířov", "Jihlava", "Mladá Boleslav", "Pardubice", "Prostějov", "Zlín"]}, {"s": "STAN", "t": "Piráti", "v": 5, "m": ["Brno", "Hradec Králové", "Olomouc", "Pardubice", "Zlín"]}, {"s": "STAN", "t": "TOP 09", "v": 10, "m": ["Brno", "Frýdek-Místek", "Havířov", "Hradec Králové", "Jihlava", "Mladá Boleslav", "Olomouc", "Pardubice", "Prostějov", "Zlín"]}, {"s": "STAN", "t": "Zelení", "v": 4, "m": ["Brno", "Hradec Králové", "Olomouc", "Prostějov"]}, {"s": "STAN", "t": "místní hnutí", "v": 9, "m": ["Brno", "Děčín", "Frýdek-Místek", "Havířov", "Mladá Boleslav", "Olomouc", "Ostrava", "Pardubice", "Zlín"]}, {"s": "TOP 09", "t": "ANO", "v": 2, "m": ["Havířov", "Mladá Boleslav"]}, {"s": "TOP 09", "t": "KDU-ČSL", "v": 9, "m": ["Brno", "Frýdek-Místek", "Havířov", "Hradec Králové", "Jihlava", "Olomouc", "Pardubice", "Třinec", "Zlín"]}, {"s": "TOP 09", "t": "ODS", "v": 9, "m": ["Brno", "Frýdek-Místek", "Havířov", "Jihlava", "Mladá Boleslav", "Pardubice", "Prostějov", "Třinec", "Zlín"]}, {"s": "TOP 09", "t": "Piráti", "v": 5, "m": ["Brno", "Hradec Králové", "Olomouc", "Pardubice", "Zlín"]}, {"s": "TOP 09", "t": "STAN", "v": 10, "m": ["Brno", "Frýdek-Místek", "Havířov", "Hradec Králové", "Jihlava", "Mladá Boleslav", "Olomouc", "Pardubice", "Prostějov", "Zlín"]}, {"s": "TOP 09", "t": "Zelení", "v": 4, "m": ["Brno", "Hradec Králové", "Olomouc", "Prostějov"]}, {"s": "TOP 09", "t": "místní hnutí", "v": 8, "m": ["Brno", "Frýdek-Místek", "Havířov", "Mladá Boleslav", "Olomouc", "Pardubice", "Třinec", "Zlín"]}, {"s": "Zelení", "t": "ANO", "v": 1, "m": ["Teplice"]}, {"s": "Zelení", "t": "KDU-ČSL", "v": 5, "m": ["Brno", "Hradec Králové", "Jablonec n. N.", "Olomouc", "Teplice"]}, {"s": "Zelení", "t": "ODS", "v": 4, "m": ["Brno", "Jablonec n. N.", "Opava", "Prostějov"]}, {"s": "Zelení", "t": "Piráti", "v": 6, "m": ["Brno", "Hradec Králové", "Jablonec n. N.", "Liberec", "Olomouc", "Teplice"]}, {"s": "Zelení", "t": "STAN", "v": 4, "m": ["Brno", "Hradec Králové", "Olomouc", "Prostějov"]}, {"s": "Zelení", "t": "TOP 09", "v": 4, "m": ["Brno", "Hradec Králové", "Olomouc", "Prostějov"]}, {"s": "Zelení", "t": "místní hnutí", "v": 5, "m": ["Brno", "Jablonec n. N.", "Liberec", "Olomouc", "Opava"]}, {"s": "místní hnutí", "t": "ANO", "v": 6, "m": ["Havířov", "Karlovy Vary", "Kladno", "Mladá Boleslav", "Most", "Ostrava"]}, {"s": "místní hnutí", "t": "KDU-ČSL", "v": 8, "m": ["Brno", "Frýdek-Místek", "Havířov", "Jablonec n. N.", "Olomouc", "Pardubice", "Třinec", "Zlín"]}, {"s": "místní hnutí", "t": "ODS", "v": 12, "m": ["Brno", "Děčín", "Frýdek-Místek", "Havířov", "Jablonec n. N.", "Karlovy Vary", "Kladno", "Mladá Boleslav", "Opava", "Pardubice", "Třinec", "Zlín"]}, {"s": "místní hnutí", "t": "Piráti", "v": 6, "m": ["Brno", "Jablonec n. N.", "Liberec", "Olomouc", "Pardubice", "Zlín"]}, {"s": "místní hnutí", "t": "STAN", "v": 9, "m": ["Brno", "Děčín", "Frýdek-Místek", "Havířov", "Mladá Boleslav", "Olomouc", "Ostrava", "Pardubice", "Zlín"]}, {"s": "místní hnutí", "t": "TOP 09", "v": 8, "m": ["Brno", "Frýdek-Místek", "Havířov", "Mladá Boleslav", "Olomouc", "Pardubice", "Třinec", "Zlín"]}, {"s": "místní hnutí", "t": "Zelení", "v": 5, "m": ["Brno", "Jablonec n. N.", "Liberec", "Olomouc", "Opava"]}]},NS='http://www.w3.org/2000/svg',INK='#101432',SEDA='#55597a',STRED='#b9bccb';
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function svetla(h){var r=parseInt(h.substr(1,2),16)/255,g=parseInt(h.substr(3,2),16)/255,b=parseInt(h.substr(5,2),16)/255;
+  function l(c){return c<=.03928?c/12.92:Math.pow((c+.055)/1.055,2.4)}return .2126*l(r)+.7152*l(g)+.0722*l(b)>.45}
+function koal(n){return n+' '+(n===1?'koalice':n<5?'koalice':'koalic')}
+function vKoal(n){return 'v '+n+' '+(n===1?'koalici':'koalicích')}
+var tt=document.getElementById('dt-sk-tt');
+if(!tt){tt=document.createElement('div');tt.id='dt-sk-tt';document.body.appendChild(tt);
+  var st=document.createElement('style');st.textContent=
+  '#dt-sk-tt{position:fixed;z-index:9999;display:none;pointer-events:none;max-width:300px;background:rgba(248,246,240,.97);border:1px solid #e8e3d2;border-radius:7px;box-shadow:0 4px 10px rgba(16,20,50,.14);color:#101432;font:13px/1.4 "IBM Plex Sans",Arial,sans-serif;overflow:hidden}'+
+  '#dt-sk-tt.on{display:block}#dt-sk-tt .h{font-weight:700;font-size:13.5px;padding:5px 12px;display:flex;align-items:center;gap:7px}'+
+  '#dt-sk-tt .h i{width:9px;height:9px;border-radius:50%;flex:none;box-shadow:0 0 0 1.5px #f8f6f0}'+
+  '#dt-sk-tt .b{padding:6px 12px 8px}#dt-sk-tt .b strong{font-weight:700}#dt-sk-tt .m{margin-top:3px;font-size:12.5px}';
+  document.head.appendChild(st)}
+function ukaz(html,head,ev){tt.innerHTML='<div class="h" style="background:'+head+';color:'+(svetla(head)?INK:'#fff')+'">'+html.h+'</div><div class="b">'+html.b+'</div>';
+  tt.classList.add('on');posun(ev)}
+function posun(ev){var p=12,w=tt.offsetWidth,h=tt.offsetHeight,x=ev.clientX+p+w>innerWidth?ev.clientX-w-p:ev.clientX+p,y=ev.clientY+p+h>innerHeight?ev.clientY-h-p:ev.clientY+p;
+  tt.style.left=Math.max(8,x)+'px';tt.style.top=Math.max(8,y)+'px'}
+function schovej(){tt.classList.remove('on')}
+document.querySelectorAll('.dt-sankey:not([data-init])').forEach(function(root){
+  root.setAttribute('data-init','1');var sel=null,id='sk'+Math.random().toString(36).slice(2,7);
+  function kresli(){
+    var W=root.clientWidth;if(!W)return;var mob=W<560,fs=mob?12:14,fm=mob?10.5:12,nw=mob?8:10;
+    // místo na popisky podle skutečně nejdelšího textu, ať vlákna dostanou co nejvíc šířky (Kateřina 5. 11.: bez zbytečných okrajů)
+    var mer=el('svg',{width:0,height:0},root),mL=0,mR=0;mer.style.cssText='position:absolute;visibility:hidden;font-family:"IBM Plex Sans",Arial,sans-serif';
+    function sir(t,f,w){var e=el('text',{'font-size':f,'font-weight':w},mer);e.textContent=t;var v=e.getComputedTextLength();mer.removeChild(e);return v}
+    D.uzly.forEach(function(u){mL=Math.max(mL,sir(u.n+' · 12',fs,700),sir(koal(u.k),fm,400));mR=Math.max(mR,sir(u.n+' · 12',fs,700))});
+    root.removeChild(mer);var lw=Math.ceil(mL)+12,rw=Math.ceil(mR)+12;
+    var x0=lw,x1=W-rw-nw,gap=mob?12:14,H=mob?500:Math.min(640,Math.max(540,W*.62)),sum=0;
+    D.uzly.forEach(function(u){sum+=u.tok});var k=(H-gap*(D.uzly.length-1))/sum,y={},c=0;
+    D.uzly.forEach(function(u){y[u.n]=c;c+=Math.max(u.tok*k,3)+gap});
+    root.innerHTML='';var svg=el('svg',{width:W,height:H+4,viewBox:'0 -2 '+W+' '+(H+4),role:'img','aria-label':root.getAttribute('data-alt')||''},root);
+    svg.style.cssText='display:block;font-family:"IBM Plex Sans",Arial,sans-serif;overflow:visible';
+    var defs=el('defs',{},svg),gL=el('g',{},svg),gN=el('g',{},svg),oL={},oR={},cx=(x0+nw+x1)/2;
+    for(var n in y){oL[n]=y[n];oR[n]=y[n]}
+    var barva={};D.uzly.forEach(function(u){barva[u.n]=u.b});
+    var cesty=[],uzly=[];
+    D.vazby.forEach(function(v,i){var h=v.v*k,a=oL[v.s],b=oR[v.t];oL[v.s]+=h;oR[v.t]+=h;
+      var gr=el('linearGradient',{id:id+'g'+i,gradientUnits:'userSpaceOnUse',x1:x0+nw,y1:0,x2:x1,y2:0},defs);
+      el('stop',{offset:0,'stop-color':barva[v.s]},gr);el('stop',{offset:.5,'stop-color':STRED},gr);el('stop',{offset:1,'stop-color':barva[v.t]},gr);
+      var p=el('path',{d:'M'+(x0+nw)+','+a+' C'+cx+','+a+' '+cx+','+b+' '+x1+','+b+' L'+x1+','+(b+h)+' C'+cx+','+(b+h)+' '+cx+','+(a+h)+' '+(x0+nw)+','+(a+h)+' Z',
+        fill:'url(#'+id+'g'+i+')'},gL);p.v=v;cesty.push(p);
+      function info(e){if(sel&&!p.on)return;ukaz({h:v.s+' + '+v.t,b:'Společných koalic: <strong>'+v.v+'</strong><div class="m">'+v.m.join(', ')+'</div>'},barva[v.s],e)}
+      p.addEventListener('pointermove',info);p.addEventListener('pointerdown',info);
+      p.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')schovej()});
+    });
+    function text(x,yy,s,o){var t=el('text',{x:x,y:yy,'font-size':o.fs||fs,'font-weight':o.w||600,fill:o.fill||INK,'text-anchor':o.a||'start','dominant-baseline':'middle'},o.p);t.textContent=s;return t}
+    D.uzly.forEach(function(u){var h=Math.max(u.tok*k,3),ym=y[u.n]+h/2,tw=u.n==='ANO'?700:600;
+      ['L','R'].forEach(function(side){var g=el('g',{tabindex:0,role:'button','aria-label':'Zvýraznit koalice: '+u.n},gN);g.style.cursor='pointer';g.style.outline='none';
+        g.n=u.n;g.side=side;uzly.push(g);
+        var hz=Math.max(h,fs*1.8);// klikací plocha: celý popisek a blok, aspoň na výšku písma (malý SOCDEM)
+        el('rect',{x:side==='L'?0:x1,y:ym-hz/2,width:side==='L'?x0+nw:W-x1,height:hz,fill:'transparent'},g);
+        el('rect',{x:side==='L'?x0:x1,y:y[u.n],width:nw,height:h,fill:u.b,rx:1.5},g);
+        if(side==='L'){var dvere=h>fs*2.3;
+          var t1=text(x0-10,dvere?ym-fs*.45:ym,u.n,{a:'end',w:tw,p:g});g.cnt=el('tspan',{fill:SEDA,'font-weight':400},t1);
+          if(dvere)text(x0-10,ym+fs*.6,koal(u.k),{a:'end',w:400,fs:fm,fill:SEDA,p:g});
+          else{var ts=el('tspan',{'font-size':fm,fill:SEDA,'font-weight':400},t1);ts.textContent=' '+u.k}}
+        else{var t2=text(x1+nw+10,ym,u.n,{w:tw,p:g});g.cnt=el('tspan',{fill:SEDA,'font-weight':400},t2)}
+        g.addEventListener('click',function(){sel=sel&&sel.n===u.n&&sel.side===side?null:{n:u.n,side:side};stav();schovej()});
+        g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();g.dispatchEvent(new Event('click'))}});
+        g.addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;ukaz({h:u.n,b:'Koalic: <strong>'+u.k+'</strong><div class="m">'+u.m.join(', ')+'</div>'},u.b,e)});
+        g.addEventListener('pointerleave',schovej);
+      });
+    });
+    function stav(){var pr={};
+      cesty.forEach(function(p){var on=sel&&(sel.side==='L'?p.v.s:p.v.t)===sel.n;p.on=on;
+        if(on)pr[sel.side==='L'?p.v.t:p.v.s]=p.v.v;
+        p.setAttribute('fill-opacity',sel?(on?.85:.05):(p.v.s==='ANO'?.7:.38));p.style.pointerEvents=sel&&!on?'none':'auto'});
+      uzly.forEach(function(g){var hl=!sel||(g.n===sel.n&&g.side===sel.side)||(g.side!==sel.side&&g.n in pr);
+        g.setAttribute('opacity',hl?1:.3);g.cnt.textContent=sel&&g.side!==sel.side&&g.n in pr?' · '+pr[g.n]:''})}
+    stav();
+  }
+  kresli();var sirka=root.clientWidth;
+  if(window.ResizeObserver)new ResizeObserver(function(){if(Math.abs(root.clientWidth-sirka)>4){sirka=root.clientWidth;kresli()}}).observe(root);
+  document.addEventListener('pointerdown',function(e){if(!(e.target.closest&&e.target.closest('.dt-sankey')))schovej()});
+  root.addEventListener('pointerleave',schovej);
+});
+})();
+</script>

@@ -8,6 +8,7 @@ import { MdxClient } from '@repo/ui/components/MdxClient';
 import type { MDXComponents } from 'mdx/types';
 import { CodeBlock } from './MediaBox';
 import { InfoBox } from './InfoBox'; // Import the InfoBox component
+import VideoClanek from '@/components/video/VideoClanek'; // krátké video z lib/videa.ts
 import { Figure } from './Figure'; // Floated photo that bleeds out of the reading column
 import { AccreditationScale } from './AccreditationScale'; // One-off outlier-scale viz
 import TrueSizeGame from './TrueSizeGame/TrueSizeGame'; // "Skutečná velikost" map guessing game
@@ -35,9 +36,16 @@ import { BrazilCandidatesBars, BrazilPredictionTimeline, BrazilRunoffAggregators
 import { BrazilRunoffStates, BrazilRunoffTimeline } from '@/components/charts/BrazilRunoffCharts'; // one-off: Brazílie 2026, 2. kolo
 import { BrazilGainsChart, BrazilRegionsChart } from '@/components/charts/BrazilProcCharts'; // one-off: Brazílie 2026, proč vyhrál Lula
 import BrazilMunicipalMap from '@/components/charts/BrazilMunicipalMap';
+import { SerbiaNightTimeline, SerbiaVotesChart } from '@/components/charts/SerbiaElectionCharts'; // one-off: Srbsko 2026
 import ObceKandidatkyMap from '@/components/charts/ObceKandidatkyMap'; // mapa obcí s jedinou kandidátkou (KV 1994–2026)
 import ObceStranyMap from '@/components/charts/ObceStranyMap'; // mapa obcí: zastupitelé SPD, ANO, Motoristů 2022 → 2026
 import ObceVoliciMap from '@/components/charts/ObceVoliciMap'; // mapa obcí: kolik voličů zastupují zastupitelé strany (KV 2026)
+import ObceHodnotaMap from '@/components/charts/ObceHodnotaMap'; // kartogram obcí podle hodnoty (např. znečištění ovzduší)
+import Tipovacka from '@/components/specialy/jaciJsme/Tipovacka'; // speciál 1989 × 2026: tipněte si, než to ukážeme
+import PosuvnikTehdyDnes from '@/components/specialy/jaciJsme/PosuvnikTehdyDnes'; // speciál 1989 × 2026: pruhy přelité posuvníkem
+import OdNarozeni from '@/components/specialy/jaciJsme/OdNarozeni'; // speciál 1989 × 2026: Česko od vašeho narození
+import OkresyMalemapy from '@/components/specialy/jaciJsme/OkresyMalemapy'; // speciál 1989 × 2026: malé mapy okresů 1991 × 2021
+import Demonstrace1989Map from '@/components/specialy/jaciJsme/Demonstrace1989Map'; // speciál 1989 × 2026: animovaná mapa demonstrací 11–12/1989
 import ObceKvPredikceMapa from '@/components/charts/ObceKvPredikceMapa'; // komunální volby 2026 – odhad pro 184 zastupitelstev
 import ObceKvVysledkyMapa from '@/components/charts/ObceKvVysledkyMapa'; // komunální volby 2026 – výsledky a průběh predikce
 import OkrskyKvMapa from '@/components/charts/OkrskyKvMapa'; // komunální volby 2026 – kdo vyhrál v okrscích (jak volili vaši sousedé)
@@ -81,6 +89,9 @@ interface ArticleProps {
   textColor?: string;       // Optional text color
   withContainer?: boolean;  // Optional flag to control Container wrapper
   withSupportBanner?: boolean; // Full-width donate strip below the article (default true)
+  readingMinutes?: number; // NÁHLED facelift: doba čtení v byline
+  leadBig?: boolean; // NÁHLED facelift: první odstavec větším písmem (ČT Art)
+  hideTitle?: boolean; // H1 už je v hero hlavičce nad článkem (řada Profily – ProfilHero); title zůstává pro sdílení
 }
 
 export function ArticleRenderer({ 
@@ -96,7 +107,10 @@ export function ArticleRenderer({
   backgroundColor,
   textColor,
   withContainer = true,  // Default to true for backward compatibility
-  withSupportBanner = true
+  withSupportBanner = true,
+  hideTitle = false,
+  readingMinutes,
+  leadBig = false
 }: ArticleProps) {
 
   const theme = useMantineTheme();
@@ -223,6 +237,7 @@ export function ArticleRenderer({
   const components: MDXComponents = {
     InfoBox,  // Register InfoBox for info/data boxes (covers box, mediabox, infobox fences)
     Figure: (props: any) => <Figure slug={slug} {...props} />,
+    Video: VideoClanek,
     // Mid-article donate strip. Author places it manually in a text-heavy
     // paragraph, usually bleeding: <SupportBanner float="right" />. The
     // full-width end-of-article banner is added automatically below.
@@ -313,7 +328,7 @@ export function ArticleRenderer({
     ),
     
     p: ({ children }) => (
-      <Text component="div" mb="md" size="lg" fz={ARTICLE_BODY_FONT_SIZE} c={textColor}>
+      <Text component="div" className="md-p" mb="md" size="lg" fz={ARTICLE_BODY_FONT_SIZE} c={textColor}>
         {children}
       </Text>
     ),
@@ -381,16 +396,18 @@ export function ArticleRenderer({
 
     ScrollyTelling: (props) => {
       const { yamlFile, ...rest } = props as any;
-      // Now we can use the pre-loaded content directly
-      if (!scrollyContent) {
+      // scrollytelling.yaml = výchozí; další soubory jsou ve scope.scrollyData (víc scrollytellingů v jednom článku)
+      const extra = (mdxSource.scope as any)?.scrollyData as Record<string, any> | undefined;
+      const data = (yamlFile && extra?.[yamlFile]) || scrollyContent;
+      if (!data) {
         return <div className="text-red-500">Scrollytelling content not found</div>;
       }
 
       return (
         <ScrollyTelling
-          steps={scrollyContent.steps}
-          defaultContent={scrollyContent.defaultContent}
-          textAlignment={scrollyContent.textAlignment}
+          steps={data.steps}
+          defaultContent={data.defaultContent}
+          textAlignment={data.textAlignment}
           className="my-8"
           slug={slug}
           {...rest}
@@ -449,11 +466,14 @@ export function ArticleRenderer({
 
     // S titulkem (title/subtitle/source) se vložené HTML – typicky statický SVG graf – zabalí do ChartCard
     // (stejný rámeček, logo a zdroj jako ostatní grafy); bez titulku zůstává holý embed (mapy, iframy).
-    HtmlEmbed: ({ file, title, subtitle, source, ...rest }) => {
+    // `wide` = graf vyčnívá z textového sloupce do okrajů na obě strany (sdílené --dt-bleed-pull jako fotky;
+    // na mobilu se nic nemění). Pro grafy, kterým sloupec nestačí (Sankey v článku o koalicích, 5. 11. 2026).
+    HtmlEmbed: ({ file, title, subtitle, source, wide, ...rest }) => {
       const htmlEmbedData = (mdxSource.scope as any)?.htmlEmbedData as Record<string, string> | undefined;
       const htmlContent = file ? htmlEmbedData?.[file] : undefined;
       const embed = <HtmlEmbed file={file} slug={slug} htmlContent={htmlContent} {...rest} />;
-      return title || subtitle || source ? <ChartCard title={title} subtitle={subtitle} source={source}>{embed}</ChartCard> : embed;
+      const out = title || subtitle || source ? <ChartCard title={title} subtitle={subtitle} source={source}>{embed}</ChartCard> : embed;
+      return wide ? <div className="dt-wide">{out}</div> : out;
     },
 
     AttendanceSwarm: ({ dataFile, title, subtitle, source }: { dataFile?: string; title?: string; subtitle?: string; source?: string }) => {
@@ -483,9 +503,19 @@ export function ArticleRenderer({
     BrazilGainsChart,
     BrazilRegionsChart,
     BrazilMunicipalMap,
+    SerbiaNightTimeline,
+    SerbiaVotesChart,
     ObceKandidatkyMap,
     ObceStranyMap,
     ObceVoliciMap,
+    ObceHodnotaMap: (props: any) => (
+      <ObceHodnotaMap {...props} data={((mdxSource.scope as any)?.obceHodnotaData as Record<string, any> | undefined)?.[props.dataFile]} />
+    ),
+    Tipovacka: (props: any) => <Tipovacka {...props} data={((mdxSource.scope as any)?.jaciJsmeData as Record<string, any> | undefined)?.[props.dataFile]} />,
+    PosuvnikTehdyDnes: (props: any) => <PosuvnikTehdyDnes {...props} data={((mdxSource.scope as any)?.jaciJsmeData as Record<string, any> | undefined)?.[props.dataFile]} />,
+    OdNarozeni: (props: any) => <OdNarozeni {...props} data={((mdxSource.scope as any)?.jaciJsmeData as Record<string, any> | undefined)?.[props.dataFile]} />,
+    OkresyMalemapy: (props: any) => <OkresyMalemapy {...props} data={((mdxSource.scope as any)?.jaciJsmeData as Record<string, any> | undefined)?.[props.dataFile]} />,
+    Demonstrace1989Map: (props: any) => <Demonstrace1989Map {...props} data={((mdxSource.scope as any)?.jaciJsmeData as Record<string, any> | undefined)?.[props.dataFile]} />,
     KalkulackaMapa,
     SenatPredikceMapa,
     SenatDruheKolo,
@@ -505,7 +535,7 @@ export function ArticleRenderer({
       shadow="0"
       p="md"
       pt="xl"
-      className='markdown-content'
+      className={leadBig ? 'markdown-content article-lead-big' : 'markdown-content'}
       c="brandNavy.9"
       styles={{
         root: {
@@ -514,7 +544,7 @@ export function ArticleRenderer({
       }}
     >
       <Stack gap="md">
-        {title && (
+        {title && !hideTitle && (
           <Title
             order={1}
             size="h1"
@@ -541,6 +571,7 @@ export function ArticleRenderer({
             date={date}
             shareUrl={shareUrl ?? ''}
             shareTitle={title ?? ''}
+            readingMinutes={readingMinutes}
           />
         ) : date ? (
           <>

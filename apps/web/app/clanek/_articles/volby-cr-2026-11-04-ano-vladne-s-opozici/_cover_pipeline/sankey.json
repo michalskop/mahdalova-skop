@@ -1,0 +1,809 @@
+{
+ "uzly": [
+  {
+   "n": "ANO",
+   "barva": "#272a59",
+   "tok": 24,
+   "koalic": 10
+  },
+  {
+   "n": "KDU-ČSL",
+   "barva": "#ffcf02",
+   "tok": 51,
+   "koalic": 13
+  },
+  {
+   "n": "ODS",
+   "barva": "#5e66d5",
+   "tok": 52,
+   "koalic": 15
+  },
+  {
+   "n": "Piráti",
+   "barva": "#111111",
+   "tok": 34,
+   "koalic": 8
+  },
+  {
+   "n": "SOCDEM",
+   "barva": "#f76800",
+   "tok": 1,
+   "koalic": 1
+  },
+  {
+   "n": "STAN",
+   "barva": "#ff1a4a",
+   "tok": 50,
+   "koalic": 13
+  },
+  {
+   "n": "TOP 09",
+   "barva": "#812840",
+   "tok": 47,
+   "koalic": 11
+  },
+  {
+   "n": "Zelení",
+   "barva": "#639e0a",
+   "tok": 29,
+   "koalic": 8
+  },
+  {
+   "n": "místní hnutí",
+   "barva": "#c3c6d8",
+   "tok": 54,
+   "koalic": 16
+  }
+ ],
+ "vazby": [
+  {
+   "s": "ANO",
+   "t": "KDU-ČSL",
+   "v": 4,
+   "mesta": [
+    "Havířov",
+    "Plzeň",
+    "Přerov",
+    "Teplice"
+   ]
+  },
+  {
+   "s": "ANO",
+   "t": "ODS",
+   "v": 5,
+   "mesta": [
+    "Havířov",
+    "Karlovy Vary",
+    "Kladno",
+    "Mladá Boleslav",
+    "Přerov"
+   ]
+  },
+  {
+   "s": "ANO",
+   "t": "Piráti",
+   "v": 1,
+   "mesta": [
+    "Teplice"
+   ]
+  },
+  {
+   "s": "ANO",
+   "t": "SOCDEM",
+   "v": 1,
+   "mesta": [
+    "Karviná"
+   ]
+  },
+  {
+   "s": "ANO",
+   "t": "STAN",
+   "v": 4,
+   "mesta": [
+    "Havířov",
+    "Mladá Boleslav",
+    "Ostrava",
+    "Plzeň"
+   ]
+  },
+  {
+   "s": "ANO",
+   "t": "TOP 09",
+   "v": 2,
+   "mesta": [
+    "Havířov",
+    "Mladá Boleslav"
+   ]
+  },
+  {
+   "s": "ANO",
+   "t": "Zelení",
+   "v": 1,
+   "mesta": [
+    "Teplice"
+   ]
+  },
+  {
+   "s": "ANO",
+   "t": "místní hnutí",
+   "v": 6,
+   "mesta": [
+    "Havířov",
+    "Karlovy Vary",
+    "Kladno",
+    "Mladá Boleslav",
+    "Most",
+    "Ostrava"
+   ]
+  },
+  {
+   "s": "KDU-ČSL",
+   "t": "ANO",
+   "v": 4,
+   "mesta": [
+    "Havířov",
+    "Plzeň",
+    "Přerov",
+    "Teplice"
+   ]
+  },
+  {
+   "s": "KDU-ČSL",
+   "t": "ODS",
+   "v": 9,
+   "mesta": [
+    "Brno",
+    "Frýdek-Místek",
+    "Havířov",
+    "Jablonec n. N.",
+    "Jihlava",
+    "Pardubice",
+    "Přerov",
+    "Třinec",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "KDU-ČSL",
+   "t": "Piráti",
+   "v": 7,
+   "mesta": [
+    "Brno",
+    "Hradec Králové",
+    "Jablonec n. N.",
+    "Olomouc",
+    "Pardubice",
+    "Teplice",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "KDU-ČSL",
+   "t": "STAN",
+   "v": 9,
+   "mesta": [
+    "Brno",
+    "Frýdek-Místek",
+    "Havířov",
+    "Hradec Králové",
+    "Jihlava",
+    "Olomouc",
+    "Pardubice",
+    "Plzeň",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "KDU-ČSL",
+   "t": "TOP 09",
+   "v": 9,
+   "mesta": [
+    "Brno",
+    "Frýdek-Místek",
+    "Havířov",
+    "Hradec Králové",
+    "Jihlava",
+    "Olomouc",
+    "Pardubice",
+    "Třinec",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "KDU-ČSL",
+   "t": "Zelení",
+   "v": 5,
+   "mesta": [
+    "Brno",
+    "Hradec Králové",
+    "Jablonec n. N.",
+    "Olomouc",
+    "Teplice"
+   ]
+  },
+  {
+   "s": "KDU-ČSL",
+   "t": "místní hnutí",
+   "v": 8,
+   "mesta": [
+    "Brno",
+    "Frýdek-Místek",
+    "Havířov",
+    "Jablonec n. N.",
+    "Olomouc",
+    "Pardubice",
+    "Třinec",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "ODS",
+   "t": "ANO",
+   "v": 5,
+   "mesta": [
+    "Havířov",
+    "Karlovy Vary",
+    "Kladno",
+    "Mladá Boleslav",
+    "Přerov"
+   ]
+  },
+  {
+   "s": "ODS",
+   "t": "KDU-ČSL",
+   "v": 9,
+   "mesta": [
+    "Brno",
+    "Frýdek-Místek",
+    "Havířov",
+    "Jablonec n. N.",
+    "Jihlava",
+    "Pardubice",
+    "Přerov",
+    "Třinec",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "ODS",
+   "t": "Piráti",
+   "v": 4,
+   "mesta": [
+    "Brno",
+    "Jablonec n. N.",
+    "Pardubice",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "ODS",
+   "t": "STAN",
+   "v": 9,
+   "mesta": [
+    "Brno",
+    "Děčín",
+    "Frýdek-Místek",
+    "Havířov",
+    "Jihlava",
+    "Mladá Boleslav",
+    "Pardubice",
+    "Prostějov",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "ODS",
+   "t": "TOP 09",
+   "v": 9,
+   "mesta": [
+    "Brno",
+    "Frýdek-Místek",
+    "Havířov",
+    "Jihlava",
+    "Mladá Boleslav",
+    "Pardubice",
+    "Prostějov",
+    "Třinec",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "ODS",
+   "t": "Zelení",
+   "v": 4,
+   "mesta": [
+    "Brno",
+    "Jablonec n. N.",
+    "Opava",
+    "Prostějov"
+   ]
+  },
+  {
+   "s": "ODS",
+   "t": "místní hnutí",
+   "v": 12,
+   "mesta": [
+    "Brno",
+    "Děčín",
+    "Frýdek-Místek",
+    "Havířov",
+    "Jablonec n. N.",
+    "Karlovy Vary",
+    "Kladno",
+    "Mladá Boleslav",
+    "Opava",
+    "Pardubice",
+    "Třinec",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "Piráti",
+   "t": "ANO",
+   "v": 1,
+   "mesta": [
+    "Teplice"
+   ]
+  },
+  {
+   "s": "Piráti",
+   "t": "KDU-ČSL",
+   "v": 7,
+   "mesta": [
+    "Brno",
+    "Hradec Králové",
+    "Jablonec n. N.",
+    "Olomouc",
+    "Pardubice",
+    "Teplice",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "Piráti",
+   "t": "ODS",
+   "v": 4,
+   "mesta": [
+    "Brno",
+    "Jablonec n. N.",
+    "Pardubice",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "Piráti",
+   "t": "STAN",
+   "v": 5,
+   "mesta": [
+    "Brno",
+    "Hradec Králové",
+    "Olomouc",
+    "Pardubice",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "Piráti",
+   "t": "TOP 09",
+   "v": 5,
+   "mesta": [
+    "Brno",
+    "Hradec Králové",
+    "Olomouc",
+    "Pardubice",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "Piráti",
+   "t": "Zelení",
+   "v": 6,
+   "mesta": [
+    "Brno",
+    "Hradec Králové",
+    "Jablonec n. N.",
+    "Liberec",
+    "Olomouc",
+    "Teplice"
+   ]
+  },
+  {
+   "s": "Piráti",
+   "t": "místní hnutí",
+   "v": 6,
+   "mesta": [
+    "Brno",
+    "Jablonec n. N.",
+    "Liberec",
+    "Olomouc",
+    "Pardubice",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "SOCDEM",
+   "t": "ANO",
+   "v": 1,
+   "mesta": [
+    "Karviná"
+   ]
+  },
+  {
+   "s": "STAN",
+   "t": "ANO",
+   "v": 4,
+   "mesta": [
+    "Havířov",
+    "Mladá Boleslav",
+    "Ostrava",
+    "Plzeň"
+   ]
+  },
+  {
+   "s": "STAN",
+   "t": "KDU-ČSL",
+   "v": 9,
+   "mesta": [
+    "Brno",
+    "Frýdek-Místek",
+    "Havířov",
+    "Hradec Králové",
+    "Jihlava",
+    "Olomouc",
+    "Pardubice",
+    "Plzeň",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "STAN",
+   "t": "ODS",
+   "v": 9,
+   "mesta": [
+    "Brno",
+    "Děčín",
+    "Frýdek-Místek",
+    "Havířov",
+    "Jihlava",
+    "Mladá Boleslav",
+    "Pardubice",
+    "Prostějov",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "STAN",
+   "t": "Piráti",
+   "v": 5,
+   "mesta": [
+    "Brno",
+    "Hradec Králové",
+    "Olomouc",
+    "Pardubice",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "STAN",
+   "t": "TOP 09",
+   "v": 10,
+   "mesta": [
+    "Brno",
+    "Frýdek-Místek",
+    "Havířov",
+    "Hradec Králové",
+    "Jihlava",
+    "Mladá Boleslav",
+    "Olomouc",
+    "Pardubice",
+    "Prostějov",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "STAN",
+   "t": "Zelení",
+   "v": 4,
+   "mesta": [
+    "Brno",
+    "Hradec Králové",
+    "Olomouc",
+    "Prostějov"
+   ]
+  },
+  {
+   "s": "STAN",
+   "t": "místní hnutí",
+   "v": 9,
+   "mesta": [
+    "Brno",
+    "Děčín",
+    "Frýdek-Místek",
+    "Havířov",
+    "Mladá Boleslav",
+    "Olomouc",
+    "Ostrava",
+    "Pardubice",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "TOP 09",
+   "t": "ANO",
+   "v": 2,
+   "mesta": [
+    "Havířov",
+    "Mladá Boleslav"
+   ]
+  },
+  {
+   "s": "TOP 09",
+   "t": "KDU-ČSL",
+   "v": 9,
+   "mesta": [
+    "Brno",
+    "Frýdek-Místek",
+    "Havířov",
+    "Hradec Králové",
+    "Jihlava",
+    "Olomouc",
+    "Pardubice",
+    "Třinec",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "TOP 09",
+   "t": "ODS",
+   "v": 9,
+   "mesta": [
+    "Brno",
+    "Frýdek-Místek",
+    "Havířov",
+    "Jihlava",
+    "Mladá Boleslav",
+    "Pardubice",
+    "Prostějov",
+    "Třinec",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "TOP 09",
+   "t": "Piráti",
+   "v": 5,
+   "mesta": [
+    "Brno",
+    "Hradec Králové",
+    "Olomouc",
+    "Pardubice",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "TOP 09",
+   "t": "STAN",
+   "v": 10,
+   "mesta": [
+    "Brno",
+    "Frýdek-Místek",
+    "Havířov",
+    "Hradec Králové",
+    "Jihlava",
+    "Mladá Boleslav",
+    "Olomouc",
+    "Pardubice",
+    "Prostějov",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "TOP 09",
+   "t": "Zelení",
+   "v": 4,
+   "mesta": [
+    "Brno",
+    "Hradec Králové",
+    "Olomouc",
+    "Prostějov"
+   ]
+  },
+  {
+   "s": "TOP 09",
+   "t": "místní hnutí",
+   "v": 8,
+   "mesta": [
+    "Brno",
+    "Frýdek-Místek",
+    "Havířov",
+    "Mladá Boleslav",
+    "Olomouc",
+    "Pardubice",
+    "Třinec",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "Zelení",
+   "t": "ANO",
+   "v": 1,
+   "mesta": [
+    "Teplice"
+   ]
+  },
+  {
+   "s": "Zelení",
+   "t": "KDU-ČSL",
+   "v": 5,
+   "mesta": [
+    "Brno",
+    "Hradec Králové",
+    "Jablonec n. N.",
+    "Olomouc",
+    "Teplice"
+   ]
+  },
+  {
+   "s": "Zelení",
+   "t": "ODS",
+   "v": 4,
+   "mesta": [
+    "Brno",
+    "Jablonec n. N.",
+    "Opava",
+    "Prostějov"
+   ]
+  },
+  {
+   "s": "Zelení",
+   "t": "Piráti",
+   "v": 6,
+   "mesta": [
+    "Brno",
+    "Hradec Králové",
+    "Jablonec n. N.",
+    "Liberec",
+    "Olomouc",
+    "Teplice"
+   ]
+  },
+  {
+   "s": "Zelení",
+   "t": "STAN",
+   "v": 4,
+   "mesta": [
+    "Brno",
+    "Hradec Králové",
+    "Olomouc",
+    "Prostějov"
+   ]
+  },
+  {
+   "s": "Zelení",
+   "t": "TOP 09",
+   "v": 4,
+   "mesta": [
+    "Brno",
+    "Hradec Králové",
+    "Olomouc",
+    "Prostějov"
+   ]
+  },
+  {
+   "s": "Zelení",
+   "t": "místní hnutí",
+   "v": 5,
+   "mesta": [
+    "Brno",
+    "Jablonec n. N.",
+    "Liberec",
+    "Olomouc",
+    "Opava"
+   ]
+  },
+  {
+   "s": "místní hnutí",
+   "t": "ANO",
+   "v": 6,
+   "mesta": [
+    "Havířov",
+    "Karlovy Vary",
+    "Kladno",
+    "Mladá Boleslav",
+    "Most",
+    "Ostrava"
+   ]
+  },
+  {
+   "s": "místní hnutí",
+   "t": "KDU-ČSL",
+   "v": 8,
+   "mesta": [
+    "Brno",
+    "Frýdek-Místek",
+    "Havířov",
+    "Jablonec n. N.",
+    "Olomouc",
+    "Pardubice",
+    "Třinec",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "místní hnutí",
+   "t": "ODS",
+   "v": 12,
+   "mesta": [
+    "Brno",
+    "Děčín",
+    "Frýdek-Místek",
+    "Havířov",
+    "Jablonec n. N.",
+    "Karlovy Vary",
+    "Kladno",
+    "Mladá Boleslav",
+    "Opava",
+    "Pardubice",
+    "Třinec",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "místní hnutí",
+   "t": "Piráti",
+   "v": 6,
+   "mesta": [
+    "Brno",
+    "Jablonec n. N.",
+    "Liberec",
+    "Olomouc",
+    "Pardubice",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "místní hnutí",
+   "t": "STAN",
+   "v": 9,
+   "mesta": [
+    "Brno",
+    "Děčín",
+    "Frýdek-Místek",
+    "Havířov",
+    "Mladá Boleslav",
+    "Olomouc",
+    "Ostrava",
+    "Pardubice",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "místní hnutí",
+   "t": "TOP 09",
+   "v": 8,
+   "mesta": [
+    "Brno",
+    "Frýdek-Místek",
+    "Havířov",
+    "Mladá Boleslav",
+    "Olomouc",
+    "Pardubice",
+    "Třinec",
+    "Zlín"
+   ]
+  },
+  {
+   "s": "místní hnutí",
+   "t": "Zelení",
+   "v": 5,
+   "mesta": [
+    "Brno",
+    "Jablonec n. N.",
+    "Liberec",
+    "Olomouc",
+    "Opava"
+   ]
+  }
+ ],
+ "koalic": 23
+}

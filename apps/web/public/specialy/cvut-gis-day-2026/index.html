@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volební noc (v Česku volební odpoledne) | DataTimes.cz</title>
+<meta name="description" content="Proč průběžné výsledky voleb začínají jinde, než skončí, a jak to predikce ví dřív. Přednáška Kateřiny Mahdalové na GIS Day 2026, FSv ČVUT.">
+<meta property="og:title" content="Volební noc (v Česku volební odpoledne)">
+<meta property="og:description" content="Velikost okrsků, pořadí sčítání a princip volební predikce. GIS Day 2026, FSv ČVUT.">
+<meta property="og:url" content="https://www.mahdalova-skop.cz/specialy/cvut-gis-day-2026/">
+<link rel="icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400;500&display=swap&subset=latin-ext" rel="stylesheet">
+<style>
+:root{
+  --bg:#fafaf7; --ink:#101432; --muted:#4c4f8e; --line:#e2dfd4; --soft:#efece4;
+  --brand:#de1743; --card:#ffffff;
+  --sans:"IBM Plex Sans",system-ui,sans-serif; --serif:"IBM Plex Serif",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-snap-type:y proximity}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.sans{font-family:var(--sans)}
+img{max-width:100%;display:block}
+a{color:var(--brand)}
+
+/* pevné prvky: značka, postup, QR */
+.brandbar{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;align-items:center;gap:12px;padding:10px 20px;font:600 13px/1 var(--sans);letter-spacing:.02em;color:var(--ink);background:linear-gradient(var(--bg) 60%,transparent);pointer-events:none}
+.brandbar a{pointer-events:auto;color:var(--ink);text-decoration:none}
+.brandbar .home{display:inline-flex;align-items:center;gap:8px;font-weight:700}
+.brandbar .home img{display:block}
+.brandbar .home-link{margin-left:auto;font-weight:500;color:var(--muted)}
+.brandbar a:hover{color:var(--brand)}
+@media (max-width:860px){.brandbar .sub{display:none}}
+.brandbar .sub{font-weight:400;color:var(--muted)}
+.progress{position:fixed;top:0;left:0;height:3px;background:var(--brand);z-index:50;width:0}
+/* QR v rohu roste s výškou obrazovky (na plátně je čitelný ze sálu); Q = QR přes celou obrazovku */
+.qr{position:fixed;right:16px;bottom:16px;z-index:45;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 8px 6px;box-shadow:0 2px 12px rgba(16,20,50,.1);text-align:center;cursor:zoom-in;text-decoration:none}
+.qr img{width:clamp(110px,19vh,300px);height:clamp(110px,19vh,300px)}
+.qr span{display:block;font:600 clamp(10.5px,1.4vh,17px)/1.25 var(--sans);color:var(--ink);margin-top:3px}
+#qr-full{position:fixed;inset:0;z-index:100;background:#fff;display:none;flex-direction:column;align-items:center;justify-content:center;cursor:zoom-out}
+#qr-full.on{display:flex}
+#qr-full img{width:min(82vh,90vw);height:min(82vh,90vw)}
+#qr-full p{font:600 clamp(18px,2.6vh,32px)/1.3 var(--sans);color:var(--ink);margin:12px 0 0}
+.qr span i{font-style:normal;font-weight:400;color:var(--muted)}
+
+/* snímky */
+.slide{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:80px 24px 90px;scroll-snap-align:start;position:relative}
+.wrap{max-width:1180px;margin:0 auto;width:100%}
+.narrow{max-width:820px;margin:0 auto;width:100%}
+.kicker{display:inline-block;font:700 12px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--brand);border-radius:999px;padding:6px 11px 5px}
+.h1-sub{display:block;font-size:.5em;font-weight:500;color:var(--muted);margin-top:.15em}
+h1{font-weight:600;font-size:clamp(40px,6.4vw,84px);line-height:1.02;margin:18px 0 18px;letter-spacing:-.01em}
+h2{font-weight:600;font-size:clamp(30px,3.6vw,48px);line-height:1.08;margin:14px 0 14px;color:var(--ink)}
+h2 em{font-style:normal;color:var(--brand)}
+.lead{font-size:clamp(20px,1.8vw,25px);color:var(--muted);max-width:760px;margin:0}
+.meta{font:500 16px/1.5 var(--sans);color:var(--ink);margin-top:34px}
+.meta b{font-weight:700}
+.note{font:400 13px/1.45 var(--sans);color:var(--muted);margin-top:10px}
+
+/* titulní */
+.hero{background:radial-gradient(circle at 85% 30%,#fbe3e8 0,transparent 45%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1fr clamp(260px,46vh,520px);gap:48px;align-items:center}
+.hero-qr img{width:100%;height:auto}
+.hero-qr{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.hero-qr span{display:block;font:600 14px/1.3 var(--sans);margin-top:6px}
+
+/* citát */
+.quote{background:var(--ink);color:#fff}
+.quote blockquote{margin:0;font:600 clamp(32px,4.4vw,60px)/1.08 var(--sans);letter-spacing:-.01em}
+.quote p{margin:16px 0 0}
+.quote blockquote::before{content:"„";color:var(--brand)}
+.quote blockquote::after{content:"“";color:var(--brand)}
+.quote p{color:#c9cbe6;font-size:21px;max-width:760px;margin-top:28px}
+.quote .note{color:#9da1d0}
+.citace{list-style:none;padding:0;margin:26px 0 0;font:500 clamp(22px,2.2vw,30px)/1.3 var(--sans);color:#ffb3c0}
+.citace li{margin-bottom:6px}
+.nums2{grid-template-columns:repeat(2,1fr)}
+.ct-grid{display:grid;grid-template-columns:1fr minmax(280px,440px);gap:40px;align-items:center}
+.ct-grid .tw{margin-top:22px}
+.ct-shot{max-height:calc(100vh - 190px);width:auto;margin:0 auto;border:1px solid var(--line);border-radius:10px;box-shadow:0 4px 20px rgba(16,20,50,.1);background:#fff}
+@media (max-width:860px){.ct-grid{grid-template-columns:1fr}.ct-shot{max-height:none}}
+.tw{margin:0;background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:14px 20px}
+.tw.tw-ct{border-left-color:var(--muted);margin-left:48px}
+.tw figcaption{font:500 14px/1.3 var(--sans);color:var(--muted);margin-bottom:4px}
+.tw figcaption b{color:var(--ink)}
+.tw blockquote{margin:0;font-size:clamp(17px,1.5vw,21px);line-height:1.45}
+.tw blockquote::before{content:"„"}.tw blockquote::after{content:"“"}
+
+/* scrolly */
+.scrolly{position:relative;padding:0 24px}
+.scrolly .inner{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:minmax(280px,340px) 1fr;gap:36px}
+#graf text{font-size:17px}
+.sticky{position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center;padding:70px 0 40px;order:2}
+.steps{order:1;padding:30vh 0 40vh}
+.step{min-height:85vh;display:flex;align-items:center;scroll-snap-align:center}
+.step .box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:22px 24px;box-shadow:0 2px 14px rgba(16,20,50,.05);opacity:.35;transition:opacity .35s}
+.step.active .box{opacity:1}
+.step h3{font-size:22px;line-height:1.2;margin:0 0 8px}
+.step p{margin:0 0 8px}
+.step p:last-child{margin-bottom:0}
+.big{font:700 44px/1 var(--sans);color:var(--brand);display:block;margin:6px 0 4px}
+.stage{position:relative;width:100%;height:100%}
+.layer{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transition:opacity .6s ease;pointer-events:none}
+.layer.on{opacity:1;pointer-events:auto}
+.layer img{max-height:calc(100vh - 170px);object-fit:contain}
+.layer figcaption,.figcap{font:400 13px/1.4 var(--sans);color:var(--muted);margin-top:8px;text-align:center}
+.legend-title{font:600 14px/1.2 var(--sans);margin-bottom:8px;text-align:center}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;width:100%;align-items:end}
+.pair h4{font:600 17px/1.2 var(--sans);margin:0 0 6px;text-align:center}
+.pair img{max-height:calc(100vh - 300px);margin:0 auto}
+.pstat{font:500 15px/1.2 var(--sans);color:var(--muted);text-align:center;margin:0 0 4px}
+.sr-leg{max-width:420px;margin:6px auto 0}
+.missing{border:2px dashed var(--line);border-radius:12px;padding:40px;color:var(--muted);font:500 16px/1.4 var(--sans);text-align:center;background:#fff}
+
+/* čísla */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:30px}
+.num{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px}
+.num b{display:block;font:700 46px/1 var(--sans);color:var(--brand)}
+.num span{display:block;font:500 15px/1.35 var(--sans);margin-top:8px}
+
+/* kartogram */
+.carto{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:26px;align-items:center}
+.carto figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}
+
+/* video */
+.video-box{position:relative;background:#000;border-radius:10px;overflow:hidden;margin-top:20px;aspect-ratio:16/9;width:min(100%,calc((100vh - 250px) * 16 / 9));margin-left:auto;margin-right:auto}
+.video-box video{width:100%;height:100%;object-fit:contain;display:block}
+.video-box .missing{position:absolute;inset:0;border:none;border-radius:0;display:flex;align-items:center;justify-content:center;background:#f4f2ec}
+.video-box .missing[hidden]{display:none}
+
+/* graf */
+#graf{width:100%;max-width:980px}
+#graf svg{width:100%;height:auto;display:block;overflow:visible}
+.gl{transition:opacity .6s}
+.chart-legend{display:flex;flex-wrap:wrap;gap:6px 14px;font:500 14px/1.2 var(--sans);margin-bottom:8px;justify-content:center}
+.chart-legend span{display:inline-flex;align-items:center;gap:6px}
+.chart-legend i{display:inline-block;width:22px;height:0;border-top:3px solid var(--ink)}
+.chart-legend i.dash{border-top-style:dashed;border-top-width:2px}
+.chart-legend i.dot{border-top-style:dotted;border-top-width:2px}
+
+/* princip */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px}
+.card .n{font:700 15px/1 var(--sans);color:#fff;background:var(--brand);width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.card h3{font-size:21px;margin:0 0 8px;line-height:1.2}
+.card p{margin:0;font-size:17px}
+
+/* závěr */
+.end{background:var(--ink);color:#fff}
+.end h2{color:#fff}
+.end ol{font:500 clamp(20px,2vw,26px)/1.35 var(--sans);padding-left:1.2em;margin:24px 0 0}
+.end ol li{margin-bottom:14px}
+.end .hero-qr{color:var(--ink)}
+.end .credits{font:400 14px/1.6 var(--sans);color:#9da1d0;margin-top:40px}
+.end .credits a{color:#fff}
+
+/* podpůrný banner (vzhled jako SupportBanner na webu) + QR na Stripe 199 Kč */
+.support{padding:28px 24px;scroll-snap-align:none}
+.support a{position:relative;display:flex;align-items:center;gap:28px;max-width:1180px;margin:0 auto;padding:22px 28px;background:#0d1438;border-radius:10px;overflow:hidden;text-decoration:none;color:#fff}
+.support a::before,.support a::after{content:"";position:absolute;left:0;width:100%;height:4px}
+.support a::before{top:0;background:linear-gradient(to right,#de1743 0%,#f76800 52%,#ffcf02 100%)}
+.support a::after{bottom:0;background:linear-gradient(to right,#ffcf02 0%,#f76800 48%,#de1743 100%)}
+.support .sb-brand{font:700 26px/1 "Roboto Slab",Georgia,serif;letter-spacing:-.02em;white-space:nowrap}
+.support .sb-brand b{color:#de1743}.support .sb-brand i{font-style:normal;color:#ffcf02}
+.support p{margin:0;flex:1;font:400 clamp(16px,1.5vw,20px)/1.4 var(--sans)}
+.support .sb-cta{flex:none;background:#f01952;border-radius:999px;padding:12px 26px;font:700 18px/1 "Roboto Slab",Georgia,serif;white-space:nowrap}
+.support .sb-qr{flex:none;background:#fff;border-radius:8px;padding:6px;text-align:center}
+.support .sb-qr img{width:clamp(96px,14vh,190px);height:clamp(96px,14vh,190px);display:block}
+.support .sb-qr span{display:block;font:600 11px/1.2 var(--sans);color:var(--ink);margin-top:2px}
+.end .qr-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.support a{flex-direction:column;align-items:flex-start;gap:14px;padding:20px 16px}}
+
+@media (max-width:860px){
+  body{font-size:17px}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-qr{max-width:220px}
+  .scrolly .inner{grid-template-columns:1fr}
+  .sticky{order:0;height:62vh;top:0;padding:50px 0 8px;z-index:1}
+  .steps{padding:0 0 30vh;position:relative;z-index:2}
+  .step{min-height:70vh}
+  .layer img{max-height:52vh}
+  .pair img{max-height:44vh}
+  .nums,.cards,.carto{grid-template-columns:1fr}
+  .qr{width:84px;padding:5px;right:10px;bottom:10px}
+  .qr img{width:72px;height:72px}
+  .qr span{font-size:9px}
+}
+@media print{.qr,.brandbar,.progress{display:none}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="brandbar"><a class="home" href="https://www.mahdalova-skop.cz/" title="Na úvodní stránku DataTimes.cz"><img src="/favicon.svg" alt="" width="20" height="20">DataTimes.cz</a> <span class="sub">· Mahdalová &amp; Škop · GIS Day 2026, FSv ČVUT</span><a class="home-link" href="https://www.mahdalova-skop.cz/specialy">Všechny speciály →</a></div>
+<div id="qr-full" role="dialog" aria-label="QR kód přes celou obrazovku"><img src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/qr.svg" alt="QR kód na tuto stránku"><p>Celá prezentace: mahdalova-skop.cz/specialy/cvut-gis-day-2026</p></div>
+<a class="qr" href="#start" title="Zvětšit QR kód (klávesa Q)"><img src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/qr.svg" alt="QR kód: mahdalova-skop.cz/specialy/cvut-gis-day-2026"><span>Celá prezentace<br><i>mahdalova-skop.cz</i></span></a>
+
+<!-- 1 · TITULNÍ -->
+<section class="slide hero" id="start">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Speciál · GIS Day 2026</span>
+      <h1>Volební noc <span class="h1-sub">(v&nbsp;Česku volební odpoledne)</span></h1>
+      <p class="lead">Proč průběžné výsledky začínají jinde, než skončí, co s&nbsp;tím má společného velikost volebních okrsků a&nbsp;jak to predikce ví dřív.</p>
+      <p class="meta"><b>Kateřina Mahdalová</b> · DataTimes.cz (Mahdalová &amp; Škop)<br>Fakulta stavební ČVUT · středa 18.&nbsp;listopadu 2026</p>
+    </div>
+    <div class="hero-qr"><img src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/qr.svg" alt="QR kód na tuto stránku"><span>Celá prezentace zde</span></div>
+  </div>
+</section>
+
+<!-- 1b · PROČ NA GIS DAY -->
+<section class="slide" id="proc-gis">
+  <div class="wrap">
+    <span class="kicker">Proč volby na&nbsp;GIS Day</span>
+    <h2>GIS: informace, které mají své <em>místo na&nbsp;mapě</em></h2>
+    <div class="cards">
+      <div class="card"><div class="n">1</div><h3>Geografie sčítání</h3><p>Malé obce na&nbsp;Vysočině a&nbsp;ve&nbsp;středních Čechách jsou sečtené hned. Praha je známá až na&nbsp;konci.</p></div>
+      <div class="card"><div class="n">2</div><h3>Predikce vychází z&nbsp;geografie</h3><p>Když je sečtená polovina malých vesnic, jejich hlasy se při predikci započítají dvakrát. Sečtené 1&nbsp;% Prahy se musí započítat stokrát. To je princip predikce v&nbsp;nejjednodušší podobě.</p></div>
+      <div class="card"><div class="n">3</div><h3>Proč to víme tak rychle</h3><p>Výsledek se dá odhadnout dlouho předtím, než se sečte Praha. A&nbsp;ve&nbsp;volebních studiích se hosté a&nbsp;hostky mohou bavit o&nbsp;reálných scénářích místo spekulací.</p></div>
+    </div>
+    <p class="lead" style="margin-top:28px">Česko je známé velkým množstvím malých obcí. <b>78&nbsp;% z&nbsp;nich má jen jeden volební okrsek</b> (celá obec je jeden okrsek). Takových obcí je 4&nbsp;895 a&nbsp;tvoří třetinu všech okrsků, volí v&nbsp;nich ale jen 23&nbsp;% voličů. Právě ty jsou sečtené jako první.</p>
+    <p class="note">Sněmovní volby 2025, 6&nbsp;249 obcí (statutární města počítána jako jedna obec), 14&nbsp;711 okrsků bez zahraničí. Data ČSÚ, vlastní výpočet.</p>
+  </div>
+</section>
+
+<!-- 2 · TAK, JAK TO ZNÁTE -->
+<section class="slide" id="sloupce">
+  <div class="wrap">
+    <span class="kicker">Volební noc v&nbsp;televizi</span>
+    <h2 id="sloupce-h2">Tohle znáte: <em>sloupce</em> a&nbsp;„sečteno 7&nbsp;% okrsků“</h2>
+    <p class="lead" id="sloupce-lead">Sněmovní volby 2025, sobota 4.&nbsp;října. Takhle vypadají průběžné výsledky krátce po&nbsp;uzavření místností.</p>
+    <div id="sloupce-graf" style="margin-top:26px"></div>
+  </div>
+</section>
+
+<!-- 3 · CITÁT -->
+<section class="slide quote">
+  <div class="narrow">
+    <blockquote>Počkejme, až se sečtou velká města.</blockquote>
+    <p>Všichni vědí, že s&nbsp;přibývajícími výsledky z&nbsp;velkých měst ANO slábne a&nbsp;Spolu, STAN a&nbsp;Piráti sílí. Jenže velká města se nesčítají později. Sčítají všichni od&nbsp;14&nbsp;hodin, jen velké okrsky to dělají déle.</p>
+    <ul class="citace">
+      <li>„Nemám křišťálovou kouli.“</li>
+      <li>„Nevíme, jak to dopadne.“</li>
+      <li>„Je sečteno teprve málo hlasů.“</li>
+    </ul>
+    <p>Autentické citace z&nbsp;volebních studií. Zaznívají v&nbsp;nejsledovanější chvíli celého večera, kdy už se dá mluvit o&nbsp;tom, co reálně nastane.</p>
+  </div>
+</section>
+
+<!-- 3a · KONVALINKA × ČT -->
+<section class="slide" id="ct24">
+  <div class="wrap ct-grid">
+    <div>
+      <span class="kicker">Volební studio, 4.&nbsp;října 2025</span>
+      <h2>Nejsledovanější večer. <em>A&nbsp;spekulace o&nbsp;tom, co už bylo jasné</em></h2>
+      <p class="lead">Den po&nbsp;volbách se šéf domácího zpravodajství ČT Michal Kubal pochlubil, že ČT24 byla v&nbsp;sobotu s&nbsp;výrazným náskokem nejsledovanější televizní stanicí v&nbsp;zemi. Biochemik Jan Konvalinka se ho zeptal na&nbsp;predikce. Kubal odpověděl, že o&nbsp;nich kolegové samozřejmě vědí.</p>
+      <figure class="tw"><figcaption><b>Jan Konvalinka</b></figcaption><blockquote>Tak proč je nepoužívají? Bylo smutné pozorovat zpravodajské profíky, jak spekulují o&nbsp;možnostech, o&nbsp;nichž my laici už hodinu věděli, že jsou vyloučené. Škoda.</blockquote></figure>
+      <p class="note">Zdroj: síť X, vlákno pod příspěvkem Michala Kubala, 5.&nbsp;10.&nbsp;2025.</p>
+    </div>
+    <img class="ct-shot" src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/x-konvalinka-kubal.png" alt="Snímek vlákna na síti X: Michal Kubal (ČT) píše, že ČT24 byla nejsledovanější stanicí; Jan Konvalinka se ptá, proč ČT nepoužívá predikční modely">
+  </div>
+</section>
+
+<!-- 3b · POČASÍ -->
+<section class="slide" id="pocasi">
+  <div class="wrap">
+    <span class="kicker">Přirovnání</span>
+    <h2>V&nbsp;5 ráno je 5&nbsp;°C. <em>Bude stejná teplota po&nbsp;celý den?</em></h2>
+    <div class="nums nums2">
+      <div class="num"><b>5:00</b><span>Vyrážíte do&nbsp;práce, venku je 5&nbsp;°C. Berete si čepici.</span></div>
+      <div class="num"><b>14:00</b><span>Nikdo nečeká, že bude pořád 5&nbsp;°C. Odpoledne bude tepleji, zvlášť když vysvitne slunce.</span></div>
+    </div>
+    <p class="lead" style="margin-top:28px">Na&nbsp;předpověď ČHMÚ se díváme a&nbsp;věříme jí, protože už se tolikrát osvědčila. Nikoho nepřekvapí, že v&nbsp;5 hodin ráno víme, co bude ve&nbsp;2 hodiny odpoledne.</p>
+    <p class="lead">Predikce je v&nbsp;podstatě totéž co předpověď počasí na&nbsp;celý den. Podívejme se na&nbsp;mapu.</p>
+  </div>
+</section>
+
+<!-- 4 · MAPY OKRSKŮ (scrolly) -->
+<section class="scrolly" id="mapy">
+  <div class="inner">
+    <div class="sticky">
+      <div class="stage" id="mapy-stage">
+        <figure class="layer on" data-layer="hlasy">
+          <img src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/mapa-hlasy.png" alt="Mapa okrsků, velikost puntíku podle počtu odevzdaných obálek" onerror="this.outerHTML='<div class=missing>mapa-hlasy.png se ještě generuje</div>'">
+          <figcaption>Každý puntík = jeden ze&nbsp;14&nbsp;711 volebních okrsků, plocha = počet odevzdaných obálek. Sněmovní volby 2025, data ČSÚ; hranice okrsků ČSÚ.</figcaption>
+        </figure>
+        <figure class="layer" data-layer="velikost">
+          <img src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/mapa-velikost.png" alt="Mapa okrsků podle počtu voličů" onerror="this.outerHTML='<div class=missing>mapa-velikost.png se ještě generuje</div>'">
+          <figcaption>Barva = počet voličů zapsaných v&nbsp;okrsku. Sněmovní volby 2025, data ČSÚ, hranice okrsků ČSÚ.</figcaption>
+        </figure>
+        <figure class="layer" data-layer="srovnani">
+          <div class="pair">
+            <div><h4>Praha</h4><p class="pstat">1&nbsp;119 okrsků · typicky 751 voličů</p><img src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/srov-praha.png" alt="Okrsky v Praze podle počtu voličů"></div>
+            <div><h4 id="sr-nazev">Pardubice</h4><p class="pstat" id="sr-stat">92 okrsků · typicky 654 voličů</p><img id="sr-img" src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/srov-pardubice.png" alt="Okrsky srovnávané obce podle počtu voličů"></div>
+          </div>
+          <img class="sr-leg" src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/srov-legenda.png" alt="Barevná škála: počet voličů v okrsku od 0 do 1 300 a víc">
+          <figcaption>Stejná barevná škála ve&nbsp;všech mapách, každá mapa má vlastní měřítko. Sněmovní volby 2025, data ČSÚ.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step" data-show="hlasy"><div class="box">
+        <h3>Kde jsou voliči</h3>
+        <p>Každý puntík je jeden volební okrsek. Čím víc lidí v&nbsp;něm přišlo volit, tím je puntík větší.</p>
+        <p>Praha, Brno a&nbsp;Ostrava se slévají do&nbsp;skvrn. Venkov je poprášený tisíci drobných teček.</p>
+      </div></div>
+      <div class="step" data-show="velikost"><div class="box">
+        <h3>Jak velké jsou okrsky</h3>
+        <p>Teď totéž, ale okrsky jako plochy: čím tmavší, tím víc voličů má okrsek na&nbsp;seznamu.</p>
+        <p>Malá obec je jeden malý okrsek. Velké město je rozsekané na&nbsp;stovky okrsků, ale každý z&nbsp;nich je pořád velký.</p>
+        <p>Okrsky nad 1&nbsp;000 voličů tvoří jen 12&nbsp;% všech okrsků, ale volí v&nbsp;nich čtvrtina všech voličů.</p>
+      </div></div>
+      <div class="step" data-show="srovnani" data-sr="pardubice"><div class="box">
+        <h3>Praha a&nbsp;krajské město</h3>
+        <p>Praha má 1&nbsp;119 okrsků, Pardubice 92, tedy dvanáctkrát méně.</p>
+        <p>Jeden okrsek je ale skoro stejně velký: typický pražský má 751 voličů, pardubický 654.</p>
+        <p>Nejmenší pražský okrsek je ve&nbsp;Velké Chuchli (135 voličů), světlé okrsky na&nbsp;jihovýchodě jsou Kolovraty (213) a&nbsp;Nedvězí (236). Nejmenší pardubický má 207.</p>
+      </div></div>
+      <div class="step" data-show="srovnani" data-sr="karvina"><div class="box">
+        <h3>Praha a&nbsp;Karviná</h3>
+        <p>Karviná, 50&nbsp;tisíc obyvatel: 52 okrsků, typický má 666 voličů. Pořád jako v&nbsp;Praze.</p>
+      </div></div>
+      <div class="step" data-show="srovnani" data-sr="tachov"><div class="box">
+        <h3>Praha a&nbsp;Tachov</h3>
+        <p>Tachov, 12&nbsp;tisíc obyvatel: 14 okrsků. Ve&nbsp;městě mají pořád 500 až 1&nbsp;000 voličů, jako v&nbsp;Praze.</p>
+        <p>Světlé jsou až místní části na&nbsp;okraji.</p>
+      </div></div>
+      <div class="step" data-show="srovnani" data-sr="plasy"><div class="box">
+        <h3>Praha a&nbsp;Plasy</h3>
+        <p>Plasy mají 8 okrsků. Tři ve&nbsp;městě mají 488 až 602 voličů.</p>
+        <p>Pět okolních vesnic má 51 až 174 voličů. Tady se okrsky zmenšují.</p>
+      </div></div>
+      <div class="step" data-show="srovnani" data-sr="techlovice"><div class="box">
+        <h3>Praha a&nbsp;vesnice</h3>
+        <p>Těchlovice na&nbsp;Děčínsku: celá obec je jeden okrsek se&nbsp;407 voliči.</p>
+      </div></div>
+      <div class="step" data-show="srovnani" data-sr="vysoka-lhota"><div class="box">
+        <h3>A&nbsp;nejmenší okrsek v&nbsp;Česku</h3>
+        <p>Vysoká Lhota na&nbsp;Pelhřimovsku: 18 voličů.</p>
+        <p>Tady komise sečte hlasy za&nbsp;pár minut. V&nbsp;pražském okrsku se&nbsp;750 voliči to trvá hodiny.</p>
+      </div></div>
+      <div class="step" data-show="srovnani"><div class="box">
+        <h3>Proto výsledky přicházejí v&nbsp;tomto pořadí</h3>
+        <p>Komise v&nbsp;malém okrsku přepočítá sto obálek za&nbsp;pár minut. V&nbsp;okrsku s&nbsp;tisícem voličů to trvá hodiny.</p>
+        <p>Takže první čísla večera jsou z&nbsp;vesnic a&nbsp;malých měst. Ne&nbsp;protože se tam začalo dřív, ale protože tam bylo méně práce.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · ČÍSLA -->
+<section class="slide" id="cisla">
+  <div class="wrap">
+    <span class="kicker">Okrsky v&nbsp;číslech</span>
+    <h2>Jak velký je typický okrsek</h2>
+    <div class="nums" id="nums">
+      <div class="num"><b>14&nbsp;711</b><span>volebních okrsků v&nbsp;Česku, z&nbsp;toho 1&nbsp;119 v&nbsp;Praze</span></div>
+      <div class="num"><b>544</b><span>voličů má typický okrsek v&nbsp;Česku</span></div>
+      <div class="num"><b>751</b><span>voličů má typický okrsek v&nbsp;Praze (Brno 774, Ostrava 778)</span></div>
+      <div class="num"><b>195</b><span>voličů má typický okrsek v&nbsp;obci do&nbsp;500 voličů</span></div>
+    </div>
+    <p class="note">Typický = medián: polovina okrsků je menší, polovina větší. Počet voličů zapsaných ve&nbsp;výpisu ze&nbsp;seznamu. Sněmovní volby 2025, data ČSÚ, vlastní výpočet.</p>
+  </div>
+</section>
+
+<!-- PODPORA 1 -->
+<div class="support"><a href="https://buy.stripe.com/cNicN6damdlO7rY1x93ks0a" target="_blank" rel="noopener noreferrer" aria-label="Podpořit DataTimes přes Stripe">
+  <span class="sb-brand"><b>Data</b><i>Times</i></span>
+  <p>Veřejný prostor i&nbsp;politiku zaplavují hlouposti, fake news a&nbsp;propaganda. Pomozte nám šířit ověřená fakta a&nbsp;hledat kontext. Za&nbsp;cenu jednoho oběda.</p>
+  <span class="sb-cta">Jdu do toho</span>
+  <span class="sb-qr"><img src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/qr-podpora.svg" alt="QR kód: podpořit DataTimes (199 Kč)"><span>Podpořte nás</span></span>
+</a></div>
+
+<!-- 6 · KARTOGRAM -->
+<section class="slide" id="kartogram">
+  <div class="wrap">
+    <span class="kicker">Mapa podle lidí, ne podle rozlohy</span>
+    <h2>Praha je na&nbsp;jedné mapě tečka, na&nbsp;druhé kraj</h2>
+    <p class="lead">Podíl ANO podle okresů, sněmovní volby 2025. Vlevo klasická mapa, vpravo kartogram: jeden šestiúhelník = 25&nbsp;000 obyvatel.</p>
+    <div class="carto">
+      <figure><img src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/cz_okresy_choropleth.png" alt="Podíl ANO podle okresů na klasické mapě"></figure>
+      <figure><img src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/cz_okresy_tilegram.png" alt="Podíl ANO podle okresů na kartogramu"></figure>
+    </div>
+    <p class="note">Autoři: Kateřina Mahdalová &amp; Michal Škop. Data: ČSÚ (volby.cz), vlastní výpočet; hranice okresů ČÚZK/ČSÚ; kartogram DataTimes.cz.</p>
+  </div>
+</section>
+
+<!-- 7 · VIDEA: SČÍTÁNÍ NA MAPĚ (data-bites, pipeline Michala Škopa) -->
+<section class="slide" id="video-scitani">
+  <div class="wrap">
+    <span class="kicker">Video · 1 ze&nbsp;3</span>
+    <h2>Jak rychle se sčítalo</h2>
+    <p class="lead">Sněmovní volby 2025: každý okrsek se na&nbsp;mapě objeví ve chvíli, kdy ho ČSÚ zveřejnil sečtený. Červeně nejdřív, tmavě modře nejpozději.</p>
+    <div class="video-box"><video data-auto muted playsinline preload="auto" src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/video-speed-v1.mp4"></video><div class="missing" hidden>Video se nenačetlo</div></div>
+  </div>
+</section>
+
+<section class="slide" id="video-obce">
+  <div class="wrap">
+    <span class="kicker">Video · 2 ze&nbsp;3</span>
+    <h2>Malé obce sečteny dřív než Praha</h2>
+    <p class="lead">Nejmenší obce (do&nbsp;153 voličů) jsou sečtené skoro celé, když Praha teprve začíná.</p>
+    <div class="video-box"><video data-auto muted playsinline preload="metadata" src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/video-size-v1.mp4"></video><div class="missing" hidden>Video se nenačetlo</div></div>
+  </div>
+</section>
+
+<section class="slide" id="video-ano">
+  <div class="wrap">
+    <span class="kicker">Video · 3 ze&nbsp;3</span>
+    <h2>Okrsky s&nbsp;ANO se sčítaly dřív</h2>
+    <p class="lead">Proto průběžný výsledek ANO začíná vysoko a&nbsp;během večera klesá. Nic se nemění, jen přicházejí výsledky odjinud.</p>
+    <div class="video-box"><video data-auto muted playsinline preload="metadata" src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/video-ano-v1.mp4"></video><div class="missing" hidden>Video se nenačetlo</div></div>
+    <p class="note">Videa: Michal Škop &amp; Kateřina Mahdalová, DataTimes.cz. Data ČSÚ, průběžné dávky výsledků 4.&nbsp;10.&nbsp;2025. Kliknutím na&nbsp;video ho zastavíte.</p>
+  </div>
+</section>
+
+<!-- PODPORA 2 -->
+<div class="support"><a href="https://buy.stripe.com/cNicN6damdlO7rY1x93ks0a" target="_blank" rel="noopener noreferrer" aria-label="Podpořit DataTimes přes Stripe">
+  <span class="sb-brand"><b>Data</b><i>Times</i></span>
+  <p>Líbí se vám predikce, mapy a&nbsp;tahle videa? Podpořte naši práci. Za&nbsp;cenu jednoho oběda.</p>
+  <span class="sb-cta">Jdu do toho</span>
+  <span class="sb-qr"><img src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/qr-podpora.svg" alt="QR kód: podpořit DataTimes (199 Kč)"><span>Podpořte nás</span></span>
+</a></div>
+
+<!-- 8 · GRAF: SČÍTÁNÍ VS. PREDIKCE (scrolly) -->
+<section class="scrolly" id="prubeh">
+  <div class="inner">
+    <div class="sticky">
+      <div id="graf"></div>
+    </div>
+    <div class="steps">
+      <div class="step" data-graf="scitani"><div class="box">
+        <h3>Průběžné sčítání</h3>
+        <p id="txt-scitani">Čárkovaně: podíl stran z&nbsp;okrsků, které už byly sečtené. ANO začíná vysoko a&nbsp;během večera klesá.</p>
+      </div></div>
+      <div class="step" data-graf="predikce"><div class="box">
+        <h3>Predikce</h3>
+        <p>Plnou čarou: naše predikce konečného výsledku. Od&nbsp;prvních pár procent sečtených okrsků ukazovala ANO mezi 35 a&nbsp;36&nbsp;%, ne&nbsp;40.</p>
+      </div></div>
+      <div class="step" data-graf="vysledek"><div class="box">
+        <h3>A&nbsp;jak to dopadlo</h3>
+        <p>Tečkovaně: konečný výsledek. ANO 34,5&nbsp;%, Spolu 23,4&nbsp;%, STAN 11,2&nbsp;%, Piráti 9,0&nbsp;%, SPD 7,8&nbsp;%, Motoristé 6,8&nbsp;%.</p>
+        <p>Od&nbsp;15:25 (sečteno 20&nbsp;% okrsků, ale jen 7&nbsp;% hlasů) se predikce u&nbsp;všech šesti stran lišila od&nbsp;konečného výsledku nejvýš o&nbsp;1 procentní bod. Od&nbsp;15:43 nejvýš o&nbsp;půl bodu.</p>
+      </div></div>
+      <div class="step" data-graf="15h"><div class="box">
+        <h3>15:00, hodinu po&nbsp;uzavření</h3>
+        <p id="txt-15h">Sečteno necelých 10&nbsp;% okrsků, ale jen asi 2&nbsp;% hlasů. Predikce: ANO 35,8&nbsp;%. Tady už se dalo přestat spekulovat.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · PRINCIP PREDIKCE -->
+<section class="slide" id="princip">
+  <div class="wrap">
+    <span class="kicker">Jak predikce funguje</span>
+    <h2>Okrsek prozradí ty, které ještě nesečetli</h2>
+    <div class="cards">
+      <div class="card"><div class="n">1</div><h3>Každý okrsek má svůj otisk</h3><p>Z&nbsp;minulých voleb víme, jak v&nbsp;něm lidé volí. Okrsky v&nbsp;centru Prahy si jsou podobné navzájem, stejně jako okrsky na&nbsp;Karvinsku.</p></div>
+      <div class="card"><div class="n">2</div><h3>Sečtené okrsky ukážou posun</h3><p>Když v&nbsp;sečtených okrscích ANO oproti minule posílilo o&nbsp;5 bodů, nejspíš posílilo i&nbsp;v&nbsp;podobných okrscích, které se ještě sčítají.</p></div>
+      <div class="card"><div class="n">3</div><h3>Zbytek dopočítáme</h3><p>Nesečtené okrsky doplníme podle podobných sečtených. Výsledek je odhad konečného čísla i&nbsp;s&nbsp;nejistotou, a&nbsp;ta s&nbsp;každou dávkou dat klesá.</p></div>
+    </div>
+    <p class="note">Klíčové je měřítko: ČSÚ zveřejňuje průběžné výsledky po&nbsp;jednotlivých okrscích. To je ve světě výjimečný luxus.</p>
+  </div>
+</section>
+
+
+<!-- 11 · ZÁVĚR -->
+<section class="slide end" id="zaver">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Na&nbsp;závěr</span>
+      <h2>Tři věci, které si odnést</h2>
+      <ol>
+        <li>Okrsky nejsou stejně velké. Malé se sečtou dřív, a&nbsp;proto průběžný výsledek klame.</li>
+        <li>Mapa podle rozlohy ukazuje krajinu, ne voliče. Praha je tečka, ale volí v&nbsp;ní 11&nbsp;% všech voličů.</li>
+        <li>S&nbsp;okrskovými daty se dá už hodinu po&nbsp;zavření místností přestat spekulovat.</li>
+      </ol>
+      <p class="credits">Kateřina Mahdalová &amp; Michal Škop · <a href="https://www.mahdalova-skop.cz/">DataTimes.cz</a><br>Data: Český statistický úřad (volby.cz), predikce DataTimes.cz, vlastní výpočty.</p>
+    </div>
+    <div class="qr-pair">
+      <div class="hero-qr"><img src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/qr.svg" alt="QR kód na tuto stránku"><span>Celá prezentace</span></div>
+      <a class="hero-qr" href="https://buy.stripe.com/cNicN6damdlO7rY1x93ks0a" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:var(--ink)"><img src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/qr-podpora.svg" alt="QR kód: podpořit DataTimes (199 Kč)"><span>Podpořte nás</span></a>
+    </div>
+  </div>
+</section>
+
+<script src="data-predikce.js"></script>
+<script src="data-scitani.js" onerror="window.SCITANI=null"></script>
+<script>
+(function(){
+  "use strict";
+  const COL={"ANO":"#272a59","SPOLU":"#5e66d5","STAN":"#ff1a4a","Piráti":"#111111","SPD":"#a47d03","Motoristé":"#1a9fbd","Stačilo!":"#c5143c","Přísaha":"#a9b5f0"};
+  const NAZEV={"SPOLU":"Spolu"};
+  const VYSLEDEK={"ANO":34.51,"SPOLU":23.36,"STAN":11.23,"Piráti":8.97,"SPD":7.78,"Motoristé":6.77,"Stačilo!":4.30,"Přísaha":1.08};
+  const fmt=v=>v.toFixed(1).replace(".",",");
+  const hhmm=m=>String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0");
+  const NS="http://www.w3.org/2000/svg";
+  const el=(tag,attrs,parent)=>{const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;};
+
+  /* ---------- postup a klávesy (klikátko posílá PageDown/PageUp) ---------- */
+  const prog=document.getElementById("progress");
+  addEventListener("scroll",()=>{const h=document.documentElement;prog.style.width=(100*h.scrollTop/(h.scrollHeight-h.clientHeight))+"%";},{passive:true});
+  const stops=()=>[...document.querySelectorAll(".slide,.step")];
+  /* QR přes celou obrazovku: klávesa Q nebo klik na QR v rohu; zavře Q, Esc nebo klik */
+  const qf=document.getElementById("qr-full");
+  document.querySelector("a.qr").addEventListener("click",e=>{e.preventDefault();qf.classList.add("on");});
+  qf.addEventListener("click",()=>qf.classList.remove("on"));
+  addEventListener("keydown",e=>{
+    if(e.key==="q"||e.key==="Q"){qf.classList.toggle("on");e.preventDefault();}
+    else if(e.key==="Escape")qf.classList.remove("on");
+  });
+  addEventListener("keydown",e=>{
+    const fwd=["PageDown","ArrowRight"].includes(e.key), back=["PageUp","ArrowLeft"].includes(e.key);
+    if(!fwd&&!back)return;
+    e.preventDefault();
+    const s=stops(), mid=innerHeight/2;
+    const pos=x=>{const r=x.getBoundingClientRect();return x.classList.contains("step")?r.top+r.height/2-mid:r.top;};
+    const t=fwd?s.find(x=>pos(x)>8):[...s].reverse().find(x=>pos(x)<-8);
+    if(t)t.scrollIntoView({behavior:"smooth",block:t.classList.contains("step")?"center":"start"});
+  });
+
+  /* ---------- srovnání okrsků: pravý panel ---------- */
+  const SROV={
+    "pardubice":["Pardubice","92 okrsků · typicky 654 voličů"],
+    "karvina":["Karviná","52 okrsků · typicky 666 voličů"],
+    "tachov":["Tachov","14 okrsků · typicky 668 voličů"],
+    "plasy":["Plasy","8 okrsků · 51 až 602 voličů"],
+    "techlovice":["Těchlovice (Děčínsko)","1 okrsek · 407 voličů"],
+    "vysoka-lhota":["Vysoká Lhota (Pelhřimovsko)","1 okrsek · 18 voličů"]
+  };
+  Object.keys(SROV).forEach(k=>{const i=new Image();i.src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/srov-"+k+".png";}); // přednačíst
+
+  /* ---------- scrolly: aktivní krok ---------- */
+  const obs=new IntersectionObserver(es=>es.forEach(en=>{
+    if(!en.isIntersecting)return;
+    const st=en.target; st.parentElement.querySelectorAll(".step").forEach(x=>x.classList.toggle("active",x===st));
+    if(st.dataset.show){document.querySelectorAll("#mapy-stage .layer").forEach(l=>l.classList.toggle("on",l.dataset.layer===st.dataset.show));}
+    if(st.dataset.graf)grafStav(st.dataset.graf);
+    if(st.dataset.sr){const s=SROV[st.dataset.sr];document.getElementById("sr-img").src="https://media.datatimes.org/datatimes-cz/articles/2026/11/cvut-gis-day-2026/srov-"+st.dataset.sr+".png";document.getElementById("sr-nazev").textContent=s[0];document.getElementById("sr-stat").innerHTML=s[1];}
+  }),{rootMargin:"-45% 0px -45% 0px"});
+  document.querySelectorAll(".step").forEach(s=>obs.observe(s));
+
+  /* ---------- videa: přehrát při zobrazení ---------- */
+  document.querySelectorAll("video[data-auto]").forEach(v=>{
+    v.addEventListener("error",()=>{v.hidden=true;v.nextElementSibling.hidden=false;},true);
+    v.querySelectorAll("source").forEach(s=>s.addEventListener("error",()=>{v.hidden=true;v.nextElementSibling.hidden=false;}));
+    let bylo=false;   // při každém novém příchodu na snímek pustit od začátku
+    new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting&&en.intersectionRatio>.6){if(!bylo){v.currentTime=0;bylo=true;}v.play().catch(()=>{});}else if(!en.isIntersecting||en.intersectionRatio<.2){v.pause();bylo=false;}}),{threshold:[0,.2,.6,1]}).observe(v);
+    v.addEventListener("click",()=>v.paused?v.play():v.pause());
+  });
+
+  /* ---------- statistiky okrsků (stats.json z pipeline) ---------- */
+  fetch("data-stats.json").then(r=>r.ok?r.json():null).then(s=>{
+    if(!s||!s.web)return;
+    for(const k in s.web){document.querySelectorAll('[data-k="'+k+'"]').forEach(e=>e.textContent=s.web[k]);}
+  }).catch(()=>{});
+
+  /* ---------- graf průběhu ---------- */
+  const P=window.PREDIKCE, S=window.SCITANI;
+  const STRANY=["ANO","SPOLU","STAN","Piráti","SPD","Motoristé","Stačilo!"];
+  const W=1000,H=560,L=46,R=150,T=24,B=44;
+  const i0=Math.max(0,P.okrsky.findIndex(v=>v>0));
+  const x0=14*60, x1=20*60;
+  const X=m=>L+(m-x0)/(x1-x0)*(W-L-R);
+  const yMax=S?50:40;
+  const Y=v=>T+(1-v/yMax)*(H-T-B);
+  const g=document.getElementById("graf");
+  const leg=document.createElement("div");leg.className="chart-legend";
+  leg.innerHTML='<span class="gl" data-g="scitani"><i class="dash"></i>průběžné sčítání</span><span class="gl" data-g="predikce"><i></i>predikce DataTimes</span><span class="gl" data-g="vysledek"><i class="dot"></i>konečný výsledek</span>';
+  g.appendChild(leg);
+  const svg=el("svg",{viewBox:`0 0 ${W} ${H}`,role:"img","aria-label":"Průběh sčítání a predikce, sněmovní volby 2025"},g);
+  for(let v=0;v<=yMax;v+=10){el("line",{x1:L,x2:W-R,y1:Y(v),y2:Y(v),stroke:"#efece4"},svg);const t=el("text",{x:L-8,y:Y(v)+5,"text-anchor":"end","font-size":14,fill:"#4c4f8e","font-family":"IBM Plex Sans"},svg);t.textContent=v+" %";}
+  for(let m=x0;m<=x1;m+=60){const t=el("text",{x:X(m),y:H-B+26,"text-anchor":"middle","font-size":14,fill:"#4c4f8e","font-family":"IBM Plex Sans"},svg);t.textContent=hhmm(m);}
+  el("line",{x1:L,x2:W-R,y1:H-B,y2:H-B,stroke:"#cfccc0"},svg);
+  const gVys=el("g",{class:"gl","data-g":"vysledek"},svg), gSc=el("g",{class:"gl","data-g":"scitani"},svg), gPr=el("g",{class:"gl","data-g":"predikce"},svg), gLab=el("g",{},svg), g15=el("g",{class:"gl","data-g":"15h"},svg);
+  const step=(ts,vs)=>ts.map((t,i)=>`${X(Math.min(t,x1))},${Y(vs[i])}`+(i+1<ts.length?` ${X(Math.min(ts[i+1],x1))},${Y(vs[i])}`:` ${X(x1)},${Y(vs[i])}`)).join(" ");
+  STRANY.forEach(k=>{
+    const c=COL[k], hl=k==="ANO";
+    el("line",{x1:L,x2:W-R,y1:Y(VYSLEDEK[k]),y2:Y(VYSLEDEK[k]),stroke:c,"stroke-width":hl?2:1.3,"stroke-dasharray":"1.5 4"},gVys);
+    el("polyline",{points:step(P.t.slice(i0),P.predikce[k].slice(i0)),fill:"none",stroke:c,"stroke-width":hl?4:2.2},gPr);
+    if(S&&S.strany[k])el("polyline",{points:step(S.t,S.strany[k]),fill:"none",stroke:c,"stroke-width":hl?2.6:1.5,"stroke-dasharray":"6 4"},gSc);
+  });
+  // popisky vpravo (konečný výsledek), rozestrčené
+  const labs=STRANY.map(k=>({k,y:Y(VYSLEDEK[k])})).sort((a,b)=>a.y-b.y);
+  for(let i=1;i<labs.length;i++)if(labs[i].y-labs[i-1].y<21)labs[i].y=labs[i-1].y+21;
+  labs.forEach(({k,y})=>{const t=el("text",{x:W-R+10,y:y+5,"font-size":15,"font-weight":700,fill:COL[k],"font-family":"IBM Plex Sans"},gLab);t.textContent=(NAZEV[k]||k)+" "+fmt(VYSLEDEK[k])+" %";});
+  // 15:00
+  const i15=P.t.findIndex(t=>t>=15*60);
+  el("line",{x1:X(15*60),x2:X(15*60),y1:T,y2:H-B,stroke:"#101432","stroke-width":2},g15);
+  const tb=el("text",{x:X(15*60)+8,y:T+14,"font-size":14,"font-weight":700,fill:"#101432","font-family":"IBM Plex Sans"},g15);
+  tb.textContent=`15:00 · sečteno ${fmt(P.okrsky[i15])} % okrsků, ${fmt(P.hlasy[i15])} % hlasů`;
+  document.getElementById("txt-15h").innerHTML=`Sečteno ${fmt(P.okrsky[i15])}&nbsp;% okrsků, ale jen ${fmt(P.hlasy[i15])}&nbsp;% hlasů. Predikce: ANO ${fmt(P.predikce.ANO[i15])}&nbsp;%, Spolu ${fmt(P.predikce.SPOLU[i15])}&nbsp;%. Konečně: ${fmt(VYSLEDEK.ANO)} a&nbsp;${fmt(VYSLEDEK.SPOLU)}&nbsp;%.`;
+  if(!S){document.getElementById("txt-scitani").textContent="Data průběžného sčítání doplníme (data-scitani.js).";}
+  const vrstvy={scitani:["scitani"],predikce:["scitani","predikce"],vysledek:["scitani","predikce","vysledek"],"15h":["scitani","predikce","vysledek","15h"]};
+  function grafStav(s){const on=vrstvy[s]||[];document.querySelectorAll("#graf .gl").forEach(e=>e.style.opacity=on.includes(e.dataset.g)?1:0.08);}
+  grafStav("scitani");
+
+  /* ---------- sloupce „jak v televizi“ ---------- */
+  const sb=document.getElementById("sloupce-graf");
+  if(S){
+    const j=S.t.findIndex(t=>t>=15*60), bw=1000, bh=380;
+    const sv=el("svg",{viewBox:`0 0 ${bw} ${bh}`,style:"width:100%;max-width:1000px;height:auto"},sb);
+    const mx=Math.max(...STRANY.map(k=>S.strany[k][j]))*1.15, cw=bw/STRANY.length;
+    STRANY.forEach((k,n)=>{const v=S.strany[k][j],h=(v/mx)*(bh-80);
+      el("rect",{x:n*cw+cw*.18,y:bh-40-h,width:cw*.64,height:h,fill:COL[k],rx:3},sv);
+      const t=el("text",{x:n*cw+cw/2,y:bh-48-h,"text-anchor":"middle","font-size":26,"font-weight":700,fill:"#101432","font-family":"IBM Plex Sans"},sv);t.textContent=fmt(v)+" %";
+      const l=el("text",{x:n*cw+cw/2,y:bh-12,"text-anchor":"middle","font-size":18,"font-weight":600,fill:"#101432","font-family":"IBM Plex Sans"},sv);l.textContent=NAZEV[k]||k;});
+    document.getElementById("sloupce-lead").innerHTML=`Sněmovní volby 2025, sobota 4.&nbsp;října, ${hhmm(S.t[j])}, hodinu po&nbsp;uzavření místností. Sečteno ${fmt(S.okrsky[j])}&nbsp;% okrsků, ale jen ${fmt(S.hlasy[j])}&nbsp;% hlasů.`;
+    document.getElementById("sloupce-h2").innerHTML=`Tohle znáte: <em>sloupce</em> a&nbsp;„sečteno ${Math.round(S.okrsky[j])}&nbsp;% okrsků“`;
+  } else {
+    sb.innerHTML='<div class="missing">Sloupce průběžného sčítání doplníme z dat sčítání (data-scitani.js).</div>';
+  }
+})();
+</script>
+</body>
+</html>

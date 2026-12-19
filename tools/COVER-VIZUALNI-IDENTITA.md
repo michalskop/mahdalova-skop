@@ -23,7 +23,7 @@ Pevné prvky, které drží řadu coverů pohromadě, ať je motiv jakýkoli:
 Závazná pravidla po formátech jsou v COVER-EDITOR.md → *Kompozice podle formátu*. Tady jen princip a jak jsme k němu došli:
 
 - **Každý formát se skládá zvlášť podle motivu**, ne jednou šablonou. Středové vrstvení textu přes ztlumený motiv ani pevné „text vlevo, motiv vpravo“ nejsou výchozí volby (Kateřina 26. 10. u Brazílie: „vycentrování na tomhle formátu není odůvodněné“; 29. 10.: „mustr nemá být jednotný za každou cenu“).
-- **OG naležato (od 29. 10. 2026):** motiv uprostřed nebo blízko středu, texty jako bloky kolem něj ve středním čtverci s vůlí 35 px (x 320–880), motiv smí do boků. Vzory: Miliarda za volby, slunečnice, větrníky. „Čtverec s ušima“ (zmenšený čtvercový cover a prázdné boky) zůstává jen nouzově. Boky nikdy nenatahovat ani nerozmazávat z obrázku (švy a „rozpité skvrny“, 26. 10.).
+- **OG naležato (od 11. 12. 2026 přes celou šířku):** bezpečný střední čtverec pro WhatsApp je zrušený; text vlevo od x 70 na 2–3 řádky, motiv vpravo nebo kolem textu, celá plocha nese sdělení. Dřív (29. 10.–10. 12.) texty ve středním čtverci x 320–880. Vzory: Miliarda za volby, slunečnice, větrníky. „Čtverec s ušima“ (zmenšený čtvercový cover a prázdné boky) zůstává jen nouzově. Boky nikdy nenatahovat ani nerozmazávat z obrázku (švy a „rozpité skvrny“, 26. 10.).
 - **Propojení přes ztmavený okraj (OG Brazílie, 26. 10.):** motiv smí dojet pod text, když jeho strana u textu plynule mizí do tmy (scrim v barvě pozadí); silnější přechod jen pro jeden formát: `pro.og.motiv.scrim`. Vzor `volby-brazilie-2026-10-25-druhe-kolo-vyhrava-lula`.
 - **Homepage:** text vlevo od x 180, motiv vpravo a velký, pravý horní roh (x ≥ 950, y ≤ 280) volný pro štítek rubriky.
 - **Kontrola:** rozhoduje čitelnost, ne dotyk (COVER-EDITOR.md, bod 5 kontroly). Na kontaktním archu se kontroluje i OG ořezaný na čtverec.
@@ -187,7 +187,7 @@ Platí pro všechno, co jde ven na web nebo na sociální sítě (článek, spec
 
 1. Slide 1 = cover-instagram (hák: hlavní zjištění), nebo **otázka k tipování** („U kterého prezidenta mají ženy největší podíl?“), na kterou odpoví další slidy.
 2. Slidy 2 až n−2 = po jednom zjištění na slide: graf nebo mapa z článku překreslené na výšku 4:5, velké popisky, titulek slidu je tvrzení (stejné jako titulek grafu v článku).
-3. Předposlední slide = jak jsme to počítali a co data neříkají (jednou dvěma větami).
+3. Předposlední slide = jak to počítáme a co data neříkají (jednou dvěma větami).
 4. Poslední slide = **výzva k interakci** + „Celý článek na DataTimes.cz“ a odkaz v biu; u citlivých témat kontakt na pomoc (např. Linka Anabell).
 
 ### 8.1 Výzva k interakci: v každém carouselu (povinné)
@@ -199,7 +199,7 @@ Od 28. 10. 2026 má každý náš carousel výzvu, aby lidé odpověděli. Přev
 - **Pozvánka na další díl:** když vychází série výstupů (sváteční speciál, volby), výzva láká na pokračování („pro odpovědi dnes sledujte naše sítě“).
 - **Otázka musí jít z dat zodpovědět** a nesmí podsouvat odpověď. Tip musí mít jednoznačné řešení: „nejvíce žen“ je podle počtu jiný prezident než podle podílu, proto ptát se přesně. Otázky na názor stojí na doložené věci (Klaus Havlovy počty sám kritizoval), ne na naší interpretaci.
 - **Stejná výzva i v textu pod carouselem** (`carousel-caption.txt`): otázka + „napište nám do komentářů“.
-- **Úplně poslední slide je vždy poděkování a výzva k podpoře** (Kateřina 29. 10. 2026): „Máme vás rádi. Bez vaší podpory to nepůjde.“ a QR kód na podporu (Stripe odkaz ze `apps/web/components/common/SupportBanner.tsx`) s popiskem „Podpořte nás“. Generátor ho přidá sám na konec každého carouselu, v konfiguraci se nepíše; vypnout jde jen výjimečně (`bezPodekovani: true`). QR je `tools/podpora-qr.svg`, vyrobený lokálně balíkem `segno` v barvách DataTimes. Když se změní odkaz v SupportBanneru, QR přegenerovat (`python -c "import segno; segno.make('<odkaz>', error='m').save('tools/podpora-qr.svg', kind='svg', dark='#101432', light='#f8f6f0', border=2, xmldecl=False, omitsize=True)"`) a ověřit, že se z hotového slidu načte (např. `zxing-cpp`).
+- **Úplně poslední slide je vždy poděkování a výzva k podpoře** (Kateřina 29. 10. 2026, text změněn 31. 10. 2026): titulek na dva řádky bez teček „Moc si vážíme vaší podpory / Bez ní to nejde“, pod ním „DataTimes.cz může i nadále dělat poctivou nezávislou žurnalistiku díky lidem, jako jste vy.“; vše na střed, bez štítku rubriky (poděkování patří celé naší práci, ne jednomu článku), bez patičky, nahoře jen logo DataTimes.cz, celý blok posunutý níž, aby mezera pod logem a pod QR byla podobná; srdíčko v barvách loga (karmínová #de1743 → oranžová #f76800 → žlutá #ffcf02) v půli mezery mezi podtitulkem a QR kódem (vyvážená kompozice, ne nalepené na QR) a QR kód na podporu (Stripe odkaz ze `apps/web/components/common/SupportBanner.tsx`), bez popisku pod ním. Generátor ho přidá sám na konec každého carouselu, v konfiguraci se nepíše; vypnout jde jen výjimečně (`bezPodekovani: true`). QR je `tools/podpora-qr.svg`, vyrobený lokálně balíkem `segno` v barvách DataTimes. Když se změní odkaz v SupportBanneru, QR přegenerovat (`python -c "import segno; segno.make('<odkaz>', error='m').save('tools/podpora-qr.svg', kind='svg', dark='#101432', light='#f8f6f0', border=2, xmldecl=False, omitsize=True)"`) a ověřit, že se z hotového slidu načte (např. `zxing-cpp`).
 
 ### 8.2 Pravidla obsahu carouselu (ponaučení z vyznamenání, 28. 10. 2026)
 
@@ -211,6 +211,7 @@ Od 28. 10. 2026 má každý náš carousel výzvu, aby lidé odpověděli. Přev
 - **Poznámka k metodě srozumitelně:** „Počítáme všechna vyznamenání roku, i ta udělená při státních návštěvách, ne jen 28. října.“
 - **Titulky slidů jsou doložená tvrzení,** ne výklad („Nejvíc vyznamenání ročně od Havla“, ne „Návaznost na Havlovu linii“). „Historicky nejvyšší“ jen pro období, které máme spočítané („nejvíc za rok od roku 1995“).
 - **Slova z analýzy:** „oblast / za jaké zásluhy“, ne „profese“; „vyznamenání“, ne „metály“ či „ocenění“, když jde o řády i medaile.
+- **Druhy vyznamenání v barvách kovů** (Kateřina 31. 10. 2026): podle příloh zákona 157/1994 Sb. jsou řády ze zlaceného stříbra (Bílý lev tmavé zlato #bd9103, TGM zlato #ffcf02), medaile Za hrdinství ze stříbra (#bcbcb0), Za zásluhy z pozlaceného stříbra (světlé zlato #ffe680); vše odstíny palety.
 - **Dekorace nesmí vypadat jako data:** barevné výseče přes medaile čtenář čte jako koláčový graf. Červená se zelenou navíc barvoslepí nerozliší.
 - **Co-branding:** logo partnera (Moravec) nepřesouváme ani nezmenšujeme bez domluvy s partnerem.
 
@@ -220,7 +221,9 @@ Generátor: `tools/carousel-generator.cjs` + `_cover_pipeline/carousel.config.cj
 PW_PATH=<repo>/node_modules/playwright node tools/carousel-generator.cjs <článek>/_cover_pipeline/carousel.config.cjs [čísla slidů]
 ```
 
-Každý slide kreslí `cover-generator.cjs` (stejné pozadí, štítek, Plex, logo nahoře), obsah je SVG vrstva (graf překreslený na výšku, tečkový disk) nebo HTML blok (body, text, kontakt). Dole vlevo zdroj, vpravo „2 / 8“. Generátor sám hlídá, aby obsah nevjel do titulku ani patičky, a dává nezlomitelné mezery za jednopísmenná slova. Výstup `social/carousel/01.png …` a kontaktní arch `social/carousel-arch.png`; text pod carousel do `_cover_pipeline/carousel-caption.txt` (složka `social/` je mimo git, výstupy se vyrábějí znovu). Slide 1 je první snímek animace (stav „dnes“), pokud článek animaci má, jinak cover-instagram. Grafy: osa začíná nulou, popsat jen výchozí, zlomové a poslední hodnoty, blízké koncové popisky rozestoupit. Vzor: `analyza-2026-10-25-poruchy-prijmu-potravy`.
+Každý slide kreslí `cover-generator.cjs` (stejné pozadí, štítek, Plex, logo nahoře), obsah je SVG vrstva (graf překreslený na výšku, tečkový disk) nebo HTML blok (body, text, kontakt). Dole vlevo zdroj. **Čísla slidů („2 / 8“) do obrázků nedáváme** (Kateřina 31. 10. 2026): pořadí nesou jen názvy souborů 01.png, 02.png…, podle kterých se slidy nahrávají na sítě. Generátor sám hlídá, aby obsah nevjel do titulku ani patičky, a dává nezlomitelné mezery za jednopísmenná slova. Výstup `social/carousel/01.png …` a kontaktní arch `social/carousel-arch.png`; text pod carousel do `_cover_pipeline/carousel-caption.txt` (složka `social/` je mimo git, výstupy se vyrábějí znovu). Slide 1 je první snímek animace (stav „dnes“), pokud článek animaci má, jinak cover-instagram. Grafy: osa začíná nulou, popsat jen výchozí, zlomové a poslední hodnoty, blízké koncové popisky rozestoupit. Vzor: `analyza-2026-10-25-poruchy-prijmu-potravy`. Slide s vlastním `cover` bez `svg` si ponechá motiv coveru (např. tečkovou mapu ČR s otázkou k tipování); dřív zůstal prázdný (4. 11. 2026). **Animovaný graf jako slide uprostřed carouselu** (Kateřina 4. 11. 2026): hlavní cover a první slide zůstávají s motivem coveru, animovat se dá i graf z článku, např. Sankey „kdo s kým“: vlákna narostou zleva doprava a pak se postupně zvýrazní jednotlivé strany s počty partnerů. MP4 1080×1350 se nahraje na místo statického slidu (02.png zůstává jako záloha). Graf kreslí jeden sdílený modul pro slide i animaci (`_cover_pipeline/sankey.cjs` z dat skriptu článku). Vzor: `volby-cr-2026-11-04-ano-vladne-s-opozici`.
+
+**Animovaný první slide carouselu** (Kateřina 31. 10. 2026): Instagram v jednom carouselu bere obrázky i videa, takže první položkou může být MP4 1080×1350 místo `01.png`. V `animace.config.cjs` přidat do `formaty` klíč `instagram` a přes `coverPro.instagram` mu dát titulek, tip a legendu prvního slidu (`require('./carousel.config.cjs').slidy[0].cover`, `logo: 'nahore'`), aby se statický a animovaný první slide nelišily. Spustit `node tools/animation-generator.cjs <animace.config.cjs> instagram` (GIF homepage se tím nepřepíše) → `social/animace/<nazev>-instagram.mp4`. Na Instagram nahrát MP4 jako první položku, pak `02.png …`. Vzor: `analyza-2026-10-28-statni-vyznamenani`.
 
 **Animace na homepage webu:** animaci lze dát přímo do karty článku jako GIF ve formátu homepage 1500×1200 (formát `homepage` v `animace.config.cjs` s `coverPro.homepage.logo = 'vlevo'`, GIF šířka 1000 do `images/cover-homepage-animace.gif`, ve frontmatteru `homepageImage`). Karta ho vykreslí jako obyčejný obrázek. Platí pravidla homepage coveru: logo dole, pravý horní roh volný pro štítek rubriky, první snímek = hlavní sdělení. Čtvercový GIF ze sítí s logem nahoře na homepage nepatří. **Animace webu jsou v Git LFS** (od 25. 10. 2026): `*.gif`, `*.mp4` a `*-animace.webp` v `images/` článků se v gitu ukládají jen jako odkaz, soubor leží na LFS úložišti GitHubu; Cloudflare Pages je při buildu stáhne (ověřeno testem). Statické covery do LFS nedávat: každé nasazení stahuje LFS soubory znovu a počítá se to do měsíčního limitu stahování GitHubu. Animovaný WebP proto vždy pojmenovat `…-animace.webp`.
 
@@ -247,3 +250,150 @@ Konfigurace článku (`_cover_pipeline/animace.config.cjs`) převezme štítek, 
 4. Kontaktní arch: všech pět formátů, karty 5:4 se štítkem rubriky, mobilní seznam, náhled 120×96, OG a jeho čtvercový ořez, mřížka Instagramu, zóny stories.
 5. Carousel a případné animace podle kapitoly 8.
 6. **Ukázat Kateřině:** kontaktní arch, homepage, OG, carousel a animace poslat jako náhled, tedy soubory přímo do chatu, ne jen zmínku „hotovo“. Platí i pro výstupy od pomocného agenta. Na web a sítě až po jejím souhlasu nebo pokynu.
+
+## 10. Profily osobností (řada Profily)
+
+Řada Profily má vlastní, pevný vizuál. Nový profil se nekreslí „od nuly“, jen se do řady doplní podle těchto pravidel
+(stav 12. 12. 2026, schválila Kateřina). Technické detaily a historie oprav: `tools/COVER-EDITOR.md` → *Ponaučení z oprav*.
+
+### 10.1 Kresba
+- Tužková kresba osobnosti, černobílá, transparentní PNG. Z původní kresby (`Profily/kresby/<jmeno>.png`) se dělá
+  **rovný ořez v2** skriptem `Profily/kresby/rovny-orez-v2.py`: řez níž pod nejširším místem ramen (85 % cesty k
+  dolnímu konci kresby), výsledek `Profily/kresby/rovny-orez-v2/<jmeno>.png` (mimo git). Busta je tak po ramena
+  i pod ně; co přesahuje spodní okraj coveru, ořízne plátno rovně (Kateřina 12. 12. 2026: „bysta po ramena, klidně
+  až pod ramena“). První rovný ořez (`rovny-orez/`, zip „45 skic“) byl těsně pod rameny a postavy „tonuly“.
+- Do `motivy.js` → `HLAVY` zapsat výšku očí a brady (podíl šířky kresby od horního okraje; odečíst z mřížky po 5 %).
+  Podle toho generátor srovná **velikost hlavy (oko–brada) a výšku brady** u všech profilů – nikdo není níž ani
+  s větší hlavou než ostatní. Měřítko se doladí jen výjimečně (`meritko` v configu).
+- Kresbu nikdy nezrcadlit. Opravená kresba dostane nové jméno (`-v2`), CDN je neměnné.
+- Chybu v kresbě (odstávající pramen, díra v oblečení) neopravovat dokreslováním látky v Pythonu – vypadá to „prožrané
+  od molů“. Buď kresbu nechat přegenerovat, nebo chybu odstranit bez nových pixelů (viz Michelle Obama v COVER-EDITOR).
+- Kresba jen s hlavou bez ramen (Dolly Parton) se na řadu hodí jen nouzově – po ramena je potřeba nová kresba.
+
+### 10.2 Sada F2.2 „Výrazný tah“ (13. 12. 2026 dopoledne; od odpoledne nahrazena F3.2 + f5, viz 10.2a)
+- Sítotisk a kompozici navrhla Kateřina v exportu `Downloads/DataTimes-F22-export.html` (generátor v prohlížeči,
+  45 osobností, plátno 1500 × 1200, vrstvy sítotisk / portrét / jméno; barvy z palety). Tečkové bloky, štětcový tah,
+  kresba stojí na spodní hraně, text na straně, kam se dívá.
+- Jméno z exportu (Roboto Slab) se **nepoužívá** – štítek, jméno a logo sází náš generátor v IBM Plex Serif.
+- Portrét z exportu je zvětšený z buňky 608 px a je měkký; nahrazuje se **ostrou původní kresbou** dosazenou přesně
+  na stejné místo (registrace na buňky spritu, skládání: vrstvy `Profily/f22/{sitotisk,portret,art}/<slug>.png`,
+  strana v `Profily/f22/people.json`, mimo git). 11 kreseb existuje jen v 627 px (Sobotka, Gašparovič, Radičová,
+  Paroubek, Moravčík, Harris, Kneissl, Ódor, Kováč, Schuster, Mečiar) – lepší kresby by bylo dobré dodat.
+- Covery: `tools/profil-cover.cjs` → `kresbaF22()` (má přednost, když vrstvy existují; `f22: false` vrátí starší
+  kompozici). Každý formát = celek 1500 × 1200 zmenšený a posunutý (`F22_CELEK`), text `F22_TEXT`, logo `F22_LOGO`;
+  na homepage se sítotisk v pravém horním rohu (štítek rubriky) rozpustí, story má celek výš (brada nad lištou
+  Instagramu) a spodek do ztracena. U kresby vlevo jde logo do pravého dolního rohu mimo sako.
+- Text na coverech (Kateřina 13. 12. 2026): štítek **„PROFIL • ZEMĚ“** (jednotné číslo) a jméno a příjmení **na jednom
+  řádku vždy vlevo nahoře**, logo **vždy vlevo dole** (jen ve story pod jménem – spodek zakrývá Instagram). Pod textem
+  se sítotisk rozpustí. OG: celek zvětšený (`a` 0,75), kresba u pravého okraje – žádné prázdné místo.
+- Web: hlavička profilu ukazuje stejný obrázek (`shared/profily/f22-v2/<slug>.webp`, `KRESBY_F22` v `kresby.ts`):
+  štítek „Profil“ (odkaz na stránku všech profilů) a jméno na jednom řádku vlevo nahoře, pod nimi obrázek zvětšený
+  o 20 % od strany kresby, logo vlevo dole, titulek vedle tak, aby se na něj kresba dívala (kresba vlevo → titulek vpravo, kresba vpravo → titulek vlevo; na mobilu pod obrázkem).
+- Nová osobnost: dodat ji do exportu F2.2, vyexportovat vrstvy, dosadit ostrou kresbu, doplnit `KRESBY_F22`.
+
+### 10.2a Sada F3.2 + portréty f5 (platí od 13. 12. 2026 odpoledne, schválila Kateřina)
+Aktuální stav řady a **postup pro každý další portrét**. Sítotisk a portrét jsou dvě oddělené vrstvy a mění se zvlášť.
+
+**Sítotisk (pop-art mřížky a tahy) = vrstva z exportu F3.2, nikdy se neupravuje ručně.**
+- Zdroj: `Downloads/DataTimes-F32.html` (generátor Kateřiny, funkce `bg()`, barvy `inks`/`shades`). Tahy kreslí
+  barvou s průhledností 27 % (pastelové cik-cak linie), dominantní barva je na silnější mřížce.
+- Vždy vzít **nejnovější export** ve Stažených (podle času), ne starší F2.2 – Kateřina: „měnily se jenom portréty,
+  neměnily se ty pop-art mřížky“. Když si nejsem jistá, která verze je poslední, zeptat se dřív, než cokoli skládám.
+- Vrstva se vykreslí kódem exportu beze změny: `Profily/f22/skripty/render32.cjs` → `Profily/f22/sitotisk/<slug>-f32.png`
+  (1500 × 1200). Barvy, tvary ani polohu mřížek neměnit; jiné barvy jen na výslovné přání, a to v kódu exportu
+  (`inks`/`shades`), nikdy přebarvením pixelů.
+
+**Portrét = nová kresba od Kateřiny (`Downloads/<slug>-f5.png`, 1500 × 1200, průhledné pozadí, temeno ≈ y 315).**
+- Kresbu nikdy nepřekreslovat, nedokreslovat, nezrcadlit ani neořezávat. Ramena a tahy končí tam, kde je nakreslil
+  zdroj – žádný podklad z buňky exportu, žádné šikmé ani svislé useknutí (Trump: „Neber mu ramena“).
+- **Velikost podle obličeje, ne podle šířky hlavy s vlasy** (Kateřina 17. 12. 2026; vlasy zkreslily Dolly a Jacksona):
+  temeno ke jménu (homepage y ≈ 285), obličej velký jako u sousedů a **ořez dole končí u uzlu kravaty** (smí se do něj
+  lehce zaříznout). Přibližuje se na úkor spodku a ramen, nikdy hlavy. Sousedé ve výpisu mají mít uzel kravaty
+  (u žen bradu) zhruba ve stejné výšce. Hodnoty `RUCNE` a `TEMENO` v `Profily/f22/skripty/f5.py`; výchozí je 420 / šířka hlavy.
+- Vždy z původního `<slug>-f5.png`, v jednom kroku, nikdy z dřívějšího výstupu nebo coveru.
+- Podklad, který končí hned pod límcem (Jackson, Zeman), nejde oddálit bez posunutí temene pod jméno → požádat
+  Kateřinu o kresbu s rameny a kravatou.
+- Nová kresba od Kateřiny = vyměnit jen portrét, sítotisk nechat; napasovat na polohu hlavy předchozí kresby.
+
+**Strana textu a zrcadlo.**
+- Titulek je tam, kam se osobnost dívá. **Směr pohledu zkontrolovat u všech kreseb najednou** (arch výřezů obličejů
+  proti `KRESBY_F22`), ne jen u té, na kterou se přišlo; přehazovat jen jednoznačné případy, u pohledu zpříma se zeptat.
+- Když kompozice F2.2 dává kresbu vpravo, ale osobnost kouká doprava (Dolly Parton, Michelle Obama, Andrej Babiš),
+  zrcadlí se **jen poloha**: kresba vlevo, štítek, jméno, titulek i logo vpravo a zarovnané doprava (`KRESBY_F22_ZRCADLO`,
+  v configu coveru `zrcadlo: true`, `f22Vrstvy.sirka: 1620`, `f22Celek`). Kresba se nepřetáčí.
+- Zrcadlové covery mají stejné měřítko i výšku jména jako ostatní: `f22Hlava: { x: 640, temeno: 285 }` (střed hlavy a temeno
+  na homepage 1500 × 1200, čtverec se odvodí). Nikdy je nezmenšovat kvůli rohu pro štítek rubriky. Stejným klíčem se
+  centruje kdokoli, komu by se rameno mačkalo na okraj (`x: 750`).
+- Rozhoduje pohled, a když jde zpříma, natočení hlavy a těla (Nečas, Rusnok → jméno vpravo).
+- **Nic se neusekává:** sítotisk i portrét jsou na společném plátně 2100 × 1200 (původní rám 1500 začíná na x = 300), aby tahy,
+  mřížky i ramena končily vlastními konci. V hlavičce článku posouvá obrázek `KRESBY_F22_POSUN` (% rámu), aby se tah
+  nezařízl o okraj.
+
+**Výstupy a nasazení.**
+- Web: `shared/profily/f22-v2/<slug>-f32-2100-logo-v2.webp` (1680 × 960) u všech, vyrábí `f22/skripty/logo-hlavicky.py`.
+  **Logo je vpálené v obrázku** i s papírem `#f8f6f0` (Kateřina 17. 12. 2026: při kopírování obrázku musí jít logo s ním), vlevo dole
+  v rámu, nikdy jako HTML vrstva a nikdy na oválném podkladu. Vždy s pevným obrysem u každého písmene: na tmavém saku bílé písmo
+  s inkoustovým obrysem (i když konec nápisu přechází na košili), kde nápis začíná na světlém, tmavé písmo se světlým obrysem
+  (Petr Pavel, Meloni, Babiš, Barack Obama…). Seznam, který určila Kateřina, je v `logo-hlavicky.py` → `BILE`; u nového portrétu
+  ukázat náhled. Změna `KRESBY_F22_POSUN` = znovu vyrobit obrázek s logem. Změněný portrét = nové jméno souboru a přípona
+  do `KRESBY_F22_VERZE` v `kresby.ts`. Nakloněnou kresbu (jedno rameno vysoko a rovně) narovnat v `f5.py` → `NATOCENI` (Gašparovič 5°).
+  Covery: `tools/profil-cover.cjs` bere `sitotisk/<slug>-f32-2100.png`,
+  `portret/<slug>-f5-2100.png` a `people-f5.json` automaticky, když existují.
+- **Před nasazením vždy náhledy Kateřině** (arch všech profilů, pak covery po formátech) a nasadit až po „publikuj“.
+  Covery na CDN pod novou verzí (`-vN+1`), URL do frontmatteru, build, push do `main`.
+  **Push není nasazení:** build na Cloudflare může spadnout, i když lokálně prošel (6f94f83f, web zůstal 4 dny starý).
+  „Hotovo“ hlásit až po kontrole `gh api repos/<repo>/commits/<sha>/check-runs` a verzí coverů na živém webu.
+  Build na Cloudflare občas spadne náhodně (13. a 17. 12. 2026, lokálně prošel; přesný důvod je jen v logu na Cloudflare):
+  spustit znovu tlačítkem Retry deployment v Cloudflare, nebo dalším commitem.
+- Soubory na Desktopu (`Profily/f22/…`) se nepřepisují – nová verze = nové jméno.
+
+**Další portrét krok za krokem:** (1) Kateřina dodá `<slug>-f5.png` a osobnost doplní do exportu F3.2;
+(2) `render32.cjs` a `render32-2100.cjs` → vrstva sítotisku; (3) `f5.py <sítotisk> <art> <slug>` → portrét na plátně 2100,
+přiblížení podle obličeje a uzlu kravaty; (4) kontrola pohledu a strany textu (`KRESBY_F22`, případně zrcadlo); (5) arch náhledu Kateřině; (6) po
+schválení WebP na CDN, covery generátorem, nové verze do frontmatteru; (7) build, push na pokyn, úklid.
+
+### 10.2b Starší motivy (do 12. 12. 2026, záložní kompozice bez F2.2)
+- Vzor: portrét Stewarta Leeho na titulce thenerve.news, dále risograf (přesazené kruhy) a Lichtensteinův rastr
+  (přechod velikosti teček). Naše covery Svobodná média (retro televize) jsou jen vedlejší inspirace.
+- Papír `#f8f6f0`, písmo navy `#101432`. Barvy teček **jen z palety**: inkoustová navy `#101432`, žlutá `#ffcf02`
+  a jasný odstín barvy osobnosti (barva podle strany, viz 10.4; jasný stupeň téže škály, tabulka `SVIT`).
+- Tvary nesmí být klon jednoho tvaru (Kateřina 12. 12. 2026). Každý profil dostane podle jména jeden z pěti motivů:
+  **nerve** (sloupec barvy u týlu, inkoust u ramene a vedle hlavy, žlutá na saku), **kruh** (pop-art kotouč za hlavou),
+  **mesic** (půlměsíc kolem týla), **pas** (diagonální pás s přechodem velikosti teček), **dvojice** (dva přesazené
+  kruhy jako risograf). Motiv jde vynutit `motiv: '…'` v configu (a `sitotisk.motiv` v `kresby.ts`).
+- Tvary jsou kulaté a **do ztracena**: tečky se k okraji zmenšují až na nulu, kolem textu a loga plynule mizí.
+  Nikdy hranaté, useknuté ani „orlí péro“ rostoucí z temene. Motivy „za“ leží pod kresbou (vykouknou kolem siluety),
+  „před“ smí přes vlasy a sako; obličej zůstává v čistém oválu. Každá barva má jinou mřížku.
+- Jediný zdroj výpočtu: `apps/web/components/specialy/profily/motivy.js` (CommonJS) – používá ho generátor coverů
+  (`tools/profil-cover.cjs`) i hlavička na webu (`sitotisk.ts` → `ProfilHero`), takže cover a web mají stejný motiv.
+
+### 10.3 Cover: málo textu
+- Na coveru jen **štítek** (PROFILY • země), **jméno** (`coverTitulek`) a **logo DataTimes.cz vlevo dole** (na výšce
+  konce límce košile, ve čtverci 30 px nad spodkem; Instagram nad ořezem mřížky). Výjimka: ve story je logo pod
+  jménem nahoře, protože spodních 340 px zakrývá rozhraní Instagramu a logo by leželo přes obličej.
+  Žádný podtitulek ani „message“ – všechno podstatné nese titulek článku.
+- Text tam, kam se kresba dívá (rozhoduje natočení hlavy). Postava stojí spodkem na dolním okraji, víc ke středu,
+  aby měly tečky místo z obou stran. Brada je u všech ve stejné výšce (ve story nad lištou Instagramu).
+- Všech pět formátů (homepage, OG, čtverec, Instagram 4:5, story) vyrábí generátor; před nasazením vždy plachta všech
+  profilů po formátech jako náhled pro Kateřinu.
+
+### 10.4 Barva osobnosti
+- Řídí se stranou: ODS, SDKÚ-DS, HZDS, DÚ, Demokraté a FPÖ modré, ČSSD oranžová, Smer malinová atd.; bez strany volná
+  barva z palety. Stranu a barvu ověřit u zdroje. Klíč barvy je v `BARVY` (`profil-cover.cjs`) a `BARVY_PROFILU`
+  (`kresby.ts`).
+
+### 10.5 Titulek: příběh, ne výpočet
+- Titulek (`title` = `coverPodtitulek`) říká, jak dotyčný vládl nebo co se s ním stalo – dvě krátké věty, oblouk.
+  Žádné volební skóre na desetinná místa („vyhrál o 0,5 bodu, propadl o 11“ je pro čtenáře bezcenné).
+- Vzor: „Podle průzkumů by s přehledem porazila Trumpa. Do Bílého domu se ale vracet nechce“; „Vyhodil Babiše z vlády.
+  Babiš pak volby vyhrál a ČSSD skončila šestá“.
+- Každé tvrzení titulku musí stát v textu článku se zdrojem; když tam není, nejdřív doplnit článek.
+
+### 10.6 Postup pro nový profil
+1. Zeptat se na slug a rubriku (viz CLAUDE.md), napsat článek podle redakčního manuálu, titulek podle 10.5.
+2. Kresbu oříznout `rovny-orez-v2.py <podíl> <jméno>` (10.1), do `motivy.js` → `HLAVY` zapsat oči a bradu,
+   WebP 900 px nahrát na CDN `shared/profily/kresby-rovne-v2/<jméno>.webp`.
+3. Do `kresby.ts` doplnit profil (`KRESBY`: kresba, barva, strana textu) a poměr stran do `KRESBY_ROVNE`.
+4. `_cover_pipeline/cover.config.cjs` podle vzoru jiného profilu (`kresba()`, `strana`, `barva`, `zeme`).
+5. Náhled: `node tools/cover-generator.cjs --vystup <složka> <config>`, plachta, schválení, pak ostrý render, covery
+   na CDN pod novou verzí a URL do frontmatteru.

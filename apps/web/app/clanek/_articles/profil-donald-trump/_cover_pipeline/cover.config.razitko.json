@@ -1,0 +1,94 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-homepage.jpg",
+      "otisk": "266f3a87fa1cd0cd",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "996813e81ef19b87"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-og.jpg",
+      "otisk": "ca935d21b352a49e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "996813e81ef19b87"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-square.jpg",
+      "otisk": "bf60b3d5edbd9b88",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "996813e81ef19b87"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-instagram.jpg",
+      "otisk": "180948ff40c63e84",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "996813e81ef19b87"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-story.jpg",
+      "otisk": "13dc81327c90cfa9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "996813e81ef19b87"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-donald-trump/images/cover-web.png",
+      "otisk": "65d2d062ab044891",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs": "996813e81ef19b87"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-donald-trump/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-17T07:24:55.211Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-donald-trump/index.md",
+  "titulekClanku": "Za snahu zvrátit volby ho obžalovali, přesto se vrátil do Bílého domu. Ve druhém mandátu jeho rodina bohatne na kryptoměnách",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Donald Trump",
+    "podtitulek": "Za snahu zvrátit volby ho obžalovali, přesto se vrátil do Bílého domu. Ve druhém mandátu jeho rodina bohatne na kryptoměnách"
+  }
+}

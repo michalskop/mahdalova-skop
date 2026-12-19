@@ -65,7 +65,7 @@ const TOOLTIP_CSS = `
   line-height: 1.4;
   padding: 0;
   overflow: hidden;
-  max-width: 320px;
+  max-width: min(320px, calc(100vw - 16px));
   pointer-events: none;
   position: fixed;
   z-index: 9999;
@@ -76,7 +76,9 @@ const TOOLTIP_CSS = `
   font-weight: 700;
   font-size: 13.5px;
   padding: 5px 12px;
-  white-space: nowrap;
+  /* dlouhý název se zalomí, ne uřízne (17. 11. 2026: „hlavička není dotažená do konce“) */
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 #vg-tooltip-element.dpbp-theme table { border-collapse: collapse; margin: 6px 12px 8px; }
 #vg-tooltip-element.dpbp-theme table.dt-tt-list { margin: 2px 0 0; font-size: 12px; line-height: 1.3; }
@@ -127,8 +129,10 @@ function escapeHtml(v: unknown): string {
 // Barvy sérií ze všech barevných škál specu (top-level i vrstvy): {Česko: '#de1743', …}.
 // Souhrnný tooltip za celou kategorii (např. skupina sloupců Česko × Rakousko) má
 // řádky pojmenované podle sérií – každý se pak obarví barvou své série.
+// Spec může přidat vlastní barvy jen pro tooltip: `_tooltip_colors: {ODS: '#5e66d5', …}` – např. barevné
+// tečky stran u složení kandidátky, i když graf sám barví podle tábora (koalice ve městech, 4. 11. 2026).
 function seriesColorMap(spec: Record<string, unknown>): Record<string, string> {
-  const map: Record<string, string> = {};
+  const map: Record<string, string> = { ...((spec._tooltip_colors as Record<string, string> | undefined) ?? {}) };
   const units = [spec, ...(Array.isArray(spec.layer) ? spec.layer as Record<string, unknown>[] : [])];
   for (const unit of units) {
     const scale = ((unit.encoding as Record<string, unknown> | undefined)?.color as
@@ -179,7 +183,9 @@ function makeDpbpTooltipHandler(seriesColors: Record<string, string> = {}): Tool
         // Víceřádková hodnota (seznam jmen) jde pod klíč přes celou šíři; řádky s tabulátorem
         // se rozdělí do sloupců (např. 2 × 17 jmen v grafu řádů u článku o státních vyznamenáních).
         if (typeof v === 'string' && v.includes('\n')) {
-          const rows = v.split('\n').map(l => `<tr>${l.split('\t').map(c => `<td>${escapeHtml(c)}</td>`).join('')}</tr>`).join('');
+          // položka seznamu, která má barvu série (strana ve složení kandidátky), dostane barevnou tečku
+          const dot = (c: string) => seriesColors[c] ? `<span class="dt-tt-swatch" style="background:${seriesColors[c]};border-radius:50%"></span>` : '';
+          const rows = v.split('\n').map(l => `<tr>${l.split('\t').map(c => `<td>${dot(c)}${escapeHtml(c)}</td>`).join('')}</tr>`).join('');
           html += `<tr><td class="key" colspan="2">${swatch}${escapeHtml(k)}</td></tr>`
             + `<tr><td colspan="2"><table class="dt-tt-list">${rows}</table></td></tr>`;
           continue;
@@ -192,10 +198,13 @@ function makeDpbpTooltipHandler(seriesColors: Record<string, string> = {}): Tool
     tip.style.maxWidth = html.includes('dt-tt-list') ? 'min(600px, calc(100vw - 16px))' : '';
     tip.innerHTML = html;
     tip.classList.add('visible');
-    const pad = 12;
+    const pad = 12, okraj = 8;
     const tw = tip.offsetWidth, th = tip.offsetHeight;
-    const x = event.clientX + pad + tw > window.innerWidth ? event.clientX - tw - pad : event.clientX + pad;
-    const y = event.clientY + pad + th > window.innerHeight ? event.clientY - th - pad : event.clientY + pad;
+    let x = event.clientX + pad + tw > window.innerWidth ? event.clientX - tw - pad : event.clientX + pad;
+    let y = event.clientY + pad + th > window.innerHeight ? event.clientY - th - pad : event.clientY + pad;
+    // nikdy přes okraj obrazovky (mobil: tooltip vyskakoval mimo displej)
+    x = Math.max(okraj, Math.min(x, window.innerWidth - tw - okraj));
+    y = Math.max(okraj, Math.min(y, window.innerHeight - th - okraj));
     tip.style.left = x + 'px';
     tip.style.top = y + 'px';
   };
@@ -255,6 +264,8 @@ function stripMeta(spec: Record<string, unknown>): Record<string, unknown> {
     _reveal_sequence: _rs,
     _click_detail: _cd,
     _facet_fill: _ff,
+    _siroky: _sir,
+    _tooltip_colors: _tc,
     ...rest
   } = spec as Record<string, unknown>;
   return { ...rest, title: null };
@@ -533,7 +544,9 @@ export default function VegaChartImpl({ chartId, spec: propSpec, mini = false, b
   // `_facet_fill`: šířka karty zaokrouhlená na 10 px; při změně (otočení mobilu, skrytý panel,
   // změna okna) se mřížka překreslí s novým počtem sloupců a šířkou dlaždic.
   const [fillWidth, setFillWidth] = useState(0);
-  const hasFacetFill = Boolean(spec?._facet_fill);
+  // `_siroky: {od: px, spec: {...}}`: na kartě široké aspoň `od` px se přes spec přepíšou klíče ze `spec`
+  // (jiné rozložení, např. 20 panáčků v řadě místo 10; Kateřina 17. 11. 2026). Hlídá stejný ResizeObserver.
+  const hasFacetFill = Boolean(spec?._facet_fill || spec?._siroky);
   useEffect(() => {
     const el = containerRef.current;
     if (!hasFacetFill || !el || typeof ResizeObserver === 'undefined') return;
@@ -679,8 +692,11 @@ export default function VegaChartImpl({ chartId, spec: propSpec, mini = false, b
   useEffect(() => {
     if (!spec || !containerRef.current) return;
 
-    const hasPointerTooltip = Boolean(pointerTooltipAt(spec, 0));
-    const stripped = hasPointerTooltip ? stripVegaTooltips(stripMeta(spec)) : stripMeta(spec);
+    const sir = spec._siroky as { od?: number; spec?: Record<string, unknown> } | undefined;
+    const sirka = containerRef.current.getBoundingClientRect().width;
+    const zdroj = sir?.spec && sirka >= (sir.od ?? 600) ? { ...spec, ...sir.spec } : spec;
+    const hasPointerTooltip = Boolean(pointerTooltipAt(zdroj, 0));
+    const stripped = hasPointerTooltip ? stripVegaTooltips(stripMeta(zdroj)) : stripMeta(zdroj);
     const hideMode = spec._legend_hide_mode === 'filter' ? 'filter' : 'opacity';
     const base = toggleLegend ? applyHiddenSeriesOpacity(stripped, toggleLegend.field, hiddenSeries, hideMode) : stripped;
     let final: Record<string, unknown>;

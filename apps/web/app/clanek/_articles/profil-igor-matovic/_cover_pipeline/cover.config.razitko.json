@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-homepage.jpg",
+      "otisk": "39ecea2be9ed0448",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-og.jpg",
+      "otisk": "819b46258c618bb7",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-square.jpg",
+      "otisk": "f2012419797fefd1",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-instagram.jpg",
+      "otisk": "c0ccaa4cc0ac486e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-story.jpg",
+      "otisk": "9f5f411a657ad625",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-igor-matovic/images/cover-web.png",
+      "otisk": "e7d3d01e874cd2a9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs": "34f5a316cb326029"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-igor-matovic/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-17T07:31:10.522Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-igor-matovic/index.md",
+  "titulekClanku": "Volby vyhrál jako bojovník s korupcí. Premiérem přestal být po tajném nákupu Sputniku",
+  "texty": {
+    "stitek": "Profil • Slovensko",
+    "nadtitulek": "",
+    "titulek": "Igor Matovič",
+    "podtitulek": "Volby vyhrál jako bojovník s korupcí. Premiérem přestal být po tajném nákupu Sputniku"
+  }
+}

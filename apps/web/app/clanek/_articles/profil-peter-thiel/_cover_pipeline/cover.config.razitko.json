@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-homepage.jpg",
+      "otisk": "f8c77130b208e1c9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-og.jpg",
+      "otisk": "2aef4564cee250d4",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-square.jpg",
+      "otisk": "732d672a82da84af",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-instagram.jpg",
+      "otisk": "53826200ef2d415f",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-story.jpg",
+      "otisk": "c4abe0060e62201e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-peter-thiel/images/cover-web.png",
+      "otisk": "fb2c91c92ef6dbb2",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs": "5808dc7bc91e0617"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-peter-thiel/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-17T07:33:22.650Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-peter-thiel/index.md",
+  "titulekClanku": "Pochybuje o demokracii. Jeho Palantir přitom bohatne na zakázkách amerického státu",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Peter Thiel",
+    "podtitulek": "Pochybuje o demokracii. Jeho Palantir přitom bohatne na zakázkách amerického státu"
+  }
+}

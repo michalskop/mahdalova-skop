@@ -17,5 +17,8 @@ module.exports = {
   barvy: { glowA: '#044d5e', glowB: '#272a59', glowPosA: '100% 15%', glowPosB: '0% 100%', sub: '#d2d8e9', stitek: '#de1743' },
   // story: čisté ink blue bez záře (COVER-EDITOR.md, kontrola bod 4)
   pro: { story: { barvy: { glowA: '#101432', glowB: '#101432', sub: '#d2d8e9', stitek: '#de1743' } } },
-  motiv: { typ: 'svg', opacityOg: 1, soubory: { homepage: soubor('homepage'), og: soubor('square'), square: soubor('square'), instagram: soubor('instagram'), story: soubor('story') } },
+  // OG zůstává publikovaný „čtverec s ušima“ (široké rozvržení by graf usekl)
+  og: 'ucha',
+  web: { celaPlocha: true },
+  motiv: { typ: 'svg', opacityOg: 1, soubory: { web: soubor('web'), homepage: soubor('homepage'), og: soubor('square'), square: soubor('square'), instagram: soubor('instagram'), story: soubor('story') } },
 };

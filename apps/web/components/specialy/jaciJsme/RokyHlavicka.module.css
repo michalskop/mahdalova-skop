@@ -1,0 +1,50 @@
+/* Letopočty v hlavičce speciálu 1989 × 2026 – odometr (RokyHlavicka.tsx).
+   Barvy: 1989 #899aeb (jako dosavadní hero), dnes bílá, karmínová brand.6 #de1743. */
+
+.obal {
+  font-family: var(--mantine-font-family-headings), 'IBM Plex Sans', Arial, sans-serif;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: flex;
+  justify-content: flex-end;
+  color: #ffffff;
+}
+
+.odometr { display: flex; flex-direction: column; align-items: flex-end; font-size: clamp(56px, 9vw, 112px); line-height: 1; }
+.odoTehdy { color: #899aeb; }
+.odoDnes {
+  display: flex;
+  margin-top: 8px;
+  color: #ffffff;
+  border-bottom: 10px solid #de1743;
+}
+.okno {
+  display: flex;
+  /* válečky mizí nahoře a dole do tmy, jako by se točily pod sklem */
+  mask-image: linear-gradient(to bottom, transparent 0, #000 18%, #000 82%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 18%, #000 82%, transparent 100%);
+  padding: 0.12em 0;
+}
+.valecek { display: inline-block; height: 1em; overflow: hidden; }
+.pas { display: flex; flex-direction: column; }
+.pas span { display: block; height: 1em; line-height: 1; }
+
+@media (max-width: 760px) {
+  .obal { justify-content: flex-start; }
+  .odometr { flex-direction: row; align-items: center; gap: 16px; }
+  .odoDnes { margin-top: 0; }
+}
+
+/* menší verze na dlaždici speciálu v karuselu Speciály (SpecialsHero): letopočty vedle sebe,
+   velikost podle šířky dlaždice (rodič má container-type: inline-size) */
+.dlazdice { justify-content: center; }
+.dlazdice .odometr { flex-direction: row; align-items: center; gap: 0.3em; font-size: 18cqw; }
+.dlazdice .odoDnes { margin-top: 0; border-bottom-width: 0.08em; }
+/* malé dlaždice (mobil, ~100 px): letopočty menší a výš, ať se nepotkají s titulkem (Kateřina 17. 11. 2026: nechat je tam) */
+@container (max-width: 180px) {
+  .dlazdice { transform: translateY(-9cqw); }
+  .dlazdice .odometr { font-size: 14cqw; }
+}
+
+/* dlaždice s tečkami: rok 2026 růžově jako záře měst (Kateřina 17. 11. 2026) */
+.ruzova .odoDnes { color: #ff8099; }

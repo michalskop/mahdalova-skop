@@ -1,0 +1,96 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-homepage.jpg",
+      "otisk": "0aceb3884d6a2737",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-og.jpg",
+      "otisk": "1e7989ffebe398af",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-square.jpg",
+      "otisk": "ffcae9044c9d7ace",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-instagram.jpg",
+      "otisk": "41fedca3d31c9348",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-story.jpg",
+      "otisk": "c77db5f1b1bd1888",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-mirek-topolanek/images/cover-web.png",
+      "otisk": "66735957c0736d1a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs": "2bf7b6d4167ef91b"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-mirek-topolanek/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-17T07:28:45.389Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-mirek-topolanek/index.md",
+  "titulekClanku": "Vládl díky dvěma přeběhlíkům. Po odchodu z politiky skončil ve službách Křetínského",
+  "texty": {
+    "stitek": "Profil • Česko",
+    "nadtitulek": "",
+    "titulek": "Mirek Topolánek",
+    "podtitulek": "Vládl díky dvěma přeběhlíkům. Po odchodu z politiky skončil ve službách Křetínského"
+  }
+}

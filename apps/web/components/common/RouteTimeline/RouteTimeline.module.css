@@ -1,4 +1,4 @@
-/* RouteTimeline – cards alternating around a wavy scroll-drawn line.
+/* RouteTimeline – cards alternating around a winding scroll-drawn line.
 
    Theming: set these custom properties on the `className` passed to the
    component (they are read with fallbacks, never defined here, so the
@@ -9,7 +9,8 @@
    --route-timeline-title       card titles (h3)
    --route-timeline-card-width  card width on desktop
    --route-timeline-card-bg / --route-timeline-card-border   card surface
-   --scroll-route-ink / --scroll-route-track   the line itself (ScrollRoute) */
+   --route-timeline-unlit-opacity   with lightUpCards: content of a card not reached yet (0.45)
+   --scroll-route-ink / --scroll-route-width   the line itself (ScrollRoute) */
 
 .timeline {
   margin: 24px auto 120px;
@@ -89,6 +90,26 @@
   opacity: 1;
 }
 
+/* Opt-in (`lightUpCards`, e.g. KVIFF; not /o-nas): card content waits dimmed
+   and grey ("not lit yet") and lights up together with its logo when the line
+   arrives. Only the content fades, the card surface stays opaque so the line
+   never shows through. */
+.cardBody {
+  transition: opacity 700ms ease, filter 700ms ease;
+}
+
+.lightUpCards .milestone:not(.milestoneReached) .cardBody {
+  filter: grayscale(1);
+  opacity: var(--route-timeline-unlit-opacity, 0.45);
+}
+
+@media print {
+  .lightUpCards .milestone:not(.milestoneReached) .cardBody {
+    filter: none;
+    opacity: 1;
+  }
+}
+
 /* Base typography of the card content – zero specificity (:where), so the
    consumer's own classes always win. */
 :where(.card) h3 {
@@ -115,8 +136,8 @@
   text-underline-offset: 2px;
 }
 
-/* Keep in sync with MOBILE_BREAKPOINT in ScrollRoute.tsx. */
-@media (max-width: 820px) {
+/* Keep in sync with MOBILE_BREAKPOINT in RouteTimeline.tsx. */
+@media (max-width: 640px) {
   .timeline {
     margin: 12px 0 100px;
   }
@@ -149,6 +170,7 @@
 @media (prefers-reduced-motion: reduce) {
   .stop,
   .card,
+  .cardBody,
   .cardFrame {
     transition: none;
   }

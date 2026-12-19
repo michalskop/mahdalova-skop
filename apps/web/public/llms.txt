@@ -15,6 +15,7 @@ Mahdalová & Škop je projekt datové žurnalistiky zaměřený na politické a 
 - [Analýzy](https://www.mahdalova-skop.cz/analyzy): Datově podložené rozbory politických, ekonomických a společenských témat.
 - [Kontext](https://www.mahdalova-skop.cz/kontext): Kontextové články vysvětlující složitá témata a souvislosti.
 - [Podcasty](https://www.mahdalova-skop.cz/podcasty): Audio rozhovory a diskuse k aktuálním tématům.
+- [Data v pohybu](https://www.mahdalova-skop.cz/videa): Krátká videa a animované mapy.
 - [Speciály](https://www.mahdalova-skop.cz/specialy): Tematické datové projekty, investigace a dlouhodobé série.
 - [O nás](https://www.mahdalova-skop.cz/o-nas): Kdo jsme, proč děláme datovou žurnalistiku, kontakty a informace o projektu.
 
@@ -22,33 +23,49 @@ Mahdalová & Škop je projekt datové žurnalistiky zaměřený na politické a 
 
 ### Volební analýzy a modely
 - [Glosa: Dezinformace jako nikdy](https://www.mahdalova-skop.cz/clanek/komentar-2025-01-22-dezinformace-jako-nikdy)
-- [Bez arabských stran nemá v izraelském parlamentu většinu Netanjahu ani Eisenkot](https://www.mahdalova-skop.cz/clanek/analyza-2026-10-28-izraelske-volby-arabske-strany-rozhodnou)
-- [Volby v Izraeli: Netanjahu většinu nezíská, ukazuje predikce](https://www.mahdalova-skop.cz/clanek/volby-izrael-2026-10-27-netanjahu-bez-vetsiny-ukazuje-predikce)
+- [ANO vládne ve velkých městech se sněmovní opozicí. S Motoristy a SPD nikde](https://www.mahdalova-skop.cz/clanek/volby-cr-2026-11-04-ano-vladne-s-opozici)
+- [Velká města se přelila ke Starostům](https://www.mahdalova-skop.cz/clanek/volby-cr-2026-11-04-sila-stran-ve-mestech)
 
 ### Ekonomika a ceny
 - [Neschopenek přibylo, prostonaných dnů ubylo. Návrat karenční doby data nepodporují](https://www.mahdalova-skop.cz/clanek/analyza-2026-09-24-navrat-karencni-doby-nedava-smysl)
 - [Data: Zastropování marží benzínek v peněžence moc nepoznáte](https://www.mahdalova-skop.cz/clanek/analyza-2026-04-02-kdo-vydelava-na-drahem-benzinu)
-- [Filmový kalendář 2026](https://www.mahdalova-skop.cz/clanek/kontext-2026-01-26-filmove-ceny-a-festivaly-kalendar-2026)
+- [Jeho vládě Sněmovna nevyslovila důvěru, Zeman ho přesto nechal vládnout. Jako guvernér pak zvedal úroky proti nejvyšší inflaci od devadesátých let](https://www.mahdalova-skop.cz/clanek/profil-jiri-rusnok)
 
 ### Mezinárodní politika
-- [Počet obyvatel genocidu neměří. Proč neobstojí graf, podle kterého v Gaze o genocidu nejde](https://www.mahdalova-skop.cz/clanek/explainer-2026-10-30-pocet-obyvatel-genocidu-nemeri)
-- [Bez arabských stran nemá v izraelském parlamentu většinu Netanjahu ani Eisenkot](https://www.mahdalova-skop.cz/clanek/analyza-2026-10-28-izraelske-volby-arabske-strany-rozhodnou)
-- [Vyšetřovatelé OSN viní Izrael z vyhlazování Palestinců na Západním břehu](https://www.mahdalova-skop.cz/clanek/kontext-2026-10-27-komise-osn-zlociny-proti-lidskosti-na-zapadnim-brehu)
+- [Jak Trump prohrál republikánům Kongres](https://www.mahdalova-skop.cz/clanek/volby-usa-2026-11-04-proc-vyhrali-demokrate)
+- [Predikce DataTimes: Kongres ovládnou demokraté](https://www.mahdalova-skop.cz/clanek/volby-usa-2026-11-03-predikce)
+- [Nelegální osady na okupovaném Západním břehu přibývají nejrychleji za 30 let](https://www.mahdalova-skop.cz/clanek/analyza-2026-10-31-osadnici-na-zapadnim-brehu)
 
 ### Dezinformace a média
 - [Glosa: Dezinformace jako nikdy](https://www.mahdalova-skop.cz/clanek/komentar-2025-01-22-dezinformace-jako-nikdy)
-- [Počet obyvatel genocidu neměří. Proč neobstojí graf, podle kterého v Gaze o genocidu nejde](https://www.mahdalova-skop.cz/clanek/explainer-2026-10-30-pocet-obyvatel-genocidu-nemeri)
-- [Vyšetřovatelé OSN viní Izrael z vyhlazování Palestinců na Západním břehu](https://www.mahdalova-skop.cz/clanek/kontext-2026-10-27-komise-osn-zlociny-proti-lidskosti-na-zapadnim-brehu)
+- [Do politiky vstoupil jako kritik politiků. Poslanecká imunita ho teď drží mimo soudní síň](https://www.mahdalova-skop.cz/clanek/profil-andrej-babis)
+- [Šest z deseti dotázaných z britských médií obtěžování nenahlásilo. Případ Russella Branda ukazuje proč](https://www.mahdalova-skop.cz/clanek/kontext-2026-11-10-mlceni-za-kamerou-brand)
 
 ### Vzdělávání a společnost
+- [Vučić voliče neztratil. Porazila ho sjednocená opozice a vyšší účast](https://www.mahdalova-skop.cz/clanek/volby-srbsko-2026-10-26-studenti)
 - [Dívek léčených s poruchou příjmu potravy je třikrát víc než před patnácti lety](https://www.mahdalova-skop.cz/clanek/analyza-2026-10-25-poruchy-prijmu-potravy)
-- [Lékařům, veterinářům a ředitelkám škol voliči věří. Do zastupitelstva je posunou i z konce kandidátky](https://www.mahdalova-skop.cz/clanek/volby-cr-2026-10-15-profese-zastupitelu)
-- [Česko pouští matky předškoláků do zaměstnání nejméně v EU. Vláda na to odpovídá vyšším rodičákem](https://www.mahdalova-skop.cz/clanek/analyza-2026-09-23-ceske-matky-predskolaku-vstupuji-na-pracovni-trh-nejmene-v-eu)
+- [Vučić uznal porážku dřív, než ji ukázalo sčítání. Predikce ji potvrdila za půl hodiny](https://www.mahdalova-skop.cz/clanek/volby-srbsko-2026-10-25-predikce)
 
 ### Technologie a AI
 - [Vibe coding: když aplikaci postaví AI a nikdo neví, co je uvnitř](https://www.mahdalova-skop.cz/clanek/podcast-mahdalky-2026-03-24-ai-a-bezpecnost)
 - [Počet obyvatel genocidu neměří. Proč neobstojí graf, podle kterého v Gaze o genocidu nejde](https://www.mahdalova-skop.cz/clanek/explainer-2026-10-30-pocet-obyvatel-genocidu-nemeri)
 - [Komu prezidenti dávají medaile: Klaus politickým vězňům, Zeman podnikatelům](https://www.mahdalova-skop.cz/clanek/analyza-2026-10-28-statni-vyznamenani-komu)
+
+### Jací jsme byli, jací jsme (1989 × 2026)
+- [Rozcestník speciálu](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026)
+- [Přehled](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/prehled)
+- [Rodina](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/rodina)
+- [Zdraví a délka života](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/zdravi)
+- [Duševní zdraví](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/dusevni-zdravi)
+- [Vzdělávání](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/vzdelavani)
+- [Peníze](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/penize)
+- [Bydlení](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/bydleni)
+- [Doprava](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/doprava)
+- [Ovzduší](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/ovzdusi)
+- [Kriminalita a bezpečnost](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/kriminalita-a-bezpecnost)
+- [Politika](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/politika)
+- [Svoboda](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/svoboda)
+- [Volný čas a spotřeba](https://www.mahdalova-skop.cz/specialy/jaci-jsme-byli-jaci-jsme-1989-2026/volny-cas)
 
 ## Kontakt
 

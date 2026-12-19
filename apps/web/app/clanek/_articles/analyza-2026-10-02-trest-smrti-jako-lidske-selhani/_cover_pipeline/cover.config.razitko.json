@@ -1,0 +1,26 @@
+{
+  "formaty": {
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-10-02-trest-smrti-jako-lidske-selhani/images/cover-web.png",
+      "otisk": "9125a0121c42ed8b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-10-02-trest-smrti-jako-lidske-selhani/_cover_pipeline/cover.config.cjs": "c87364e8f01a4d98"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-10-02-trest-smrti-jako-lidske-selhani/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-11T13:26:24.670Z",
+  "clanek": "apps/web/app/clanek/_articles/analyza-2026-10-02-trest-smrti-jako-lidske-selhani/index.md",
+  "titulekClanku": "Trest smrti jako lidské selhání",
+  "texty": {
+    "stitek": "Analýza • Trest smrti",
+    "nadtitulek": "",
+    "titulek": "Trest smrti jako lidské selhání",
+    "podtitulek": "Případ Christy Pike a trest smrti ve světě"
+  }
+}

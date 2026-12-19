@@ -1,11 +1,11 @@
 {
   "id": "VZDELANI",
-  "number": "22",
-  "unit": "%",
+  "number": "3",
+  "unit": "×",
   "perUnit": "",
-  "label": "Vliv rodiny na úspěch žáka",
-  "sublabel": "Vliv rodiny na úspěch žáka",
-  "context": "V Česku určuje PSČ vašeho rodiště budoucí příjem víc než IQ. Patříme k zemím s nejnižší sociální mobilitou v OECD – škola rozdíly nevyrovnává, ale konzervuje.",
-  "source": "OECD PISA 2022 / MŠMT",
+  "label": "Tolikrát častěji jsou chudí dospělí z rodin se základní školou",
+  "sublabel": "Tolikrát častěji jsou chudí dospělí z rodin se základní školou",
+  "context": "Dospělí ve věku 25 až 59 let, jejichž rodiče měli nejvýše základní školu, jsou ohroženi chudobou v 10 % případů, děti vysokoškoláků ve 3 %. V EU je to 19 % a 8 %. Český údaj je málo spolehlivý (malý vzorek), šetření z roku 2019 vychází podobně.",
+  "source": "Eurostat EU-SILC, ilc_igtp03 (2023, 2019)",
   "accent": "#de1743"
 }

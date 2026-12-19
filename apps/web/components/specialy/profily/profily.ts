@@ -1,0 +1,73 @@
+// Řada Profily – osobnosti na kartě „archiv profilů“ (komponenta ProfilyKarta).
+// Pravidla (Kateřina 28. 11. 2026):
+// - vpředu u obličeje hotové profily (s odkazem `href`), nejnovější první; za nimi plánované v pořadí zásobníku,
+// - `zeme` = země politické funkce, ne bydliště („Karin Kneissl, Rakousko“),
+// - `funkce` = funkce bez přívlastku země a bez let, v pořadí, jak šly, každá jen jednou („premiér, prezident“);
+//   roky funkcí a života patří až do článku (Kateřina 3. 12. 2026: popisek u listu má být klidný a jednotný).
+// Roky (dnes jen v článcích) ověřeny 28. 11. 2026 (vlada.gov.sk, jinak wikipedie – hrad.cz, prezident.sk a vlada.cz nešly načíst);
+// před každým dílem znovu ověřit v primárním zdroji. Premiéři včetně období v rámci ČSFR (Klaus od 1992, Mečiar 1990–1991).
+// Nový díl = doplnit `href` (případně přesunout dopředu na index 0).
+// Řada = kritické profily mocných z jakéhokoli oboru (politika, byznys, showbyznys…). Data dílů jsou rozprostřená
+// zpětně přes rok 2026; text odpovídá stavu k datu dílu, novější vývoj jen v poznámce „Aktualizováno k …“ na konci
+// (Kateřina 30. 11. 2026).
+
+export type Profil = {
+  jmeno: string;
+  zeme: string;
+  funkce: string[];
+  /** Odkaz na hotový profil; bez něj je osobnost jen v zásobníku (tlumené jméno). */
+  href?: string;
+};
+
+export const PROFILY: Profil[] = [
+  { jmeno: 'Nicolas Sarkozy', zeme: 'Francie', funkce: ['prezident'] }, // href '/clanek/profil-nicolas-sarkozy' doplnit až s vydáním článku (2. 12. 2026)
+  { jmeno: 'Dolly Parton', zeme: 'USA', funkce: ['zpěvačka'], href: '/clanek/kontext-2026-08-27-dolly-parton' },
+  // Kneissl: článek z 1. 7. 2025 je překlad z Guardianu (Amanda Coakley) – zůstává jako kontext, vlastní profil je profil-karin-kneissl (Kateřina 30. 11. 2026).
+  { jmeno: 'Karin Kneissl', zeme: 'Rakousko', funkce: ['ministryně zahraničí'], href: '/clanek/profil-karin-kneissl' },
+  { jmeno: 'Vladimir Putin', zeme: 'Rusko', funkce: ['premiér', 'prezident'], href: '/clanek/profil-vladimir-putin' },
+  { jmeno: 'Barack Obama', zeme: 'USA', funkce: ['prezident'], href: '/clanek/profil-barack-obama' },
+  { jmeno: 'Michelle Obama', zeme: 'USA', funkce: ['první dáma'], href: '/clanek/profil-michelle-obama' },
+  { jmeno: 'Michael Jackson', zeme: 'USA', funkce: ['zpěvák'], href: '/clanek/profil-michael-jackson' },
+  { jmeno: 'Elon Musk', zeme: 'USA', funkce: ['podnikatel'] },
+  { jmeno: 'Peter Thiel', zeme: 'USA', funkce: ['investor'], href: '/clanek/profil-peter-thiel' },
+  { jmeno: 'Donald Trump', zeme: 'USA', funkce: ['prezident'], href: '/clanek/profil-donald-trump' },
+  { jmeno: 'Mirek Topolánek', zeme: 'Česko', funkce: ['premiér'], href: '/clanek/profil-mirek-topolanek' },
+  { jmeno: 'Václav Klaus', zeme: 'Česko', funkce: ['premiér', 'prezident'], href: '/clanek/profil-vaclav-klaus' },
+  { jmeno: 'Josef Tošovský', zeme: 'Česko', funkce: ['premiér'], href: '/clanek/profil-josef-tosovsky' },
+  { jmeno: 'Miloš Zeman', zeme: 'Česko', funkce: ['premiér', 'prezident'], href: '/clanek/profil-milos-zeman' },
+  { jmeno: 'Vladimír Špidla', zeme: 'Česko', funkce: ['premiér'], href: '/clanek/profil-vladimir-spidla' },
+  { jmeno: 'Stanislav Gross', zeme: 'Česko', funkce: ['premiér'], href: '/clanek/profil-stanislav-gross' },
+  { jmeno: 'Jiří Paroubek', zeme: 'Česko', funkce: ['premiér'], href: '/clanek/profil-jiri-paroubek' },
+  { jmeno: 'Jan Fischer', zeme: 'Česko', funkce: ['premiér'], href: '/clanek/profil-jan-fischer' },
+  { jmeno: 'Petr Nečas', zeme: 'Česko', funkce: ['premiér'], href: '/clanek/profil-petr-necas' },
+  { jmeno: 'Jiří Rusnok', zeme: 'Česko', funkce: ['premiér'], href: '/clanek/profil-jiri-rusnok' },
+  { jmeno: 'Bohuslav Sobotka', zeme: 'Česko', funkce: ['premiér'], href: '/clanek/profil-bohuslav-sobotka' },
+  { jmeno: 'Andrej Babiš', zeme: 'Česko', funkce: ['premiér'], href: '/clanek/profil-andrej-babis' },
+  { jmeno: 'Petr Fiala', zeme: 'Česko', funkce: ['premiér'], href: '/clanek/profil-petr-fiala' },
+  { jmeno: 'Václav Havel', zeme: 'Česko', funkce: ['prezident'], href: '/clanek/profil-vaclav-havel' },
+  { jmeno: 'Petr Pavel', zeme: 'Česko', funkce: ['prezident'], href: '/clanek/profil-petr-pavel' },
+  { jmeno: 'Vladimír Mečiar', zeme: 'Slovensko', funkce: ['premiér'], href: '/clanek/profil-vladimir-meciar' },
+  { jmeno: 'Jozef Moravčík', zeme: 'Slovensko', funkce: ['premiér'], href: '/clanek/profil-jozef-moravcik' },
+  { jmeno: 'Mikuláš Dzurinda', zeme: 'Slovensko', funkce: ['premiér'], href: '/clanek/profil-mikulas-dzurinda' },
+  { jmeno: 'Robert Fico', zeme: 'Slovensko', funkce: ['premiér'], href: '/clanek/profil-robert-fico' },
+  { jmeno: 'Iveta Radičová', zeme: 'Slovensko', funkce: ['premiérka'], href: '/clanek/profil-iveta-radicova' },
+  { jmeno: 'Peter Pellegrini', zeme: 'Slovensko', funkce: ['premiér', 'prezident'], href: '/clanek/profil-peter-pellegrini' },
+  { jmeno: 'Igor Matovič', zeme: 'Slovensko', funkce: ['premiér'], href: '/clanek/profil-igor-matovic' },
+  { jmeno: 'Eduard Heger', zeme: 'Slovensko', funkce: ['premiér'], href: '/clanek/profil-eduard-heger' },
+  { jmeno: 'Ľudovít Ódor', zeme: 'Slovensko', funkce: ['premiér'], href: '/clanek/profil-ludovit-odor' },
+  { jmeno: 'Michal Kováč', zeme: 'Slovensko', funkce: ['prezident'], href: '/clanek/profil-michal-kovac' },
+  { jmeno: 'Rudolf Schuster', zeme: 'Slovensko', funkce: ['prezident'], href: '/clanek/profil-rudolf-schuster' },
+  { jmeno: 'Ivan Gašparovič', zeme: 'Slovensko', funkce: ['prezident'], href: '/clanek/profil-ivan-gasparovic' },
+  { jmeno: 'Andrej Kiska', zeme: 'Slovensko', funkce: ['prezident'], href: '/clanek/profil-andrej-kiska' },
+  { jmeno: 'Zuzana Čaputová', zeme: 'Slovensko', funkce: ['prezidentka'], href: '/clanek/profil-zuzana-caputova' },
+  // další díly řady (30. 11. 2026; href doplnit s vydáním)
+  { jmeno: 'Kamala Harris', zeme: 'USA', funkce: ['viceprezidentka'], href: '/clanek/profil-kamala-harris' },
+  { jmeno: 'Friedrich Merz', zeme: 'Německo', funkce: ['kancléř'], href: '/clanek/profil-friedrich-merz' },
+  { jmeno: 'Giorgia Meloni', zeme: 'Itálie', funkce: ['premiérka'], href: '/clanek/profil-giorgia-meloni' },
+  { jmeno: 'Karol Nawrocki', zeme: 'Polsko', funkce: ['prezident'], href: '/clanek/profil-karol-nawrocki' },
+  { jmeno: 'Nicușor Dan', zeme: 'Rumunsko', funkce: ['prezident'], href: '/clanek/profil-nicusor-dan' },
+  { jmeno: 'Lula da Silva', zeme: 'Brazílie', funkce: ['prezident'] },
+  { jmeno: 'Klan Bolsonarů', zeme: 'Brazílie', funkce: ['rodina prezidenta Jaira Bolsonara'] },
+];
+
+export const PROFILY_HREF = '/specialy/profily';
