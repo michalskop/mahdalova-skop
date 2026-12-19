@@ -1,0 +1,616 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "Nájemníci jsou v Česku ohroženi chudobou {3,2krát|#de1743} častěji než {vlastníci|#6267a3}",
+  "subtitle": "Podíl lidí ohrožených příjmovou chudobou v %, EU-SILC 2025; {vlastníci bytu či domu|#6267a3}, {nájemníci|#de1743}. Hranice chudoby je 60 % mediánu příjmu v každé zemi zvlášť"
+ },
+ "width": "container",
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "data": {
+  "values": [
+   {
+    "zeme": "Litva",
+    "kod": "LT",
+    "vlastnici": 21.7,
+    "najemnici": 37.2,
+    "t_v": "21,7 %",
+    "t_n": "37,2 % (předběžný údaj)",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Slovensko",
+    "kod": "SK",
+    "vlastnici": 11.0,
+    "najemnici": 34.0,
+    "t_v": "11,0 %",
+    "t_n": "34,0 % (zlom v časové řadě)",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Španělsko",
+    "kod": "ES",
+    "vlastnici": 15.7,
+    "najemnici": 33.9,
+    "t_v": "15,7 %",
+    "t_n": "33,9 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Estonsko",
+    "kod": "EE",
+    "vlastnici": 17.6,
+    "najemnici": 33.8,
+    "t_v": "17,6 %",
+    "t_n": "33,8 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Bulharsko",
+    "kod": "BG",
+    "vlastnici": 20.7,
+    "najemnici": 33.7,
+    "t_v": "20,7 %",
+    "t_n": "33,7 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Lotyšsko",
+    "kod": "LV",
+    "vlastnici": 20.7,
+    "najemnici": 32.9,
+    "t_v": "20,7 %",
+    "t_n": "32,9 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Itálie",
+    "kod": "IT",
+    "vlastnici": 15.9,
+    "najemnici": 32.2,
+    "t_v": "15,9 %",
+    "t_n": "32,2 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Švédsko",
+    "kod": "SE",
+    "vlastnici": 7.7,
+    "najemnici": 30.4,
+    "t_v": "7,7 %",
+    "t_n": "30,4 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Francie",
+    "kod": "FR",
+    "vlastnici": 8.3,
+    "najemnici": 30.1,
+    "t_v": "8,3 %",
+    "t_n": "30,1 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Finsko",
+    "kod": "FI",
+    "vlastnici": 5.5,
+    "najemnici": 30.0,
+    "t_v": "5,5 %",
+    "t_n": "30,0 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Nizozemsko",
+    "kod": "NL",
+    "vlastnici": 6.6,
+    "najemnici": 28.6,
+    "t_v": "6,6 %",
+    "t_n": "28,6 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Slovinsko",
+    "kod": "SI",
+    "vlastnici": 12.5,
+    "najemnici": 28.0,
+    "t_v": "12,5 %",
+    "t_n": "28,0 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Malta",
+    "kod": "MT",
+    "vlastnici": 13.2,
+    "najemnici": 27.2,
+    "t_v": "13,2 %",
+    "t_n": "27,2 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Průměr EU",
+    "kod": "EU27_2020",
+    "vlastnici": 12.4,
+    "najemnici": 26.9,
+    "t_v": "12,4 %",
+    "t_n": "26,9 %",
+    "zvyraznit": true
+   },
+   {
+    "zeme": "Rakousko",
+    "kod": "AT",
+    "vlastnici": 9.2,
+    "najemnici": 26.2,
+    "t_v": "9,2 %",
+    "t_n": "26,2 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Portugalsko",
+    "kod": "PT",
+    "vlastnici": 12.8,
+    "najemnici": 26.0,
+    "t_v": "12,8 %",
+    "t_n": "26,0 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Lucembursko",
+    "kod": "LU",
+    "vlastnici": 9.5,
+    "najemnici": 24.8,
+    "t_v": "9,5 %",
+    "t_n": "24,8 % (zlom v časové řadě)",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Irsko",
+    "kod": "IE",
+    "vlastnici": 8.2,
+    "najemnici": 24.7,
+    "t_v": "8,2 %",
+    "t_n": "24,7 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Rumunsko",
+    "kod": "RO",
+    "vlastnici": 18.2,
+    "najemnici": 23.9,
+    "t_v": "18,2 %",
+    "t_n": "23,9 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Německo",
+    "kod": "DE",
+    "vlastnici": 8.3,
+    "najemnici": 23.6,
+    "t_v": "8,3 %",
+    "t_n": "23,6 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Maďarsko",
+    "kod": "HU",
+    "vlastnici": 13.3,
+    "najemnici": 23.4,
+    "t_v": "13,3 %",
+    "t_n": "23,4 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Belgie",
+    "kod": "BE",
+    "vlastnici": 6.3,
+    "najemnici": 22.6,
+    "t_v": "6,3 %",
+    "t_n": "22,6 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Česko",
+    "kod": "CZ",
+    "vlastnici": 6.7,
+    "najemnici": 21.6,
+    "t_v": "6,7 %",
+    "t_n": "21,6 %",
+    "zvyraznit": true
+   },
+   {
+    "zeme": "Chorvatsko",
+    "kod": "HR",
+    "vlastnici": 19.4,
+    "najemnici": 21.6,
+    "t_v": "19,4 %",
+    "t_n": "21,6 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Dánsko",
+    "kod": "DK",
+    "vlastnici": 6.4,
+    "najemnici": 19.5,
+    "t_v": "6,4 %",
+    "t_n": "19,5 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Kypr",
+    "kod": "CY",
+    "vlastnici": 14.0,
+    "najemnici": 19.4,
+    "t_v": "14,0 %",
+    "t_n": "19,4 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Řecko",
+    "kod": "EL",
+    "vlastnici": 19.8,
+    "najemnici": 19.1,
+    "t_v": "19,8 %",
+    "t_n": "19,1 %",
+    "zvyraznit": false
+   },
+   {
+    "zeme": "Polsko",
+    "kod": "PL",
+    "vlastnici": 13.0,
+    "najemnici": 16.9,
+    "t_v": "13,0 %",
+    "t_n": "16,9 %",
+    "zvyraznit": false
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "rule",
+    "strokeWidth": 2.5,
+    "color": "#d4d4c8"
+   },
+   "encoding": {
+    "y": {
+     "field": "zeme",
+     "type": "nominal",
+     "sort": null,
+     "axis": {
+      "title": null,
+      "domain": false,
+      "ticks": false,
+      "labelFontSize": 11,
+      "labelPadding": 6,
+      "labelFontWeight": {
+       "condition": {
+        "test": "datum.value == 'Česko' || datum.value == 'Průměr EU'",
+        "value": 700
+       },
+       "value": 400
+      }
+     }
+    },
+    "x": {
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       40
+      ]
+     },
+     "axis": {
+      "title": null,
+      "grid": true,
+      "gridColor": "#d4d4c8",
+      "domain": false,
+      "ticks": false,
+      "values": [
+       0,
+       10,
+       20,
+       30,
+       40
+      ],
+      "labelExpr": "datum.value + ' %'",
+      "orient": "top"
+     },
+     "field": "vlastnici"
+    },
+    "x2": {
+     "field": "najemnici"
+    },
+    "tooltip": [
+     {
+      "field": "zeme",
+      "title": "Země"
+     },
+     {
+      "field": "t_v",
+      "title": "Vlastníci"
+     },
+     {
+      "field": "t_n",
+      "title": "Nájemníci"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "circle",
+    "size": 90,
+    "opacity": 1,
+    "color": "#6267a3"
+   },
+   "encoding": {
+    "y": {
+     "field": "zeme",
+     "type": "nominal",
+     "sort": null,
+     "axis": {
+      "title": null,
+      "domain": false,
+      "ticks": false,
+      "labelFontSize": 11,
+      "labelPadding": 6,
+      "labelFontWeight": {
+       "condition": {
+        "test": "datum.value == 'Česko' || datum.value == 'Průměr EU'",
+        "value": 700
+       },
+       "value": 400
+      }
+     }
+    },
+    "x": {
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       40
+      ]
+     },
+     "axis": {
+      "title": null,
+      "grid": true,
+      "gridColor": "#d4d4c8",
+      "domain": false,
+      "ticks": false,
+      "values": [
+       0,
+       10,
+       20,
+       30,
+       40
+      ],
+      "labelExpr": "datum.value + ' %'",
+      "orient": "top"
+     },
+     "field": "vlastnici"
+    },
+    "tooltip": [
+     {
+      "field": "zeme",
+      "title": "Země"
+     },
+     {
+      "field": "t_v",
+      "title": "Vlastníci"
+     },
+     {
+      "field": "t_n",
+      "title": "Nájemníci"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "circle",
+    "size": 90,
+    "opacity": 1,
+    "color": "#de1743"
+   },
+   "encoding": {
+    "y": {
+     "field": "zeme",
+     "type": "nominal",
+     "sort": null,
+     "axis": {
+      "title": null,
+      "domain": false,
+      "ticks": false,
+      "labelFontSize": 11,
+      "labelPadding": 6,
+      "labelFontWeight": {
+       "condition": {
+        "test": "datum.value == 'Česko' || datum.value == 'Průměr EU'",
+        "value": 700
+       },
+       "value": 400
+      }
+     }
+    },
+    "x": {
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       40
+      ]
+     },
+     "axis": {
+      "title": null,
+      "grid": true,
+      "gridColor": "#d4d4c8",
+      "domain": false,
+      "ticks": false,
+      "values": [
+       0,
+       10,
+       20,
+       30,
+       40
+      ],
+      "labelExpr": "datum.value + ' %'",
+      "orient": "top"
+     },
+     "field": "najemnici"
+    },
+    "tooltip": [
+     {
+      "field": "zeme",
+      "title": "Země"
+     },
+     {
+      "field": "t_v",
+      "title": "Vlastníci"
+     },
+     {
+      "field": "t_n",
+      "title": "Nájemníci"
+     }
+    ]
+   }
+  },
+  {
+   "transform": [
+    {
+     "filter": "datum.zvyraznit"
+    }
+   ],
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 9,
+    "fontSize": 11,
+    "fontWeight": 700,
+    "color": "#de1743"
+   },
+   "encoding": {
+    "y": {
+     "field": "zeme",
+     "type": "nominal",
+     "sort": null,
+     "axis": {
+      "title": null,
+      "domain": false,
+      "ticks": false,
+      "labelFontSize": 11,
+      "labelPadding": 6,
+      "labelFontWeight": {
+       "condition": {
+        "test": "datum.value == 'Česko' || datum.value == 'Průměr EU'",
+        "value": 700
+       },
+       "value": 400
+      }
+     }
+    },
+    "x": {
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       40
+      ]
+     },
+     "axis": {
+      "title": null,
+      "grid": true,
+      "gridColor": "#d4d4c8",
+      "domain": false,
+      "ticks": false,
+      "values": [
+       0,
+       10,
+       20,
+       30,
+       40
+      ],
+      "labelExpr": "datum.value + ' %'",
+      "orient": "top"
+     },
+     "field": "najemnici"
+    },
+    "text": {
+     "field": "najemnici",
+     "format": ".1f"
+    }
+   }
+  },
+  {
+   "transform": [
+    {
+     "filter": "datum.zvyraznit"
+    }
+   ],
+   "mark": {
+    "type": "text",
+    "align": "right",
+    "dx": -9,
+    "fontSize": 11,
+    "fontWeight": 700,
+    "color": "#6267a3"
+   },
+   "encoding": {
+    "y": {
+     "field": "zeme",
+     "type": "nominal",
+     "sort": null,
+     "axis": {
+      "title": null,
+      "domain": false,
+      "ticks": false,
+      "labelFontSize": 11,
+      "labelPadding": 6,
+      "labelFontWeight": {
+       "condition": {
+        "test": "datum.value == 'Česko' || datum.value == 'Průměr EU'",
+        "value": 700
+       },
+       "value": 400
+      }
+     }
+    },
+    "x": {
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       40
+      ]
+     },
+     "axis": {
+      "title": null,
+      "grid": true,
+      "gridColor": "#d4d4c8",
+      "domain": false,
+      "ticks": false,
+      "values": [
+       0,
+       10,
+       20,
+       30,
+       40
+      ],
+      "labelExpr": "datum.value + ' %'",
+      "orient": "top"
+     },
+     "field": "vlastnici"
+    },
+    "text": {
+     "field": "vlastnici",
+     "format": ".1f"
+    }
+   }
+  }
+ ],
+ "_source": "[Eurostat ilc_li08](https://ec.europa.eu/eurostat/databrowser/view/ilc_li08/default/table?lang=en)",
+ "height": {
+  "step": 19
+ }
+}
