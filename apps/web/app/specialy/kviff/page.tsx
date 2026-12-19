@@ -443,10 +443,16 @@ export default function KarlovyVarySpecialPage() {
               <Text size="xl" maw={650} c="background.2" lh={1.55}>
                 Festival za osmdesát let přežil státní propagandu, střídání s Moskvou, nejistotu po revoluci i pandemii. Jeho program a ceny dnes ukazují, odkud přichází evropský film a komu kulturní instituce přiznávají trvalou prestiž.
               </Text>
-              <Group gap="lg" mt="md">
-                <Anchor href="#oceneni" style={{ color: 'var(--mantine-color-brandYellow-5)', fontWeight: 700 }}>Ceny a prestiž</Anchor>
-                <Anchor href="#filmy-a-svet" style={{ color: 'var(--mantine-color-brandYellow-5)', fontWeight: 700 }}>Filmy a svět</Anchor>
-                <Anchor href="#festival-a-penize" style={{ color: 'var(--mantine-color-brandYellow-5)', fontWeight: 700 }}>Festival a peníze</Anchor>
+              <Group
+                mt="md"
+                wrap="nowrap"
+                gap={6}
+                justify="space-between"
+                styles={{ root: { fontSize: 'clamp(0.75rem, 3.8vw, 1rem)', whiteSpace: 'nowrap', maxWidth: 374 } }}
+              >
+                <Anchor href="#oceneni" style={{ color: 'var(--mantine-color-brandYellow-5)', fontWeight: 700, fontSize: 'inherit', padding: '10px 0' }}>Ceny a prestiž</Anchor>
+                <Anchor href="#filmy-a-svet" style={{ color: 'var(--mantine-color-brandYellow-5)', fontWeight: 700, fontSize: 'inherit', padding: '10px 0' }}>Filmy a svět</Anchor>
+                <Anchor href="#festival-a-penize" style={{ color: 'var(--mantine-color-brandYellow-5)', fontWeight: 700, fontSize: 'inherit', padding: '10px 0' }}>Festival a peníze</Anchor>
               </Group>
             </Stack>
             <Box
