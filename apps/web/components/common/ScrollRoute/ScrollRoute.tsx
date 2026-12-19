@@ -60,6 +60,9 @@ type ScrollRouteProps = {
   holdUntilEnd?: boolean;
 };
 
+// The end counts as reached this far before the tip once the line is on its
+// final run (the soft stop would otherwise make the end logo wait 1–3 s).
+const ARRIVE_LEAD = 30;
 // tail="fade": the line reads as "arrived" once it has practically faded out.
 const FADE_ARRIVAL = 60;
 // Damping of the head: settles in about 1.6 s, like SpinningLogo.
@@ -164,6 +167,7 @@ export default function ScrollRoute({
     path.setAttribute('stroke-dasharray', `${total} ${total + 10}`);
 
     let head = 0;
+    let goal = 0;
     let speed = 0;
     let frame = 0;
     let before = 0;
@@ -208,7 +212,10 @@ export default function ScrollRoute({
         reachedRef.current = reached;
         callbacks.current.onReach?.(reached, drawn);
       }
-      if (head >= arrival && !arrivedRef.current) {
+      // The soft stop makes the last few px slow: count the line as arrived as
+      // soon as it is on its final run and touches the end logo's rim, like
+      // the stops above, not only once it has fully settled.
+      if (head >= arrival - ARRIVE_LEAD && goal >= arrival && !arrivedRef.current) {
         arrivedRef.current = true;
         callbacks.current.onArrive?.();
       }
@@ -219,7 +226,7 @@ export default function ScrollRoute({
       // The frame's timestamp may precede the scroll event that asked for it.
       const dt = clamp(time - before, 4, 50) / 1000;
       before = time;
-      const goal = goalLength();
+      goal = goalLength();
       const gap = goal - head;
       const decay = Math.exp(-CALM * dt);
       const pull = (speed - CALM * gap) * dt;
@@ -246,6 +253,7 @@ export default function ScrollRoute({
 
     // On load (or relayout) jump straight to the right place, no glide.
     head = goalLength();
+    goal = head;
     render(false);
     const settleTimer = window.setTimeout(wake, 120);
     window.addEventListener('scroll', wake, { passive: true });
