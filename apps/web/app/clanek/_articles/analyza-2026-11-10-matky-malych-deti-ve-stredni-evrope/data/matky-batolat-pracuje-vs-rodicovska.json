@@ -1,291 +1,154 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
-    "text": "Skutečně pracuje s batoletem na {Slovensku a v Maďarsku|#272a59} podobně málo matek jako v {Česku|#de1743}",
-    "subtitle": "Matky dětí do tří let, které statistika vede jako zaměstnané, ženy 15–64 let (%, 2021); číslo za pruhem = celkem"
+    "text": "S batoletem {skutečně pracuje|#de1743} na Slovensku a v Maďarsku podobně málo matek jako v Česku",
+    "subtitle": "Matky dětí do 3 let, které statistika vede jako zaměstnané, podle důvodu, ženy 15–64 let (%, 2021); za pruhem celkem"
   },
   "width": "container",
   "height": {
-    "step": 30
+    "step": 34
   },
-  "config": {
-    "view": {
-      "stroke": null
-    }
-  },
+  "_toggle_legend": true,
   "data": {
     "values": [
       {
         "zeme": "Česko",
         "kategorie": "skutečně pracuje",
-        "poradi": 0,
-        "hodnota": 11.1,
-        "celkem": 20.4,
-        "cz": true,
-        "t_prac": "11,1 %",
-        "t_mat": "9,2 %",
-        "t_rod": "0,0 %",
-        "t_tot": "20,4 %"
+        "x0": 0,
+        "x1": 11.1
       },
       {
         "zeme": "Česko",
-        "kategorie": "na mateřské, vedená jako zaměstnaná",
-        "poradi": 1,
-        "hodnota": 9.2,
-        "celkem": 20.4,
-        "cz": true,
-        "t_prac": "11,1 %",
-        "t_mat": "9,2 %",
-        "t_rod": "0,0 %",
-        "t_tot": "20,4 %"
+        "kategorie": "na mateřské",
+        "x0": 11.1,
+        "x1": 20.3
       },
       {
         "zeme": "Česko",
-        "kategorie": "na rodičovské, vedená jako zaměstnaná",
-        "poradi": 2,
-        "hodnota": 0,
-        "celkem": 20.4,
-        "cz": true,
-        "t_prac": "11,1 %",
-        "t_mat": "9,2 %",
-        "t_rod": "0,0 %",
-        "t_tot": "20,4 %"
+        "kategorie": "na rodičovské",
+        "x0": 20.3,
+        "x1": 20.3
       },
       {
         "zeme": "Slovensko",
         "kategorie": "skutečně pracuje",
-        "poradi": 0,
-        "hodnota": 9.1,
-        "celkem": 62.6,
-        "cz": false,
-        "t_prac": "9,1 %",
-        "t_mat": "9,4 %",
-        "t_rod": "44,1 %",
-        "t_tot": "62,6 %"
+        "x0": 0,
+        "x1": 9.1
       },
       {
         "zeme": "Slovensko",
-        "kategorie": "na mateřské, vedená jako zaměstnaná",
-        "poradi": 1,
-        "hodnota": 9.4,
-        "celkem": 62.6,
-        "cz": false,
-        "t_prac": "9,1 %",
-        "t_mat": "9,4 %",
-        "t_rod": "44,1 %",
-        "t_tot": "62,6 %"
+        "kategorie": "na mateřské",
+        "x0": 9.1,
+        "x1": 18.5
       },
       {
         "zeme": "Slovensko",
-        "kategorie": "na rodičovské, vedená jako zaměstnaná",
-        "poradi": 2,
-        "hodnota": 44.1,
-        "celkem": 62.6,
-        "cz": false,
-        "t_prac": "9,1 %",
-        "t_mat": "9,4 %",
-        "t_rod": "44,1 %",
-        "t_tot": "62,6 %"
+        "kategorie": "na rodičovské",
+        "x0": 18.5,
+        "x1": 62.6
       },
       {
         "zeme": "Maďarsko",
         "kategorie": "skutečně pracuje",
-        "poradi": 0,
-        "hodnota": 16.3,
-        "celkem": 69.6,
-        "cz": false,
-        "t_prac": "16,3 %",
-        "t_mat": "0,7 %",
-        "t_rod": "52,6 %",
-        "t_tot": "69,6 %"
+        "x0": 0,
+        "x1": 16.3
       },
       {
         "zeme": "Maďarsko",
-        "kategorie": "na mateřské, vedená jako zaměstnaná",
-        "poradi": 1,
-        "hodnota": 0.7,
-        "celkem": 69.6,
-        "cz": false,
-        "t_prac": "16,3 %",
-        "t_mat": "0,7 %",
-        "t_rod": "52,6 %",
-        "t_tot": "69,6 %"
+        "kategorie": "na mateřské",
+        "x0": 16.3,
+        "x1": 17.0
       },
       {
         "zeme": "Maďarsko",
-        "kategorie": "na rodičovské, vedená jako zaměstnaná",
-        "poradi": 2,
-        "hodnota": 52.6,
-        "celkem": 69.6,
-        "cz": false,
-        "t_prac": "16,3 %",
-        "t_mat": "0,7 %",
-        "t_rod": "52,6 %",
-        "t_tot": "69,6 %"
+        "kategorie": "na rodičovské",
+        "x0": 17.0,
+        "x1": 69.6
       },
       {
         "zeme": "Polsko",
         "kategorie": "skutečně pracuje",
-        "poradi": 0,
-        "hodnota": 41.7,
-        "celkem": 63.5,
-        "cz": false,
-        "t_prac": "41,7 %",
-        "t_mat": "15,2 %",
-        "t_rod": "6,5 %",
-        "t_tot": "63,5 %"
+        "x0": 0,
+        "x1": 41.7
       },
       {
         "zeme": "Polsko",
-        "kategorie": "na mateřské, vedená jako zaměstnaná",
-        "poradi": 1,
-        "hodnota": 15.2,
-        "celkem": 63.5,
-        "cz": false,
-        "t_prac": "41,7 %",
-        "t_mat": "15,2 %",
-        "t_rod": "6,5 %",
-        "t_tot": "63,5 %"
+        "kategorie": "na mateřské",
+        "x0": 41.7,
+        "x1": 56.9
       },
       {
         "zeme": "Polsko",
-        "kategorie": "na rodičovské, vedená jako zaměstnaná",
-        "poradi": 2,
-        "hodnota": 6.5,
-        "celkem": 63.5,
-        "cz": false,
-        "t_prac": "41,7 %",
-        "t_mat": "15,2 %",
-        "t_rod": "6,5 %",
-        "t_tot": "63,5 %"
+        "kategorie": "na rodičovské",
+        "x0": 56.9,
+        "x1": 63.4
       },
       {
         "zeme": "Rakousko",
         "kategorie": "skutečně pracuje",
-        "poradi": 0,
-        "hodnota": 32.3,
-        "celkem": 65.0,
-        "cz": false,
-        "t_prac": "32,3 %",
-        "t_mat": "5,1 %",
-        "t_rod": "27,6 %",
-        "t_tot": "65,0 %"
+        "x0": 0,
+        "x1": 32.3
       },
       {
         "zeme": "Rakousko",
-        "kategorie": "na mateřské, vedená jako zaměstnaná",
-        "poradi": 1,
-        "hodnota": 5.1,
-        "celkem": 65.0,
-        "cz": false,
-        "t_prac": "32,3 %",
-        "t_mat": "5,1 %",
-        "t_rod": "27,6 %",
-        "t_tot": "65,0 %"
+        "kategorie": "na mateřské",
+        "x0": 32.3,
+        "x1": 37.4
       },
       {
         "zeme": "Rakousko",
-        "kategorie": "na rodičovské, vedená jako zaměstnaná",
-        "poradi": 2,
-        "hodnota": 27.6,
-        "celkem": 65.0,
-        "cz": false,
-        "t_prac": "32,3 %",
-        "t_mat": "5,1 %",
-        "t_rod": "27,6 %",
-        "t_tot": "65,0 %"
+        "kategorie": "na rodičovské",
+        "x0": 37.4,
+        "x1": 65.0
       },
       {
         "zeme": "Německo",
         "kategorie": "skutečně pracuje",
-        "poradi": 0,
-        "hodnota": 38.8,
-        "celkem": 61.7,
-        "cz": false,
-        "t_prac": "38,8 %",
-        "t_mat": "4,2 %",
-        "t_rod": "18,7 %",
-        "t_tot": "61,7 %"
+        "x0": 0,
+        "x1": 38.8
       },
       {
         "zeme": "Německo",
-        "kategorie": "na mateřské, vedená jako zaměstnaná",
-        "poradi": 1,
-        "hodnota": 4.2,
-        "celkem": 61.7,
-        "cz": false,
-        "t_prac": "38,8 %",
-        "t_mat": "4,2 %",
-        "t_rod": "18,7 %",
-        "t_tot": "61,7 %"
+        "kategorie": "na mateřské",
+        "x0": 38.8,
+        "x1": 43.0
       },
       {
         "zeme": "Německo",
-        "kategorie": "na rodičovské, vedená jako zaměstnaná",
-        "poradi": 2,
-        "hodnota": 18.7,
-        "celkem": 61.7,
-        "cz": false,
-        "t_prac": "38,8 %",
-        "t_mat": "4,2 %",
-        "t_rod": "18,7 %",
-        "t_tot": "61,7 %"
+        "kategorie": "na rodičovské",
+        "x0": 43.0,
+        "x1": 61.7
       },
       {
         "zeme": "Průměr EU",
         "kategorie": "skutečně pracuje",
-        "poradi": 0,
-        "hodnota": 45.3,
-        "celkem": 64.9,
-        "cz": false,
-        "t_prac": "45,3 %",
-        "t_mat": "9,3 %",
-        "t_rod": "10,3 %",
-        "t_tot": "64,9 %"
+        "x0": 0,
+        "x1": 45.3
       },
       {
         "zeme": "Průměr EU",
-        "kategorie": "na mateřské, vedená jako zaměstnaná",
-        "poradi": 1,
-        "hodnota": 9.3,
-        "celkem": 64.9,
-        "cz": false,
-        "t_prac": "45,3 %",
-        "t_mat": "9,3 %",
-        "t_rod": "10,3 %",
-        "t_tot": "64,9 %"
+        "kategorie": "na mateřské",
+        "x0": 45.3,
+        "x1": 54.6
       },
       {
         "zeme": "Průměr EU",
-        "kategorie": "na rodičovské, vedená jako zaměstnaná",
-        "poradi": 2,
-        "hodnota": 10.3,
-        "celkem": 64.9,
-        "cz": false,
-        "t_prac": "45,3 %",
-        "t_mat": "9,3 %",
-        "t_rod": "10,3 %",
-        "t_tot": "64,9 %"
+        "kategorie": "na rodičovské",
+        "x0": 54.6,
+        "x1": 64.9
       }
     ]
   },
-  "_toggle_legend": true,
-  "_legend_hide_mode": "filter",
   "encoding": {
     "color": {
       "field": "kategorie",
       "type": "nominal",
-      "sort": [
-        "skutečně pracuje",
-        "na mateřské, vedená jako zaměstnaná",
-        "na rodičovské, vedená jako zaměstnaná"
-      ],
       "legend": null,
       "scale": {
         "domain": [
           "skutečně pracuje",
-          "na mateřské, vedená jako zaměstnaná",
-          "na rodičovské, vedená jako zaměstnaná"
+          "na mateřské",
+          "na rodičovské"
         ],
         "range": [
           "#de1743",
@@ -298,10 +161,7 @@
   "layer": [
     {
       "mark": {
-        "type": "bar",
-        "height": {
-          "band": 0.72
-        }
+        "type": "bar"
       },
       "encoding": {
         "y": {
@@ -320,29 +180,34 @@
             "title": null,
             "domain": false,
             "ticks": false,
-            "labelPadding": 6,
-            "labelFontSize": 12,
+            "labelFontSize": 12.5,
+            "labelPadding": 8,
+            "labelLimit": 220,
             "labelColor": {
               "expr": "datum.value == 'Česko' ? '#de1743' : '#101432'"
             },
             "labelFontWeight": {
               "expr": "datum.value == 'Česko' ? 700 : 400"
             }
+          },
+          "scale": {
+            "paddingInner": 0.3
           }
         },
         "x": {
-          "field": "hodnota",
+          "field": "x0",
           "type": "quantitative",
-          "stack": "zero",
           "scale": {
-            "domain": [
-              0,
-              80
-            ]
+            "domainMin": 0,
+            "domainMax": {
+              "expr": "(width < 500 ? 150 : 90)"
+            },
+            "nice": false
           },
           "axis": {
             "title": null,
-            "grid": false,
+            "grid": true,
+            "gridColor": "#d4d4c8",
             "domain": false,
             "ticks": false,
             "values": [
@@ -355,123 +220,85 @@
             "labelExpr": "datum.value + ' %'"
           }
         },
-        "order": {
-          "field": "poradi"
-        },
-        "tooltip": [
-          {
-            "field": "zeme",
-            "title": "Země"
-          },
-          {
-            "field": "t_prac",
-            "title": "Skutečně pracuje"
-          },
-          {
-            "field": "t_mat",
-            "title": "Na mateřské, vedená jako zaměstnaná"
-          },
-          {
-            "field": "t_rod",
-            "title": "Na rodičovské, vedená jako zaměstnaná"
-          },
-          {
-            "field": "t_tot",
-            "title": "Statistika vede jako zaměstnané celkem"
-          }
-        ]
+        "x2": {
+          "field": "x1"
+        }
       }
     },
     {
-      "transform": [
-        {
-          "filter": "datum.poradi == 0"
-        }
-      ],
-      "mark": {
-        "type": "text",
-        "align": "left",
-        "dx": 4,
-        "fontSize": 11,
-        "fontWeight": 700,
-        "color": "#101432"
+      "data": {
+        "values": [
+          {
+            "zeme": "Česko",
+            "n": 11.1,
+            "tot": 20.4,
+            "tp": "11,1 %",
+            "tt": "celkem 20,4 %",
+            "ts": "20,4 %",
+            "minpx": 61.2
+          },
+          {
+            "zeme": "Slovensko",
+            "n": 9.1,
+            "tot": 62.6,
+            "tp": "9,1 %",
+            "tt": "celkem 62,6 %",
+            "ts": "62,6 %",
+            "minpx": 54.0
+          },
+          {
+            "zeme": "Maďarsko",
+            "n": 16.3,
+            "tot": 69.6,
+            "tp": "16,3 %",
+            "tt": "celkem 69,6 %",
+            "ts": "69,6 %",
+            "minpx": 61.2
+          },
+          {
+            "zeme": "Polsko",
+            "n": 41.7,
+            "tot": 63.5,
+            "tp": "41,7 %",
+            "tt": "celkem 63,5 %",
+            "ts": "63,5 %",
+            "minpx": 61.2
+          },
+          {
+            "zeme": "Rakousko",
+            "n": 32.3,
+            "tot": 65.0,
+            "tp": "32,3 %",
+            "tt": "celkem 65,0 %",
+            "ts": "65,0 %",
+            "minpx": 61.2
+          },
+          {
+            "zeme": "Německo",
+            "n": 38.8,
+            "tot": 61.7,
+            "tp": "38,8 %",
+            "tt": "celkem 61,7 %",
+            "ts": "61,7 %",
+            "minpx": 61.2
+          },
+          {
+            "zeme": "Průměr EU",
+            "n": 45.3,
+            "tot": 64.9,
+            "tp": "45,3 %",
+            "tt": "celkem 64,9 %",
+            "ts": "64,9 %",
+            "minpx": 61.2
+          }
+        ]
       },
-      "encoding": {
-        "y": {
-          "field": "zeme",
-          "type": "nominal",
-          "sort": [
-            "Slovensko",
-            "Česko",
-            "Maďarsko",
-            "Rakousko",
-            "Německo",
-            "Polsko",
-            "Průměr EU"
-          ],
-          "axis": {
-            "title": null,
-            "domain": false,
-            "ticks": false,
-            "labelPadding": 6,
-            "labelFontSize": 12,
-            "labelColor": {
-              "expr": "datum.value == 'Česko' ? '#de1743' : '#101432'"
-            },
-            "labelFontWeight": {
-              "expr": "datum.value == 'Česko' ? 700 : 400"
-            }
-          }
-        },
-        "x": {
-          "field": "celkem",
-          "type": "quantitative"
-        },
-        "color": {
-          "value": "#101432"
-        },
-        "text": {
-          "field": "celkem",
-          "type": "quantitative",
-          "format": ".1f"
-        },
-        "tooltip": [
-          {
-            "field": "zeme",
-            "title": "Země"
-          },
-          {
-            "field": "t_prac",
-            "title": "Skutečně pracuje"
-          },
-          {
-            "field": "t_mat",
-            "title": "Na mateřské, vedená jako zaměstnaná"
-          },
-          {
-            "field": "t_rod",
-            "title": "Na rodičovské, vedená jako zaměstnaná"
-          },
-          {
-            "field": "t_tot",
-            "title": "Statistika vede jako zaměstnané celkem"
-          }
-        ]
-      }
-    },
-    {
-      "transform": [
-        {
-          "filter": "datum.poradi == 0"
-        }
-      ],
       "mark": {
         "type": "text",
         "align": "right",
-        "dx": -4,
-        "fontSize": 11,
-        "fontWeight": 700,
-        "color": "#ffffff"
+        "dx": -7,
+        "fontSize": 12.5,
+        "fontWeight": 700
       },
       "encoding": {
         "y": {
@@ -490,27 +317,257 @@
             "title": null,
             "domain": false,
             "ticks": false,
-            "labelPadding": 6,
-            "labelFontSize": 12,
+            "labelFontSize": 12.5,
+            "labelPadding": 8,
+            "labelLimit": 220,
             "labelColor": {
               "expr": "datum.value == 'Česko' ? '#de1743' : '#101432'"
             },
             "labelFontWeight": {
               "expr": "datum.value == 'Česko' ? 700 : 400"
             }
+          },
+          "scale": {
+            "paddingInner": 0.3
           }
         },
         "x": {
-          "field": "hodnota",
+          "field": "n",
           "type": "quantitative"
         },
         "color": {
           "value": "#ffffff"
         },
         "text": {
-          "field": "hodnota",
-          "type": "quantitative",
-          "format": ".1f"
+          "value": {
+            "expr": "datum.n / (width < 500 ? 150 : 90) * width > datum.minpx ? datum.tp : ''"
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "zeme": "Česko",
+            "n": 11.1,
+            "tot": 20.4,
+            "tp": "11,1 %",
+            "tt": "celkem 20,4 %",
+            "ts": "20,4 %",
+            "minpx": 61.2
+          },
+          {
+            "zeme": "Slovensko",
+            "n": 9.1,
+            "tot": 62.6,
+            "tp": "9,1 %",
+            "tt": "celkem 62,6 %",
+            "ts": "62,6 %",
+            "minpx": 54.0
+          },
+          {
+            "zeme": "Maďarsko",
+            "n": 16.3,
+            "tot": 69.6,
+            "tp": "16,3 %",
+            "tt": "celkem 69,6 %",
+            "ts": "69,6 %",
+            "minpx": 61.2
+          },
+          {
+            "zeme": "Polsko",
+            "n": 41.7,
+            "tot": 63.5,
+            "tp": "41,7 %",
+            "tt": "celkem 63,5 %",
+            "ts": "63,5 %",
+            "minpx": 61.2
+          },
+          {
+            "zeme": "Rakousko",
+            "n": 32.3,
+            "tot": 65.0,
+            "tp": "32,3 %",
+            "tt": "celkem 65,0 %",
+            "ts": "65,0 %",
+            "minpx": 61.2
+          },
+          {
+            "zeme": "Německo",
+            "n": 38.8,
+            "tot": 61.7,
+            "tp": "38,8 %",
+            "tt": "celkem 61,7 %",
+            "ts": "61,7 %",
+            "minpx": 61.2
+          },
+          {
+            "zeme": "Průměr EU",
+            "n": 45.3,
+            "tot": 64.9,
+            "tp": "45,3 %",
+            "tt": "celkem 64,9 %",
+            "ts": "64,9 %",
+            "minpx": 61.2
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 6,
+        "fontSize": 12.5,
+        "fontWeight": 700
+      },
+      "encoding": {
+        "y": {
+          "field": "zeme",
+          "type": "nominal",
+          "sort": [
+            "Slovensko",
+            "Česko",
+            "Maďarsko",
+            "Rakousko",
+            "Německo",
+            "Polsko",
+            "Průměr EU"
+          ],
+          "axis": {
+            "title": null,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12.5,
+            "labelPadding": 8,
+            "labelLimit": 220,
+            "labelColor": {
+              "expr": "datum.value == 'Česko' ? '#de1743' : '#101432'"
+            },
+            "labelFontWeight": {
+              "expr": "datum.value == 'Česko' ? 700 : 400"
+            }
+          },
+          "scale": {
+            "paddingInner": 0.3
+          }
+        },
+        "x": {
+          "field": "tot",
+          "type": "quantitative"
+        },
+        "color": {
+          "value": "#101432"
+        },
+        "text": {
+          "value": {
+            "expr": "(datum.n / (width < 500 ? 150 : 90) * width > datum.minpx ? '' : datum.tp + ' · ') + (width < 500 ? datum.ts : datum.tt)"
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "zeme": "Česko",
+            "skutečně pracuje": "11,1 %",
+            "na mateřské": "9,2 %",
+            "na rodičovské": "0,0 %",
+            "statistika vede jako zaměstnané": "20,4 %"
+          },
+          {
+            "zeme": "Slovensko",
+            "skutečně pracuje": "9,1 %",
+            "na mateřské": "9,4 %",
+            "na rodičovské": "44,1 %",
+            "statistika vede jako zaměstnané": "62,6 %"
+          },
+          {
+            "zeme": "Maďarsko",
+            "skutečně pracuje": "16,3 %",
+            "na mateřské": "0,7 %",
+            "na rodičovské": "52,6 %",
+            "statistika vede jako zaměstnané": "69,6 %"
+          },
+          {
+            "zeme": "Polsko",
+            "skutečně pracuje": "41,7 %",
+            "na mateřské": "15,2 %",
+            "na rodičovské": "6,5 %",
+            "statistika vede jako zaměstnané": "63,5 %"
+          },
+          {
+            "zeme": "Rakousko",
+            "skutečně pracuje": "32,3 %",
+            "na mateřské": "5,1 %",
+            "na rodičovské": "27,6 %",
+            "statistika vede jako zaměstnané": "65,0 %"
+          },
+          {
+            "zeme": "Německo",
+            "skutečně pracuje": "38,8 %",
+            "na mateřské": "4,2 %",
+            "na rodičovské": "18,7 %",
+            "statistika vede jako zaměstnané": "61,7 %"
+          },
+          {
+            "zeme": "Průměr EU",
+            "skutečně pracuje": "45,3 %",
+            "na mateřské": "9,3 %",
+            "na rodičovské": "10,3 %",
+            "statistika vede jako zaměstnané": "64,9 %"
+          }
+        ]
+      },
+      "params": [
+        {
+          "name": "hov",
+          "select": {
+            "type": "point",
+            "fields": [
+              "zeme"
+            ],
+            "on": "mouseover",
+            "clear": "mouseout"
+          }
+        }
+      ],
+      "mark": {
+        "type": "bar",
+        "cursor": "default"
+      },
+      "encoding": {
+        "y": {
+          "field": "zeme",
+          "type": "nominal",
+          "sort": [
+            "Slovensko",
+            "Česko",
+            "Maďarsko",
+            "Rakousko",
+            "Německo",
+            "Polsko",
+            "Průměr EU"
+          ]
+        },
+        "x": {
+          "datum": 0
+        },
+        "x2": {
+          "datum": {
+            "expr": "(width < 500 ? 150 : 90)"
+          }
+        },
+        "color": {
+          "value": "#101432"
+        },
+        "fillOpacity": {
+          "condition": {
+            "param": "hov",
+            "empty": false,
+            "value": 0.06
+          },
+          "value": 0
         },
         "tooltip": [
           {
@@ -518,24 +575,29 @@
             "title": "Země"
           },
           {
-            "field": "t_prac",
-            "title": "Skutečně pracuje"
+            "field": "skutečně pracuje",
+            "title": "skutečně pracuje"
           },
           {
-            "field": "t_mat",
-            "title": "Na mateřské, vedená jako zaměstnaná"
+            "field": "na mateřské",
+            "title": "na mateřské"
           },
           {
-            "field": "t_rod",
-            "title": "Na rodičovské, vedená jako zaměstnaná"
+            "field": "na rodičovské",
+            "title": "na rodičovské"
           },
           {
-            "field": "t_tot",
-            "title": "Statistika vede jako zaměstnané celkem"
+            "field": "statistika vede jako zaměstnané",
+            "title": "statistika vede jako zaměstnané"
           }
         ]
       }
     }
   ],
-  "_source": "[OECD Family Database, ukazatel LMF1.2 Maternal employment](https://www.oecd.org/en/data/datasets/oecd-family-database.html), data 2021, ženy 15–64 let (Chart LMF1.2.F)"
+  "_source": "[OECD Family Database, LMF1.2](https://www.oecd.org/en/data/datasets/oecd-family-database.html)",
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  }
 }

@@ -1,185 +1,488 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
-    "text": "Proti ženám bez dětí zaostávají matky malých dětí v {Česku|#de1743} mnohem víc než jinde ve střední Evropě",
-    "subtitle": "Zaměstnanost matek s dítětem do 6 let jako % zaměstnanosti žen bez dětí v téže zemi, ženy 25–49 let (2025)"
+    "text": "Česko má mezi {matkami malých dětí|#f76800} a {ženami bez dětí|#06677d} největší rozdíl v zaměstnanosti ve střední Evropě",
+    "subtitle": "Zaměstnané ženy ve věku 25–49 let (%, 2025); matky = nejmladší dítě do 6 let. Vpravo rozdíl v procentních bodech"
   },
   "width": "container",
   "height": {
-    "step": 30
+    "step": 34
   },
-  "config": {
-    "view": {
-      "stroke": null
-    }
-  },
+  "_toggle_legend": true,
   "data": {
     "values": [
       {
         "zeme": "Česko",
-        "pomer": 56.7,
-        "matky": "51,5 %",
-        "bezdetne": "90,8 %",
-        "skupina": "cz"
+        "rada": "ženy bez dětí",
+        "n": 90.8
+      },
+      {
+        "zeme": "Česko",
+        "rada": "matky dítěte do 6 let",
+        "n": 51.5
       },
       {
         "zeme": "Slovensko",
-        "pomer": 84.0,
-        "matky": "70,3 %",
-        "bezdetne": "83,7 %",
-        "skupina": "ost"
+        "rada": "ženy bez dětí",
+        "n": 83.7
+      },
+      {
+        "zeme": "Slovensko",
+        "rada": "matky dítěte do 6 let",
+        "n": 70.3
       },
       {
         "zeme": "Maďarsko",
-        "pomer": 88.3,
-        "matky": "77,5 %",
-        "bezdetne": "87,8 %",
-        "skupina": "ost"
+        "rada": "ženy bez dětí",
+        "n": 87.8
+      },
+      {
+        "zeme": "Maďarsko",
+        "rada": "matky dítěte do 6 let",
+        "n": 77.5
       },
       {
         "zeme": "Polsko",
-        "pomer": 85.1,
-        "matky": "73,9 %",
-        "bezdetne": "86,8 %",
-        "skupina": "ost"
+        "rada": "ženy bez dětí",
+        "n": 86.8
+      },
+      {
+        "zeme": "Polsko",
+        "rada": "matky dítěte do 6 let",
+        "n": 73.9
       },
       {
         "zeme": "Rakousko",
-        "pomer": 88.5,
-        "matky": "74,9 %",
-        "bezdetne": "84,6 %",
-        "skupina": "ost"
+        "rada": "ženy bez dětí",
+        "n": 84.6
+      },
+      {
+        "zeme": "Rakousko",
+        "rada": "matky dítěte do 6 let",
+        "n": 74.9
       },
       {
         "zeme": "Německo",
-        "pomer": 80.6,
-        "matky": "69,8 %",
-        "bezdetne": "86,6 %",
-        "skupina": "ost"
+        "rada": "ženy bez dětí",
+        "n": 86.6
+      },
+      {
+        "zeme": "Německo",
+        "rada": "matky dítěte do 6 let",
+        "n": 69.8
       },
       {
         "zeme": "Průměr EU",
-        "pomer": 86.3,
-        "matky": "70,1 %",
-        "bezdetne": "81,2 %",
-        "skupina": "eu"
+        "rada": "ženy bez dětí",
+        "n": 81.2
+      },
+      {
+        "zeme": "Průměr EU",
+        "rada": "matky dítěte do 6 let",
+        "n": 70.1
       }
     ]
   },
   "encoding": {
-    "y": {
-      "field": "zeme",
-      "type": "nominal",
-      "sort": [
-        "Česko",
-        "Německo",
-        "Slovensko",
-        "Polsko",
-        "Průměr EU",
-        "Maďarsko",
-        "Rakousko"
-      ],
-      "axis": {
-        "title": null,
-        "domain": false,
-        "ticks": false,
-        "labelFontSize": 12,
-        "labelColor": {
-          "expr": "datum.value == 'Česko' ? '#de1743' : '#101432'"
-        },
-        "labelFontWeight": {
-          "expr": "datum.value == 'Česko' ? 700 : 400"
-        }
-      }
-    },
-    "x": {
-      "field": "pomer",
-      "type": "quantitative",
-      "scale": {
-        "domain": [
-          0,
-          100
-        ]
-      },
-      "axis": {
-        "title": null,
-        "grid": false,
-        "domain": false,
-        "ticks": false,
-        "values": [
-          0,
-          25,
-          50,
-          75,
-          100
-        ],
-        "labelExpr": "datum.value + ' %'"
-      }
-    },
     "color": {
-      "field": "skupina",
+      "field": "rada",
       "type": "nominal",
+      "legend": null,
       "scale": {
         "domain": [
-          "cz",
-          "eu",
-          "ost"
+          "ženy bez dětí",
+          "matky dítěte do 6 let"
         ],
         "range": [
-          "#de1743",
-          "#6267a3",
-          "#bcbcb0"
+          "#06677d",
+          "#f76800"
         ]
-      },
-      "legend": null
-    },
-    "tooltip": [
-      {
-        "field": "zeme",
-        "title": "Země"
-      },
-      {
-        "field": "matky",
-        "title": "Matky dítěte do 6 let zaměstnané"
-      },
-      {
-        "field": "bezdetne",
-        "title": "Ženy bez dětí zaměstnané"
-      },
-      {
-        "field": "pomer",
-        "title": "Poměr (%)",
-        "format": ".1f"
       }
-    ]
+    }
   },
   "layer": [
     {
+      "data": {
+        "values": [
+          {
+            "zeme": "Česko",
+            "matky": 51.5,
+            "bezdetne": 90.8,
+            "rozdil": 39.3,
+            "l_roz": "o 39 b."
+          },
+          {
+            "zeme": "Slovensko",
+            "matky": 70.3,
+            "bezdetne": 83.7,
+            "rozdil": 13.4,
+            "l_roz": "o 13 b."
+          },
+          {
+            "zeme": "Maďarsko",
+            "matky": 77.5,
+            "bezdetne": 87.8,
+            "rozdil": 10.3,
+            "l_roz": "o 10 b."
+          },
+          {
+            "zeme": "Polsko",
+            "matky": 73.9,
+            "bezdetne": 86.8,
+            "rozdil": 12.9,
+            "l_roz": "o 13 b."
+          },
+          {
+            "zeme": "Rakousko",
+            "matky": 74.9,
+            "bezdetne": 84.6,
+            "rozdil": 9.7,
+            "l_roz": "o 10 b."
+          },
+          {
+            "zeme": "Německo",
+            "matky": 69.8,
+            "bezdetne": 86.6,
+            "rozdil": 16.8,
+            "l_roz": "o 17 b."
+          },
+          {
+            "zeme": "Průměr EU",
+            "matky": 70.1,
+            "bezdetne": 81.2,
+            "rozdil": 11.1,
+            "l_roz": "o 11 b."
+          }
+        ]
+      },
       "mark": {
-        "type": "bar",
-        "cornerRadiusEnd": 3,
-        "height": {
-          "band": 0.72
+        "type": "rule",
+        "strokeWidth": 3
+      },
+      "encoding": {
+        "y": {
+          "field": "zeme",
+          "type": "nominal",
+          "sort": [
+            "Česko",
+            "Německo",
+            "Slovensko",
+            "Polsko",
+            "Průměr EU",
+            "Maďarsko",
+            "Rakousko"
+          ],
+          "axis": {
+            "title": null,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12.5,
+            "labelPadding": 8,
+            "labelLimit": 220,
+            "labelColor": {
+              "expr": "datum.value == 'Česko' ? '#de1743' : '#101432'"
+            },
+            "labelFontWeight": {
+              "expr": "datum.value == 'Česko' ? 700 : 400"
+            }
+          }
+        },
+        "color": {
+          "value": "#bcbcb0"
+        },
+        "x": {
+          "field": "matky",
+          "type": "quantitative",
+          "scale": {
+            "domainMin": 40,
+            "domainMax": {
+              "expr": "(width < 500 ? 109 : 100)"
+            },
+            "nice": false
+          },
+          "axis": {
+            "title": null,
+            "grid": true,
+            "gridColor": "#d4d4c8",
+            "domain": false,
+            "ticks": false,
+            "values": [
+              40,
+              60,
+              80,
+              100
+            ],
+            "labelExpr": "datum.value + ' %'"
+          }
+        },
+        "x2": {
+          "field": "bezdetne"
         }
       }
     },
     {
       "mark": {
-        "type": "text",
-        "align": "left",
-        "dx": 5,
-        "fontWeight": 700,
-        "fontSize": 11,
-        "color": "#101432"
+        "type": "circle",
+        "size": 150,
+        "opacity": 1
       },
       "encoding": {
-        "text": {
-          "field": "pomer",
-          "type": "quantitative",
-          "format": ".1f"
+        "y": {
+          "field": "zeme",
+          "type": "nominal",
+          "sort": [
+            "Česko",
+            "Německo",
+            "Slovensko",
+            "Polsko",
+            "Průměr EU",
+            "Maďarsko",
+            "Rakousko"
+          ],
+          "axis": {
+            "title": null,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12.5,
+            "labelPadding": 8,
+            "labelLimit": 220,
+            "labelColor": {
+              "expr": "datum.value == 'Česko' ? '#de1743' : '#101432'"
+            },
+            "labelFontWeight": {
+              "expr": "datum.value == 'Česko' ? 700 : 400"
+            }
+          }
+        },
+        "x": {
+          "field": "n",
+          "type": "quantitative"
         }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "zeme": "Česko",
+            "matky": 51.5,
+            "bezdetne": 90.8,
+            "rozdil": 39.3,
+            "l_roz": "o 39 b."
+          },
+          {
+            "zeme": "Slovensko",
+            "matky": 70.3,
+            "bezdetne": 83.7,
+            "rozdil": 13.4,
+            "l_roz": "o 13 b."
+          },
+          {
+            "zeme": "Maďarsko",
+            "matky": 77.5,
+            "bezdetne": 87.8,
+            "rozdil": 10.3,
+            "l_roz": "o 10 b."
+          },
+          {
+            "zeme": "Polsko",
+            "matky": 73.9,
+            "bezdetne": 86.8,
+            "rozdil": 12.9,
+            "l_roz": "o 13 b."
+          },
+          {
+            "zeme": "Rakousko",
+            "matky": 74.9,
+            "bezdetne": 84.6,
+            "rozdil": 9.7,
+            "l_roz": "o 10 b."
+          },
+          {
+            "zeme": "Německo",
+            "matky": 69.8,
+            "bezdetne": 86.6,
+            "rozdil": 16.8,
+            "l_roz": "o 17 b."
+          },
+          {
+            "zeme": "Průměr EU",
+            "matky": 70.1,
+            "bezdetne": 81.2,
+            "rozdil": 11.1,
+            "l_roz": "o 11 b."
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 11,
+        "fontSize": 12.5,
+        "fontWeight": 700
+      },
+      "encoding": {
+        "y": {
+          "field": "zeme",
+          "type": "nominal",
+          "sort": [
+            "Česko",
+            "Německo",
+            "Slovensko",
+            "Polsko",
+            "Průměr EU",
+            "Maďarsko",
+            "Rakousko"
+          ],
+          "axis": {
+            "title": null,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12.5,
+            "labelPadding": 8,
+            "labelLimit": 220,
+            "labelColor": {
+              "expr": "datum.value == 'Česko' ? '#de1743' : '#101432'"
+            },
+            "labelFontWeight": {
+              "expr": "datum.value == 'Česko' ? 700 : 400"
+            }
+          }
+        },
+        "x": {
+          "field": "bezdetne",
+          "type": "quantitative"
+        },
+        "color": {
+          "value": "#101432"
+        },
+        "text": {
+          "field": "l_roz"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "zeme": "Česko",
+            "ženy bez dětí": "90,8 %",
+            "matky dítěte do 6 let": "51,5 %",
+            "rozdíl": "39,3 p. b."
+          },
+          {
+            "zeme": "Slovensko",
+            "ženy bez dětí": "83,7 %",
+            "matky dítěte do 6 let": "70,3 %",
+            "rozdíl": "13,4 p. b."
+          },
+          {
+            "zeme": "Maďarsko",
+            "ženy bez dětí": "87,8 %",
+            "matky dítěte do 6 let": "77,5 %",
+            "rozdíl": "10,3 p. b."
+          },
+          {
+            "zeme": "Polsko",
+            "ženy bez dětí": "86,8 %",
+            "matky dítěte do 6 let": "73,9 %",
+            "rozdíl": "12,9 p. b."
+          },
+          {
+            "zeme": "Rakousko",
+            "ženy bez dětí": "84,6 %",
+            "matky dítěte do 6 let": "74,9 %",
+            "rozdíl": "9,7 p. b."
+          },
+          {
+            "zeme": "Německo",
+            "ženy bez dětí": "86,6 %",
+            "matky dítěte do 6 let": "69,8 %",
+            "rozdíl": "16,8 p. b."
+          },
+          {
+            "zeme": "Průměr EU",
+            "ženy bez dětí": "81,2 %",
+            "matky dítěte do 6 let": "70,1 %",
+            "rozdíl": "11,1 p. b."
+          }
+        ]
+      },
+      "params": [
+        {
+          "name": "hov",
+          "select": {
+            "type": "point",
+            "fields": [
+              "zeme"
+            ],
+            "on": "mouseover",
+            "clear": "mouseout"
+          }
+        }
+      ],
+      "mark": {
+        "type": "bar",
+        "cursor": "default"
+      },
+      "encoding": {
+        "y": {
+          "field": "zeme",
+          "type": "nominal",
+          "sort": [
+            "Česko",
+            "Německo",
+            "Slovensko",
+            "Polsko",
+            "Průměr EU",
+            "Maďarsko",
+            "Rakousko"
+          ]
+        },
+        "x": {
+          "datum": 40
+        },
+        "x2": {
+          "datum": {
+            "expr": "(width < 500 ? 109 : 100)"
+          }
+        },
+        "color": {
+          "value": "#101432"
+        },
+        "fillOpacity": {
+          "condition": {
+            "param": "hov",
+            "empty": false,
+            "value": 0.06
+          },
+          "value": 0
+        },
+        "tooltip": [
+          {
+            "field": "zeme",
+            "title": "Země"
+          },
+          {
+            "field": "ženy bez dětí",
+            "title": "ženy bez dětí"
+          },
+          {
+            "field": "matky dítěte do 6 let",
+            "title": "matky dítěte do 6 let"
+          },
+          {
+            "field": "rozdíl",
+            "title": "rozdíl"
+          }
+        ]
       }
     }
   ],
-  "_source": "[Eurostat, míra zaměstnanosti podle počtu a věku dětí (lfst_hheredch)](https://ec.europa.eu/eurostat/databrowser/view/lfst_hheredch/default/table?lang=en), 2025, ženy 25–49 let; výpočet DataTimes"
+  "_source": "[Eurostat, lfst_hheredch](https://ec.europa.eu/eurostat/databrowser/view/lfst_hheredch/default/table?lang=en); výpočet DataTimes",
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  }
 }
