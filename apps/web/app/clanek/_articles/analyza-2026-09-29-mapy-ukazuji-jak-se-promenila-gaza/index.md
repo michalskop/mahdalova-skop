@@ -18,7 +18,7 @@ Google Maps po více než roce aktualizovaly satelitní snímky velké části P
 
 Nové snímky zachycují Gazu několik měsíců po příměří, které vstoupilo v platnost 10. října 2025.
 
-<RelatedArticles preset="sidebar" slugs={["analyza-2026-08-10-izraelsko-palestinsky-konflikt", "kontext-2026-09-18-nemocnice-al-ahli-vizualni-investigace"]} position="right" heading="🔻🔻🔻" />
+<Video id="gaza-pred-a-po" />
 
 Stačí otevřít mapu a přiblížit. Někde zmizely celé bloky domů. Přes bývalou zástavbu i pole vedou nové široké prašné cesty. Na pobřeží, volných plochách i mezi troskami stojí rozsáhlé skupiny stanů.
 
@@ -47,6 +47,8 @@ Datum je vždy v rohu snímku. Rozdíly v barvách a stínech jsou způsobené j
 ## Škody, které ze satelitu nejsou vidět
 
 Satelitní snímky zachycují fyzickou proměnu území. Další rozměry škod vyčísluje [závěrečné hodnocení OSN, Evropské unie a Světové banky](https://news.un.org/en/story/2026/04/1167336) zveřejněné v dubnu 2026.
+
+<RelatedArticles preset="sidebar" slugs={["analyza-2026-08-10-izraelsko-palestinsky-konflikt", "kontext-2026-09-18-nemocnice-al-ahli-vizualni-investigace"]} position="right" heading="🔻🔻🔻" />
 
 Podle něj válka vyhnala z domovů **1,9 milionu lidí**, mnohé opakovaně. Zničeno nebo poškozeno je **371 888 bytových jednotek** a přes 60 procent obyvatel přišlo o domov. Víc než polovina nemocnic nefunguje. Téměř všechny školy jsou poškozené nebo zničené. Podle [šetření OSN z června 2026](https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_23_September_2026.pdf) žije **65 procent** domácností ve stanech nebo provizorních přístřešcích. Ve [1 591 táborech pro vysídlené](https://www.cccmcluster.org/resources/gaza-displacement-site-verification-assessment-baseline-findings-may-2026-humanitarian) žilo letos na jaře asi **1,7 milionu** z 2,1 milionu obyvatel Gazy.
 

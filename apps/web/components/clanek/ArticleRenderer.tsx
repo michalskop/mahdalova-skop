@@ -8,6 +8,7 @@ import { MdxClient } from '@repo/ui/components/MdxClient';
 import type { MDXComponents } from 'mdx/types';
 import { CodeBlock } from './MediaBox';
 import { InfoBox } from './InfoBox'; // Import the InfoBox component
+import VideoClanek from '@/components/video/VideoClanek'; // krátké video z lib/videa.ts
 import { Figure } from './Figure'; // Floated photo that bleeds out of the reading column
 import { AccreditationScale } from './AccreditationScale'; // One-off outlier-scale viz
 import TrueSizeGame from './TrueSizeGame/TrueSizeGame'; // "Skutečná velikost" map guessing game
@@ -236,6 +237,7 @@ export function ArticleRenderer({
   const components: MDXComponents = {
     InfoBox,  // Register InfoBox for info/data boxes (covers box, mediabox, infobox fences)
     Figure: (props: any) => <Figure slug={slug} {...props} />,
+    Video: VideoClanek,
     // Mid-article donate strip. Author places it manually in a text-heavy
     // paragraph, usually bleeding: <SupportBanner float="right" />. The
     // full-width end-of-article banner is added automatically below.
