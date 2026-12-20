@@ -1,0 +1,40 @@
+{
+  "katalog": {
+    "sha256": "cc13ac7ee6d49b729375822ab3a41500cc65812c4563957f2dc7921129e3e676",
+    "sluzeb_celkem": 9569,
+    "sluzeb_vhodnych_k_digitalizaci": 9316,
+    "vedeny_jako_digitalni_vsechny_vhodne_ukony": {
+      "pocet": 9188,
+      "procent": 98.6
+    },
+    "portal_u_vsech_vhodnych_ukonu": {
+      "pocet": 1138,
+      "procent": 12.2
+    },
+    "portal_aspon_u_jednoho_ukonu": {
+      "pocet": 2933,
+      "procent": 31.5
+    }
+  },
+  "prevzate_pomery": {
+    "nku_plne_online_procent": 18.2,
+    "dia_se_zverejnenym_formularem_procent": 81.0
+  },
+  "graf_DIGI_EGOV_ADOPTION_01_rok_2026": {
+    "CZ": {
+      "digitalni_dovednosti": 73.75,
+      "s_urady_pres_internet": 73.54
+    },
+    "EU27_2020": {
+      "digitalni_dovednosti": 62.26,
+      "s_urady_pres_internet": 57.58
+    }
+  },
+  "graf_DIGI_INOVACE_RANKING_02_rok_2025": {
+    "CZ": 1.85,
+    "EU27_2020": 2.23,
+    "DK": 3.12,
+    "FI": 3.32,
+    "SE": 3.52
+  }
+}

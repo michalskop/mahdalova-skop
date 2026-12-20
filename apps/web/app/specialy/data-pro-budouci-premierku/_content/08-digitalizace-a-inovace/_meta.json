@@ -16,10 +16,10 @@
   },
   "introChart": "DIGI_EGOV_ADOPTION_01",
   "intro": {
-    "title": "Sedm z deseti Čechů umí digitálně. Stát ne",
+    "title": "Češi to digitálně umějí, stát si posunul termín na rok 2027",
     "textBefore": "Když přijde řeč na digitalizaci státu, slyšíme dvě verze příběhu: že Češi na nové technologie nejsou připraveni, nebo že stát potřebuje jen víc peněz. Ani jedna verze nesedí s tím, co ukazují data.",
-    "textAfter": "Téměř sedm z deseti Čechů má nadprůměrné digitální dovednosti – víc než průměr EU. Problémem nejsou lidé, je to architektura: nové portály se stavějí nad starými databázemi bez sdílených standardů, a tak i přes desítky miliard korun investic zákonný cíl plné digitalizace k únoru 2025 nebyl naplněn. Lidi přesvědčovat netřeba – umějí to. Sjednotit se musí základ, na kterém stát staví: identita, registry a standardy, které si dnes každý portál řeší po svém.",
-    "textClosing": "Dánsko postavilo všechny digitální služby na jediné sdílené identitě, Singapur došel ke stejnému cíli centrální agenturou. Co je z obou modelů dosažitelné bez kopírování celého systému, rozebírá zbytek kapitoly."
+    "textAfter": "Základní digitální dovednosti má 74 % Čechů od 16 do 74 let, v EU je to 62 %. Na projekty digitalizace veřejné správy šlo v letech 2020–2024 přes 50 miliard korun. Začátkem roku 2025 ale bylo přes samoobslužné kanály dostupných 18 % vhodných služeb a zákonný termín se posunul z února 2025 na únor 2027. Podle Nejvyššího kontrolního úřadu stát často jen převádí složité postupy do elektronické podoby a systémy úřadů si špatně předávají údaje.",
+    "textClosing": "V Dánsku má aktivní jednotnou digitální identitu 97 % lidí starších 15 let, Singapur svěřil společné digitální nástroje jedné agentuře. Co z toho jde přenést do Česka, rozebírá zbytek kapitoly."
   },
   "tiles": [
     { "slug": "explainer-technologicky-dluh", "topic": "Explainer" },

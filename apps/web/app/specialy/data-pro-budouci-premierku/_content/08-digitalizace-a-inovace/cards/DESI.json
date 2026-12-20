@@ -1,11 +1,11 @@
 {
   "id": "DESI",
-  "number": "69",
+  "number": "74",
   "unit": "%",
   "perUnit": "",
-  "label": "Čechů má digitální talent",
-  "sublabel": "Čechů má digitální talent",
-  "context": "Česko má výrazně vyšší digitální dovednosti než průměr EU (56 %). Problémem digitalizace není negramotnost lidí, ale špatná architektura a uživatelská přívětivost státních systémů.",
-  "source": "Digital Decade 2025",
+  "label": "Čechů má aspoň základní digitální dovednosti",
+  "sublabel": "Čechů má aspoň základní digitální dovednosti",
+  "context": "V EU je to 62 %. Údaj Eurostatu za rok 2026 pro lidi od 16 do 74 let. S úřady jednal v posledním roce přes internet také 74 % lidí, v EU 58 %.",
+  "source": "Eurostat 2026",
   "accent": "#de1743"
 }
