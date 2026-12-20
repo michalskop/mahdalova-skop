@@ -1,72 +1,446 @@
 {
- "_source": "EDGAR Database 2025 / Fakta o klimatu",
+ "_source": "[EDGAR 2026, Společné výzkumné středisko EK](https://edgar.jrc.ec.europa.eu/report_2026)",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Měřítko věcí: Roční emise ČR vs. roční nárůst Číny",
- "width": 450,
- "height": 200,
+ "width": "container",
  "autosize": {
-  "type": "pad",
-  "resize": true
+  "type": "fit-x",
+  "contains": "padding"
  },
- "background": "#fdfbf7",
+ "height": 240,
+ "title": {
+  "text": "Od roku 2023 je Čína v emisích na hlavu nad Českem",
+  "subtitle": "Emise skleníkových plynů na obyvatele, tuny CO₂ekv, 1990–2025",
+  "anchor": "start"
+ },
  "data": {
   "values": [
    {
-    "cat": "Celoroční emise ČR (2024)",
-    "val": 90,
-    "color": "#de1743"
+    "rok": 1990,
+    "zeme": "Česko",
+    "t": 19.31
    },
    {
-    "cat": "Roční NÁRŮST emisí Číny (2023)",
-    "val": 600,
-    "color": "#272a59"
+    "rok": 1991,
+    "zeme": "Česko",
+    "t": 17.41
+   },
+   {
+    "rok": 1992,
+    "zeme": "Česko",
+    "t": 16.65
+   },
+   {
+    "rok": 1993,
+    "zeme": "Česko",
+    "t": 16.01
+   },
+   {
+    "rok": 1994,
+    "zeme": "Česko",
+    "t": 15.26
+   },
+   {
+    "rok": 1995,
+    "zeme": "Česko",
+    "t": 15.16
+   },
+   {
+    "rok": 1996,
+    "zeme": "Česko",
+    "t": 15.67
+   },
+   {
+    "rok": 1997,
+    "zeme": "Česko",
+    "t": 15.34
+   },
+   {
+    "rok": 1998,
+    "zeme": "Česko",
+    "t": 14.74
+   },
+   {
+    "rok": 1999,
+    "zeme": "Česko",
+    "t": 13.98
+   },
+   {
+    "rok": 2000,
+    "zeme": "Česko",
+    "t": 15.38
+   },
+   {
+    "rok": 2001,
+    "zeme": "Česko",
+    "t": 15.41
+   },
+   {
+    "rok": 2002,
+    "zeme": "Česko",
+    "t": 14.88
+   },
+   {
+    "rok": 2003,
+    "zeme": "Česko",
+    "t": 15.19
+   },
+   {
+    "rok": 2004,
+    "zeme": "Česko",
+    "t": 15.27
+   },
+   {
+    "rok": 2005,
+    "zeme": "Česko",
+    "t": 14.93
+   },
+   {
+    "rok": 2006,
+    "zeme": "Česko",
+    "t": 15.05
+   },
+   {
+    "rok": 2007,
+    "zeme": "Česko",
+    "t": 15.14
+   },
+   {
+    "rok": 2008,
+    "zeme": "Česko",
+    "t": 14.43
+   },
+   {
+    "rok": 2009,
+    "zeme": "Česko",
+    "t": 13.67
+   },
+   {
+    "rok": 2010,
+    "zeme": "Česko",
+    "t": 13.78
+   },
+   {
+    "rok": 2011,
+    "zeme": "Česko",
+    "t": 13.5
+   },
+   {
+    "rok": 2012,
+    "zeme": "Česko",
+    "t": 13.06
+   },
+   {
+    "rok": 2013,
+    "zeme": "Česko",
+    "t": 12.63
+   },
+   {
+    "rok": 2014,
+    "zeme": "Česko",
+    "t": 12.44
+   },
+   {
+    "rok": 2015,
+    "zeme": "Česko",
+    "t": 12.59
+   },
+   {
+    "rok": 2016,
+    "zeme": "Česko",
+    "t": 12.68
+   },
+   {
+    "rok": 2017,
+    "zeme": "Česko",
+    "t": 12.75
+   },
+   {
+    "rok": 2018,
+    "zeme": "Česko",
+    "t": 12.58
+   },
+   {
+    "rok": 2019,
+    "zeme": "Česko",
+    "t": 12.04
+   },
+   {
+    "rok": 2020,
+    "zeme": "Česko",
+    "t": 11.09
+   },
+   {
+    "rok": 2021,
+    "zeme": "Česko",
+    "t": 11.58
+   },
+   {
+    "rok": 2022,
+    "zeme": "Česko",
+    "t": 11.4
+   },
+   {
+    "rok": 2023,
+    "zeme": "Česko",
+    "t": 10.17
+   },
+   {
+    "rok": 2024,
+    "zeme": "Česko",
+    "t": 9.59
+   },
+   {
+    "rok": 2025,
+    "zeme": "Česko",
+    "t": 9.68
+   },
+   {
+    "rok": 1990,
+    "zeme": "Čína",
+    "t": 3.15
+   },
+   {
+    "rok": 1991,
+    "zeme": "Čína",
+    "t": 3.22
+   },
+   {
+    "rok": 1992,
+    "zeme": "Čína",
+    "t": 3.28
+   },
+   {
+    "rok": 1993,
+    "zeme": "Čína",
+    "t": 3.41
+   },
+   {
+    "rok": 1994,
+    "zeme": "Čína",
+    "t": 3.53
+   },
+   {
+    "rok": 1995,
+    "zeme": "Čína",
+    "t": 3.83
+   },
+   {
+    "rok": 1996,
+    "zeme": "Čína",
+    "t": 3.8
+   },
+   {
+    "rok": 1997,
+    "zeme": "Čína",
+    "t": 3.79
+   },
+   {
+    "rok": 1998,
+    "zeme": "Čína",
+    "t": 3.85
+   },
+   {
+    "rok": 1999,
+    "zeme": "Čína",
+    "t": 3.79
+   },
+   {
+    "rok": 2000,
+    "zeme": "Čína",
+    "t": 3.93
+   },
+   {
+    "rok": 2001,
+    "zeme": "Čína",
+    "t": 4.06
+   },
+   {
+    "rok": 2002,
+    "zeme": "Čína",
+    "t": 4.29
+   },
+   {
+    "rok": 2003,
+    "zeme": "Čína",
+    "t": 4.8
+   },
+   {
+    "rok": 2004,
+    "zeme": "Čína",
+    "t": 5.41
+   },
+   {
+    "rok": 2005,
+    "zeme": "Čína",
+    "t": 6.01
+   },
+   {
+    "rok": 2006,
+    "zeme": "Čína",
+    "t": 6.56
+   },
+   {
+    "rok": 2007,
+    "zeme": "Čína",
+    "t": 6.98
+   },
+   {
+    "rok": 2008,
+    "zeme": "Čína",
+    "t": 7.12
+   },
+   {
+    "rok": 2009,
+    "zeme": "Čína",
+    "t": 7.55
+   },
+   {
+    "rok": 2010,
+    "zeme": "Čína",
+    "t": 8.15
+   },
+   {
+    "rok": 2011,
+    "zeme": "Čína",
+    "t": 8.83
+   },
+   {
+    "rok": 2012,
+    "zeme": "Čína",
+    "t": 9.03
+   },
+   {
+    "rok": 2013,
+    "zeme": "Čína",
+    "t": 9.38
+   },
+   {
+    "rok": 2014,
+    "zeme": "Čína",
+    "t": 9.44
+   },
+   {
+    "rok": 2015,
+    "zeme": "Čína",
+    "t": 9.35
+   },
+   {
+    "rok": 2016,
+    "zeme": "Čína",
+    "t": 9.33
+   },
+   {
+    "rok": 2017,
+    "zeme": "Čína",
+    "t": 9.49
+   },
+   {
+    "rok": 2018,
+    "zeme": "Čína",
+    "t": 9.88
+   },
+   {
+    "rok": 2019,
+    "zeme": "Čína",
+    "t": 10.1
+   },
+   {
+    "rok": 2020,
+    "zeme": "Čína",
+    "t": 10.2
+   },
+   {
+    "rok": 2021,
+    "zeme": "Čína",
+    "t": 10.65
+   },
+   {
+    "rok": 2022,
+    "zeme": "Čína",
+    "t": 10.66
+   },
+   {
+    "rok": 2023,
+    "zeme": "Čína",
+    "t": 11.04
+   },
+   {
+    "rok": 2024,
+    "zeme": "Čína",
+    "t": 11.11
+   },
+   {
+    "rok": 2025,
+    "zeme": "Čína",
+    "t": 11.11
    }
   ]
  },
  "mark": {
-  "type": "bar",
-  "tooltip": true,
-  "cornerRadiusEnd": 4
+  "type": "line",
+  "strokeWidth": 3
  },
  "encoding": {
-  "y": {
-   "field": "cat",
-   "type": "nominal",
-   "title": null,
-   "sort": "x"
-  },
   "x": {
-   "field": "val",
+   "field": "rok",
    "type": "quantitative",
-   "title": "Miliony tun CO2 (Mt)"
+   "title": null,
+   "scale": {
+    "domain": [
+     1990,
+     2025
+    ]
+   },
+   "axis": {
+    "format": "d"
+   }
+  },
+  "y": {
+   "field": "t",
+   "type": "quantitative",
+   "title": "t CO₂ekv na obyvatele"
   },
   "color": {
-   "field": "color",
+   "field": "zeme",
    "type": "nominal",
-   "scale": null
-  }
+   "title": null,
+   "scale": {
+    "domain": [
+     "Česko",
+     "Čína"
+    ],
+    "range": [
+     "#de1743",
+     "#272a59"
+    ]
+   },
+   "legend": {
+    "orient": "top"
+   }
+  },
+  "tooltip": [
+   {
+    "field": "zeme",
+    "title": "Země"
+   },
+   {
+    "field": "rok",
+    "title": "Rok"
+   },
+   {
+    "field": "t",
+    "title": "t CO₂ekv"
+   }
+  ]
  },
  "config": {
   "view": {
    "stroke": "transparent"
   },
-  "title": {
-   "font": "Roboto Slab",
-   "fontWeight": "bold",
-   "fontSize": 13,
-   "anchor": "start",
-   "color": "#272a59",
-   "subtitleFont": "Work Sans",
-   "subtitleFontSize": 10,
-   "subtitleColor": "#6267a3"
-  },
   "axis": {
-   "titleColor": "#6267a3"
-  },
-  "legend": {}
- },
- "title": {
-  "text": "Čína přidá za jediný rok víc emisí, než Česko vypustí za šest let",
-  "subtitle": "Miliony tun CO₂eq: celoroční emise ČR (2024) vs. meziroční nárůst emisí Číny (2023)"
+   "domain": false,
+   "ticks": false,
+   "gridColor": "#e8e8dc"
+  }
  }
 }

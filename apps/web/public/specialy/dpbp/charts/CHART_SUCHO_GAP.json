@@ -1,108 +1,343 @@
 {
- "_source": "ČHMÚ, Intersucho, Fakta o klimatu (1961–2024)",
+ "_source": "[ČHMÚ, územní průměry za ČR](https://opendata.chmi.cz/meteorology/products/regional_averages/)",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Nůžky sucha: Stabilní srážky vs. rostoucí výpar (1961-2024)",
- "width": 450,
- "height": 300,
- "padding": {
-  "top": 20,
-  "left": 10,
-  "right": 10,
-  "bottom": 40
- },
+ "width": "container",
  "autosize": {
-  "type": "pad",
-  "resize": true
+  "type": "fit-x",
+  "contains": "padding"
  },
- "background": "#fdfbf7",
+ "height": 260,
  "title": {
-  "text": "Nůžky sucha: Česko vysychá horkem",
-  "subtitle": "Stabilní srážkové úhrny vs. rostoucí výpar (mm / rok)",
-  "font": "Roboto Slab",
-  "fontSize": 13,
-  "fontWeight": "bold",
-  "anchor": "start",
-  "color": "#272a59",
-  "subtitleFont": "Work Sans",
-  "subtitleFontSize": 10,
-  "subtitleColor": "#6267a3",
-  "offset": 10
- },
- "data": {
-  "values": [
-   {
-    "year": 1961,
-    "type": "Srážky (normál)",
-    "val": 670
-   },
-   {
-    "year": 2024,
-    "type": "Srážky (normál)",
-    "val": 670
-   },
-   {
-    "year": 1961,
-    "type": "Evapotranspirace (výpar)",
-    "val": 450
-   },
-   {
-    "year": 2024,
-    "type": "Evapotranspirace (výpar)",
-    "val": 580
-   }
-  ]
+  "text": "Srážky se dlouhodobě skoro nemění, rok od roku ale hodně kolísají",
+  "subtitle": "Roční úhrn srážek v Česku v mm; čárkovaně průměr 1961–1990 (664 mm), v letech 1991–2020 to bylo 680 mm",
+  "anchor": "start"
  },
  "layer": [
   {
+   "data": {
+    "values": [
+     {
+      "rok": 1961,
+      "mm": 652.0
+     },
+     {
+      "rok": 1962,
+      "mm": 618.0
+     },
+     {
+      "rok": 1963,
+      "mm": 587.0
+     },
+     {
+      "rok": 1964,
+      "mm": 644.0
+     },
+     {
+      "rok": 1965,
+      "mm": 807.0
+     },
+     {
+      "rok": 1966,
+      "mm": 833.0
+     },
+     {
+      "rok": 1967,
+      "mm": 699.0
+     },
+     {
+      "rok": 1968,
+      "mm": 673.0
+     },
+     {
+      "rok": 1969,
+      "mm": 567.0
+     },
+     {
+      "rok": 1970,
+      "mm": 739.0
+     },
+     {
+      "rok": 1971,
+      "mm": 579.0
+     },
+     {
+      "rok": 1972,
+      "mm": 578.0
+     },
+     {
+      "rok": 1973,
+      "mm": 542.0
+     },
+     {
+      "rok": 1974,
+      "mm": 770.0
+     },
+     {
+      "rok": 1975,
+      "mm": 620.0
+     },
+     {
+      "rok": 1976,
+      "mm": 598.0
+     },
+     {
+      "rok": 1977,
+      "mm": 781.0
+     },
+     {
+      "rok": 1978,
+      "mm": 621.0
+     },
+     {
+      "rok": 1979,
+      "mm": 731.0
+     },
+     {
+      "rok": 1980,
+      "mm": 694.0
+     },
+     {
+      "rok": 1981,
+      "mm": 824.0
+     },
+     {
+      "rok": 1982,
+      "mm": 539.0
+     },
+     {
+      "rok": 1983,
+      "mm": 586.0
+     },
+     {
+      "rok": 1984,
+      "mm": 625.0
+     },
+     {
+      "rok": 1985,
+      "mm": 690.0
+     },
+     {
+      "rok": 1986,
+      "mm": 712.0
+     },
+     {
+      "rok": 1987,
+      "mm": 749.0
+     },
+     {
+      "rok": 1988,
+      "mm": 697.0
+     },
+     {
+      "rok": 1989,
+      "mm": 573.0
+     },
+     {
+      "rok": 1990,
+      "mm": 582.0
+     },
+     {
+      "rok": 1991,
+      "mm": 586.0
+     },
+     {
+      "rok": 1992,
+      "mm": 601.0
+     },
+     {
+      "rok": 1993,
+      "mm": 667.0
+     },
+     {
+      "rok": 1994,
+      "mm": 656.0
+     },
+     {
+      "rok": 1995,
+      "mm": 777.0
+     },
+     {
+      "rok": 1996,
+      "mm": 697.0
+     },
+     {
+      "rok": 1997,
+      "mm": 714.0
+     },
+     {
+      "rok": 1998,
+      "mm": 706.0
+     },
+     {
+      "rok": 1999,
+      "mm": 618.0
+     },
+     {
+      "rok": 2000,
+      "mm": 684.0
+     },
+     {
+      "rok": 2001,
+      "mm": 803.0
+     },
+     {
+      "rok": 2002,
+      "mm": 855.0
+     },
+     {
+      "rok": 2003,
+      "mm": 504.0
+     },
+     {
+      "rok": 2004,
+      "mm": 666.0
+     },
+     {
+      "rok": 2005,
+      "mm": 720.0
+     },
+     {
+      "rok": 2006,
+      "mm": 703.0
+     },
+     {
+      "rok": 2007,
+      "mm": 741.0
+     },
+     {
+      "rok": 2008,
+      "mm": 619.0
+     },
+     {
+      "rok": 2009,
+      "mm": 744.0
+     },
+     {
+      "rok": 2010,
+      "mm": 867.0
+     },
+     {
+      "rok": 2011,
+      "mm": 627.0
+     },
+     {
+      "rok": 2012,
+      "mm": 689.0
+     },
+     {
+      "rok": 2013,
+      "mm": 727.0
+     },
+     {
+      "rok": 2014,
+      "mm": 657.0
+     },
+     {
+      "rok": 2015,
+      "mm": 532.0
+     },
+     {
+      "rok": 2016,
+      "mm": 637.0
+     },
+     {
+      "rok": 2017,
+      "mm": 683.0
+     },
+     {
+      "rok": 2018,
+      "mm": 522.0
+     },
+     {
+      "rok": 2019,
+      "mm": 634.0
+     },
+     {
+      "rok": 2020,
+      "mm": 766.0
+     },
+     {
+      "rok": 2021,
+      "mm": 683.0
+     },
+     {
+      "rok": 2022,
+      "mm": 634.0
+     },
+     {
+      "rok": 2023,
+      "mm": 732.0
+     },
+     {
+      "rok": 2024,
+      "mm": 776.0
+     },
+     {
+      "rok": 2025,
+      "mm": 571.0
+     }
+    ]
+   },
    "mark": {
-    "type": "line",
-    "strokeWidth": 4,
-    "point": {
-     "size": 60,
-     "fill": "white",
-     "strokeWidth": 2
-    }
+    "type": "bar",
+    "color": "#6267a3"
    },
    "encoding": {
     "x": {
-     "field": "year",
+     "field": "rok",
      "type": "ordinal",
      "title": null,
      "axis": {
-      "labelAngle": 0,
-      "ticks": false,
-      "domain": false
+      "values": [
+       1961,
+       1970,
+       1980,
+       1990,
+       2000,
+       2010,
+       2025
+      ],
+      "labelAngle": 0
      }
     },
     "y": {
-     "field": "val",
+     "field": "mm",
      "type": "quantitative",
-     "title": "Srážky / Výpar (mm)",
-     "axis": {
-      "gridColor": "#e8e8dc",
-      "domain": false
-     }
+     "title": "mm za rok"
     },
-    "color": {
-     "field": "type",
-     "type": "nominal",
-     "scale": {
-      "domain": [
-       "Srážky (normál)",
-       "Evapotranspirace (výpar)"
-      ],
-      "range": [
-       "#272a59",
-       "#de1743"
-      ]
+    "tooltip": [
+     {
+      "field": "rok",
+      "title": "Rok"
      },
-     "legend": {
-      "title": null,
-      "orient": "bottom",
-      "offset": 10,
-      "symbolType": "square",
-      "padding": 10
+     {
+      "field": "mm",
+      "title": "Srážky (mm)"
      }
+    ]
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "m": 664
+     }
+    ]
+   },
+   "mark": {
+    "type": "rule",
+    "strokeDash": [
+     6,
+     4
+    ],
+    "color": "#de1743",
+    "strokeWidth": 2
+   },
+   "encoding": {
+    "y": {
+     "field": "m",
+     "type": "quantitative"
     }
    }
   }
@@ -111,19 +346,10 @@
   "view": {
    "stroke": "transparent"
   },
-  "title": {
-   "font": "Roboto Slab",
-   "fontWeight": "bold",
-   "fontSize": 13,
-   "anchor": "start",
-   "color": "#272a59",
-   "subtitleFont": "Work Sans",
-   "subtitleFontSize": 10,
-   "subtitleColor": "#6267a3"
-  },
   "axis": {
-   "titleColor": "#6267a3"
-  },
-  "legend": {}
+   "domain": false,
+   "ticks": false,
+   "gridColor": "#e8e8dc"
+  }
  }
 }

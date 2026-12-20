@@ -1,11 +1,11 @@
 {
   "id": "SKODY",
-  "number": "800",
-  "unit": "mld.",
+  "number": "544",
+  "unit": "",
   "perUnit": "",
-  "label": "Roční ztráta produktivity",
-  "sublabel": "Roční ztráta produktivity",
-  "context": "Pokud neupravíme budovy na horko, přijde česká ekonomika do r. 2060 o 15 % HDP ročně. Každá 1 Kč do adaptace dnes ušetří 3,60 Kč zítra.",
-  "source": "Studie Šance pro budovy / Nature 2024",
+  "label": "Úmrtí spojená s horkem, 2024",
+  "sublabel": "Úmrtí spojená s horkem, 2024",
+  "context": "Modelový odhad za léto 2024 v Česku. Za rok 2023 vyšlo 388 úmrtí. Na silnicích v roce 2024 zemřelo 438 lidí.",
+  "source": "Nature Medicine, ISGlobal a RECETOX MU",
   "accent": "#de1743"
 }

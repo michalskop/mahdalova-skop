@@ -1,224 +1,343 @@
 {
- "_source": "[ČHMÚ / Fakta o klimatu – průměrná roční teplota v ČR](https://faktaoklimatu.cz/infografiky/teplota-cr), vizuální koncept 'Climate Stripes' (1975–2024)",
+ "_source": "[ČHMÚ, územní průměry za ČR](https://opendata.chmi.cz/meteorology/products/regional_averages/), vlastní výpočet odchylek",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "50 REPUBLIK: Oteplování ČR v posledních 50 letech",
- "width": 450,
- "height": 200,
- "padding": {
-  "top": 20,
-  "left": 10,
-  "right": 10,
-  "bottom": 10
- },
+ "width": "container",
  "autosize": {
-  "type": "pad",
-  "resize": true
+  "type": "fit-x",
+  "contains": "padding"
  },
+ "height": 200,
  "title": {
-  "text": "Chladnější rok, než býval normál, zažilo Česko naposledy v roce 1996",
-  "subtitle": "Odchylka průměrné roční teploty v ČR od normálu 1961–1990 (°C)"
+  "text": "Pod dlouhodobým průměrem byl v Česku naposledy rok 2010",
+  "subtitle": "Odchylka roční teploty od průměru let 1961–1990 (7,3 °C), 1961–2025",
+  "anchor": "start"
  },
  "data": {
   "values": [
    {
-    "year": 1975,
-    "anom": -0.2
+    "rok": 1961,
+    "odchylka": 0.59,
+    "teplota": 7.9
    },
    {
-    "year": 1976,
-    "anom": -0.1
+    "rok": 1962,
+    "odchylka": -1.01,
+    "teplota": 6.3
    },
    {
-    "year": 1977,
-    "anom": -0.4
+    "rok": 1963,
+    "odchylka": -0.81,
+    "teplota": 6.5
    },
    {
-    "year": 1978,
-    "anom": -0.6
+    "rok": 1964,
+    "odchylka": -0.41,
+    "teplota": 6.9
    },
    {
-    "year": 1979,
-    "anom": -0.9
+    "rok": 1965,
+    "odchylka": -0.91,
+    "teplota": 6.4
    },
    {
-    "year": 1980,
-    "anom": -1.1
+    "rok": 1966,
+    "odchylka": 0.59,
+    "teplota": 7.9
    },
    {
-    "year": 1981,
-    "anom": -0.3
+    "rok": 1967,
+    "odchylka": 0.69,
+    "teplota": 8.0
    },
    {
-    "year": 1982,
-    "anom": 0.2
+    "rok": 1968,
+    "odchylka": -0.01,
+    "teplota": 7.3
    },
    {
-    "year": 1983,
-    "anom": 0.4
+    "rok": 1969,
+    "odchylka": -0.41,
+    "teplota": 6.9
    },
    {
-    "year": 1984,
-    "anom": -0.5
+    "rok": 1970,
+    "odchylka": -0.41,
+    "teplota": 6.9
    },
    {
-    "year": 1985,
-    "anom": -0.8
+    "rok": 1971,
+    "odchylka": 0.19,
+    "teplota": 7.5
    },
    {
-    "year": 1986,
-    "anom": -0.2
+    "rok": 1972,
+    "odchylka": -0.11,
+    "teplota": 7.2
    },
    {
-    "year": 1987,
-    "anom": -0.6
+    "rok": 1973,
+    "odchylka": -0.11,
+    "teplota": 7.2
    },
    {
-    "year": 1988,
-    "anom": 0.3
+    "rok": 1974,
+    "odchylka": 0.59,
+    "teplota": 7.9
    },
    {
-    "year": 1989,
-    "anom": 0.7
+    "rok": 1975,
+    "odchylka": 0.69,
+    "teplota": 8.0
    },
    {
-    "year": 1990,
-    "anom": 0.6
+    "rok": 1976,
+    "odchylka": -0.01,
+    "teplota": 7.3
    },
    {
-    "year": 1991,
-    "anom": -0.1
+    "rok": 1977,
+    "odchylka": 0.29,
+    "teplota": 7.6
    },
    {
-    "year": 1992,
-    "anom": 0.8
+    "rok": 1978,
+    "odchylka": -0.51,
+    "teplota": 6.8
    },
    {
-    "year": 1993,
-    "anom": 0.2
+    "rok": 1979,
+    "odchylka": -0.11,
+    "teplota": 7.2
    },
    {
-    "year": 1994,
-    "anom": 1.1
+    "rok": 1980,
+    "odchylka": -1.01,
+    "teplota": 6.3
    },
    {
-    "year": 1995,
-    "anom": 0.4
+    "rok": 1981,
+    "odchylka": 0.09,
+    "teplota": 7.4
    },
    {
-    "year": 1996,
-    "anom": -0.7
+    "rok": 1982,
+    "odchylka": 0.49,
+    "teplota": 7.8
    },
    {
-    "year": 1997,
-    "anom": 0.3
+    "rok": 1983,
+    "odchylka": 0.89,
+    "teplota": 8.2
    },
    {
-    "year": 1998,
-    "anom": 0.5
+    "rok": 1984,
+    "odchylka": -0.31,
+    "teplota": 7.0
    },
    {
-    "year": 1999,
-    "anom": 0.9
+    "rok": 1985,
+    "odchylka": -0.81,
+    "teplota": 6.5
    },
    {
-    "year": 2000,
-    "anom": 1.4
+    "rok": 1986,
+    "odchylka": -0.11,
+    "teplota": 7.2
    },
    {
-    "year": 2001,
-    "anom": 0.6
+    "rok": 1987,
+    "odchylka": -0.71,
+    "teplota": 6.6
    },
    {
-    "year": 2002,
-    "anom": 1.2
+    "rok": 1988,
+    "odchylka": 0.59,
+    "teplota": 7.9
    },
    {
-    "year": 2003,
-    "anom": 1.0
+    "rok": 1989,
+    "odchylka": 1.09,
+    "teplota": 8.4
    },
    {
-    "year": 2004,
-    "anom": 0.5
+    "rok": 1990,
+    "odchylka": 1.09,
+    "teplota": 8.4
    },
    {
-    "year": 2005,
-    "anom": 0.4
+    "rok": 1991,
+    "odchylka": -0.11,
+    "teplota": 7.2
    },
    {
-    "year": 2006,
-    "anom": 0.9
+    "rok": 1992,
+    "odchylka": 1.29,
+    "teplota": 8.6
    },
    {
-    "year": 2007,
-    "anom": 1.6
+    "rok": 1993,
+    "odchylka": 0.29,
+    "teplota": 7.6
    },
    {
-    "year": 2008,
-    "anom": 1.3
+    "rok": 1994,
+    "odchylka": 1.59,
+    "teplota": 8.9
    },
    {
-    "year": 2009,
-    "anom": 1.0
+    "rok": 1995,
+    "odchylka": 0.59,
+    "teplota": 7.9
    },
    {
-    "year": 2010,
-    "anom": 0.1
+    "rok": 1996,
+    "odchylka": -1.01,
+    "teplota": 6.3
    },
    {
-    "year": 2011,
-    "anom": 1.1
+    "rok": 1997,
+    "odchylka": 0.29,
+    "teplota": 7.6
    },
    {
-    "year": 2012,
-    "anom": 0.9
+    "rok": 1998,
+    "odchylka": 0.89,
+    "teplota": 8.2
    },
    {
-    "year": 2013,
-    "anom": 0.8
+    "rok": 1999,
+    "odchylka": 1.09,
+    "teplota": 8.4
    },
    {
-    "year": 2014,
-    "anom": 1.9
+    "rok": 2000,
+    "odchylka": 1.79,
+    "teplota": 9.1
    },
    {
-    "year": 2015,
-    "anom": 2.1
+    "rok": 2001,
+    "odchylka": 0.49,
+    "teplota": 7.8
    },
    {
-    "year": 2016,
-    "anom": 1.5
+    "rok": 2002,
+    "odchylka": 1.39,
+    "teplota": 8.7
    },
    {
-    "year": 2017,
-    "anom": 1.4
+    "rok": 2003,
+    "odchylka": 0.89,
+    "teplota": 8.2
    },
    {
-    "year": 2018,
-    "anom": 2.4
+    "rok": 2004,
+    "odchylka": 0.49,
+    "teplota": 7.8
    },
    {
-    "year": 2019,
-    "anom": 2.3
+    "rok": 2005,
+    "odchylka": 0.39,
+    "teplota": 7.7
    },
    {
-    "year": 2020,
-    "anom": 1.7
+    "rok": 2006,
+    "odchylka": 0.89,
+    "teplota": 8.2
    },
    {
-    "year": 2021,
-    "anom": 0.8
+    "rok": 2007,
+    "odchylka": 1.79,
+    "teplota": 9.1
    },
    {
-    "year": 2022,
-    "anom": 1.9
+    "rok": 2008,
+    "odchylka": 1.59,
+    "teplota": 8.9
    },
    {
-    "year": 2023,
-    "anom": 2.5
+    "rok": 2009,
+    "odchylka": 1.09,
+    "teplota": 8.4
    },
    {
-    "year": 2024,
-    "anom": 2.7
+    "rok": 2010,
+    "odchylka": -0.11,
+    "teplota": 7.2
+   },
+   {
+    "rok": 2011,
+    "odchylka": 1.19,
+    "teplota": 8.5
+   },
+   {
+    "rok": 2012,
+    "odchylka": 0.99,
+    "teplota": 8.3
+   },
+   {
+    "rok": 2013,
+    "odchylka": 0.59,
+    "teplota": 7.9
+   },
+   {
+    "rok": 2014,
+    "odchylka": 2.09,
+    "teplota": 9.4
+   },
+   {
+    "rok": 2015,
+    "odchylka": 2.09,
+    "teplota": 9.4
+   },
+   {
+    "rok": 2016,
+    "odchylka": 1.39,
+    "teplota": 8.7
+   },
+   {
+    "rok": 2017,
+    "odchylka": 1.29,
+    "teplota": 8.6
+   },
+   {
+    "rok": 2018,
+    "odchylka": 2.29,
+    "teplota": 9.6
+   },
+   {
+    "rok": 2019,
+    "odchylka": 2.19,
+    "teplota": 9.5
+   },
+   {
+    "rok": 2020,
+    "odchylka": 1.79,
+    "teplota": 9.1
+   },
+   {
+    "rok": 2021,
+    "odchylka": 0.69,
+    "teplota": 8.0
+   },
+   {
+    "rok": 2022,
+    "odchylka": 1.89,
+    "teplota": 9.2
+   },
+   {
+    "rok": 2023,
+    "odchylka": 2.39,
+    "teplota": 9.7
+   },
+   {
+    "rok": 2024,
+    "odchylka": 2.99,
+    "teplota": 10.3
+   },
+   {
+    "rok": 2025,
+    "odchylka": 1.49,
+    "teplota": 8.8
    }
   ]
  },
@@ -227,54 +346,67 @@
  },
  "encoding": {
   "x": {
-   "field": "year",
+   "field": "rok",
    "type": "ordinal",
    "title": null,
    "axis": {
     "values": [
-     1975,
-     1985,
-     1995,
-     2005,
-     2015,
-     2024
+     1961,
+     1970,
+     1980,
+     1990,
+     2000,
+     2010,
+     2025
     ],
-    "ticks": false,
-    "domain": false,
     "labelAngle": 0
    }
   },
   "color": {
-   "field": "anom",
+   "field": "odchylka",
    "type": "quantitative",
    "scale": {
     "domain": [
      -1.5,
      0,
-     2.7
+     3
     ],
     "range": [
-     "#08306b",
-     "#f7f7f7",
-     "#67000d"
+     "#272a59",
+     "#f7f7f2",
+     "#de1743"
     ]
    },
    "legend": {
-    "title": "odchylka (°C)",
+    "title": "°C",
     "orient": "top",
-    "direction": "horizontal",
-    "gradientLength": 220,
-    "gradientThickness": 10
+    "direction": "horizontal"
    }
   },
   "tooltip": [
-   {"field": "year", "title": "Rok"},
-   {"field": "anom", "title": "Odchylka od normálu (°C)", "format": "+.1f"}
+   {
+    "field": "rok",
+    "title": "Rok"
+   },
+   {
+    "field": "teplota",
+    "title": "Průměrná teplota (°C)"
+   },
+   {
+    "field": "odchylka",
+    "title": "Odchylka (°C)",
+    "format": "+.1f"
+   }
   ]
  },
  "config": {
   "view": {
    "stroke": "transparent"
+  },
+  "axis": {
+   "domain": false,
+   "ticks": false,
+   "gridColor": "#e8e8dc"
   }
  }
 }

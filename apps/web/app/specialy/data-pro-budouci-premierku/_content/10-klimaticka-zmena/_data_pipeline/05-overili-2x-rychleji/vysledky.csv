@@ -1,0 +1,33 @@
+test,sada,hodnota,pomer_cesko_ku_sade
+trend 1961-2025 (°C za 10 let),cz_chmi,0.363,
+trend 1961-2025 (°C za 10 let),svet_hadcrut5,0.191,1.9
+trend 1961-2025 (°C za 10 let),svet_noaa,0.179,2.03
+trend 1961-2025 (°C za 10 let),svet_era5,0.19,1.91
+trend 1961-2025 (°C za 10 let),pevnina_crutem5,0.257,1.41
+trend 1961-2025 (°C za 10 let),pevnina_noaa,0.294,1.24
+trend 1991-2025 (°C za 10 let),cz_chmi,0.488,
+trend 1991-2025 (°C za 10 let),svet_hadcrut5,0.243,2.01
+trend 1991-2025 (°C za 10 let),svet_noaa,0.238,2.05
+trend 1991-2025 (°C za 10 let),svet_era5,0.259,1.88
+trend 1991-2025 (°C za 10 let),pevnina_crutem5,0.342,1.43
+trend 1991-2025 (°C za 10 let),pevnina_noaa,0.4,1.22
+průměr 2016-2025 minus 1961-1990 (°C),cz_chmi,1.837,
+průměr 2016-2025 minus 1961-1990 (°C),svet_hadcrut5,0.931,1.97
+průměr 2016-2025 minus 1961-1990 (°C),svet_noaa,0.892,2.06
+průměr 2016-2025 minus 1961-1990 (°C),svet_era5,0.958,1.92
+průměr 2016-2025 minus 1961-1990 (°C),pevnina_crutem5,1.277,1.44
+průměr 2016-2025 minus 1961-1990 (°C),pevnina_noaa,1.468,1.25
+trend 1961-2024 (°C za 10 let),cz_chmi,0.368,
+trend 1961-2024 (°C za 10 let),svet_hadcrut5,0.187,1.97
+trend 1961-2024 (°C za 10 let),svet_noaa,0.177,2.08
+trend 1961-2024 (°C za 10 let),svet_era5,0.188,1.96
+trend 1961-2024 (°C za 10 let),svet_berkeley,0.192,1.92
+trend 1961-2024 (°C za 10 let),pevnina_crutem5,0.251,1.47
+trend 1961-2024 (°C za 10 let),pevnina_noaa,0.291,1.26
+trend 1961-2024 (°C za 10 let),pevnina_berkeley,0.264,1.39
+"průměr 2006-2015 minus 1850-1900 (°C), jen Berkeley",cz_berkeley,1.791,
+"průměr 2006-2015 minus 1850-1900 (°C), jen Berkeley",svet_berkeley,1.026,1.75
+"průměr 2006-2015 minus 1850-1900 (°C), jen Berkeley",pevnina_berkeley,1.455,1.23
+"průměr 2006-2015 minus 1961-1990 (°C), jen Berkeley",cz_berkeley,1.24,
+"průměr 2006-2015 minus 1961-1990 (°C), jen Berkeley",svet_berkeley,0.61,2.03
+"průměr 2006-2015 minus 1961-1990 (°C), jen Berkeley",pevnina_berkeley,0.877,1.41
