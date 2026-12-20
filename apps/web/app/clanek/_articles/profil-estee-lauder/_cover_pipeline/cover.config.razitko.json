@@ -1,0 +1,95 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-estee-lauder/images/cover-homepage.jpg",
+      "otisk": "77084a1f7c0d1f41",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-estee-lauder/_cover_pipeline/cover.config.cjs": "0681ba8dfe4b6ff4"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "štítek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje",
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-estee-lauder/images/cover-og.jpg",
+      "otisk": "2d0103e054e970a4",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-estee-lauder/_cover_pipeline/cover.config.cjs": "0681ba8dfe4b6ff4"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-estee-lauder/images/cover-square.jpg",
+      "otisk": "b876b30570a20014",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-estee-lauder/_cover_pipeline/cover.config.cjs": "0681ba8dfe4b6ff4"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-estee-lauder/images/cover-instagram.jpg",
+      "otisk": "2d35c276be77c5fa",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-estee-lauder/_cover_pipeline/cover.config.cjs": "0681ba8dfe4b6ff4"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-estee-lauder/images/cover-web.png",
+      "otisk": "6758c3d8e38595df",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-estee-lauder/_cover_pipeline/cover.config.cjs": "0681ba8dfe4b6ff4"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-estee-lauder/images/cover-story.jpg",
+      "otisk": "7bde6387a1c902e2",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-estee-lauder/_cover_pipeline/cover.config.cjs": "0681ba8dfe4b6ff4"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-estee-lauder/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-20T05:33:32.163Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-estee-lauder/index.md",
+  "titulekClanku": "Tvrdila, že je z Vídně, a vyrostla nad železářstvím v Queensu. Z kuchyňského krému udělala impérium",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Estée Lauder",
+    "podtitulek": "Tvrdila, že je z Vídně, a vyrostla nad železářstvím v Queensu. Z kuchyňského krému udělala impérium"
+  }
+}

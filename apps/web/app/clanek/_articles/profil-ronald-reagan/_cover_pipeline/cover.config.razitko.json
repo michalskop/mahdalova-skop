@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ronald-reagan/images/cover-homepage.jpg",
+      "otisk": "fd5fce1c8977a59b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ronald-reagan/_cover_pipeline/cover.config.cjs": "631ce30d7be894a8"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ronald-reagan/images/cover-og.jpg",
+      "otisk": "d1ef9209c2e9c032",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ronald-reagan/_cover_pipeline/cover.config.cjs": "631ce30d7be894a8"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ronald-reagan/images/cover-square.jpg",
+      "otisk": "7bbeda89c8ef2232",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ronald-reagan/_cover_pipeline/cover.config.cjs": "631ce30d7be894a8"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ronald-reagan/images/cover-instagram.jpg",
+      "otisk": "f765177edc7ecb3d",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ronald-reagan/_cover_pipeline/cover.config.cjs": "631ce30d7be894a8"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ronald-reagan/images/cover-web.png",
+      "otisk": "3be9f1db95aff7bc",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ronald-reagan/_cover_pipeline/cover.config.cjs": "631ce30d7be894a8"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ronald-reagan/images/cover-story.jpg",
+      "otisk": "a8f126ac27abd9f3",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ronald-reagan/_cover_pipeline/cover.config.cjs": "631ce30d7be894a8"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-ronald-reagan/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-20T05:38:38.331Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-ronald-reagan/index.md",
+  "titulekClanku": "Američanům sliboval, že je zbaví přebujelé vlády. Dluh té vlády za něj narostl skoro trojnásobně",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Ronald Reagan",
+    "podtitulek": "Američanům sliboval, že je zbaví přebujelé vlády. Dluh té vlády za něj narostl skoro trojnásobně"
+  }
+}

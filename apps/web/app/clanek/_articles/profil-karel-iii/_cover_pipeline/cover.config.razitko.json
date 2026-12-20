@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-karel-iii/images/cover-homepage.jpg",
+      "otisk": "9a40385c98c99cc0",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-karel-iii/_cover_pipeline/cover.config.cjs": "a041300e4cee429f"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-karel-iii/images/cover-og.jpg",
+      "otisk": "f1b74a4691efbc89",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-karel-iii/_cover_pipeline/cover.config.cjs": "a041300e4cee429f"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-karel-iii/images/cover-square.jpg",
+      "otisk": "1492b8252e0e4c0c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-karel-iii/_cover_pipeline/cover.config.cjs": "a041300e4cee429f"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-karel-iii/images/cover-instagram.jpg",
+      "otisk": "d9a7ab730e0aaf1e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-karel-iii/_cover_pipeline/cover.config.cjs": "a041300e4cee429f"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-karel-iii/images/cover-web.png",
+      "otisk": "c864516996db9d4a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-karel-iii/_cover_pipeline/cover.config.cjs": "a041300e4cee429f"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-karel-iii/images/cover-story.jpg",
+      "otisk": "08c6ef341852afde",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-karel-iii/_cover_pipeline/cover.config.cjs": "a041300e4cee429f"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-karel-iii/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-20T05:36:03.383Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-karel-iii/index.md",
+  "titulekClanku": "Na trůn čekal do třiasedmdesáti a krátil si to dopisy ministrům. Jako král pak musel vyhodit vlastního bratra",
+  "texty": {
+    "stitek": "Profil • Velká Británie",
+    "nadtitulek": "",
+    "titulek": "Karel III.",
+    "podtitulek": "Na trůn čekal do třiasedmdesáti a krátil si to dopisy ministrům. Jako král pak musel vyhodit vlastního bratra"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-madonna/images/cover-homepage.jpg",
+      "otisk": "117905852afba8f3",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-madonna/_cover_pipeline/cover.config.cjs": "a4101830fbdab01a"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-madonna/images/cover-og.jpg",
+      "otisk": "983302ac5b508e03",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-madonna/_cover_pipeline/cover.config.cjs": "a4101830fbdab01a"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-madonna/images/cover-square.jpg",
+      "otisk": "a286917d84b31f79",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-madonna/_cover_pipeline/cover.config.cjs": "a4101830fbdab01a"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-madonna/images/cover-instagram.jpg",
+      "otisk": "17e636ec5a937c63",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-madonna/_cover_pipeline/cover.config.cjs": "a4101830fbdab01a"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-madonna/images/cover-web.png",
+      "otisk": "1deb279d76134e4a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-madonna/_cover_pipeline/cover.config.cjs": "a4101830fbdab01a"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-madonna/images/cover-story.jpg",
+      "otisk": "18ee696e5caca9d9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-madonna/_cover_pipeline/cover.config.cjs": "a4101830fbdab01a"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-madonna/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-20T05:36:54.242Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-madonna/index.md",
+  "titulekClanku": "Nikdo jí neřekl, že máma umírá. Od té doby chce mít všechno ve vlastních rukou",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Madonna",
+    "podtitulek": "Nikdo jí neřekl, že máma umírá. Od té doby chce mít všechno ve vlastních rukou"
+  }
+}

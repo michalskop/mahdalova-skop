@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jeffrey-epstein/images/cover-homepage.jpg",
+      "otisk": "7fc14e7929be3eb8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jeffrey-epstein/_cover_pipeline/cover.config.cjs": "038fb0b17e0eb6e6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jeffrey-epstein/images/cover-og.jpg",
+      "otisk": "12d6f393167a45f1",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jeffrey-epstein/_cover_pipeline/cover.config.cjs": "038fb0b17e0eb6e6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jeffrey-epstein/images/cover-square.jpg",
+      "otisk": "840dbb9a1498e9be",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jeffrey-epstein/_cover_pipeline/cover.config.cjs": "038fb0b17e0eb6e6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jeffrey-epstein/images/cover-instagram.jpg",
+      "otisk": "4628b6313f0e6eba",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jeffrey-epstein/_cover_pipeline/cover.config.cjs": "038fb0b17e0eb6e6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jeffrey-epstein/images/cover-web.png",
+      "otisk": "cd06f97c68d88630",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jeffrey-epstein/_cover_pipeline/cover.config.cjs": "038fb0b17e0eb6e6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-jeffrey-epstein/images/cover-story.jpg",
+      "otisk": "fb5f3569b2ec07ae",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-jeffrey-epstein/_cover_pipeline/cover.config.cjs": "038fb0b17e0eb6e6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-jeffrey-epstein/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-20T05:35:19.612Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-jeffrey-epstein/index.md",
+  "titulekClanku": "Policie o něm věděla od roku 2005. Před federální soud ho dostala až po čtrnácti letech",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Jeffrey Epstein",
+    "podtitulek": "Policie o něm věděla od roku 2005. Před federální soud ho dostala až po čtrnácti letech"
+  }
+}
