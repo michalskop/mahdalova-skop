@@ -4,7 +4,7 @@ import type { Article } from '@/components/common/getArticles';
 import { fixCzechTypography } from '@/lib/remark-czech-typography';
 import NewsletterBox from './NewsletterBox';
 import LicovaniSloupcu from './LicovaniSloupcu';
-import DoplneniDalsich from './DoplneniDalsich';
+import SkryteTitulky from './SkryteTitulky';
 import CoverNahled from './CoverNahled';
 import MetaRadek from '@/components/frontpage/art/MetaRadek';
 import KampanPodpora from './KampanPodpora';
@@ -14,9 +14,6 @@ import s from './vox.module.css';
 // bez nadpisu. Hlavní článek, dva menší vedle, béžový sloupec s dalšími texty
 // a řada tří karet. Každá karta: obrázek → titulek → téma, autor/ka, doba čtení → perex.
 // Na coverech žádné štítky.
-
-// v Dalších článcích vždy 6 titulků; další (až 4) doplní DoplneniDalsich, když je sloupec vedle delší
-const ZAKLAD_DALSICH = 6;
 
 const href = (a: Article) => a.href || `/clanek/${a.slug}`;
 
@@ -95,7 +92,7 @@ export default function TopVox({ articles, topics, newsletterUrl }: { articles: 
   const rest = rozlozit([lead, ...rest0], [1, 2, 3]).slice(1);
   const mid = rest.slice(0, 2);
   const row = rest.slice(2, 5);
-  const side = rest.slice(5); // prvních ZAKLAD_DALSICH vždy, zbytek jen když se vejde (DoplneniDalsich)
+  const side = rest.slice(5); // a supply of headlines; CSS shows only those that fit (.sideList)
 
   return (
     <section className={s.block} aria-label="Nejnovější články">
@@ -105,7 +102,7 @@ export default function TopVox({ articles, topics, newsletterUrl }: { articles: 
         </nav>
       ) : null}
 
-      <div className={s.grid} data-vox-grid="">
+      <div className={s.grid}>
         {/* všechny karty stejně (Kateřina 10. 12. 2026): obrázek → titulek → štítek tématu,
             autor/ka (odkaz) a doba čtení → perex; perex různě dlouhý podle velikosti karty,
             aby sloupce dole lícovaly (hlavní nejdelší, menší kratší) */}
@@ -117,20 +114,21 @@ export default function TopVox({ articles, topics, newsletterUrl }: { articles: 
         </div>
 
         {row.length ? (
-          <div className={s.row} data-vox-row="">
+          <div className={s.row}>
             {row.map((a) => <Karta key={a.slug} a={a} className={s.item} />)}
           </div>
         ) : null}
 
         {side.length ? (
           <aside className={s.side}>
-            <div className={s.sideBox} data-dalsi-box="">
+            <div className={s.sideBox}>
               {/* nadpis = tlačítko na kompletní archiv (stránka Výběr = vše, co jsme kdy publikovali) */}
               <div className={s.sideHead}>
                 <Link href="/vyber" className={s.sideLabel}><span className={s.sideMark} aria-hidden="true" />Další články</Link>
               </div>
-              {side.map((a, i) => (
-                <div key={a.slug} className={`${s.sideItem} ${s.item}`} data-polozka="" hidden={i >= ZAKLAD_DALSICH} data-navic={i >= ZAKLAD_DALSICH ? '' : undefined}>
+              <div className={s.sideList}>
+              {side.map((a) => (
+                <div key={a.slug} className={`${s.sideItem} ${s.item}`} data-polozka="">
                   {/* nejdřív titulek, pod ním štítek, autoři a datum (Kateřina 11. 12. 2026);
                       délka čtení jen v širokém boxu (tablet) */}
                   <Title a={a} />
@@ -140,7 +138,8 @@ export default function TopVox({ articles, topics, newsletterUrl }: { articles: 
                   </div>
                 </div>
               ))}
-              <DoplneniDalsich />
+              <SkryteTitulky />
+              </div>
             </div>
             {newsletterUrl ? (
               // newsletter a pod ním zakotvená výzva k podpoře (na tabletu vedle Dalších článků)

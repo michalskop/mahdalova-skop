@@ -14,8 +14,9 @@ All shared components live in `packages/ui/src/`. Both apps consume them via `@r
 
 Fonts are set globally via `ThemeProvider` in each app (`theme.fontFamily` = body,
 `theme.headings.fontFamily` = headings). The webfonts are declared once in
-`apps/web/app/fonts.ts` (`next/font/google`, subsets `latin` + `latin-ext` for
-Czech diacritics). **Do not set `fontFamily` on individual components** – it
+`packages/ui/src/fonts` (self-hosted files, shared by all apps, re-exported from each
+`app/fonts.ts`). **Never use `next/font/google`**: Google occasionally returns a URL Next.js
+cannot parse and the whole build and deploy fails (December 2026, see the README there). **Do not set `fontFamily` on individual components** – it
 inherits automatically. On `apps/web`, body copy is serif and every Mantine
 `Title` (all heading levels) is sans-serif.
 
@@ -1263,10 +1264,13 @@ const projection = geoNaturalEarth1()
 
 - **Tlačítko v banneru podpory** (Kateřina 12. 12. 2026): obrysové `.cta` má podklad v barvě karty (`var(--bg)`) a
   `z-index: 2`, ne průhledný – ve formátu se slunečnicí leží přes tečky a nápis by se ztratil, dokud na něj nenajede myš.
-- **Blok Výběr nahoře** (Kateřina 11. 12. 2026): Další články končí zhruba na úrovni hlavního článku a dvojice vedle
-  (linka nad řadou tří karet) – `DoplneniDalsich` na desktopu ukáže jen tolik titulků (min. 3), aby box přesáhl linku
-  nejvýš o 24 px. Pod nimi newsletter a natrvalo Slunečnice (`KampanPodpora`, už nečeká na zavření okna); obojí končí
-  zhruba se spodní trojicí, až pak Speciály. Přesné lícování s linkou není nutné.
+- **Blok Výběr nahoře** (Kateřina 19. 12. 2026, verze „Sloupek na míru“): **boční sloupek nikdy neurčuje výšku bloku.**
+  Na desktopu má `.side` `contain: size`, výšku dávají jen články vlevo. Newsletter a Slunečnice mají svou výšku,
+  Další články vyplní zbytek a titulek, který se nevejde celý, se neukáže (`.sideList`: `flex-flow: column wrap`
+  + `overflow: clip`). Tablet (768–991 px): sloupek jde pod články, titulky vedle newsletteru a Slunečnice.
+  Mobil: 5 titulků pod články. Nadpis je vsazený do linky jako u Speciálů.
+  Poučení: dřívější skript `DoplneniDalsich` měřil od linky nad trojicí karet, jenže tu sloupek sám odsouval,
+  takže přidával další titulky a vznikaly velké mezery. Výšku sloupků neřešit měřením v JS, když to zvládne CSS.
 - **Obrázky karet**: web bere `homepageImage` (cover-web bez titulku, s logem), sítě `ogImage` – nikdy naopak.
 - **Nadpisy rubrik** (`.verzalky` v `apps/web/components/frontpage/art/art.module.css`): text, tenký rámeček
   i vodorovná linka v barvě rubriky (`--rubrika`; u Speciálů linka přes `--rubrika-linka`), bez kostičky;
