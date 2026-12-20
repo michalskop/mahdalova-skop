@@ -1,33 +1,42 @@
 {
- "_source": "CSIS Epic Fury; Reuters k PAC-3 MSE kontraktu 2025; War on the Rocks k nákladům střel; Pozn.: Poměry jsou orientační intervaly, ceny střel a dronů nejsou vždy zcela metodicky srovnatelné.",
+ "_source": "Defense News 20. 7. 2026 (PAC-3 asi 4 mil. USD, Šáhed asi 35 tis. USD); TWZ 19. 2. 2024 podle rozpočtu US Navy (SM-2 asi 2 mil., SM-6 asi 4 mil. USD); Al Jazeera 9. 3. 2026 (zachytávací drony 1-2 tis. USD). Jde o zaokrouhlené ceny za kus, ne o celkové náklady zásahu.",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Poměr ceny obranné střely k ceně sestřelovaného dronu",
+ "description": "Přibližná cena jednoho kusu: obranné střely, dron Šáhed a zachytávací dron",
  "title": {
-  "text": "Sestřelit dron je až 200× dražší než dron samotný",
-  "subtitle": "Odhadovaný poměr ceny obranné střely k ceně cíle (2025)"
+  "text": "Střela Patriot stojí asi stokrát víc než dron Šáhed",
+  "subtitle": "Přibližná cena za kus v tisících dolarů (2024–2026)"
  },
- "height": 170,
+ "height": 200,
  "data": {
   "values": [
    {
-    "duel": "Húsíjský dron × střela SM-2/SM-6",
-    "ratio": 200,
-    "label": "až 200×",
-    "poradi": 1,
-    "zvyraznit": "ano"
-   },
-   {
-    "duel": "Dron Shahed × střela Patriot PAC-3",
-    "ratio": 130,
-    "label": "50× až 130×",
-    "poradi": 2,
+    "vec": "Střela Patriot PAC-3",
+    "cena": 4000,
+    "label": "asi 4 mil. $",
     "zvyraznit": "ne"
    },
    {
-    "duel": "FPV dron × střela RBS-70 NG",
-    "ratio": 75,
-    "label": "cca 75×",
-    "poradi": 3,
+    "vec": "Střela SM-6",
+    "cena": 4000,
+    "label": "asi 4 mil. $",
+    "zvyraznit": "ne"
+   },
+   {
+    "vec": "Střela SM-2",
+    "cena": 2000,
+    "label": "asi 2 mil. $",
+    "zvyraznit": "ne"
+   },
+   {
+    "vec": "Dron Šáhed (cíl)",
+    "cena": 35,
+    "label": "asi 35 tis. $",
+    "zvyraznit": "ano"
+   },
+   {
+    "vec": "Zachytávací dron",
+    "cena": 1.5,
+    "label": "1–2 tis. $",
     "zvyraznit": "ne"
    }
   ]
@@ -37,16 +46,18 @@
    "mark": {
     "type": "bar",
     "cornerRadiusEnd": 2,
-    "height": 30
+    "height": 24
    },
    "encoding": {
     "y": {
-     "field": "duel",
+     "field": "vec",
      "type": "nominal",
      "sort": [
-      "Húsíjský dron × střela SM-2/SM-6",
-      "Dron Shahed × střela Patriot PAC-3",
-      "FPV dron × střela RBS-70 NG"
+      "Střela Patriot PAC-3",
+      "Střela SM-6",
+      "Střela SM-2",
+      "Dron Šáhed (cíl)",
+      "Zachytávací dron"
      ],
      "title": null,
      "axis": {
@@ -57,9 +68,9 @@
      }
     },
     "x": {
-     "field": "ratio",
+     "field": "cena",
      "type": "quantitative",
-     "title": "kolikrát dražší je obrana",
+     "title": null,
      "axis": {
       "grid": true,
       "gridColor": "#e8e8dc",
@@ -67,19 +78,22 @@
       "ticks": false,
       "values": [
        0,
-       50,
-       100
+       1000,
+       2000,
+       3000,
+       4000
       ],
       "titleAngle": 0,
       "titleAnchor": "end",
       "titleAlign": "right",
       "titlePadding": -14,
-      "titleFontWeight": "bold"
+      "titleFontWeight": "bold",
+      "labelExpr": "replace(format(datum.value, ','), ',', ' ')"
      },
      "scale": {
       "domain": [
        0,
-       265
+       5200
       ]
      }
     },
@@ -100,12 +114,12 @@
     },
     "tooltip": [
      {
-      "field": "duel",
-      "title": "Souboj"
+      "field": "vec",
+      "title": "Položka"
      },
      {
       "field": "label",
-      "title": "Poměr cen"
+      "title": "Cena za kus"
      }
     ]
    }
@@ -120,21 +134,23 @@
    },
    "encoding": {
     "y": {
-     "field": "duel",
+     "field": "vec",
      "type": "nominal",
      "sort": [
-      "Húsíjský dron × střela SM-2/SM-6",
-      "Dron Shahed × střela Patriot PAC-3",
-      "FPV dron × střela RBS-70 NG"
+      "Střela Patriot PAC-3",
+      "Střela SM-6",
+      "Střela SM-2",
+      "Dron Šáhed (cíl)",
+      "Zachytávací dron"
      ]
     },
     "x": {
-     "field": "ratio",
+     "field": "cena",
      "type": "quantitative",
      "scale": {
       "domain": [
        0,
-       265
+       5200
       ]
      }
     },

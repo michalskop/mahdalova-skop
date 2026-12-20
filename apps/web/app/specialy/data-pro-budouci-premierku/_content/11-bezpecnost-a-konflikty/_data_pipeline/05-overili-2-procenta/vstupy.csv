@@ -1,0 +1,10 @@
+rok,polozka,hodnota,jednotka,zdroj
+2024,nato_zakladni_obranne_vydaje,159946,mil. Kc bezne ceny,NATO Defence Investment (2014-2026) tab. 1
+2025,nato_zakladni_obranne_vydaje,158870,mil. Kc bezne ceny (odhad),NATO Defence Investment (2014-2026) tab. 1
+2026,nato_zakladni_obranne_vydaje,179760,mil. Kc bezne ceny (odhad),NATO Defence Investment (2014-2026) tab. 1
+2024,nato_podil_hdp,1.99,% realneho HDP,NATO tamtez tab. 3
+2025,nato_podil_hdp,1.86,% realneho HDP (odhad),NATO tamtez tab. 3
+2026,nato_podil_hdp,2.01,% realneho HDP (odhad),NATO tamtez tab. 3
+2024,hdp_nominalni,8069326,mil. Kc,Eurostat nama_10_gdp (stav 18. 12. 2026)
+2025,hdp_nominalni,8573124,mil. Kc,Eurostat nama_10_gdp (stav 18. 12. 2026)
+2026,zakonne_vydaje_rozpocet,184700,mil. Kc (schvaleny rozpocet),MF Statni rozpocet 2026 v kostce

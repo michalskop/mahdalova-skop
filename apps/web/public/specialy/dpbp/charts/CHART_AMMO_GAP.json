@@ -1,7 +1,7 @@
 {
- "_source": "NATO Support and Procurement Agency (2024), analýza výroby dělostřelecké munice",
+ "_source": "A. Kubilius (říjen 2024): kapacita EU 2022 asi 300 tis. granátů ročně; Interfax-Ukraine 26. 2. 2026: A. Kubilius, víc než 2 mil. ročně; estonská zahraniční rozvědka, výroční zpráva 2026: Rusko 2025 asi 3,4 mil. granátů pro houfnice (122-203 mm). Pozor: u EU jde o udávanou kapacitu (u roku 2022 o výrobní možnosti), u Ruska o odhad výroby.",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Munice 155mm: Výrobní kapacity Západu vs. spotřeba na frontě",
+ "description": "Dělostřelecké granáty: udávaná kapacita EU a odhad ruské výroby",
  "width": 450,
  "height": 200,
  "padding": {
@@ -16,59 +16,30 @@
  },
  "background": "#fdfbf7",
  "title": {
-  "text": "Ukrajina spotřebuje víc munice, než Západ stíhá vyrábět",
-  "subtitle": "Měsíční objem dělostřeleckých granátů ráže 155 mm (kusy, 2024)"
+  "text": "Unie výrobu granátů zrychlila, Rusko jich dělá víc",
+  "subtitle": "Miliony kusů ročně. U EU udávaná kapacita, u Ruska odhad výroby pro houfnice"
  },
  "data": {
   "values": [
    {
-    "cat": "Spotřeba Ukrajiny (Potřeba)",
-    "val": 200000,
-    "color": "#de1743"
+    "cat": "EU: kapacita 2022",
+    "val": 0.3,
+    "label": "0,3 mil.",
+    "color": "#6267a3"
    },
    {
-    "cat": "Výroba EU celkem (2024)",
-    "val": 80000,
+    "cat": "EU: kapacita 2026",
+    "val": 2.0,
+    "label": "přes 2 mil.",
     "color": "#272a59"
    },
    {
-    "cat": "Výroba USA (2024)",
-    "val": 36000,
-    "color": "#6267a3"
+    "cat": "Rusko: výroba 2025",
+    "val": 3.4,
+    "label": "asi 3,4 mil.",
+    "color": "#de1743"
    }
   ]
- },
- "mark": {
-  "type": "bar",
-  "tooltip": true,
-  "cornerRadiusEnd": 4,
-  "size": 30
- },
- "encoding": {
-  "y": {
-   "field": "cat",
-   "type": "nominal",
-   "title": null,
-   "sort": "-x",
-   "axis": {
-    "ticks": false,
-    "domain": false
-   }
-  },
-  "x": {
-   "field": "val",
-   "type": "quantitative",
-   "title": "Počet kusů za měsíc",
-   "axis": {
-    "gridColor": "#e8e8dc",
-    "domain": false
-   }
-  },
-  "color": {
-   "field": "color",
-   "type": "nominal",
-   "scale": null
-  }
  },
  "config": {
   "view": {
@@ -88,5 +59,92 @@
    "titleColor": "#6267a3"
   },
   "legend": {}
- }
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 4,
+    "size": 30
+   },
+   "encoding": {
+    "y": {
+     "field": "cat",
+     "type": "nominal",
+     "title": null,
+     "sort": [
+      "EU: kapacita 2022",
+      "EU: kapacita 2026",
+      "Rusko: výroba 2025"
+     ],
+     "axis": {
+      "ticks": false,
+      "domain": false
+     }
+    },
+    "x": {
+     "field": "val",
+     "type": "quantitative",
+     "title": "miliony kusů ročně",
+     "axis": {
+      "gridColor": "#e8e8dc",
+      "domain": false
+     },
+     "scale": {
+      "domain": [
+       0,
+       4.2
+      ]
+     }
+    },
+    "color": {
+     "field": "color",
+     "type": "nominal",
+     "scale": null
+    },
+    "tooltip": [
+     {
+      "field": "cat",
+      "title": "Kdo a kdy"
+     },
+     {
+      "field": "label",
+      "title": "Granátů ročně"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 6,
+    "fontWeight": "bold",
+    "fontSize": 12
+   },
+   "encoding": {
+    "y": {
+     "field": "cat",
+     "type": "nominal",
+     "sort": [
+      "EU: kapacita 2022",
+      "EU: kapacita 2026",
+      "Rusko: výroba 2025"
+     ]
+    },
+    "x": {
+     "field": "val",
+     "type": "quantitative"
+    },
+    "text": {
+     "field": "label"
+    },
+    "color": {
+     "field": "color",
+     "type": "nominal",
+     "scale": null
+    }
+   }
+  }
+ ]
 }
