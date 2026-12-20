@@ -9,6 +9,7 @@ import type { Metadata } from 'next';
 // import { MatomoAnalytics } from '@/components/common/MatomoAnalytics';
 // import { Suspense } from 'react';
 import { robotoCondensed, robotoSlab } from './fonts';
+import FontPreload from '@repo/ui/fonts/FontPreload';
 import { EntityGraphJsonLd } from '@/components/seo/EntityGraphJsonLd';
 
 const SITE_NAME = 'DataTimes';
@@ -74,6 +75,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <FontPreload />
         <link
           rel="alternate"
           type="application/rss+xml"

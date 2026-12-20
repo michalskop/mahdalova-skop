@@ -266,6 +266,7 @@ export async function getArticleBySlug(directorySlug: string) {
   // Use the directory name as the slug
   return {
     slug: directorySlug,
+    filter: (data.filter ?? undefined) as string | string[] | undefined, // section chip in the article header
     mdxSource,
     scrollyContent,
     htmlContent,

@@ -20,6 +20,13 @@ cannot parse and the whole build and deploy fails (December 2026, see the README
 inherits automatically. On `apps/web`, body copy is serif and every Mantine
 `Title` (all heading levels) is sans-serif.
 
+### DataTimes.org shares the look of DataTimes.cz
+
+`apps/datatimes-org` has English copies of the homepage and article header: `TopVox` → `frontpage/top/TopStories`,
+`SectionArt` → `frontpage/section/Section`, `ListaDne` → `frontpage/DayLine`, `SlunecniceKarta` → `frontpage/top/SunflowerCard`,
+`ArticleHeroArt` → `article/ArticleHero`. Change the look in both. With fewer than six non-election stories the top block
+drops the row of three and the beige column is topped up with election headlines, so a small archive leaves no holes.
+
 ### Czech typography (`apps/web`)
 
 Article text is run through `remarkCzechTypography` (a remark plugin, wired in

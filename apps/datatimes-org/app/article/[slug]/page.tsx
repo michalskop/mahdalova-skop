@@ -4,6 +4,8 @@ import { getArticleBySlug } from '@/lib/articles';
 import fs from 'fs';
 import path from 'path';
 import { ArticleRenderer } from '@/components/article/ArticleRenderer';
+import ArticleHero from '@/components/article/ArticleHero';
+import { readingMinutes } from '@/lib/readingTime';
 import { TagList } from '@/components/common/TagList';
 import { notFound } from 'next/navigation';
 import { Box } from '@mantine/core';
@@ -105,7 +107,9 @@ export default async function ArticlePage({ params }: PageProps) {
           authorKeys={getAuthorKeys(article.author)}
         />
         <div data-pagefind-body>
-          <ArticleRenderer {...article} slug={params.slug} shareUrl={articleUrl} />
+          <ArticleHero title={article.title} filter={article.filter ?? undefined} tags={article.tags} />
+          <ArticleRenderer {...article} slug={params.slug} shareUrl={articleUrl}
+            hideTitle readingMinutes={readingMinutes(article.content)} leadBig />
         </div>
         <Box my="lg">
           <TagList tags={article.tags} />

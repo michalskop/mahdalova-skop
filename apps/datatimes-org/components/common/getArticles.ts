@@ -1,6 +1,7 @@
 // components/common/getArticles.ts
 import fs from 'fs';
 import path from 'path';
+import { readingMinutes } from '@/lib/readingTime';
 import matter from 'gray-matter';
 import {
   getArticles as _getArticles,
@@ -63,7 +64,15 @@ export function withLeadText<T extends Article>(article: T): T & { leadText?: st
     len += text.length;
     if (len >= LEAD_TEXT_MAX_CHARS) break;
   }
-  return parts.length ? { ...article, leadText: parts.join(' ') } : article;
+  return parts.length ? { ...article, leadText: parts.join('\n\n') } : article;
+}
+
+/** Adds the estimated reading time shown on homepage cards. */
+export function withReadingTime<T extends Article>(article: T): T {
+  if (article.readingTime) return article;
+  const file = path.join(ARTICLES_DIR, article.slug, 'index.md');
+  if (!fs.existsSync(file)) return article;
+  return { ...article, readingTime: readingMinutes(matter(fs.readFileSync(file, 'utf8')).content) };
 }
 
 /** Public URL prefix of article pages on datatimes.org. */

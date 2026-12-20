@@ -524,6 +524,7 @@ export function ArticleRenderer({
             date={date}
             shareUrl={shareUrl ?? ''}
             shareTitle={title ?? ''}
+            readingMinutes={readingMinutes}
           />
         ) : date ? (
           <>

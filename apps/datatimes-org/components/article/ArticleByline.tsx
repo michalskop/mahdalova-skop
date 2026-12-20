@@ -60,9 +60,10 @@ interface ArticleBylineProps {
   shareTitle: string;
   translator?: string;
   audio?: boolean;
+  readingMinutes?: number;
 }
 
-export default function ArticleByline({ author, date, shareUrl, shareTitle, translator, audio = false }: ArticleBylineProps) {
+export default function ArticleByline({ author, date, shareUrl, shareTitle, translator, audio = false, readingMinutes }: ArticleBylineProps) {
   const authors = splitAuthors(author);
   return (
     <>
@@ -87,7 +88,7 @@ export default function ArticleByline({ author, date, shareUrl, shareTitle, tran
                 </span>
               ))}
             </div>
-            <div className={styles.date}>{formatDate(date)}</div>
+            <div className={styles.date}>{formatDate(date)}{readingMinutes ? ` · ${readingMinutes} min read` : null}</div>
             {translator && (
               // English edition: translator is a plain note (e.g. "Translated from Czech with AI assistance"), not an author link
               <div className={styles.date}>{translator}</div>
