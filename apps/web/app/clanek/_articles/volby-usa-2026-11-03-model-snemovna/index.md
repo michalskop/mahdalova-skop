@@ -2,7 +2,7 @@
 title: "Model podcenil demokraty o 24 křesel. Chyba byla v celostátních průzkumech"
 date: "2026-11-03"
 author: "Kateřina Mahdalová & Michal Škop"
-excerpt: "Jednoduchý volební model z veřejných dat dával demokratům ráno v den voleb 89% šanci na většinu ve Sněmovně reprezentantů a 236 křesel. Získali jich 260. Model správně odhadl 400 ze 433 rozhodnutých obvodů, minul se s celostátní náladou: průzkumy podcenily demokraty o šest bodů. Ukázka pro studenty, jak model postavit a jak ho ukázat."
+excerpt: "Jednoduchý volební model z veřejných dat dával demokratům ráno v den voleb 89% šanci na většinu ve Sněmovně reprezentantů a 236 křesel. Získali jich 260. Model správně odhadl 402 ze 435 obvodů, minul se s celostátní náladou: průzkumy podcenily demokraty o šest bodů. Ukázka pro studenty, jak model postavit a jak ho ukázat."
 coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/volby-usa-2026-11-03-model-snemovna/cover-homepage.png"
 homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/volby-usa-2026-11-03-model-snemovna/cover-web.png"
 ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/11/volby-usa-2026-11-03-model-snemovna/cover-og.jpg"
@@ -14,7 +14,7 @@ coverPodtitulek: "Čekal jich 236, získali 260.<br>Průzkumy se spletly všude 
 filter: ["analýza"]
 tags: ["volby", "USA", "americké volby 2026", "Kongres", "volební predikce", "datová žurnalistika"]
 ---
-Demokraté v úterních volbách do Sněmovny reprezentantů získali 260 ze 435 křesel, republikáni 173. Dvě louisianská křesla rozhodne druhé kolo. Jednoduchý model, který jsme pro tuhle ukázku postavili z veřejných dat, přisuzoval demokratům ráno v den voleb medián 236 křesel a 89% šanci na většinu. Většinu tedy odhadl správně, velikost vítězství ne: skutečný výsledek padl mezi 11 % simulací nejpříznivějších pro demokraty.
+Demokraté v listopadových volbách do Sněmovny reprezentantů získali 260 ze 435 křesel, republikáni 175. Poslední dvě křesla rozhodlo 12. prosince [druhé kolo v Louisianě](https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment), obě vyhráli republikáni. Jednoduchý model, který jsme pro tuhle ukázku postavili z veřejných dat, přisuzoval demokratům ráno v den voleb medián 236 křesel a 89% šanci na většinu. Většinu tedy odhadl správně, velikost vítězství ne: skutečný výsledek padl mezi 11 % simulací nejpříznivějších pro demokraty.
 
 Podobně dopadly i velké modely. [Model The Economist](https://www.economist.com/interactive/2026/us-midterms/prediction-model/house) dával demokratům 93% šanci a v průměru 234 křesel, [predikce DataTimes.cz](/clanek/volby-usa-2026-11-03-predikce) zhruba 240 křesel s 97% pravděpodobností. Všechny tři stály na stejném podkladu, na celostátních průzkumech, a ty se spletly stejným směrem.
 
@@ -46,7 +46,7 @@ Model během roku sledoval, jak se náskok demokratů v průzkumech zvětšoval.
 
 <HtmlEmbed file="vyvoj.html" title="Šance demokratů na většinu vzrostla od března z 61 na 89 %" subtitle="Medián a 80% rozpětí počtu křesel v simulacích, přepočítáno každý týden od 3. 3. do 3. 11. 2026" source="Vlastní model DataTimes, průzkumy podle Wikipedie" />
 
-## Model trefil 400 ze 433 rozhodnutých obvodů
+## Model trefil 402 ze 435 obvodů
 
 V jednotlivých obvodech se model netrefil 33krát. Ve 32 případech vyhrál demokrat tam, kde model čekal republikána, jen jednou to bylo naopak: ve 2. obvodu v Maine porazil republikán Paul LePage demokrata Matthewa Dunlapa, kde model dával demokratům 52% šanci.
 
@@ -69,7 +69,7 @@ Za demokraty kandidovala Lindsay James, za republikány Joe Mitchell. Výsledek 
 ```infobox info
 **Jak to počítáme**
 
-Výsledky po obvodech, jména kandidátů a index Cook PVI (verze z 29. 7. 2026, pro nové hranice obvodů) jsme převzali z přehledu [volby do Sněmovny reprezentantů 2026 na Wikipedii](https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections), 554 průzkumů obecné volební otázky ze [seznamu průzkumů 2026 na Wikipedii](https://en.wikipedia.org/wiki/2026_United_States_elections_polling) (staženo 9. 12. 2026). Wikipedie je pro výuku pohodlný a dohledatelný zdroj, v redakční praxi bychom výsledky ověřili u volebních úřadů jednotlivých států.
+Výsledky po obvodech, jména kandidátů a index Cook PVI (verze z 29. 7. 2026, pro nové hranice obvodů) jsme převzali z přehledu [volby do Sněmovny reprezentantů 2026 na Wikipedii](https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections), 554 průzkumů obecné volební otázky ze [seznamu průzkumů 2026 na Wikipedii](https://en.wikipedia.org/wiki/2026_United_States_elections_polling) (staženo 9. 12. 2026, výsledky druhého kola v Louisianě doplněny 20. 12. 2026). Wikipedie je pro výuku pohodlný a dohledatelný zdroj, v redakční praxi bychom výsledky ověřili u volebních úřadů jednotlivých států.
 
 Očekávaný náskok demokrata v obvodu = 2 × PVI + průměr průzkumů + 3 body pro stranu obhajujícího poslance. Model pak 20 000krát losuje celostátní chybu průzkumů (směrodatná odchylka 4 body, s větší vzdáleností od voleb roste) a chybu každého obvodu (8 bodů). Obvody, kde nestojí proti sobě demokrat a republikán, jsou jisté. Model nezná kvalitu kandidátů, peníze na kampaň ani místní průzkumy, se kterými pracují velké modely.
 

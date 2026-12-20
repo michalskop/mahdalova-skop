@@ -7005,7 +7005,7 @@ There were six special elections held in 2026 to the [[119th United States Congr
 |{{sortname|Julia|Letlow}}
 |style="background-color:#FFB6B6" |Republican
 |[[2021 Louisiana's 5th congressional district special election|2021 {{small|(special)}}]]
-|style="background:#DDDDDD" |Incumbent retired to [[2026 United States Senate election in Louisiana|run for U.S. Senate]].<ref name="Letlow"/>
+|{{party shading/Republican/Hold}} |Incumbent retired to [[2026 United States Senate election in Louisiana|run for U.S. Senate]].<ref name="Letlow"/><br/>Republican hold.
 |style="white-space: nowrap" |{{plainlist}}
 {{collapsible list|title={{small|General election:}}
 |{{Party stripe|Democratic Party (US)}}{{mby}} [[Pat Moore (Louisiana politician)|Patricia Moore]] (Democratic) 17.9%
@@ -7018,8 +7018,8 @@ There were six special elections held in 2026 to the [[119th United States Congr
 |{{Party stripe|Republican Party (US)}}Austin Magee (Republican) 3.5%
 |{{Party stripe|Republican Party (US)}}Omar Dantzler (Republican) 1.0%}}
 *{{small|'''Runoff:'''}}
-*{{Party stripe|Republican Party (US)}}[[Gabe Firment]] (Republican)
-*{{Party stripe|Democratic Party (US)}}[[Pat Moore (Louisiana politician)|Patricia Moore]] (Democratic)
+*{{Party stripe|Republican Party (US)}}{{aye}} '''[[Gabe Firment]]''' (Republican) 57.9%
+*{{Party stripe|Democratic Party (US)}}[[Pat Moore (Louisiana politician)|Patricia Moore]] (Democratic) 42.1%
 {{endplainlist}}
 |-
 !{{ushr|LA|6|X}}
@@ -7027,7 +7027,7 @@ There were six special elections held in 2026 to the [[119th United States Congr
 |{{sortname|Cleo|Fields}}
 |style="color:black;background-color:#B0CEFF" |Democratic
 |[[1992 United States House of Representatives elections in Louisiana|1992]]<br/>1996 {{small|(retired)}}<br/>[[2024 United States House of Representatives elections in Louisiana|2024]]
-|style="background:#DDDDDD" |Incumbent retired to run for [[2026 United States state legislative elections#Louisiana|Louisiana State Senate]].<ref name="Fields"/>
+|{{party shading/Republican}} |Incumbent retired to run for [[2026 United States state legislative elections#Louisiana|Louisiana State Senate]].<ref name="Fields"/><br/>'''Republican gain.'''
 |style="white-space: nowrap" |{{plainlist}}
 {{collapsible list|title={{small|General election:}}
 |{{Party stripe|Democratic Party (US)}}{{mby}} Chauna Banks (Democratic) 19.4%
@@ -7041,8 +7041,8 @@ There were six special elections held in 2026 to the [[119th United States Congr
 |{{Party stripe|Libertarian Party (US)}}Rufus Craig (Libertarian) 1.3%
 |{{Party stripe|Republican Party (US)}}Michael Mebruer (Republican) 1.2%}}
 *{{small|'''Runoff:'''}}
-*{{Party stripe|Democratic Party (US)}}Chauna Banks (Democratic)
-*{{Party stripe|Republican Party (US)}}[[Blake Miguez]] (Republican)
+*{{Party stripe|Republican Party (US)}}{{aye}} '''[[Blake Miguez]]''' (Republican) 56.3%
+*{{Party stripe|Democratic Party (US)}}Chauna Banks (Democratic) 43.7%
 {{endplainlist}}
 |}
 

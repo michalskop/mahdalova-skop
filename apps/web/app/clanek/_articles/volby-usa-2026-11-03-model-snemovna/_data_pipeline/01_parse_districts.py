@@ -1,7 +1,8 @@
 """Výsledky voleb do Sněmovny reprezentantů 2026 po obvodech z wikitextu Wikipedie.
 
 Zdroj: en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections
-(wikitext stažený 9. 12. 2026 do raw/house.wiki). Výstup: out/districts.csv
+(wikitext stažený 9. 12. 2026 do raw/house.wiki; výsledky druhého kola
+v LA-5 a LA-6 z 12. 12. doplněné ze stejné stránky 20. 12. 2026). Výstup: out/districts.csv
 
 PVI = Cook Partisan Voting Index 2026 (Cook Political Report, 29. 7. 2026),
 přepočtený na znaménko: kladné = demokratičtější než celostátní průměr.

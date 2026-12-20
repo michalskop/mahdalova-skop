@@ -71,7 +71,7 @@ window.DTH = window.DTH || (function () {
   var root = document.getElementById('dth-jistota');
   if (!root || root.dataset.init) return;
   root.dataset.init = '1';
-  var D = {"cats":[{"party":"D","name":"Jisté","n":163,"won_d":163,"won_r":0},{"party":"D","name":"Velmi pravděpodobné","n":42,"won_d":42,"won_r":0},{"party":"D","name":"Pravděpodobné","n":13,"won_d":13,"won_r":0},{"party":"D","name":"Nejisté","n":11,"won_d":10,"won_r":1},{"party":"R","name":"Nejisté","n":12,"won_d":11,"won_r":1},{"party":"R","name":"Pravděpodobné","n":36,"won_d":12,"won_r":24},{"party":"R","name":"Velmi pravděpodobné","n":80,"won_d":9,"won_r":71},{"party":"R","name":"Jisté","n":78,"won_d":0,"won_r":76}],"actual":{"d":260,"r":173,"tbd":2}}, U = window.DTH;
+  var D = {"cats":[{"party":"D","name":"Jisté","n":163,"won_d":163,"won_r":0},{"party":"D","name":"Velmi pravděpodobné","n":42,"won_d":42,"won_r":0},{"party":"D","name":"Pravděpodobné","n":13,"won_d":13,"won_r":0},{"party":"D","name":"Nejisté","n":11,"won_d":10,"won_r":1},{"party":"R","name":"Nejisté","n":12,"won_d":11,"won_r":1},{"party":"R","name":"Pravděpodobné","n":36,"won_d":12,"won_r":24},{"party":"R","name":"Velmi pravděpodobné","n":80,"won_d":9,"won_r":71},{"party":"R","name":"Jisté","n":78,"won_d":0,"won_r":78}],"actual":{"d":260,"r":175,"tbd":0}}, U = window.DTH;
   var C = D.cats, A = D.actual;
   var COL = { 'D Jisté': '#4a51ab', 'D Velmi pravděpodobné': '#697fe6', 'D Pravděpodobné': '#a9b5f0', 'D Nejisté': '#ece6d3',
               'R Nejisté': '#ece6d3', 'R Pravděpodobné': '#efa0af', 'R Velmi pravděpodobné': '#d85a74', 'R Jisté': '#a03250' };
@@ -108,7 +108,6 @@ window.DTH = window.DTH || (function () {
   }));
   row(92, 'Skutečnost', [
     { n: A.d, color: '#4a51ab', head: 'Vyhráli demokraté', body: A.d + ' ' + pl(A.d) },
-    { n: A.tbd, color: '#c9c7bf', light: true, tipColor: '#5b5f73', head: 'Zatím nerozhodnuto', body: A.tbd + ' obvody v Louisianě (druhé kolo)' },
     { n: A.r, color: '#a03250', head: 'Vyhráli republikáni', body: A.r + ' ' + pl(A.r) }
   ]);
   var xm = L + sx(217.5);
