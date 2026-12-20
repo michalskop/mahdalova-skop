@@ -3,9 +3,9 @@
   "number": "2,2",
   "unit": "mil.",
   "perUnit": "",
-  "label": "Lidí k rekvalifikaci",
-  "sublabel": "Lidí k rekvalifikaci",
-  "context": "Do roku 2030 musí změnit obor nebo dovednosti polovina české pracovní síly. Současné tempo kurzů pokrývá jen 5 % skutečné potřeby.",
-  "source": "MPSV, Strategie reskillingu 2030",
+  "label": "Pracujících k doškolení",
+  "sublabel": "Pracujících k doškolení",
+  "context": "Až tolik lidí by si podle BCG a Aspen Institute mělo do roku 2030 zlepšit digitální dovednosti, část mezery zaplní absolventi. Státní digitální kurzy dokončilo do konce roku 2025 asi 140 000 lidí.",
+  "source": "BCG a Aspen Institute CE 2022; Hospodářské noviny 2026",
   "accent": "#de1743"
 }

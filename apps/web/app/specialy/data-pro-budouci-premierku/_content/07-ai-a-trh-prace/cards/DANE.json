@@ -3,9 +3,9 @@
   "number": "41,2",
   "unit": "%",
   "perUnit": "",
-  "label": "Zdanění lidské práce v ČR",
-  "sublabel": "Zdanění lidské práce v ČR",
-  "context": "Daňový klín práce u průměrného zaměstnance je v Česku 41,2 %. Základní sazba daně ze zisku firem je 21 %. AI přesouvá hodnotu od mezd k softwaru a kapitálu, ale financování státu dál stojí hlavně na práci.",
-  "source": "OECD Taxing Wages 2026 / zákon o daních z příjmů, § 21",
+  "label": "Daňový klín průměrné mzdy",
+  "sublabel": "Daňový klín průměrné mzdy",
+  "context": "Z nákladů na zaměstnance s průměrnou mzdou bez dětí šlo v roce 2025 v Česku na daň a pojistné 41,2 %, v průměru OECD 35,1 %. Sociální ochrana se ze 70 % platí z pojistného.",
+  "source": "OECD Taxing Wages 2026; Eurostat, ESSPROS 2024",
   "accent": "#de1743"
 }

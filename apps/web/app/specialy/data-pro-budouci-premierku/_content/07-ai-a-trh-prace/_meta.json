@@ -16,10 +16,10 @@
   },
   "introChart": "CHART_AI_PARADOX",
   "intro": {
-    "title": "Automatizace ohrožuje třetinu českých pracovních míst. Bojí se jí sedm procent lidí",
-    "textBefore": "Když se řekne umělá inteligence a práce, debata se obvykle stočí ke strachu, že nám AI vezme místa. Čeští pracovníci se ale podle dat bojí automatizace nejméně ze sledovaných zemí OECD. Problém je, že právě česká pracovní síla má strukturu, která je vůči automatizaci nejzranitelnější.",
-    "textAfter": "Téměř 35 % české zaměstnanosti je v profesích s vysokým rizikem automatizace – víc než průměr OECD. Přesto se ztráty práce kvůli AI bojí jen 7 % lidí, nejméně ze sledovaných zemí. Tahle falešná jistota transformaci nezastaví, jen nás na ni nechává nepřipravené. AI se zabránit nedá. Dá se ale stihnout rekvalifikace 2,2 milionu lidí dřív, než to za nás bolestněji vyřeší trh.",
-    "textClosing": "Německá zkušenost s vysokou robotizací bez kolapsu zaměstnanosti i finský model levné plošné AI gramotnosti ukazují, že odpověď nemusí být drahá ani dramatická – jen musí přijít včas. Konkrétní kroky, které jsou pro Česko reálně dostupné, najdete v dlaždicích níž."
+    "title": "Riziko automatizace má Česko vysoké, kvůli AI se o práci bojí 8 % zaměstnanců",
+    "textBefore": "Když se mluví o umělé inteligenci a práci, první otázka bývá, kolik míst zanikne. Čeští zaměstnanci se o ta svá bojí nejméně z jedenácti zemí EU, které zkoumala evropská agentura Cedefop. Zároveň u nás hodně lidí pracuje v profesích, které jde automatizovat poměrně snadno.",
+    "textAfter": "V profesích s nejvyšším rizikem automatizace pracovalo v roce 2019 podle OECD 35 % zaměstnaných v Česku, v průměru zemí OECD 27 %. Neznamená to, že třetina míst zanikne. Ztráty práce kvůli AI se v roce 2024 obávalo 8 % českých zaměstnanců. Dosavadní studie ukazují spíš na proměnu práce než na její zánik, záležet tak bude na tom, kdo se stihne doučit a kde začnou absolventi.",
+    "textClosing": "V Německu roboti v letech 1994–2014 ubírali místa v továrnách a celková zaměstnanost přitom neklesla. Finský kurz o umělé inteligenci dnes existuje i česky. Co dalšího se dá dělat, najdete v dlaždicích níž."
   },
   "tiles": [
     { "slug": "explainer-ai-automatizace", "topic": "Explainer" },

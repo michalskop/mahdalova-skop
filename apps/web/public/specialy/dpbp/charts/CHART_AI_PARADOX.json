@@ -1,98 +1,98 @@
 {
- "_source": "[OECD Employment Outlook 2023, Fig. 4.20 – occupations at highest risk of automation, 2019](https://stat.link/xkr98z), [Cedefop 2024 – Fear of losing your job due to AI](https://digital-skills-jobs.europa.eu/en/latest/news/ai-changing-workplaces-slovakia)",
+ "_source": "[OECD Employment Outlook 2023, obr. 3.5](https://stat.link/xkr98z), [Cedefop, průzkum o dovednostech pro AI 2024](https://www.cedefop.europa.eu/files/9201_en.pdf)",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Paradox nebezpečného klidu: klasické automatizační riziko vs. obavy pracovníků ze ztráty práce kvůli automatizaci a AI",
+ "description": "Zaměstnanost v profesích s nejvyšším rizikem automatizace a obavy zaměstnanců ze ztráty práce kvůli AI",
  "width": 450,
  "height": 300,
  "title": {
-  "text": "Nejohroženější pracovní trh se automatizace bojí nejméně",
-  "subtitle": "Podíl zaměstnanosti v profesích s vysokým rizikem automatizace (OECD, 2019) vs. podíl pracovníků s obavami ze ztráty práce kvůli AI (Cedefop, 2024)"
+  "text": "Češi se kvůli AI o práci bojí nejméně z jedenácti zemí",
+  "subtitle": "Podíl zaměstnaných v profesích s nejvyšším rizikem automatizace (OECD, 2019) a podíl zaměstnanců, kteří se obávají, že kvůli AI do pěti let přijdou o práci (Cedefop, 2024). Tmavý bod: vodorovně průměr OECD, svisle průměr 11 zemí z průzkumu."
  },
  "data": {
   "values": [
    {
     "country": "Česko",
     "automation_risk": 35.2,
-    "fear": 7,
+    "fear": 8,
     "cat": "Česko",
-    "note": "OECD 2023: jedna z nejvyšších hodnot; Cedefop 2024: nejnižší obavy"
+    "note": "Riziko: OECD, data 2019; obavy: Cedefop, 2024"
    },
    {
     "country": "Slovensko",
     "automation_risk": 35.7,
     "fear": 19,
     "cat": "další země stř. a vých. Evropy",
-    "note": "OECD 2023: jedna z nejvyšších hodnot; Cedefop 2024: 19 % obav"
+    "note": "Riziko: OECD, data 2019; obavy: Cedefop, 2024"
    },
    {
     "country": "Polsko",
     "automation_risk": 33.5,
     "fear": 19,
     "cat": "další země stř. a vých. Evropy",
-    "note": "OECD 2023 StatLink; Cedefop 2024 chart"
+    "note": "Riziko: OECD, data 2019; obavy: Cedefop, 2024"
    },
    {
     "country": "Řecko",
     "automation_risk": 27.6,
     "fear": 24,
     "cat": "další země EU",
-    "note": "OECD 2023: blízko průměru OECD; Cedefop 2024: nejvyšší obavy"
+    "note": "Riziko: OECD, data 2019; obavy: Cedefop, 2024"
    },
    {
     "country": "Portugalsko",
     "automation_risk": 30.1,
     "fear": 16,
     "cat": "další země EU",
-    "note": "OECD 2023 StatLink; Cedefop 2024 chart"
+    "note": "Riziko: OECD, data 2019; obavy: Cedefop, 2024"
    },
    {
     "country": "Německo",
     "automation_risk": 28.7,
     "fear": 13,
     "cat": "další země EU",
-    "note": "OECD 2023 StatLink; Cedefop 2024 chart"
+    "note": "Riziko: OECD, data 2019; obavy: Cedefop, 2024"
    },
    {
     "country": "Španělsko",
     "automation_risk": 28.0,
     "fear": 12,
     "cat": "další země EU",
-    "note": "OECD 2023 StatLink; Cedefop 2024 chart"
+    "note": "Riziko: OECD, data 2019; obavy: Cedefop, 2024"
    },
    {
     "country": "Francie",
     "automation_risk": 27.4,
     "fear": 12,
     "cat": "další země EU",
-    "note": "OECD 2023 StatLink; Cedefop 2024 chart"
+    "note": "Riziko: OECD, data 2019; obavy: Cedefop, 2024"
    },
    {
     "country": "Belgie",
     "automation_risk": 25.6,
     "fear": 11,
     "cat": "další země EU",
-    "note": "OECD 2023 StatLink; Cedefop 2024 chart"
+    "note": "Riziko: OECD, data 2019; obavy: Cedefop, 2024"
    },
    {
     "country": "Irsko",
     "automation_risk": 22.5,
     "fear": 11,
     "cat": "další země EU",
-    "note": "OECD 2023 StatLink; Cedefop 2024 chart"
+    "note": "Riziko: OECD, data 2019; obavy: Cedefop, 2024"
    },
    {
     "country": "Lucembursko",
     "automation_risk": 17.7,
     "fear": 16,
     "cat": "další země EU",
-    "note": "OECD 2023: nejnižší automatizační riziko v grafu; Cedefop 2024 chart"
+    "note": "Riziko: OECD, data 2019; obavy: Cedefop, 2024"
    },
    {
-    "country": "Referenční průměr",
+    "country": "Průměr",
     "automation_risk": 26.8,
     "fear": 15,
     "cat": "Průměr",
-    "note": "OECD průměr automatizačního rizika; Cedefop uvádí průměr sledovaných zemí pod 15 %"
+    "note": "Riziko automatizace: průměr OECD. Obavy: průměr 11 zemí EU v průzkumu."
    }
   ]
  },
@@ -119,7 +119,7 @@
     "x": {
      "field": "automation_risk",
      "type": "quantitative",
-     "title": "riziko automatizace (%)",
+     "title": "v rizikových profesích (%)",
      "scale": {
       "domain": [
        15,
@@ -147,7 +147,7 @@
     "y": {
      "field": "fear",
      "type": "quantitative",
-     "title": "obavy ze ztráty práce (%)",
+     "title": "obává se ztráty práce (%)",
      "scale": {
       "domain": [
        0,
@@ -181,7 +181,8 @@
      },
      "legend": {
       "title": null,
-      "columns": 2
+      "columns": 2,
+      "labelLimit": 260
      }
     },
     "opacity": {
@@ -194,16 +195,16 @@
     "tooltip": [
      {
       "field": "country",
-      "title": "Země / reference"
+      "title": "Země"
      },
      {
       "field": "automation_risk",
-      "title": "Riziko automatizace (%)",
+      "title": "V rizikových profesích (%)",
       "format": ".1f"
      },
      {
       "field": "fear",
-      "title": "Obavy ze ztráty práce (%)",
+      "title": "Obává se ztráty práce (%)",
       "format": "d"
      },
      {
