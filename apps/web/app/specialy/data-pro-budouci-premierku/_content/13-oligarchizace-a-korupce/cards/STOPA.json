@@ -1,11 +1,11 @@
 {
   "id": "STOPA",
-  "number": "0",
+  "number": "2027",
   "unit": "",
   "perUnit": "",
-  "label": "Povinných stop u pozměňovacích návrhů",
-  "sublabel": "Povinných stop u pozměňovacích návrhů",
-  "context": "Schůzka, návrh zákona a ekonomický dopad zůstávají v oddělených světech. Bez legislativní stopy nevíme, kdy lobbing končí a capture začíná.",
-  "source": "Rekonstrukce státu / Transparency International",
+  "label": "od ledna se jména lobbistů začnou psát i do důvodových zpráv k novelám",
+  "sublabel": "od ledna se jména lobbistů začnou psát i do důvodových zpráv k novelám",
+  "context": "Zákon o lobbování platí od července 2025. U novel zákonů ale přechodné pravidlo odložilo zápis do důvodové zprávy na 15. ledna 2027. I potom půjde jen o jména.",
+  "source": "Zákony č. 222/2016 Sb. a č. 223/2026 Sb.",
   "accent": "#de1743"
 }

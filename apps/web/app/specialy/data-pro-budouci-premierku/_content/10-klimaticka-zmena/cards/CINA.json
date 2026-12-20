@@ -1,11 +1,11 @@
 {
   "id": "CINA",
-  "number": "10,8",
+  "number": "11,1",
   "unit": "t",
   "perUnit": "",
   "label": "Emise na obyvatele v Číně",
   "sublabel": "Emise na obyvatele v Číně",
-  "context": "Historický zlom: Průměrný Číňan už vypouští více emisí než průměrný Čech (8,3 t). Alibi 'jsme moc malí na změnu' v globálním měřítku končí.",
-  "source": "EDGAR Database 2025",
+  "context": "Skleníkové plyny v roce 2025 v CO₂ekv. Průměrný Čech vypustil 9,7 t. Číňan je nad Čechem od roku 2023.",
+  "source": "EDGAR 2026",
   "accent": "#de1743"
 }

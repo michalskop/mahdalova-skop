@@ -1,114 +1,154 @@
 {
- "_source": "Reuters Institute Digital News Report 2025, Media Literacy Index 2024, EurOMo 2025, The Guardian 2026; Maďarsko zachycuje stav mediálního capture před změnou vlády v květnu 2026.",
+ "_source": "Reuters Institute Digital News Report 2026 (podíl dotázaných, kteří většině zpráv většinu času věří); Media Literacy Index 2026, OSI Sofia (0–100 bodů). Index neměří dovednosti lidí přímo, skládá se hlavně ze svobody médií, výsledků vzdělávání a mezilidské důvěry.",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Index odolnosti: Korelace mezi mediální gramotností a důvěrou v média",
- "width": 450,
- "height": 280,
- "padding": {
-  "top": 20,
-  "left": 10,
-  "right": 10,
-  "bottom": 60
- },
- "autosize": {
-  "type": "pad",
-  "resize": true
- },
- "background": "#fdfbf7",
+ "description": "Důvěra ve zprávy a Media Literacy Index ve Finsku, Česku a Maďarsku v roce 2026",
+ "height": 260,
  "title": {
-  "text": "Odolnost: prevence vs. oprava systému",
-  "subtitle": "Důvěra v média (%) a index mediální gramotnosti (0–100)",
-  "font": "Roboto Slab",
-  "fontSize": 13,
-  "fontWeight": "bold",
-  "anchor": "start",
-  "color": "#1a1a1a",
-  "subtitleFont": "Work Sans",
-  "subtitleFontSize": 10,
-  "subtitleColor": "#6267a3",
-  "offset": 10
+  "text": "Důvěra ve zprávy a Media Literacy Index",
+  "subtitle": "Finsko, Česko a Maďarsko, 2026"
  },
  "data": {
   "values": [
    {
     "Země": "Finsko",
-    "Metrika": "Důvěra v média",
-    "Hodnota": 67
+    "Metrika": "Důvěra ve zprávy (%)",
+    "Hodnota": 63
    },
    {
     "Země": "Finsko",
-    "Metrika": "Mediální gramotnost",
-    "Hodnota": 95
+    "Metrika": "Media Literacy Index (0–100)",
+    "Hodnota": 71
    },
    {
     "Země": "Česko",
-    "Metrika": "Důvěra v média",
-    "Hodnota": 33
+    "Metrika": "Důvěra ve zprávy (%)",
+    "Hodnota": 31
    },
    {
     "Země": "Česko",
-    "Metrika": "Mediální gramotnost",
-    "Hodnota": 48
+    "Metrika": "Media Literacy Index (0–100)",
+    "Hodnota": 59
    },
    {
     "Země": "Maďarsko",
-    "Metrika": "Důvěra v média",
-    "Hodnota": 18
+    "Metrika": "Důvěra ve zprávy (%)",
+    "Hodnota": 17
    },
    {
     "Země": "Maďarsko",
-    "Metrika": "Mediální gramotnost",
-    "Hodnota": 25
+    "Metrika": "Media Literacy Index (0–100)",
+    "Hodnota": 43
    }
   ]
  },
- "mark": {
-  "type": "bar",
-  "cornerRadiusEnd": 2,
-  "tooltip": true
- },
- "encoding": {
-  "x": {
-   "field": "Země",
-   "type": "nominal",
-   "title": null,
-   "axis": {
-    "labelAngle": 0
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 2,
+    "tooltip": true
    },
-   "sort": [
-    "Finsko",
-    "Česko",
-    "Maďarsko"
-   ]
+   "encoding": {
+    "x": {
+     "field": "Země",
+     "type": "nominal",
+     "title": null,
+     "axis": {
+      "labelAngle": 0
+     },
+     "sort": [
+      "Finsko",
+      "Česko",
+      "Maďarsko"
+     ]
+    },
+    "xOffset": {
+     "field": "Metrika",
+     "sort": [
+      "Důvěra ve zprávy (%)",
+      "Media Literacy Index (0–100)"
+     ]
+    },
+    "y": {
+     "field": "Hodnota",
+     "type": "quantitative",
+     "title": null,
+     "scale": {
+      "domain": [
+       0,
+       80
+      ]
+     }
+    },
+    "color": {
+     "field": "Metrika",
+     "type": "nominal",
+     "scale": {
+      "domain": [
+       "Důvěra ve zprávy (%)",
+       "Media Literacy Index (0–100)"
+      ],
+      "range": [
+       "#de1743",
+       "#4a51ab"
+      ]
+     },
+     "legend": {
+      "title": null,
+      "orient": "bottom",
+      "direction": "vertical",
+      "labelLimit": 300
+     }
+    }
+   }
   },
-  "y": {
-   "field": "Hodnota",
-   "type": "quantitative",
-   "title": "Procento / Index",
-   "axis": {}
-  },
-  "xOffset": {
-   "field": "Metrika"
-  },
-  "color": {
-   "field": "Metrika",
-   "type": "nominal",
-   "scale": {
-    "domain": [
-     "Důvěra v média",
-     "Mediální gramotnost"
-    ],
-    "range": [
-     "#de1743",
-     "#4a51ab"
-    ]
+  {
+   "mark": {
+    "type": "text",
+    "dy": -8,
+    "fontWeight": "bold",
+    "fontSize": 13,
+    "color": "#333333"
    },
-   "legend": {
-    "title": null,
-    "orient": "bottom"
+   "encoding": {
+    "x": {
+     "field": "Země",
+     "type": "nominal",
+     "title": null,
+     "axis": {
+      "labelAngle": 0
+     },
+     "sort": [
+      "Finsko",
+      "Česko",
+      "Maďarsko"
+     ]
+    },
+    "xOffset": {
+     "field": "Metrika",
+     "sort": [
+      "Důvěra ve zprávy (%)",
+      "Media Literacy Index (0–100)"
+     ]
+    },
+    "y": {
+     "field": "Hodnota",
+     "type": "quantitative",
+     "title": null,
+     "scale": {
+      "domain": [
+       0,
+       80
+      ]
+     }
+    },
+    "text": {
+     "field": "Hodnota",
+     "type": "quantitative"
+    }
    }
   }
- },
+ ],
  "config": {
   "view": {
    "stroke": "transparent"

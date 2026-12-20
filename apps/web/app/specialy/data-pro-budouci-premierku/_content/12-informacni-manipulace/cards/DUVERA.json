@@ -3,9 +3,9 @@
   "number": "91",
   "unit": "%",
   "perUnit": "",
-  "label": "Čechů nevěří, že politici plní sliby",
-  "sublabel": "Čechů nevěří, že politici plní sliby",
-  "context": "Hluboká nedůvěra k politikům usnadňuje práci každé vlivové operaci – nemusí přesvědčovat, stačí potvrzovat.",
+  "label": "Dotázaných: většina politiků neplní sliby",
+  "sublabel": "Dotázaných: většina politiků neplní sliby",
+  "context": "Tolik lidí souhlasilo s výrokem „Většina politiků slibuje mnoho věcí, ale nesplní je“. Průzkum neměřil, co tuto nedůvěru způsobuje.",
   "source": "CEDMO Trends, září 2025 (Median, N = 2 796)",
   "accent": "#de1743"
 }

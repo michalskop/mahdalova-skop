@@ -1,14 +1,14 @@
 {
- "_source": "MMR, Národní strategie veřejného zadávání; Hlídač státu, Přehled dotací 2024; Reuters / EPPO, Motol 2025",
+ "_source": "Evropská komise, Zpráva o právním státu 2026: [Česko](https://commission.europa.eu/document/download/1a478a70-1461-4bfc-9408-60595dff5d8c_en?filename=Country+chapter+-+Czechia+-+EN.pdf), [Polsko](https://commission.europa.eu/document/download/593831c4-dde6-4443-89a1-fb81da85dd25_en?filename=Country+report+-+Poland+-+EN.pdf), [Maďarsko](https://commission.europa.eu/document/download/0e737e3a-55fd-424e-883d-72c2d3092be1_en?filename=Country+chapter+-+Hungary+-+EN.pdf); průměr EU podle Single Market Scoreboard",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Měřítko veřejných peněz, které potřebují auditní stopu",
+ "description": "Podíl veřejných zakázek s jedinou nabídkou v roce 2025 v Polsku, Česku, EU a Maďarsku",
  "width": 450,
- "height": 210,
+ "height": 200,
  "padding": {
   "top": 20,
   "left": 10,
   "right": 24,
-  "bottom": 34
+  "bottom": 20
  },
  "autosize": {
   "type": "pad",
@@ -16,31 +16,34 @@
  },
  "background": "#fdfbf7",
  "title": {
-  "text": "Kauza Motol je kapka. Systém rozděluje bilion ročně",
-  "subtitle": "Roční objem veřejných nákupů a dotací vs. jedna medializovaná kauza (mld. Kč)"
+  "text": "V Česku přijde jediná nabídka častěji než v EU",
+  "subtitle": "Zakázky s jedinou nabídkou v roce 2025 (%). Měří slabou soutěž, ne korupci"
  },
  "data": {
   "values": [
    {
-    "oblast": "Veřejné nákupy",
-    "mld": 1000,
-    "label": "~1 bil. Kč ročně",
-    "detail": "cca 15 % HDP",
-    "typ": "system"
+    "zeme": "Polsko",
+    "podil": 53,
+    "label": "53 %",
+    "typ": "jine"
    },
    {
-    "oblast": "Dotace",
-    "mld": 706,
-    "label": "706 mld. Kč",
-    "detail": "rozděleno v roce 2024",
-    "typ": "system"
+    "zeme": "Česko",
+    "podil": 41,
+    "label": "41 %",
+    "typ": "cz"
    },
    {
-    "oblast": "Motol",
-    "mld": 4,
-    "label": "160 mil. EUR",
-    "detail": "podezření v EU fondech",
-    "typ": "case"
+    "zeme": "Průměr EU",
+    "podil": 27,
+    "label": "27 %",
+    "typ": "jine"
+   },
+   {
+    "zeme": "Maďarsko",
+    "podil": 24,
+    "label": "24 %",
+    "typ": "jine"
    }
   ]
  },
@@ -49,18 +52,17 @@
    "mark": {
     "type": "bar",
     "height": 28,
-    "cornerRadiusEnd": 3,
-    "tooltip": true
+    "cornerRadiusEnd": 3
    },
    "encoding": {
     "x": {
-     "field": "mld",
+     "field": "podil",
      "type": "quantitative",
      "title": null,
      "scale": {
       "domain": [
        0,
-       1050
+       62
       ]
      },
      "axis": {
@@ -71,13 +73,14 @@
      }
     },
     "y": {
-     "field": "oblast",
+     "field": "zeme",
      "type": "nominal",
      "title": null,
      "sort": [
-      "Veřejné nákupy",
-      "Dotace",
-      "Motol"
+      "Polsko",
+      "Česko",
+      "Průměr EU",
+      "Maďarsko"
      ],
      "axis": {
       "labelFontWeight": "bold",
@@ -90,8 +93,8 @@
      "type": "nominal",
      "scale": {
       "domain": [
-       "system",
-       "case"
+       "cz",
+       "jine"
       ],
       "range": [
        "#de1743",
@@ -102,16 +105,12 @@
     },
     "tooltip": [
      {
-      "field": "oblast",
-      "title": "Oblast"
+      "field": "zeme",
+      "title": "Země"
      },
      {
       "field": "label",
-      "title": "Měřítko"
-     },
-     {
-      "field": "detail",
-      "title": "Poznámka"
+      "title": "Jediná nabídka"
      }
     ]
    }
@@ -122,110 +121,33 @@
     "align": "left",
     "baseline": "middle",
     "dx": 6,
-    "fontSize": 10,
+    "fontSize": 11,
     "fontWeight": "bold",
     "color": "#1a1a1a"
    },
    "encoding": {
     "x": {
-     "field": "mld",
+     "field": "podil",
      "type": "quantitative",
      "scale": {
       "domain": [
        0,
-       1050
+       62
       ]
      }
     },
     "y": {
-     "field": "oblast",
+     "field": "zeme",
      "type": "nominal",
      "sort": [
-      "Veřejné nákupy",
-      "Dotace",
-      "Motol"
+      "Polsko",
+      "Česko",
+      "Průměr EU",
+      "Maďarsko"
      ]
     },
     "text": {
      "field": "label"
-    }
-   }
-  },
-  {
-   "mark": {
-    "type": "text",
-    "align": "left",
-    "baseline": "middle",
-    "dx": 6,
-    "dy": 15,
-    "fontSize": 8,
-    "color": "#6267a3"
-   },
-   "encoding": {
-    "x": {
-     "field": "mld",
-     "type": "quantitative",
-     "scale": {
-      "domain": [
-       0,
-       1050
-      ]
-     }
-    },
-    "y": {
-     "field": "oblast",
-     "type": "nominal",
-     "sort": [
-      "Veřejné nákupy",
-      "Dotace",
-      "Motol"
-     ]
-    },
-    "text": {
-     "field": "detail"
-    }
-   }
-  },
-  {
-   "data": {
-    "values": [
-     {
-      "x": 4,
-      "oblast": "Motol",
-      "text": "příliš malé vůči systému"
-     }
-    ]
-   },
-   "mark": {
-    "type": "text",
-    "align": "left",
-    "baseline": "middle",
-    "dx": 72,
-    "fontSize": 8,
-    "color": "#6267a3"
-   },
-   "encoding": {
-    "x": {
-     "field": "x",
-     "type": "quantitative",
-     "scale": {
-      "domain": [
-       0,
-       1050
-      ]
-     }
-    },
-    "y": {
-     "field": "oblast",
-     "type": "nominal",
-     "sort": [
-      "Veřejné nákupy",
-      "Dotace",
-      "Motol"
-     ]
-    },
-    "text": {
-     "field": "text"
     }
    }
   }

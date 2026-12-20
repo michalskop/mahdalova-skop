@@ -1,11 +1,11 @@
 {
   "id": "REPKA",
-  "number": "8,5",
-  "unit": "×",
+  "number": "3 360",
+  "unit": "km²",
   "perUnit": "",
-  "label": "Plocha řepky vs. solárů",
-  "sublabel": "Plocha řepky vs. solárů",
-  "context": "Plocha, na které v ČR pěstujeme řepku, je 8,5× větší než celková rozloha solárních panelů nutná k úplnému nahrazení všech uhelných elektráren.",
-  "source": "ČSÚ, osevní plochy 2024 / Fakta o klimatu",
+  "label": "Plocha řepky v roce 2025",
+  "sublabel": "Plocha řepky v roce 2025",
+  "context": "Solární elektrárny, které by za rok vyrobily tolik elektřiny jako uhlí v roce 2025, by podle našeho přepočtu potřebovaly 250 až 540 km². Platí to pro roční součet, ne pro zimní den.",
+  "source": "Eurostat, osevní plochy; vlastní přepočet z dat ERÚ a PVGIS",
   "accent": "#de1743"
 }

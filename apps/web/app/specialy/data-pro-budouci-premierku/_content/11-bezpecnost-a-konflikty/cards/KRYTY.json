@@ -3,9 +3,9 @@
   "number": "3",
   "unit": "%",
   "perUnit": "",
-  "label": "Kapacita stálých úkrytů",
-  "sublabel": "Kapacita stálých úkrytů",
-  "context": "V případě ohrožení má zajištěno místo v odolném úkrytu jen zlomek populace. Civilní ochrana v ČR prakticky přestala existovat po roce 1990.",
-  "source": "HZS ČR, statistika CO 2024",
+  "label": "Místa ve stálých úkrytech",
+  "sublabel": "Místa ve stálých úkrytech",
+  "context": "Stálé úkryty v Česku pojmou zhruba 317 tisíc lidí. Ostatní by se podle plánů hasičů schovali v improvizovaných úkrytech, které by bylo teprve nutné připravit.",
+  "source": "HZS ČR, stav k 31. 12. 2025",
   "accent": "#de1743"
 }

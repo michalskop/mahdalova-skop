@@ -1,11 +1,11 @@
 {
   "id": "VYZKUM",
-  "number": "1,8",
+  "number": "1,85",
   "unit": "%",
   "perUnit": "",
-  "label": "Investice do výzkumu a vývoje",
-  "sublabel": "Investice do výzkumu a vývoje",
-  "context": "Zatímco Česko stagnuje pod 2 % HDP, technologičtí lídři jako Izrael investují přes 6 %. Bez posunu k vlastním globálním produktům zůstaneme subdodavatelskou periférií.",
-  "source": "WIPO / OECD 2025",
+  "label": "HDP dává Česko na výzkum a vývoj",
+  "sublabel": "HDP dává Česko na výzkum a vývoj",
+  "context": "Průměr EU byl v roce 2025 2,23 % HDP, Dánsko dávalo 3,12 % a Finsko 3,32 %. Český údaj je předběžný.",
+  "source": "Eurostat 2025",
   "accent": "#de1743"
 }

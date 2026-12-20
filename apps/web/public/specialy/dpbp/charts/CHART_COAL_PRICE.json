@@ -1,32 +1,57 @@
 {
- "_source": "ERÚ, EU ETS Market data (odhad 2025)",
+ "_source": "EEX (aukce povolenek), ČNB (kurz), Ember (denní trh), nařízení EU 2018/2066; přepočet DataTimes",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Složení ceny elektřiny z hnědého uhlí pro odběratele v ČR (2025)",
+ "description": "Náklad na emisní povolenku v kilowatthodině z hnědého uhlí a průměrná cena na českém denním trhu, 2024 až 2026",
  "width": 450,
- "height": 170,
+ "height": 210,
+ "padding": {
+  "right": 18
+ },
  "title": {
-  "text": "Na uhelné elektřině je nejdražší povolenka, ne uhlí",
-  "subtitle": "Odhad složek ceny 1 kWh elektřiny z hnědého uhlí pro odběratele, 2025 (Kč bez DPH)"
+  "text": "Jen povolenka stojí uhelnou elektrárnu skoro 2 Kč za kWh",
+  "anchor": "start",
+  "subtitle": [
+   "Kč za kWh; účinnost elektrárny 35,5 %",
+   "Rok 2026: povolenky do 14. prosince, denní trh leden až listopad"
+  ]
  },
  "data": {
   "values": [
    {
-    "label": "Emisní povolenka",
-    "value": 2.2,
-    "text": "2,20 Kč",
-    "p": 1
+    "rok": "2024",
+    "rada": "Povolenka na kWh z hnědého uhlí",
+    "value": 1.67,
+    "text": "1,7 Kč"
    },
    {
-    "label": "Regulované sítě (distribuce)",
-    "value": 1.95,
-    "text": "1,95 Kč",
-    "p": 2
+    "rok": "2024",
+    "rada": "Průměrná cena na denním trhu",
+    "value": 2.14,
+    "text": "2,1 Kč"
    },
    {
-    "label": "Palivo a provoz elektrárny",
-    "value": 0.65,
-    "text": "0,65 Kč",
-    "p": 3
+    "rok": "2025",
+    "rada": "Povolenka na kWh z hnědého uhlí",
+    "value": 1.86,
+    "text": "1,9 Kč"
+   },
+   {
+    "rok": "2025",
+    "rada": "Průměrná cena na denním trhu",
+    "value": 2.4,
+    "text": "2,4 Kč"
+   },
+   {
+    "rok": "2026",
+    "rada": "Povolenka na kWh z hnědého uhlí",
+    "value": 1.98,
+    "text": "2,0 Kč"
+   },
+   {
+    "rok": "2026",
+    "rada": "Průměrná cena na denním trhu",
+    "value": 3.24,
+    "text": "3,2 Kč"
    }
   ]
  },
@@ -34,78 +59,72 @@
   {
    "mark": {
     "type": "bar",
-    "cornerRadiusEnd": 3,
-    "height": 30
+    "cornerRadiusEnd": 3
    },
    "encoding": {
     "y": {
-     "field": "label",
+     "field": "rok",
      "type": "nominal",
      "title": null,
-     "sort": [
-      "Emisní povolenka",
-      "Regulované sítě (distribuce)",
-      "Palivo a provoz elektrárny"
-     ],
      "axis": {
       "domain": false,
       "ticks": false,
-      "labelPadding": 8,
-      "labelLimit": 220
+      "labelPadding": 8
      }
+    },
+    "yOffset": {
+     "field": "rada",
+     "type": "nominal",
+     "sort": [
+      "Povolenka na kWh z hnědého uhlí",
+      "Průměrná cena na denním trhu"
+     ]
     },
     "x": {
      "field": "value",
      "type": "quantitative",
-     "title": "Kč za kWh",
+     "title": null,
      "scale": {
       "domain": [
        0,
-       3
+       3.9
       ]
      },
-     "axis": {
-      "grid": true,
-      "gridColor": "#e8e8dc",
-      "domain": false,
-      "ticks": false,
-      "values": [
-       0,
-       1
-      ],
-      "format": "d",
-      "titleAngle": 0,
-      "titleAnchor": "end",
-      "titleAlign": "right",
-      "titlePadding": -14,
-      "titleFontWeight": "bold"
-     }
+     "axis": null
     },
     "color": {
-     "field": "label",
+     "field": "rada",
      "type": "nominal",
      "scale": {
       "domain": [
-       "Emisní povolenka",
-       "Regulované sítě (distribuce)",
-       "Palivo a provoz elektrárny"
+       "Povolenka na kWh z hnědého uhlí",
+       "Průměrná cena na denním trhu"
       ],
       "range": [
        "#de1743",
-       "#6267a3",
        "#272a59"
       ]
      },
-     "legend": null
+     "legend": {
+      "title": null,
+      "orient": "bottom",
+      "symbolType": "square",
+      "columns": 1,
+      "labelLimit": 320
+     }
     },
     "tooltip": [
      {
-      "field": "label",
-      "title": "Složka ceny"
+      "field": "rok",
+      "title": "Rok"
+     },
+     {
+      "field": "rada",
+      "title": "Údaj"
      },
      {
       "field": "text",
-      "title": "Kč za kWh"
+      "title": "Za kWh"
      }
     ]
    }
@@ -115,30 +134,41 @@
     "type": "text",
     "align": "left",
     "baseline": "middle",
-    "dx": 6,
+    "dx": 5,
     "fontSize": 12,
     "fontWeight": "bold",
     "color": "#1a1a1a"
    },
    "encoding": {
     "y": {
-     "field": "label",
+     "field": "rok",
+     "type": "nominal",
+     "title": null,
+     "axis": {
+      "domain": false,
+      "ticks": false,
+      "labelPadding": 8
+     }
+    },
+    "yOffset": {
+     "field": "rada",
      "type": "nominal",
      "sort": [
-      "Emisní povolenka",
-      "Regulované sítě (distribuce)",
-      "Palivo a provoz elektrárny"
+      "Povolenka na kWh z hnědého uhlí",
+      "Průměrná cena na denním trhu"
      ]
     },
     "x": {
      "field": "value",
      "type": "quantitative",
+     "title": null,
      "scale": {
       "domain": [
        0,
-       3
+       3.9
       ]
-     }
+     },
+     "axis": null
     },
     "text": {
      "field": "text"
@@ -148,10 +178,7 @@
  ],
  "config": {
   "view": {
-   "stroke": "transparent"
+   "stroke": null
   }
- },
- "padding": {
-  "right": 18
  }
 }

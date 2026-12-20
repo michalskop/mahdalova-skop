@@ -1,11 +1,11 @@
 {
   "id": "KLIN",
-  "number": "43",
+  "number": "41,2",
   "unit": "%",
   "perUnit": "",
-  "label": "Daňový klín pro bezdětného jednotlivce",
-  "sublabel": "Daňový klín pro bezdětného jednotlivce",
-  "context": "Rozdíl mezi náklady práce a čistou mzdou je tvořen převážně povinnými odvody na sociální a zdravotní pojištění, ne daní z příjmu samotnou. Číslo se výrazně liší podle rodinné situace.",
-  "source": "OECD: Taxing Wages – odhad pro průměrnou mzdu bezdětného jednotlivce",
+  "label": "Z nákladů práce jsou daně a pojistné u zaměstnance bez dětí s průměrnou mzdou",
+  "sublabel": "Z nákladů práce jsou daně a pojistné u zaměstnance bez dětí s průměrnou mzdou",
+  "context": "Daňový klín v roce 2025: 11. nejvyšší z 38 zemí OECD (průměr 35,1 %), na úrovni průměru 22 unijních zemí OECD (41,7 %). Drží ho hlavně pojistné, které platí zaměstnavatel.",
+  "source": "OECD, Taxing Wages 2026 (údaje za rok 2025)",
   "accent": "#de1743"
 }

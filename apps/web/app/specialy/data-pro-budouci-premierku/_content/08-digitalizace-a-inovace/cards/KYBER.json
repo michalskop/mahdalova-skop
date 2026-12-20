@@ -1,11 +1,11 @@
 {
   "id": "KYBER",
-  "number": "+84",
-  "unit": "%",
+  "number": "203",
+  "unit": "",
   "perUnit": "",
-  "label": "Nárůst kyberincidentů od roku 2022",
-  "sublabel": "Nárůst kyberincidentů od roku 2022",
-  "context": "NÚKIB evidoval 146 incidentů v roce 2022 a 268 v roce 2024. Nejde tedy jen o rekordní číslo, ale o rychle rostoucí zátěž pro stát, který stojí na zastaralých systémech.",
-  "source": "NÚKIB 2024",
+  "label": "kybernetických incidentů evidoval NÚKIB v roce 2025",
+  "sublabel": "kybernetických incidentů evidoval NÚKIB v roce 2025",
+  "context": "V rekordním roce 2024 jich bylo 268, v roce 2022 pak 146. Pokles podle úřadu sám o sobě neznamená, že je bezpečněji.",
+  "source": "NÚKIB 2025",
   "accent": "#de1743"
 }
