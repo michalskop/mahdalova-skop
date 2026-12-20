@@ -10,6 +10,7 @@ import { CodeBlock } from './MediaBox';
 import { InfoBox } from './InfoBox'; // Import the InfoBox component
 import VideoClanek from '@/components/video/VideoClanek'; // krátké video z lib/videa.ts
 import { Figure } from './Figure'; // Floated photo that bleeds out of the reading column
+import PredPo from './PredPo'; // posuvník před a po (dva zarovnané snímky)
 import { AccreditationScale } from './AccreditationScale'; // One-off outlier-scale viz
 import TrueSizeGame from './TrueSizeGame/TrueSizeGame'; // "Skutečná velikost" map guessing game
 import DpbpPromo from './DpbpPromo'; // inline pointer into the DPBP special (dotted head + title)
@@ -239,6 +240,7 @@ export function ArticleRenderer({
     InfoBox,  // Register InfoBox for info/data boxes (covers box, mediabox, infobox fences)
     Figure: (props: any) => <Figure slug={slug} {...props} />,
     Video: VideoClanek,
+    PredPo: (props: any) => <PredPo slug={slug} {...props} />,
     // Mid-article donate strip. Author places it manually in a text-heavy
     // paragraph, usually bleeding: <SupportBanner float="right" />. The
     // full-width end-of-article banner is added automatically below.
