@@ -1,0 +1,351 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "Za bydlení dává přes 40 % příjmu {26 % lidí|#de1743} v tržním nájmu, v {průměru EU|#101432} 18,5 %",
+  "subtitle": "Podíl lidí v tržním nájmu, kteří žijí v domácnosti s náklady na bydlení nad 40 % disponibilního příjmu, EU-SILC 2025. V Rumunsku, Maďarsku a Nizozemsku bydlí v tržním nájmu jen malá část lidí, údaje stojí na malém vzorku"
+ },
+ "width": "container",
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "data": {
+  "values": [
+   {
+    "zeme": "Rumunsko",
+    "podil": 56.0,
+    "t": "56,0 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Nizozemsko",
+    "podil": 39.5,
+    "t": "39,5 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Maďarsko",
+    "podil": 38.4,
+    "t": "38,4 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Estonsko",
+    "podil": 37.0,
+    "t": "37,0 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Bulharsko",
+    "podil": 31.7,
+    "t": "31,7 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Litva",
+    "podil": 27.4,
+    "t": "27,4 % (předběžný údaj)",
+    "barva": "x"
+   },
+   {
+    "zeme": "Portugalsko",
+    "podil": 27.2,
+    "t": "27,2 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Španělsko",
+    "podil": 26.8,
+    "t": "26,8 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Česko",
+    "podil": 26.0,
+    "t": "26,0 %",
+    "barva": "cz"
+   },
+   {
+    "zeme": "Řecko",
+    "podil": 26.0,
+    "t": "26,0 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Belgie",
+    "podil": 25.4,
+    "t": "25,4 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Irsko",
+    "podil": 24.0,
+    "t": "24,0 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Lucembursko",
+    "podil": 23.2,
+    "t": "23,2 % (zlom v časové řadě)",
+    "barva": "x"
+   },
+   {
+    "zeme": "Dánsko",
+    "podil": 23.0,
+    "t": "23,0 % (zlom v časové řadě)",
+    "barva": "x"
+   },
+   {
+    "zeme": "Itálie",
+    "podil": 22.3,
+    "t": "22,3 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Malta",
+    "podil": 21.5,
+    "t": "21,5 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Chorvatsko",
+    "podil": 19.8,
+    "t": "19,8 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Slovinsko",
+    "podil": 19.7,
+    "t": "19,7 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Francie",
+    "podil": 18.7,
+    "t": "18,7 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Průměr EU",
+    "podil": 18.5,
+    "t": "18,5 %",
+    "barva": "eu"
+   },
+   {
+    "zeme": "Švédsko",
+    "podil": 18.4,
+    "t": "18,4 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Lotyšsko",
+    "podil": 18.1,
+    "t": "18,1 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Slovensko",
+    "podil": 16.8,
+    "t": "16,8 % (zlom v časové řadě)",
+    "barva": "x"
+   },
+   {
+    "zeme": "Rakousko",
+    "podil": 14.5,
+    "t": "14,5 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Polsko",
+    "podil": 14.4,
+    "t": "14,4 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Kypr",
+    "podil": 13.4,
+    "t": "13,4 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Německo",
+    "podil": 13.2,
+    "t": "13,2 %",
+    "barva": "x"
+   },
+   {
+    "zeme": "Finsko",
+    "podil": 12.3,
+    "t": "12,3 %",
+    "barva": "x"
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 2
+   },
+   "encoding": {
+    "y": {
+     "field": "zeme",
+     "type": "nominal",
+     "sort": null,
+     "axis": {
+      "title": null,
+      "domain": false,
+      "ticks": false,
+      "labelFontSize": 11,
+      "labelPadding": 6,
+      "labelFontWeight": {
+       "condition": {
+        "test": "datum.value == 'Česko' || datum.value == 'Průměr EU'",
+        "value": 700
+       },
+       "value": 400
+      }
+     }
+    },
+    "x": {
+     "field": "podil",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       60
+      ]
+     },
+     "axis": {
+      "title": null,
+      "grid": true,
+      "gridColor": "#d4d4c8",
+      "domain": false,
+      "ticks": false,
+      "values": [
+       0,
+       20,
+       40,
+       60
+      ],
+      "labelExpr": "datum.value + ' %'",
+      "orient": "top"
+     }
+    },
+    "color": {
+     "field": "barva",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "cz",
+       "eu",
+       "x"
+      ],
+      "range": [
+       "#de1743",
+       "#101432",
+       "#d4d4c8"
+      ]
+     }
+    },
+    "tooltip": [
+     {
+      "field": "zeme",
+      "title": "Země"
+     },
+     {
+      "field": "t",
+      "title": "Nad 40 % příjmu"
+     }
+    ]
+   }
+  },
+  {
+   "transform": [
+    {
+     "filter": "datum.barva != 'x'"
+    }
+   ],
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 4,
+    "fontSize": 11,
+    "fontWeight": 700
+   },
+   "encoding": {
+    "y": {
+     "field": "zeme",
+     "type": "nominal",
+     "sort": null,
+     "axis": {
+      "title": null,
+      "domain": false,
+      "ticks": false,
+      "labelFontSize": 11,
+      "labelPadding": 6,
+      "labelFontWeight": {
+       "condition": {
+        "test": "datum.value == 'Česko' || datum.value == 'Průměr EU'",
+        "value": 700
+       },
+       "value": 400
+      }
+     }
+    },
+    "x": {
+     "field": "podil",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       60
+      ]
+     },
+     "axis": {
+      "title": null,
+      "grid": true,
+      "gridColor": "#d4d4c8",
+      "domain": false,
+      "ticks": false,
+      "values": [
+       0,
+       20,
+       40,
+       60
+      ],
+      "labelExpr": "datum.value + ' %'",
+      "orient": "top"
+     }
+    },
+    "color": {
+     "field": "barva",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "cz",
+       "eu",
+       "x"
+      ],
+      "range": [
+       "#de1743",
+       "#101432",
+       "#d4d4c8"
+      ]
+     }
+    },
+    "text": {
+     "field": "podil",
+     "format": ".1f"
+    }
+   }
+  }
+ ],
+ "_source": "[Eurostat ilc_lvho07c](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07c/default/table?lang=en)",
+ "height": {
+  "step": 19
+ }
+}

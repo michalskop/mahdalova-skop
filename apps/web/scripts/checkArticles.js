@@ -48,6 +48,13 @@ function checkArticle(slug) {
   if (!fs.existsSync(file)) return;
   const { data: fm, content } = matter(fs.readFileSync(file, 'utf8'));
 
+  // Interní poznámky nesmí na web (19. 12. 2026: „DOPLNIT: vyjádření…“ viselo v šesti vydaných profilech).
+  for (const f of fs.readdirSync(dir).filter((n) => /\.(md|ya?ml)$/.test(n))) {
+    const visible = fs.readFileSync(path.join(dir, f), 'utf8').replace(/\{\/\*[\s\S]*?\*\/\}/g, '').replace(/^\s*#[^#].*$/gm, '');
+    const note = visible.match(/^.*(\b(DOPLNIT|DOPSAT|TODO)\b|\bOVERENI\.md\b).*$/m);
+    if (note) err(slug, `${f}: interní poznámka v textu „${note[0].trim().slice(0, 80)}“`);
+  }
+
   // URL and metadata
   const m = SLUG_RE.exec(slug);
   if (PROFIL_RE.test(slug)) {

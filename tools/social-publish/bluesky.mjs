@@ -2,9 +2,10 @@
 // Pilot: článek z RSS → návrh příspěvku na Bluesky → (po schválení) zveřejnění.
 // Pravidla: tools/social-publish/PRAVIDLA.md
 //
-//   node tools/social-publish/bluesky.mjs navrh [slug]          – návrh k nejnovějšímu (nebo danému) článku
+//   node tools/social-publish/bluesky.mjs navrh [slug] [--ucet cz|org] – návrh k nejnovějšímu (nebo danému) článku
 //   node tools/social-publish/bluesky.mjs kontrola <soubor>     – zkontroluje návrh, nic neposílá
 //   node tools/social-publish/bluesky.mjs zverejnit <soubor> --schvalil "Jméno"
+//   node tools/social-publish/bluesky.mjs sdilet <soubor> --ucet katerina --schvalil "Jméno" – přesdílí hotový příspěvek
 //
 // Bez závislostí, Node 20+.
 
@@ -13,8 +14,13 @@ import path from 'node:path';
 import os from 'node:os';
 import { fileURLToPath } from 'node:url';
 
-const SITE = 'https://www.mahdalova-skop.cz';
-const RSS = `${SITE}/rss.xml`;
+// Účty: česky vydává DataTimes CZ, anglicky DataTimes ORG. Osobní účet Kateřiny jen přesdílí,
+// vlastní kopii příspěvku nevydává (sledující obou účtů by ho viděli dvakrát).
+const UCTY = {
+  cz: { handle: 'datatimescz.bsky.social', jazyk: 'cs', web: 'https://www.mahdalova-skop.cz', klic: 'BLUESKY_CZ_APP_PASSWORD' },
+  org: { handle: 'datatimes.bsky.social', jazyk: 'en', web: 'https://www.datajournalism.studio', klic: 'BLUESKY_ORG_APP_PASSWORD' },
+  katerina: { handle: 'katemahdalova.bsky.social', jenSdili: true, klic: 'BLUESKY_KATERINA_APP_PASSWORD' },
+};
 const PDS = 'https://bsky.social';
 const MAX_GRAPHEMES = 300;
 const MAX_THUMB = 1_000_000;
@@ -28,8 +34,18 @@ const decode = (s) => s
   .replace(/^<!\[CDATA\[|\]\]>$/g, '')
   .replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 
-async function rssItems() {
-  const xml = await (await fetch(RSS)).text();
+// Starší návrhy účet nemají: platí účet, kde už příspěvek vyšel, jinak čeština.
+function ucetNavrhu(d) {
+  const podleHandle = Object.keys(UCTY).find((k) => UCTY[k].handle === d.zverejneno?.ucet);
+  const klic = podleHandle || d.ucet || 'cz';
+  if (!UCTY[klic]) die(`neznámý účet „${klic}“, možnosti: ${Object.keys(UCTY).join(', ')}`);
+  return { klic, ...UCTY[klic] };
+}
+
+async function rssItems(web) {
+  const res = await fetch(`${web}/rss.xml`);
+  if (!res.ok) die(`RSS ${web}/rss.xml nejde stáhnout (${res.status})`);
+  const xml = await res.text();
   return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, it]) => {
     const tag = (t) => { const m = it.match(new RegExp(`<${t}>([\\s\\S]*?)</${t}>`)); return m ? decode(m[1].trim()) : ''; };
     return { title: tag('title'), link: tag('link'), description: tag('description'), pubDate: tag('pubDate') };
@@ -42,26 +58,31 @@ async function ogMeta(url) {
   return { title: meta('og:title'), description: meta('og:description'), image: meta('og:image') };
 }
 
-function check(d) {
+function check(d, ucet = ucetNavrhu(d)) {
   const problems = [];
+  // příspěvky z doby pilotu vyšly na osobním účtu; jejich vlákno smí pokračovat
+  if (ucet.jenSdili && (d.ucet || d.sit) && !d.zverejneno) problems.push(`účet ${ucet.handle} jen přesdílí (příkaz sdilet), vlastní příspěvky nevydává`);
   if (!d.text || d.text.startsWith('DOPSAT')) problems.push('chybí text příspěvku (pole "text")');
   const n = graphemes(d.text || '');
   if (n > MAX_GRAPHEMES) problems.push(`text má ${n} znaků, limit je ${MAX_GRAPHEMES}`);
   if (/https?:\/\//.test(d.text || '')) problems.push('adresa nepatří do textu, odkaz nese náhledová karta');
   if (/\p{Extended_Pictographic}/u.test(d.text || '')) problems.push('v textu je emoji');
   if (/(^|\s)#\p{L}/u.test(d.text || '')) problems.push('v textu je hashtag');
-  if (!d.odkaz?.startsWith(SITE)) problems.push('odkaz nevede na web DataTimes');
+  if (ucet.web && !d.odkaz?.startsWith(ucet.web)) problems.push(`odkaz nevede na ${ucet.web}, kam patří účet ${ucet.handle}`);
   return { n, problems };
 }
 
-async function cmdNavrh(slug) {
-  const items = await rssItems();
+async function cmdNavrh(slug, klic = 'cz') {
+  const ucet = UCTY[klic];
+  if (!ucet || ucet.jenSdili) die('návrh lze připravit jen pro účet cz (česky) nebo org (anglicky)');
+  const items = await rssItems(ucet.web);
   const item = slug ? items.find((i) => i.link.endsWith(`/${slug}`)) : items[0];
   if (!item) die(slug ? `článek ${slug} v RSS není` : 'RSS je prázdné');
   const og = await ogMeta(item.link);
   const s = item.link.split('/').pop();
   const draft = {
     sit: 'bluesky',
+    ucet: klic,
     clanek: item.title,
     odkaz: item.link,
     vyslo: item.pubDate,
@@ -85,6 +106,8 @@ async function cmdKontrola(file) {
   const size = Number(img?.headers.get('content-length') || 0);
   if (!img?.ok) problems.push('obrázek karty nejde stáhnout');
   else if (size > MAX_THUMB) problems.push(`obrázek karty má ${size} B, limit Bluesky je 1 MB`);
+  const ucet = ucetNavrhu(d);
+  console.log(`Účet: ${ucet.handle} (jazyk ${ucet.jazyk || '–'})\n`);
   console.log(`Text (${n}/${MAX_GRAPHEMES} znaků):\n\n${d.text}\n`);
   console.log(`Karta: ${d.karta.titulek}\n       ${d.odkaz}\n       obrázek ${img?.headers.get('content-type')}, ${Math.round(size / 1024)} kB`);
   console.log(d.zverejneno ? `\nUŽ ZVEŘEJNĚNO: ${d.zverejneno.url}` : '\nZatím nezveřejněno.');
@@ -92,7 +115,7 @@ async function cmdKontrola(file) {
   console.log('\nKontrola v pořádku.');
 }
 
-function loadEnv() {
+async function prihlasit(ucet) {
   const env = { ...process.env };
   if (fs.existsSync(ENV_FILE)) {
     for (const line of fs.readFileSync(ENV_FILE, 'utf8').split(/\r?\n/)) {
@@ -100,8 +123,10 @@ function loadEnv() {
       if (m && !env[m[1]]) env[m[1]] = m[2];
     }
   }
-  if (!env.BLUESKY_HANDLE || !env.BLUESKY_APP_PASSWORD) die(`chybí přístup: ${ENV_FILE} (BLUESKY_HANDLE, BLUESKY_APP_PASSWORD)`);
-  return env;
+  // Původní podoba souboru s jediným účtem platí dál, ale jen pro ten jeden účet.
+  const heslo = env[ucet.klic] || (env.BLUESKY_HANDLE === ucet.handle ? env.BLUESKY_APP_PASSWORD : '');
+  if (!heslo) die(`chybí heslo pro aplikaci k účtu ${ucet.handle}: řádek ${ucet.klic}=… v ${ENV_FILE}`);
+  return xrpc('com.atproto.server.createSession', { identifier: ucet.handle, password: heslo });
 }
 
 async function xrpc(method, body, token, contentType = 'application/json') {
@@ -122,8 +147,8 @@ async function cmdZverejnit(file, schvalil) {
   const { problems } = check(d);
   if (problems.length) die('návrh neprošel kontrolou:\n- ' + problems.join('\n- '));
 
-  const env = loadEnv();
-  const session = await xrpc('com.atproto.server.createSession', { identifier: env.BLUESKY_HANDLE, password: env.BLUESKY_APP_PASSWORD });
+  const ucet = ucetNavrhu(d);
+  const session = await prihlasit(ucet);
 
   const imgRes = await fetch(d.karta.obrazek);
   const bytes = Buffer.from(await imgRes.arrayBuffer());
@@ -133,7 +158,7 @@ async function cmdZverejnit(file, schvalil) {
   const record = {
     $type: 'app.bsky.feed.post',
     text: d.text,
-    langs: ['cs'],
+    langs: [ucet.jazyk],
     createdAt: new Date().toISOString(),
     embed: {
       $type: 'app.bsky.embed.external',
@@ -182,7 +207,7 @@ async function checkThread(file) {
   if (!root.zverejneno) problems.push('první příspěvek ještě není zveřejněný');
   for (const [i, p] of t.prispevky.entries()) {
     const k = `${i + 2}/`;
-    const { n, problems: pr } = check({ text: p.text, odkaz: p.odkaz || root.odkaz });
+    const { n, problems: pr } = check({ text: p.text, odkaz: p.odkaz || root.odkaz }, ucetNavrhu(root));
     console.log(`\n${k} (${n}/${MAX_GRAPHEMES} znaků)\n${p.text}`);
     pr.forEach((x) => problems.push(`${k} ${x}`));
     if (p.obrazek) {
@@ -203,8 +228,8 @@ async function cmdVlakno(file, schvalil, jenKontrola) {
   if (jenKontrola) { console.log('\nKontrola v pořádku.'); return; }
   if (!schvalil) die('zveřejnit lze jen se schválením: --schvalil "Kateřina" nebo "Michal"');
 
-  const env = loadEnv();
-  const session = await xrpc('com.atproto.server.createSession', { identifier: env.BLUESKY_HANDLE, password: env.BLUESKY_APP_PASSWORD });
+  const ucet = ucetNavrhu(root);
+  const session = await prihlasit(ucet);
   if (!root.zverejneno.cid) {
     const [, , did, , rkey] = root.zverejneno.uri.split('/');
     const r = await (await fetch(`${PDS}/xrpc/com.atproto.repo.getRecord?repo=${did}&collection=app.bsky.feed.post&rkey=${rkey}`)).json();
@@ -229,7 +254,7 @@ async function cmdVlakno(file, schvalil, jenKontrola) {
       embed = { $type: 'app.bsky.embed.external', external: { uri: p.odkaz, title: og.title, description: og.description, thumb: blob } };
     }
     const record = {
-      $type: 'app.bsky.feed.post', text: p.text, langs: ['cs'], createdAt: new Date().toISOString(),
+      $type: 'app.bsky.feed.post', text: p.text, langs: [ucet.jazyk], createdAt: new Date().toISOString(),
       reply: { root: rootRef, parent: { uri: parent.uri, cid: parent.cid } },
       ...(embed ? { embed } : {}),
     };
@@ -243,11 +268,36 @@ async function cmdVlakno(file, schvalil, jenKontrola) {
   }
 }
 
-const [cmd, arg, ...rest] = process.argv.slice(2);
+// ── Přesdílení hotového příspěvku jiným účtem (typicky osobním) ─────────────
+async function cmdSdilet(file, klic, schvalil) {
+  const ucet = UCTY[klic];
+  if (!ucet) die(`doplň --ucet, možnosti: ${Object.keys(UCTY).join(', ')}`);
+  if (!schvalil) die('přesdílet lze jen se schválením: --schvalil "Kateřina" nebo "Michal"');
+  const d = JSON.parse(fs.readFileSync(file, 'utf8'));
+  if (!d.zverejneno) die('příspěvek ještě není zveřejněný, nejdřív zverejnit');
+  if (d.zverejneno.ucet === ucet.handle) die('příspěvek vyšel na tomto účtu, není co přesdílet');
+  if (d.sdileno?.[klic]) die(`už přesdíleno ${d.sdileno[klic].kdy}`);
+  if (!d.zverejneno.cid) die('v návrhu chybí cid příspěvku');
+  const session = await prihlasit(ucet);
+  const record = {
+    $type: 'app.bsky.feed.repost',
+    subject: { uri: d.zverejneno.uri, cid: d.zverejneno.cid },
+    createdAt: new Date().toISOString(),
+  };
+  const out = await xrpc('com.atproto.repo.createRecord', { repo: session.did, collection: 'app.bsky.feed.repost', record }, session.accessJwt);
+  d.sdileno = { ...d.sdileno, [klic]: { kdy: record.createdAt, uri: out.uri, schvalil } };
+  fs.writeFileSync(file, JSON.stringify(d, null, 2) + '\n');
+  console.log(`Přesdíleno účtem ${ucet.handle}: ${d.zverejneno.url}`);
+}
+
+const [cmd, ...argv] = process.argv.slice(2);
+const arg = argv[0]?.startsWith('--') ? undefined : argv[0];
+const rest = arg === undefined ? argv : argv.slice(1);
 const flag = (name) => { const i = rest.indexOf(name); return i >= 0 ? rest[i + 1] : null; };
-if (cmd === 'navrh') await cmdNavrh(arg);
+if (cmd === 'navrh') await cmdNavrh(arg, flag('--ucet') || undefined);
 else if (cmd === 'kontrola' && arg) await cmdKontrola(arg);
 else if (cmd === 'zverejnit' && arg) await cmdZverejnit(arg, flag('--schvalil'));
+else if (cmd === 'sdilet' && arg) await cmdSdilet(arg, flag('--ucet'), flag('--schvalil'));
 else if (cmd === 'vlakno-kontrola' && arg) await cmdVlakno(arg, null, true);
 else if (cmd === 'vlakno' && arg) await cmdVlakno(arg, flag('--schvalil'), false);
-else die('použití: navrh [slug] | kontrola <soubor> | zverejnit <soubor> --schvalil "Jméno" | vlakno-kontrola <soubor> | vlakno <soubor> --schvalil "Jméno"');
+else die('použití: navrh [slug] [--ucet cz|org] | kontrola <soubor> | zverejnit <soubor> --schvalil "Jméno" | sdilet <soubor> --ucet katerina --schvalil "Jméno" | vlakno-kontrola <soubor> | vlakno <soubor> --schvalil "Jméno"');

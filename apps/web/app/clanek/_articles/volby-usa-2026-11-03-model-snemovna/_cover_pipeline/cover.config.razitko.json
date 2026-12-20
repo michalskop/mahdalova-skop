@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/images/cover-homepage.png",
+      "otisk": "16395ac278ca9b46",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/_cover_pipeline/cover.config.cjs": "0d4c1ffcf7148aae",
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/_cover_pipeline/motiv-homepage.svg": "16a59cce532dec6a"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/images/cover-og.jpg",
+      "otisk": "36d105e1d7d39abf",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/_cover_pipeline/cover.config.cjs": "0d4c1ffcf7148aae",
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/_cover_pipeline/motiv-og.svg": "c307f94f82f19899"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/images/cover-square.png",
+      "otisk": "00e4b24a0b0774cd",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/_cover_pipeline/cover.config.cjs": "0d4c1ffcf7148aae",
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/_cover_pipeline/motiv-square.svg": "e0dd3dcf99d3d139"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/images/cover-instagram.png",
+      "otisk": "cdd74db786df3319",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/_cover_pipeline/cover.config.cjs": "0d4c1ffcf7148aae",
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/_cover_pipeline/motiv-instagram.svg": "27756031248230ae"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/images/cover-web.png",
+      "otisk": "d5cfe5a061f7f6a5",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/_cover_pipeline/cover.config.cjs": "0d4c1ffcf7148aae",
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/_cover_pipeline/motiv-homepage.svg": "16a59cce532dec6a"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/images/cover-story.png",
+      "otisk": "ef75ecfeb7745305",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/_cover_pipeline/cover.config.cjs": "0d4c1ffcf7148aae",
+        "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/_cover_pipeline/motiv-story.svg": "d31211c5c0907552"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-19T19:26:49.371Z",
+  "clanek": "apps/web/app/clanek/_articles/volby-usa-2026-11-03-model-snemovna/index.md",
+  "titulekClanku": "Model podcenil demokraty o 24 křesel. Chyba byla v celostátních průzkumech",
+  "texty": {
+    "stitek": "Volební model • USA 2026",
+    "nadtitulek": "",
+    "titulek": "Model podcenil demokraty o 24 křesel",
+    "podtitulek": "Čekal jich 236, získali 260. Průzkumy se spletly všude stejným směrem"
+  }
+}

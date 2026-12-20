@@ -1,0 +1,28 @@
+# grafy.py
+chudoba 2025 CZ celkem 9.6 vlastníci 6.7 nájemníci 21.6 poměr 3.22
+chudoba 2025 EU27_2020 celkem 16.3 vlastníci 12.4 nájemníci 26.9 poměr 2.17
+poměr nájemník/vlastník – pořadí od největšího: FI 5.45, NL 4.33, SE 3.95, FR 3.63, BE 3.59, CZ 3.22, SK 3.09, DK 3.05, IE 3.01, AT 2.85, DE 2.84, LU 2.61, SI 2.24, ES 2.16, MT 2.06, PT 2.03, IT 2.03, EE 1.92, HU 1.76, LT 1.71, BG 1.63, LV 1.59, CY 1.39, RO 1.31, PL 1.3, HR 1.11, EL 0.96
+pořadí CZ v poměru: 6 z 27
+nájemníci od nejnižší: PL 16.9, EL 19.1, CY 19.4, DK 19.5, CZ 21.6, HR 21.6, BE 22.6, HU 23.4, DE 23.6, RO 23.9, IE 24.7, LU 24.8b, PT 26.0, AT 26.2, MT 27.2, SI 28.0, NL 28.6, FI 30.0, FR 30.1, SE 30.4, IT 32.2, LV 32.9, BG 33.7, EE 33.8, ES 33.9, SK 34.0b, LT 37.2p
+vlastníci od nejnižší: FI 5.5, BE 6.3, DK 6.4, NL 6.6, CZ 6.7, SE 7.7, IE 8.2, DE 8.3, FR 8.3, AT 9.2, LU 9.5, SK 11.0, SI 12.5, PT 12.8, PL 13.0, MT 13.2, HU 13.3, CY 14.0, ES 15.7, IT 15.9, EE 17.6, RO 18.2, HR 19.4, EL 19.8, BG 20.7, LV 20.7, LT 21.7
+Řecko vlastníci/nájemníci: 19.8 19.1
+rozdělení podle bydlení 2025 CZ OWN všichni 75.1 ohrožení chudobou 49.9
+rozdělení podle bydlení 2025 CZ RENT všichni 24.9 ohrožení chudobou 50.1
+rozdělení podle bydlení 2025 CZ RENT_MKT všichni 18.8 ohrožení chudobou 42.3
+rozdělení podle bydlení 2025 CZ RENT_FR všichni 6.1 ohrožení chudobou 7.9
+rozdělení podle bydlení 2025 EU27_2020 OWN všichni 68.5 ohrožení chudobou 47.8
+rozdělení podle bydlení 2025 EU27_2020 RENT všichni 31.5 ohrožení chudobou 52.2
+rozdělení podle bydlení 2025 EU27_2020 RENT_MKT všichni 20.8 ohrožení chudobou 31.0
+rozdělení podle bydlení 2025 EU27_2020 RENT_FR všichni 10.7 ohrožení chudobou 21.2
+najemnici_vsichni = 24.9
+najemnici_chudi = 50.1
+zátěž >40 % 2025 TOTAL CZ 8.2 EU 7.6
+zátěž >40 % 2025 OWN_L CZ 4.3 EU 4.6
+zátěž >40 % 2025 OWN_NL CZ 3.6 EU 3.7
+zátěž >40 % 2025 RENT_MKT CZ 26.0 EU 18.5
+zátěž >40 % 2025 RENT_FR CZ 7.7 EU 9.2
+zátěž tržní nájem od nejvyšší: RO 56.0, NL 39.5, HU 38.4, EE 37.0, BG 31.7, LT 27.4p, PT 27.2, ES 26.8, EL 26.0, CZ 26.0, BE 25.4, IE 24.0, LU 23.2b, DK 23.0b, IT 22.3, MT 21.5, HR 19.8, SI 19.7, FR 18.7, SE 18.4, LV 18.1, SK 16.8b, AT 14.5, PL 14.4, CY 13.4, DE 13.2, FI 12.3
+pořadí CZ v zátěži: 10 z 27
+zátěž tržní nájem řada CZ 2015: 31.0, 2016: 29.3, 2017: 28.3, 2018: 27.9, 2019: 24.1, 2020: 25.8, 2021: 26.1, 2022: 26.1, 2023: 27.4, 2024: 30.6, 2025: 26.0
+zátěž tržní nájem řada EU27_2020 2015: 26.4e, 2016: 27.0e, 2017: 25.1e, 2018: 25.1e, 2019: 24.2, 2020: 20.9, 2021: 21.8, 2022: 20.8, 2023: 20.3, 2024: 19.2, 2025: 18.5
+zátěž tržní nájem řada ES 2015: 43.3, 2016: 43.0, 2017: 42.1, 2018: 38.1, 2019: 37.4, 2020: 35.9, 2021: 40.9, 2022: 39.4, 2023: 30.6, 2024: 28.1, 2025: 26.8

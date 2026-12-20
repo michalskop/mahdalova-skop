@@ -50,6 +50,7 @@ import Demonstrace1989Map from '@/components/specialy/jaciJsme/Demonstrace1989Ma
 import ObceKvPredikceMapa from '@/components/charts/ObceKvPredikceMapa'; // komunální volby 2026 – odhad pro 184 zastupitelstev
 import ObceKvVysledkyMapa from '@/components/charts/ObceKvVysledkyMapa'; // komunální volby 2026 – výsledky a průběh predikce
 import OkrskyKvMapa from '@/components/charts/OkrskyKvMapa'; // komunální volby 2026 – kdo vyhrál v okrscích (jak volili vaši sousedé)
+import ObceUcastMap from '@/components/charts/ObceUcastMap'; // mapa obcí: změna účasti v komunálních volbách 2022 → 2026
 import SenatVysledkyMapa from '@/components/charts/SenatVysledkyMapa'; // Senát 2026 – výsledky 1. kola a průběh predikce
 import SenatPredikceMapa from '@/components/charts/SenatPredikceMapa'; // Senát 2026 – průběžná predikce po obvodech
 import SenatTecky from '@/components/charts/SenatTecky'; // tečkové pruhy: postoje 27 nových senátorů z Volební kalkulačky (tečka = senátor)
@@ -527,6 +528,7 @@ export function ArticleRenderer({
     ObceKvPredikceMapa,
     ObceKvVysledkyMapa,
     OkrskyKvMapa,
+    ObceUcastMap,
     SenatVysledkyMapa,
     ZivyPrenos: (props: any) => <ZivyPrenos slug={slug} {...props} />,
 

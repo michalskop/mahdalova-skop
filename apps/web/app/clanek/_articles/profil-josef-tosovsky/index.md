@@ -80,8 +80,6 @@ V Basileji zůstal do roku 2016. Banka pro mezinárodní platby v červenci 2016
 
 Tošovský nikdy veřejně nevysvětlil, proč jeho vláda prodala podíl v IPB Nomuře za cenu, kterou stát u dalších bank překonal, ani proč odmítl vypovídat v arbitráži, ve které stát hájil vlastní rozhodnutí. Otevřené zůstává i to, jak hodnotí svou roli v nominaci od Ruska a co přesně o něm vypovídají svazky komunistické rozvědky.
 
-DOPLNIT: vyjádření Josefa Tošovského (otázky v `_data_pipeline/OVERENI.md`).
-
 Úřednická vláda Josefa Tošovského vznikla jako přestávka mezi dvěma politickými obdobími a za šest měsíců skutečně dovedla zemi k volbám. Prodej IPB, který za ty měsíce dokončila, ale stát řešil ještě osm let, přes nucenou správu, záruky ČSOB a dvě arbitráže. Tošovského dilema popisuje volbu mezi dvěma špatnými výsledky; v jeho vlastní kariéře se z něj stala otázka, kdo za takovou volbu nese odpovědnost, když ji dělá člověk, kterého nikdo nevolil.
 
 **Aktualizováno k 30. listopadu 2026:** V obchodním rejstříku nebyl Josef Tošovský k 28. listopadu 2026 zapsán v žádné firmě.

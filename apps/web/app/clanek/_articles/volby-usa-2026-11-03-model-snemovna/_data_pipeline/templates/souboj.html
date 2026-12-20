@@ -1,0 +1,132 @@
+<div class="dth" id="dth-souboj">
+  <label style="display:block;font-size:.8rem;color:#5b5f73;margin-bottom:4px">Vyberte obvod (nebo klepněte na tečku v mapě)</label>
+  <select style="font:inherit;font-size:.95rem;padding:6px 8px;border:1px solid #101432;border-radius:4px;max-width:100%;margin-bottom:12px"></select>
+  <div class="big">
+    <div class="d"><b class="pd"></b><span class="nd"></span></div>
+    <div class="r"><b class="pr"></b><span class="nr"></span></div>
+    <div class="k"><b class="res"></b><span class="resl">skutečný výsledek</span></div>
+  </div>
+  <svg class="line"></svg>
+  <div class="legend">
+    <span><i style="background:#4a51ab"></i>očekávaný podíl hlasů demokratů</span>
+    <span><i style="background:#a03250"></i>republikánů</span>
+    <span>pás = 80% rozpětí</span>
+    <span><i style="background:#fff;border:2.5px solid #101432"></i>skutečný výsledek</span>
+  </div>
+  <h4 style="margin:22px 0 4px;font-size:.95rem">Z čeho model v den voleb vycházel</h4>
+  <div class="note" style="margin:0 0 6px">Jak každý faktor posunul očekávaný podíl hlasů demokratů (v procentních bodech nad 50 % nebo pod ně).</div>
+  <svg class="fx"></svg>
+  <div class="tip"></div>
+</div>
+<script>
+(function () {
+  var root = document.getElementById('dth-souboj');
+  if (!root || root.dataset.init) return;
+  root.dataset.init = '1';
+  var X = __DATA__, U = window.DTH;
+  var DS = X.districts.filter(function (d) { return !d.fx; });
+  var byId = {}; DS.forEach(function (d) { byId[d.id] = d; });
+  var P = X.polls; // [datum, průměr průzkumů (náskok D), sigma celostátní chyby]
+  var sel = root.querySelector('select');
+  var close = DS.filter(function (d) { return d.p > .1 && d.p < .9; }).sort(function (a, b) { return Math.abs(a.p - .5) - Math.abs(b.p - .5); });
+  var rest = DS.filter(function (d) { return !(d.p > .1 && d.p < .9); }).sort(function (a, b) { return U.obvod(a).localeCompare(U.obvod(b), 'cs'); });
+  function opts(label, arr) {
+    var og = document.createElement('optgroup'); og.label = label;
+    arr.forEach(function (d) { var o = document.createElement('option'); o.value = d.id; o.textContent = U.obvod(d) + ' – D ' + U.pct(d.p); og.appendChild(o); });
+    sel.appendChild(og);
+  }
+  opts('Vyrovnané podle modelu', close);
+  opts('Ostatní obvody', rest);
+
+  var SD = X.sigma_dist;
+  var erf = function (x) { var t = 1 / (1 + .3275911 * Math.abs(x)); var y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - .284496736) * t + .254829592) * t * Math.exp(-x * x); return x >= 0 ? y : -y; };
+  var svg = root.querySelector('svg.line'), fx = root.querySelector('svg.fx');
+  var W = Math.max(330, Math.min(760, Math.round(root.clientWidth) || 760)), Hh = W < 560 ? 240 : 300, L = 10, R = 70, T = 14, B = 28;
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + Hh);
+  var t0 = new Date(P[0][0]).getTime(), t1 = new Date(P[P.length - 1][0]).getTime();
+  var x = function (d) { return L + (new Date(d).getTime() - t0) / (t1 - t0) * (W - L - R); };
+
+  function show(id) {
+    var d = byId[id]; if (!d) return;
+    sel.value = id;
+    var ser = P.map(function (p) {
+      var mu = d.b + p[1], sd = Math.sqrt(p[2] * p[2] + SD * SD);
+      return { date: p[0], s: 50 + mu / 2, lo: 50 + (mu - 1.2816 * sd) / 2, hi: 50 + (mu + 1.2816 * sd) / 2 };
+    });
+    root.querySelector('.pd').textContent = U.pct(d.p);
+    root.querySelector('.pr').textContent = U.pct(1 - d.p);
+    root.querySelector('.nd').textContent = 'šance: ' + (d.dn ? d.dn + ' (D)' : 'demokraté');
+    root.querySelector('.nr').textContent = 'šance: ' + (d.rn ? d.rn + ' (R)' : 'republikáni');
+    var share = d.dp != null && d.rp != null ? 100 * d.dp / (d.dp + d.rp) : null;
+    var res = root.querySelector('.res');
+    res.textContent = d.win === 'D' ? 'Vyhráli demokraté' : d.win === 'R' ? 'Vyhráli republikáni' : 'Nerozhodnuto';
+    res.style.color = d.win === 'D' ? '#4a51ab' : d.win === 'R' ? '#a03250' : '#5b5f73';
+    root.querySelector('.resl').textContent = share != null ? (d.dn + ' ' + U.fmt(d.dp, 1) + ' % : ' + d.rn + ' ' + U.fmt(d.rp, 1) + ' %') : 'výsledek v procentech zatím chybí';
+
+    svg.innerHTML = '';
+    var vals = []; ser.forEach(function (s) { vals.push(s.lo, s.hi, 100 - s.lo, 100 - s.hi); });
+    if (share != null) vals.push(share, 100 - share);
+    var lo = Math.max(0, Math.floor(Math.min.apply(null, vals) / 10) * 10), hi = Math.min(100, Math.ceil(Math.max.apply(null, vals) / 10) * 10);
+    var y = function (v) { return T + (hi - v) / (hi - lo) * (Hh - T - B); };
+    var ax = U.el('g', { class: 'ax' }, svg);
+    for (var v = lo; v <= hi; v += 10) {
+      U.el('line', { x1: L, x2: W - R + 6, y1: y(v), y2: y(v), 'stroke-dasharray': v === 50 ? '4 3' : '', style: v === 50 ? 'stroke:#101432' : '' }, ax);
+      var tt = U.el('text', { x: W - R + 10, y: y(v) + 4 }, ax); tt.textContent = v + ' %';
+    }
+    for (var m = 2; m <= 10; m++) {
+      var dd = new Date(2026, m, 1); if (dd.getTime() < t0) continue;
+      var tm = U.el('text', { x: x(dd), y: Hh - 6, 'text-anchor': 'middle' }, ax); tm.textContent = U.MES[m];
+    }
+    function band(f1, f2, c) {
+      var p = ser.map(function (s, i) { return (i ? 'L' : 'M') + x(s.date) + ',' + y(f2(s)); }).join('') +
+        ser.slice().reverse().map(function (s) { return 'L' + x(s.date) + ',' + y(f1(s)); }).join('') + 'Z';
+      U.el('path', { d: p, fill: c, opacity: .15 }, svg);
+    }
+    function ln(f, c) { U.el('path', { d: ser.map(function (s, i) { return (i ? 'L' : 'M') + x(s.date) + ',' + y(f(s)); }).join(''), fill: 'none', stroke: c, 'stroke-width': 2.5 }, svg); }
+    band(function (s) { return s.lo; }, function (s) { return s.hi; }, '#4a51ab');
+    band(function (s) { return 100 - s.hi; }, function (s) { return 100 - s.lo; }, '#a03250');
+    ln(function (s) { return s.s; }, '#4a51ab');
+    ln(function (s) { return 100 - s.s; }, '#a03250');
+    var xe = x(ser[ser.length - 1].date);
+    if (share != null) {
+      [[share, '#4a51ab'], [100 - share, '#a03250']].forEach(function (a) {
+        U.el('circle', { cx: xe, cy: y(a[0]), r: 6, fill: '#fff', stroke: '#101432', 'stroke-width': 2.5 }, svg);
+        U.el('circle', { cx: xe, cy: y(a[0]), r: 3, fill: a[1] }, svg);
+      });
+    }
+    var te = U.el('text', { x: xe - 4, y: T + 10, 'text-anchor': 'end', style: 'fill:#101432;font-weight:600' }, svg); te.textContent = 'volby';
+    U.el('line', { x1: xe, x2: xe, y1: T, y2: Hh - B, stroke: '#101432', 'stroke-width': 1 }, svg);
+
+    // rozklad faktorů (v procentních bodech podílu hlasů)
+    var g = P[P.length - 1][1];
+    var F = [
+      [W < 560 ? 'Nálada v USA' : 'Celostátní nálada (průzkumy)', g / 2],
+      [W < 560 ? 'Historie (PVI)' : 'Historie obvodu (PVI)', d.pvi],
+      [W < 560 ? 'Obhajoba křesla' : 'Obhajující poslanec', d.incb / 2],
+    ];
+    var tot = F.reduce(function (a, f) { return a + f[1]; }, 0);
+    F.push([W < 560 ? 'Očekávání' : 'Celkem: očekávání modelu', tot]);
+    if (share != null) F.push([W < 560 ? 'Výsledek' : 'Skutečný výsledek', share - 50]);
+    var FW = W, FL = W < 560 ? 105 : 230, FR = 60, rowH = 30;
+    fx.setAttribute('viewBox', '0 0 ' + FW + ' ' + (F.length * rowH + 26));
+    fx.innerHTML = '';
+    var mx = Math.max(5, Math.max.apply(null, F.map(function (f) { return Math.abs(f[1]); })));
+    var cx = FL + (FW - FL - FR) / 2, sc = (FW - FL - FR) / 2 / mx;
+    U.el('line', { x1: cx, x2: cx, y1: 0, y2: F.length * rowH, stroke: '#101432' }, fx);
+    F.forEach(function (f, i) {
+      var yy = i * rowH + 6, v = f[1], strong = i >= 3;
+      if (i === 3) U.el('line', { x1: 0, x2: FW, y1: yy - 4, y2: yy - 4, stroke: '#e3e1d8' }, fx);
+      var lt = U.el('text', { x: 0, y: yy + 13, style: strong ? 'fill:#101432;font-weight:600' : '' }, fx); lt.textContent = f[0];
+      var w = Math.abs(v) * sc;
+      U.el('rect', { x: v >= 0 ? cx - w : cx, y: yy, width: Math.max(w, 1), height: 18, fill: v >= 0 ? '#4a51ab' : '#a03250', opacity: i === 4 ? .45 : 1 }, fx);
+      var vt = U.el('text', { x: v >= 0 ? cx - w - 6 : cx + w + 6, y: yy + 13, 'text-anchor': v >= 0 ? 'end' : 'start', style: 'fill:#101432' }, fx);
+      vt.textContent = (Math.abs(v) < 0.05 ? '0' : (v > 0 ? 'D +' : 'R +') + U.fmt(Math.abs(v), 1));
+    });
+    var a1 = U.el('text', { x: cx - 6, y: F.length * rowH + 20, 'text-anchor': 'end' }, fx); a1.textContent = '← víc pro demokraty';
+    var a2 = U.el('text', { x: cx + 6, y: F.length * rowH + 20 }, fx); a2.textContent = 'víc pro republikány →';
+  }
+  sel.addEventListener('change', function () { show(sel.value); });
+  window.addEventListener('dth-obvod', function (e) { show(e.detail); });
+  show(X.start);
+})();
+</script>

@@ -78,8 +78,6 @@ Po volbách se Macinka stal místopředsedou vlády a ministrem zahraničních v
 
 Veřejně se nikdy úplně nevyjasnilo, odkud pocházely peníze na švýcarském kontě ODS a za co je dárci poslali. Ústavní soud se nikdy nevyslovil k tomu, zda Klaus amnestií a nečinností porušil ústavu. Nevyjasněné zůstává i to, kdo článek II amnestie navrhl.
 
-DOPLNIT: vyjádření Václava Klause a Institutu Václava Klause (otázky v `_data_pipeline/OVERENI.md`).
-
 Pro Klausovy nástupce už platí jiná pravidla. Novela zákona o Ústavním soudu účinná od 8. března 2013, den po konci jeho mandátu, [výslovně umožňuje](https://nalus.usoud.cz/Search/GetText.aspx?sz=Pl-17-13_1) v řízení o ústavní žalobě pokračovat i po skončení funkce. Mezera, díky které se Klaus soudu vyhnul, se zavřela den po jeho odchodu z Hradu.
 
 <RelatedArticles heading="🔻🔻🔻" slugs={["profil-milos-zeman","profil-vaclav-havel","profil-petr-necas","profil-vladimir-meciar","profil-jiri-paroubek","profil-stanislav-gross","profil-bohuslav-sobotka","profil-andrej-babis","profil-mirek-topolanek"]} />

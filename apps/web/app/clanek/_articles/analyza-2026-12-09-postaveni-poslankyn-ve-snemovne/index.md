@@ -5,9 +5,9 @@ coverPodtitulek: "Ve stenozáznamech se při projevech žen<br>zmiňuje <span cl
 date: "2026-12-09"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Prošli jsme 43 tisíc projevů poslanců a poslankyň ze stenozáznamů Sněmovny od roku 2017. Výkřiky z lavic zapsaly stenografky do projevů žen spíš méně často než do projevů mužů. Při projevech poslankyň ale o 41 % častěji zapsaly hluk v sále, tedy že se poslanci baví mezi sebou a řečnici neposlouchají. Smích při nich zazněl o polovinu méně často. Výrok o menopauze, kvůli kterému Michaela Šebelová žádá omluvu od Miroslava Ševčíka, ve stenozáznamu není."
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-homepage-v3.png"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-web-v3.png"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-og-v3.jpg"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-web-v6.png"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-web-v6.png"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-og-v6.jpg"
 squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-square-v3.png"
 instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-instagram-v3.png"
 storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/cover-story-v3.png"
@@ -32,6 +32,8 @@ Projevy žen a mužů nelze srovnávat jen tak. Delší projev má větší šan
 Na tom se nic nezmění, ani když poslankyni porovnáme s poslanci, kteří mluvili tentýž jednací den, tedy ve stejné atmosféře a často ke stejnému bodu. Ani tak nevyjde, že by do projevů žen padalo víc výkřiků.
 
 Rozdíl se ukazuje jinde. Do projevů poslankyň zapsaly stenografky o 41 % častěji hluk v sále, tedy situaci, kdy se poslanci baví mezi sebou a řečnici neposlouchají. A předsedající jim o pětinu častěji musel uprostřed projevu zjednávat klid, aby mohly pokračovat. Při srovnání v rámci téhož dne jsou oba rozdíly ještě větší: hluk o 60 % častěji, zásahy předsedajícího o 56 %.
+
+![Piktogramy: poslanec a poslankyně u řečnického pultu, pod nimi sál. Při projevu poslankyně je v sále 12 bublin s nápisem bla bla, při projevu poslance 8. Během projevů žen je hluk v sále o polovinu častěji než u mužů, přesně 1,41krát u srovnatelných projevů z let 2017–2026.](https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/grafika-hluk-v-sale-v2.png)
 
 Smích v sále zazněl při projevech žen o polovinu méně často než při projevech mužů. Stenozáznam neříká, jestli se sál smál s řečníkem, nebo jemu. Smích bývá reakcí na vtip, a pokud muži u pultu víc vtipkují, sál se pochopitelně víc směje.
 
