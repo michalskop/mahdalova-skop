@@ -6,8 +6,10 @@
  * Alternative to the classic Timeline: cards alternate left / right, a thin
  * scroll-driven line (ScrollRoute) winds freely between them and runs through
  * a donut logo next to each card's title. Logos are grey until the line
- * reaches them, then light up and turn once; every logo also turns 360° on
- * hover. The line ends in a final donut that does the same.
+ * reaches them, then light up for the rest of the visit and turn once; every logo also turns 360° on
+ * hover. Optionally (`lightUpCards`, off by default) the cards do the same:
+ * their content waits dimmed and grey and lights up together with its logo.
+ * A choice per use – it suits the KVIFF special, not /o-nas. The line ends in a final donut that does the same.
  *
  * - Items carry their own card content (any ReactNode with an <h3> title –
  *   the stop sits level with the first <h3>, else with the card's middle).
@@ -47,6 +49,11 @@ type RouteTimelineProps = {
   onArrive?: () => void;
   /** Shape of the line; leave out for the default. */
   winding?: Winding;
+  /** Cards wait dimmed and grey until the line reaches them (off by default). */
+  lightUpCards?: boolean;
+  /** The line marks how far the reader got: no drawing back on scroll up
+   * until it has reached the end once (off by default). */
+  holdLine?: boolean;
   /** Vertical gap between cards in px (the line crosses through it). */
   gap?: number;
   className?: string;
@@ -80,12 +87,17 @@ export default function RouteTimeline({
   tail = 'node',
   onArrive,
   winding,
+  lightUpCards = false,
+  holdLine = false,
   gap = 72,
   className,
   style,
 }: RouteTimelineProps) {
   const sectionRef = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(-1);
+  // Furthest stop reached during this visit: what is lit stays lit when the
+  // reader scrolls back up (until the page is reloaded).
+  const [furthest, setFurthest] = useState(-1);
   const [arrived, setArrived] = useState(0);
   // Turns made by the arriving line, per stop.
   const [turns, setTurns] = useState<number[]>(() => items.map(() => 0));
@@ -197,6 +209,7 @@ export default function RouteTimeline({
     const previous = reachedRef.current;
     reachedRef.current = index;
     setActive(Math.max(0, index));
+    setFurthest((previousFurthest) => Math.max(previousFurthest, index, 0));
     // Every stop the line has just drawn itself into turns once.
     if (drawn && index > previous) {
       setTurns((counts) => counts.map((count, i) => (i > previous && i <= index ? count + 1 : count)));
@@ -208,7 +221,7 @@ export default function RouteTimeline({
   return (
     <div
       ref={sectionRef}
-      className={`${styles.timeline} ${className ?? ''}`}
+      className={`${styles.timeline} ${lightUpCards ? styles.lightUpCards : ''} ${className ?? ''}`}
       style={{ height: sectionHeight, ...style }}
     >
       <ScrollRoute
@@ -225,6 +238,7 @@ export default function RouteTimeline({
         tail={routeTail}
         fadeLength={FADE_LENGTH}
         arriveBefore={END_TUCK}
+        holdUntilEnd={holdLine}
         stopRadius={layout.mobile ? 17 : 20}
         onReach={handleReach}
         onArrive={() => {
@@ -237,7 +251,7 @@ export default function RouteTimeline({
       {items.map((item, index) => (
         <SpinningLogo
           key={item.id}
-          lit={index <= active}
+          lit={index <= furthest}
           spinSignal={turns[index]}
           duration={1600}
           className={`${styles.stop} ${index === active ? styles.stopActive : ''}`}
@@ -265,13 +279,13 @@ export default function RouteTimeline({
           data-route-card={index}
           data-side={item.side}
           className={`${styles.milestone} ${styles[item.side]} ${
-            index <= active ? styles.milestoneReached : ''
+            index <= furthest ? styles.milestoneReached : ''
           }`}
           style={{ '--milestone-y': `${layout.centers[index]}px` } as CSSProperties}
         >
           <div className={`${styles.card} ${item.cardClassName ?? ''}`}>
             <span className={styles.cardFrame} aria-hidden="true" />
-            {item.content}
+            <div className={styles.cardBody}>{item.content}</div>
           </div>
         </article>
       ))}

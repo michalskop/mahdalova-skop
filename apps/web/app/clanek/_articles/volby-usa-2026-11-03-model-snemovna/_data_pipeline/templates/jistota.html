@@ -1,0 +1,63 @@
+<div class="dth" id="dth-jistota">
+  <svg></svg>
+  <div class="legend">
+    <span><i style="background:#4a51ab"></i>jisté (víc než 99 %)</span>
+    <span><i style="background:#697fe6"></i>velmi pravděpodobné (85–99 %)</span>
+    <span><i style="background:#a9b5f0"></i>pravděpodobné (65–85 %)</span>
+    <span><i style="background:#ece6d3"></i>nejisté (pod 65 %)</span>
+    <span>stejné odstíny červené pro republikány</span>
+  </div>
+  <div class="tip"></div>
+</div>
+<script>
+(function () {
+  var root = document.getElementById('dth-jistota');
+  if (!root || root.dataset.init) return;
+  root.dataset.init = '1';
+  var D = __DATA__, U = window.DTH;
+  var C = D.cats, A = D.actual;
+  var COL = { 'D Jisté': '#4a51ab', 'D Velmi pravděpodobné': '#697fe6', 'D Pravděpodobné': '#a9b5f0', 'D Nejisté': '#ece6d3',
+              'R Nejisté': '#ece6d3', 'R Pravděpodobné': '#efa0af', 'R Velmi pravděpodobné': '#d85a74', 'R Jisté': '#a03250' };
+  var W = Math.max(330, Math.min(760, Math.round(root.clientWidth) || 760)), L = W < 560 ? 80 : 96, R = 10, Hh = 170;
+  var svg = root.querySelector('svg');
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + Hh);
+  var sx = function (n) { return n / 435 * (W - L - R); };
+  var tip = U.tip(root);
+
+  function row(y, label, segs) {
+    var t = U.el('text', { x: 0, y: y + 21, style: 'fill:#101432;font-weight:600' }, svg); t.textContent = label;
+    var xx = L;
+    segs.forEach(function (s) {
+      if (!s.n) return;
+      var w = sx(s.n);
+      var r = U.el('rect', { x: xx, y: y, width: w - 1, height: 32, fill: s.color }, svg);
+      if (w > 24) {
+        var lt = U.el('text', { x: xx + w / 2, y: y + 21, 'text-anchor': 'middle', style: 'font-weight:600;fill:' + (s.light ? '#101432' : '#fff') }, svg);
+        lt.textContent = s.n;
+      }
+      r.addEventListener('mousemove', function (e) { tip.show(e, s.head, s.body, s.tipColor || s.color); });
+      r.addEventListener('mouseleave', tip.hide);
+      xx += w;
+    });
+  }
+  var pl = function (n) { return n === 1 ? 'obvod' : n >= 2 && n <= 4 ? 'obvody' : 'obvodů'; };
+  var strana = { D: 'demokraté', R: 'republikáni' };
+  row(26, 'Model', C.map(function (c) {
+    var key = c.party + ' ' + c.name;
+    return { n: c.n, color: COL[key], light: /Nejisté|^D Pravd|^R Pravd/.test(key),
+      tipColor: c.name === 'Nejisté' ? '#5b5f73' : COL[key],
+      head: c.name + ': ' + strana[c.party],
+      body: c.n + ' ' + pl(c.n) + '<br>nakonec vyhráli: demokraté <b>' + c.won_d + '</b>, republikáni <b>' + c.won_r + '</b>' };
+  }));
+  row(92, 'Skutečnost', [
+    { n: A.d, color: '#4a51ab', head: 'Vyhráli demokraté', body: A.d + ' ' + pl(A.d) },
+    { n: A.r, color: '#a03250', head: 'Vyhráli republikáni', body: A.r + ' ' + pl(A.r) }
+  ]);
+  var xm = L + sx(217.5);
+  U.el('line', { x1: xm, x2: xm, y1: 14, y2: 134, stroke: '#101432', 'stroke-width': 1.5, 'stroke-dasharray': '4 3' }, svg);
+  var tm = U.el('text', { x: xm, y: 152, 'text-anchor': 'middle', style: 'fill:#101432;font-weight:600' }, svg);
+  tm.textContent = '218 křesel = většina';
+  var dl = U.el('text', { x: L, y: 12 }, svg); dl.textContent = '← demokraté';
+  var rl = U.el('text', { x: W - R, y: 12, 'text-anchor': 'end' }, svg); rl.textContent = 'republikáni →';
+})();
+</script>

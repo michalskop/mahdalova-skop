@@ -13,7 +13,7 @@
 # (stejné okrsky, párování OBEC + OKRSEK). Obec = „se senátem“, když tam hlasovala většina voličů.
 #
 # python postav.py <slozka_se_stazenymi_baliky>
-#   → ../images/ucast-mapa.html (mapa s vloženými daty), vystup.json (čísla do textu), výpis na konzoli
+#   → ../ucast-mapa.json (data mapy), ../data/mesta.json (graf), vystup.json (čísla do textu), výpis na konzoli
 import csv, json, os, sys, collections
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -168,16 +168,14 @@ graf = {
 os.makedirs(os.path.join(ART, "data"), exist_ok=True)
 json.dump(graf, open(os.path.join(ART, "data", "mesta.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-# data mapy: id → [název, okres, voliči22, obálky22, voliči26, obálky26, senát (0 ani, 1 jen 2022, 2 jen 2026, 3 obě)]
+# data mapy (React komponenta ObceUcastMap, geometrie sdílená z GEO/obce-geo.json):
+# id → [název, okres, voliči22, obálky22, voliči26, obálky26, senát (0 ani, 1 jen 2022, 2 jen 2026, 3 obě)]
 KOD = {"ani jednou": 0, "jen 2022": 1, "jen 2026": 2, "v obou letech": 3}
 obce = {}
 for k in sorted(a22.keys() | a26.keys()):
     i = info.get(k, {})
     obce[k] = [i.get("n", k), i.get("o", ""), *a22.get(k, [0, 0]), *a26.get(k, [0, 0]), KOD[sk(k)]]
-topo = open(os.path.join(GEO, "obce-geo.json"), encoding="utf-8").read()
-sab = open(os.path.join(HERE, "sablona.html"), encoding="utf-8").read()
-data = "window.TOPO=" + topo + ";window.DATA=" + json.dumps({"obce": obce}, ensure_ascii=False, separators=(",", ":")) + ";"
-open(os.path.join(ART, "images", "ucast-mapa.html"), "w", encoding="utf-8").write(sab.replace("/*DATA*/", data))
+json.dump({"obce": obce}, open(os.path.join(ART, "ucast-mapa.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
 c = out["celkem"]
 print(f"obcí 2022 {len(a22)}, 2026 {len(a26)}, v obou {c['obci']}")

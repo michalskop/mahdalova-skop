@@ -78,6 +78,7 @@ Mahdalová & Škop je projekt datové žurnalistiky zaměřený na politické a 
 - [Analýzy](${baseUrl}/analyzy): Datově podložené rozbory politických, ekonomických a společenských témat.
 - [Kontext](${baseUrl}/kontext): Kontextové články vysvětlující složitá témata a souvislosti.
 - [Podcasty](${baseUrl}/podcasty): Audio rozhovory a diskuse k aktuálním tématům.
+- [Data v pohybu](${baseUrl}/videa): Krátká videa a animované mapy.
 - [Speciály](${baseUrl}/specialy): Tematické datové projekty, investigace a dlouhodobé série.
 - [O nás](${baseUrl}/o-nas): Kdo jsme, proč děláme datovou žurnalistiku, kontakty a informace o projektu.
 

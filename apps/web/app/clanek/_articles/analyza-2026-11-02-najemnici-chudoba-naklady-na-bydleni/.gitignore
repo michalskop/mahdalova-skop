@@ -1,0 +1,6 @@
+# Vykreslené motivy a náhledy kontroly coverů do gitu nepatří, covery jsou na CDN media.datatimes.org.
+# Surová data Eurostatu stáhne _data_pipeline/stahni.py.
+_cover_pipeline/*.svg
+_cover_pipeline/*.png
+images/cover-*
+_data_pipeline/raw/

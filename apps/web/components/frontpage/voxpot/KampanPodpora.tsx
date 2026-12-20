@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { SlunecniceKarta, ZAKOTVENO_EVENT, buildFlower } from '@/components/common/SupportPopup';
+import { SlunecniceKarta, buildFlower } from '@/components/common/SupportPopup';
 import s from './vox.module.css';
 
 // NÁHLED faceliftu „DataTimes“ (Kateřina 10. 12. 2026): zakotvená „Slunečnice“.
@@ -12,29 +12,20 @@ import s from './vox.module.css';
 // Animace se spustí, až karta vjede do obrazu. `?kampan=demo` ukáže kartu hned (pro náhled).
 
 export default function KampanPodpora() {
-  const [videt, setVidet] = useState(false);
   const [vObraze, setVObraze] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const kvet = useMemo(() => buildFlower(false, -125), []);
 
   useEffect(() => {
-    // natrvalo pod newsletterem (Kateřina 11. 12. 2026) – už nečeká na zavření vyskakovacího okna
-    setVidet(true);
-    const on = () => setVidet(true);
-    window.addEventListener(ZAKOTVENO_EVENT, on);
-    return () => window.removeEventListener(ZAKOTVENO_EVENT, on);
-  }, []);
-
-  useEffect(() => {
-    if (!videt || !ref.current) return;
+    if (!ref.current) return;
     const io = new IntersectionObserver(([e]) => {
       if (e.isIntersecting) { setVObraze(true); io.disconnect(); }
     }, { threshold: 0.35 });
     io.observe(ref.current);
     return () => io.disconnect();
-  }, [videt]);
+  }, []);
 
-  if (!videt) return null;
+  // the holder is in the static HTML too, so the headlines above it do not jump after load
   return (
     <div ref={ref} className={s.kp}>
       {vObraze ? <SlunecniceKarta flower={kvet} kotva /> : null}

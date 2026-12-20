@@ -1,0 +1,149 @@
+<style>
+.dth { --ink:#101432; --muted:#5b5f73; --line:#e3e1d8; --bg:#f4f3ef;
+  --d3:#4a51ab; --d2:#697fe6; --d1:#a9b5f0; --tu:#ece6d3; --r1:#efa0af; --r2:#d85a74; --r3:#a03250;
+  font-family:'IBM Plex Sans',system-ui,sans-serif; color:var(--ink); position:relative; margin:.25rem 0 .5rem; }
+.dth * { box-sizing:border-box; }
+.dth svg { display:block; width:100%; height:auto; overflow:visible; }
+.dth svg text { font-family:'IBM Plex Sans',system-ui,sans-serif; fill:var(--muted); font-size:12px; }
+.dth .ax line { stroke:var(--line); }
+.dth .tabs { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 12px; }
+.dth .tabs button { font:inherit; font-size:.85rem; font-weight:600; padding:5px 13px; border:1px solid var(--ink); background:#fff; color:var(--ink); border-radius:999px; cursor:pointer; }
+.dth .tabs button.on { background:var(--ink); color:#fff; }
+.dth .tip { position:absolute; pointer-events:none; background:#fff; border:1px solid var(--line); border-radius:4px; box-shadow:0 2px 10px rgba(16,20,50,.12); font-size:.8rem; line-height:1.35; min-width:150px; max-width:260px; opacity:0; transition:opacity .12s; z-index:5; overflow:hidden; }
+.dth .tip .h { color:#fff; font-weight:600; padding:4px 8px; background:var(--ink); }
+.dth .tip .b { padding:6px 8px; color:var(--ink); }
+.dth .tip i { display:inline-block; width:9px; height:9px; margin-right:5px; vertical-align:baseline; }
+.dth .big { display:flex; flex-wrap:wrap; gap:8px 28px; margin:0 0 10px; }
+.dth .big div { font-size:.85rem; color:var(--muted); line-height:1.25; }
+.dth .big b { display:block; font-size:1.9rem; line-height:1.1; }
+.dth .big .d b { color:var(--d3); } .dth .big .r b { color:var(--r3); } .dth .big .k b { color:var(--ink); }
+.dth .legend { display:flex; flex-wrap:wrap; gap:4px 14px; font-size:.78rem; color:var(--muted); margin-top:8px; }
+.dth .legend i { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:5px; vertical-align:-1px; }
+.dth .note { font-size:.78rem; color:var(--muted); margin-top:6px; line-height:1.4; }
+</style>
+<script>
+window.DTH = window.DTH || (function () {
+  var NS = 'http://www.w3.org/2000/svg';
+  function el(name, attrs, parent) {
+    var e = document.createElementNS(NS, name);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function fmt(x, dec) { return Number(x).toLocaleString('cs-CZ', { minimumFractionDigits: dec || 0, maximumFractionDigits: dec || 0 }); }
+  function pct(p) { var v = p * 100; if (v > 99 && v < 100) return '>99 %'; if (v < 1 && v > 0) return '<1 %'; return fmt(Math.round(v)) + ' %'; }
+  function tip(root) {
+    var t = root.querySelector('.tip');
+    return {
+      show: function (evt, head, body, color) {
+        t.innerHTML = '<div class="h" style="background:' + (color || '#101432') + '">' + head + '</div><div class="b">' + body + '</div>';
+        var r = root.getBoundingClientRect();
+        var x = evt.clientX - r.left + 14, y = evt.clientY - r.top + 14;
+        t.style.opacity = 1;
+        var w = t.offsetWidth;
+        if (x + w > r.width) x = Math.max(0, evt.clientX - r.left - w - 14);
+        t.style.left = x + 'px'; t.style.top = y + 'px';
+      },
+      hide: function () { t.style.opacity = 0; }
+    };
+  }
+  var MES = ['led', 'úno', 'bře', 'dub', 'kvě', 'čvn', 'čvc', 'srp', 'zář', 'říj', 'lis', 'pro'];
+  function datum(s) { var d = new Date(s + 'T12:00:00'); return d.getDate() + '. ' + (d.getMonth() + 1) + '. ' + d.getFullYear(); }
+  var STATES = {AL:'Alabama',AK:'Aljaška',AZ:'Arizona',AR:'Arkansas',CA:'Kalifornie',CO:'Colorado',CT:'Connecticut',DE:'Delaware',FL:'Florida',GA:'Georgie',HI:'Havaj',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'Nové Mexiko',NY:'New York',NC:'Severní Karolína',ND:'Severní Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pensylvánie',RI:'Rhode Island',SC:'Jižní Karolína',SD:'Jižní Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginie',WA:'Washington',WV:'Západní Virginie',WI:'Wisconsin',WY:'Wyoming'};
+  function obvod(d) { return (STATES[d.st] || d.st) + (d.n === 0 ? ' (jediný obvod)' : ', ' + d.n + '. obvod'); }
+  function probColor(p) { return p >= .99 ? '#4a51ab' : p >= .85 ? '#697fe6' : p >= .65 ? '#a9b5f0' : p >= .35 ? '#ece6d3' : p >= .15 ? '#efa0af' : p >= .01 ? '#d85a74' : '#a03250'; }
+  return { el: el, fmt: fmt, pct: pct, tip: tip, MES: MES, datum: datum, STATES: STATES, obvod: obvod, probColor: probColor };
+})();
+</script>
+<div class="dth" id="dth-vyvoj">
+  <div class="tabs"><button class="on" data-m="seats">Počet křesel</button><button data-m="chance">Šance na většinu</button></div>
+  <svg></svg>
+  <div class="legend">
+    <span><i style="background:#4a51ab"></i>demokraté</span>
+    <span><i style="background:#a03250"></i>republikáni</span>
+    <span class="bandnote">pás = 80 % simulací</span>
+  </div>
+  <div class="tip"></div>
+</div>
+<script>
+(function () {
+  var root = document.getElementById('dth-vyvoj');
+  if (!root || root.dataset.init) return;
+  root.dataset.init = '1';
+  var S = [{"date":"2026-03-03","poll":4.91,"sigma_nat":5.54,"median":223,"p10":199,"p90":253,"p_dmaj":0.6101},{"date":"2026-03-10","poll":4.82,"sigma_nat":5.5,"median":222,"p10":198,"p90":253,"p_dmaj":0.5985},{"date":"2026-03-17","poll":5.73,"sigma_nat":5.46,"median":226,"p10":202,"p90":257,"p_dmaj":0.6663},{"date":"2026-03-24","poll":5.06,"sigma_nat":5.43,"median":224,"p10":199,"p90":253,"p_dmaj":0.6216},{"date":"2026-03-31","poll":4.95,"sigma_nat":5.39,"median":223,"p10":200,"p90":253,"p_dmaj":0.6185},{"date":"2026-04-07","poll":4.81,"sigma_nat":5.35,"median":223,"p10":199,"p90":252,"p_dmaj":0.6039},{"date":"2026-04-14","poll":5.11,"sigma_nat":5.31,"median":224,"p10":200,"p90":253,"p_dmaj":0.6243},{"date":"2026-04-21","poll":5.66,"sigma_nat":5.27,"median":226,"p10":202,"p90":255,"p_dmaj":0.6659},{"date":"2026-04-28","poll":5.61,"sigma_nat":5.23,"median":225,"p10":202,"p90":255,"p_dmaj":0.6605},{"date":"2026-05-05","poll":5.67,"sigma_nat":5.19,"median":226,"p10":202,"p90":255,"p_dmaj":0.6661},{"date":"2026-05-12","poll":6.62,"sigma_nat":5.15,"median":229,"p10":206,"p90":259,"p_dmaj":0.7353},{"date":"2026-05-19","poll":6.74,"sigma_nat":5.11,"median":230,"p10":206,"p90":259,"p_dmaj":0.7394},{"date":"2026-05-26","poll":6.64,"sigma_nat":5.07,"median":230,"p10":207,"p90":259,"p_dmaj":0.7396},{"date":"2026-06-02","poll":6.17,"sigma_nat":5.02,"median":228,"p10":205,"p90":256,"p_dmaj":0.7087},{"date":"2026-06-09","poll":5.61,"sigma_nat":4.98,"median":226,"p10":203,"p90":253,"p_dmaj":0.6715},{"date":"2026-06-16","poll":5.55,"sigma_nat":4.94,"median":225,"p10":203,"p90":252,"p_dmaj":0.668},{"date":"2026-06-23","poll":5.37,"sigma_nat":4.9,"median":225,"p10":203,"p90":251,"p_dmaj":0.6594},{"date":"2026-06-30","poll":5.49,"sigma_nat":4.85,"median":225,"p10":203,"p90":252,"p_dmaj":0.6714},{"date":"2026-07-07","poll":5.48,"sigma_nat":4.81,"median":225,"p10":204,"p90":252,"p_dmaj":0.6701},{"date":"2026-07-14","poll":4.94,"sigma_nat":4.77,"median":223,"p10":202,"p90":248,"p_dmaj":0.6272},{"date":"2026-07-21","poll":5.46,"sigma_nat":4.72,"median":225,"p10":204,"p90":251,"p_dmaj":0.6731},{"date":"2026-07-28","poll":5.89,"sigma_nat":4.68,"median":226,"p10":205,"p90":252,"p_dmaj":0.6936},{"date":"2026-08-04","poll":6.15,"sigma_nat":4.63,"median":227,"p10":207,"p90":254,"p_dmaj":0.7258},{"date":"2026-08-11","poll":6.57,"sigma_nat":4.59,"median":229,"p10":208,"p90":255,"p_dmaj":0.7532},{"date":"2026-08-18","poll":6.17,"sigma_nat":4.54,"median":227,"p10":206,"p90":253,"p_dmaj":0.7231},{"date":"2026-08-25","poll":6.06,"sigma_nat":4.49,"median":227,"p10":207,"p90":252,"p_dmaj":0.7241},{"date":"2026-09-01","poll":5.81,"sigma_nat":4.45,"median":226,"p10":206,"p90":251,"p_dmaj":0.7053},{"date":"2026-09-08","poll":6.78,"sigma_nat":4.4,"median":230,"p10":210,"p90":255,"p_dmaj":0.7749},{"date":"2026-09-15","poll":7.69,"sigma_nat":4.35,"median":233,"p10":212,"p90":259,"p_dmaj":0.8269},{"date":"2026-09-22","poll":8.3,"sigma_nat":4.3,"median":236,"p10":215,"p90":263,"p_dmaj":0.8662},{"date":"2026-09-29","poll":8.37,"sigma_nat":4.25,"median":236,"p10":216,"p90":263,"p_dmaj":0.8738},{"date":"2026-10-06","poll":7.98,"sigma_nat":4.2,"median":235,"p10":214,"p90":260,"p_dmaj":0.8601},{"date":"2026-10-13","poll":7.93,"sigma_nat":4.15,"median":235,"p10":215,"p90":259,"p_dmaj":0.8591},{"date":"2026-10-20","poll":8.16,"sigma_nat":4.1,"median":235,"p10":215,"p90":260,"p_dmaj":0.869},{"date":"2026-10-27","poll":8.06,"sigma_nat":4.05,"median":235,"p10":215,"p90":259,"p_dmaj":0.8679},{"date":"2026-11-03","poll":8.37,"sigma_nat":4.0,"median":236,"p10":217,"p90":261,"p_dmaj":0.8897}], U = window.DTH;
+  var W = Math.max(330, Math.min(760, Math.round(root.clientWidth) || 760)), Hh = W < 560 ? 300 : 360, L = 16, R = 70, T = 18, B = 30;
+  var svg = root.querySelector('svg');
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + Hh);
+  var t0 = new Date(S[0].date).getTime(), t1 = new Date(S[S.length - 1].date).getTime();
+  var x = function (d) { return L + (new Date(d).getTime() - t0) / (t1 - t0) * (W - L - R); };
+  var mode = 'seats';
+  var tip = U.tip(root);
+
+  function draw() {
+    svg.innerHTML = '';
+    var lo = mode === 'seats' ? 160 : 0, hi = mode === 'seats' ? 280 : 100;
+    var y = function (v) { return T + (hi - v) / (hi - lo) * (Hh - T - B); };
+    var ax = U.el('g', { class: 'ax' }, svg);
+    var ticks = mode === 'seats' ? [160, 180, 200, 218, 240, 260, 280] : [0, 25, 50, 75, 100];
+    ticks.forEach(function (v) {
+      var maj = (mode === 'seats' && v === 218) || (mode === 'chance' && v === 50);
+      U.el('line', { x1: L, x2: W - R + 6, y1: y(v), y2: y(v), 'stroke-dasharray': maj ? '4 3' : '', style: maj ? 'stroke:#101432' : '' }, ax);
+      var t = U.el('text', { x: W - R + 10, y: y(v) + 4 }, ax);
+      t.textContent = mode === 'seats' ? (v === 218 ? '218 většina' : v) : v + ' %';
+      if (maj) t.setAttribute('style', 'fill:#101432;font-weight:600');
+    });
+    // měsíce
+    for (var m = 2; m <= 10; m++) {
+      var d = new Date(2026, m, 1);
+      if (d.getTime() < t0) continue;
+      var xx = x(d);
+      var tm = U.el('text', { x: xx, y: Hh - 8, 'text-anchor': 'middle' }, ax); tm.textContent = U.MES[m];
+    }
+    function area(fLo, fHi, color) {
+      var p = S.map(function (s, i) { return (i ? 'L' : 'M') + x(s.date) + ',' + y(fHi(s)); }).join('') +
+        S.slice().reverse().map(function (s) { return 'L' + x(s.date) + ',' + y(fLo(s)); }).join('') + 'Z';
+      U.el('path', { d: p, fill: color, opacity: .18 }, svg);
+    }
+    function line(f, color) {
+      U.el('path', { d: S.map(function (s, i) { return (i ? 'L' : 'M') + x(s.date) + ',' + y(f(s)); }).join(''), fill: 'none', stroke: color, 'stroke-width': 2.5 }, svg);
+      var last = S[S.length - 1];
+      U.el('circle', { cx: x(last.date), cy: y(f(last)), r: 4, fill: color }, svg);
+    }
+    if (mode === 'seats') {
+      area(function (s) { return s.p10; }, function (s) { return s.p90; }, '#4a51ab');
+      area(function (s) { return 435 - s.p90; }, function (s) { return 435 - s.p10; }, '#a03250');
+      line(function (s) { return s.median; }, '#4a51ab');
+      line(function (s) { return 435 - s.median; }, '#a03250');
+    } else {
+      line(function (s) { return 100 * s.p_dmaj; }, '#4a51ab');
+      line(function (s) { return 100 - 100 * s.p_dmaj; }, '#a03250');
+    }
+    root.querySelector('.bandnote').style.display = mode === 'seats' ? '' : 'none';
+    // volby
+    var xe = x(S[S.length - 1].date);
+    var te = U.el('text', { x: xe, y: T - 6, 'text-anchor': 'end', style: 'fill:#101432;font-weight:600' }, svg); te.textContent = 'volby 3. 11.';
+    var rule = U.el('line', { x1: 0, x2: 0, y1: T, y2: Hh - B, stroke: '#101432', opacity: 0 }, svg);
+    var hit = U.el('rect', { x: L, y: T, width: W - L - R, height: Hh - T - B, fill: 'transparent' }, svg);
+    hit.addEventListener('mousemove', function (e) {
+      var bb = svg.getBoundingClientRect();
+      var px = (e.clientX - bb.left) / bb.width * W;
+      var best = S[0], bd = 1e9;
+      S.forEach(function (s) { var dd = Math.abs(x(s.date) - px); if (dd < bd) { bd = dd; best = s; } });
+      rule.setAttribute('x1', x(best.date)); rule.setAttribute('x2', x(best.date)); rule.setAttribute('opacity', .5);
+      var body = mode === 'seats'
+        ? '<i style="background:#4a51ab"></i>demokraté <b>' + best.median + '</b> (' + best.p10 + '–' + best.p90 + ')<br><i style="background:#a03250"></i>republikáni <b>' + (435 - best.median) + '</b> (' + (435 - best.p90) + '–' + (435 - best.p10) + ')'
+        : '<i style="background:#4a51ab"></i>demokraté <b>' + U.pct(best.p_dmaj) + '</b><br><i style="background:#a03250"></i>republikáni <b>' + U.pct(1 - best.p_dmaj) + '</b>';
+      body += '<br><span style="color:#5b5f73">průměr průzkumů: demokraté o ' + U.fmt(best.poll, 1) + ' bodu napřed</span>';
+      tip.show(e, U.datum(best.date), body);
+    });
+    hit.addEventListener('mouseleave', function () { tip.hide(); rule.setAttribute('opacity', 0); });
+  }
+  root.querySelectorAll('.tabs button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      root.querySelectorAll('.tabs button').forEach(function (o) { o.classList.toggle('on', o === b); });
+      mode = b.dataset.m; draw();
+    });
+  });
+  draw();
+})();
+</script>

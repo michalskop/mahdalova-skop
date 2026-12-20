@@ -93,7 +93,7 @@ const LogoWithText: React.FC<LogoWithTextProps> = ({
         c={textColor}
         style={{
           whiteSpace: 'nowrap',
-          fontSize: 'clamp(0.95rem, 4.8vw, 1.25rem)',
+          fontSize: 'clamp(0.8rem, 4.1vw, 1.25rem)',
         }}
       >
         {scrolled ? BRAND_NAME : ALT_NAME}

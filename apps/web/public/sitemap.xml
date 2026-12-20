@@ -21,6 +21,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.mahdalova-skop.cz/videa</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.mahdalova-skop.cz/o-nas</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

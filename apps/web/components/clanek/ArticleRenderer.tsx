@@ -8,6 +8,7 @@ import { MdxClient } from '@repo/ui/components/MdxClient';
 import type { MDXComponents } from 'mdx/types';
 import { CodeBlock } from './MediaBox';
 import { InfoBox } from './InfoBox'; // Import the InfoBox component
+import VideoClanek from '@/components/video/VideoClanek'; // krátké video z lib/videa.ts
 import { Figure } from './Figure'; // Floated photo that bleeds out of the reading column
 import { AccreditationScale } from './AccreditationScale'; // One-off outlier-scale viz
 import TrueSizeGame from './TrueSizeGame/TrueSizeGame'; // "Skutečná velikost" map guessing game
@@ -48,6 +49,7 @@ import Demonstrace1989Map from '@/components/specialy/jaciJsme/Demonstrace1989Ma
 import ObceKvPredikceMapa from '@/components/charts/ObceKvPredikceMapa'; // komunální volby 2026 – odhad pro 184 zastupitelstev
 import ObceKvVysledkyMapa from '@/components/charts/ObceKvVysledkyMapa'; // komunální volby 2026 – výsledky a průběh predikce
 import OkrskyKvMapa from '@/components/charts/OkrskyKvMapa'; // komunální volby 2026 – kdo vyhrál v okrscích (jak volili vaši sousedé)
+import ObceUcastMap from '@/components/charts/ObceUcastMap'; // mapa obcí: změna účasti v komunálních volbách 2022 → 2026
 import SenatVysledkyMapa from '@/components/charts/SenatVysledkyMapa'; // Senát 2026 – výsledky 1. kola a průběh predikce
 import SenatPredikceMapa from '@/components/charts/SenatPredikceMapa'; // Senát 2026 – průběžná predikce po obvodech
 import SenatTecky from '@/components/charts/SenatTecky'; // tečkové pruhy: postoje 27 nových senátorů z Volební kalkulačky (tečka = senátor)
@@ -236,6 +238,7 @@ export function ArticleRenderer({
   const components: MDXComponents = {
     InfoBox,  // Register InfoBox for info/data boxes (covers box, mediabox, infobox fences)
     Figure: (props: any) => <Figure slug={slug} {...props} />,
+    Video: VideoClanek,
     // Mid-article donate strip. Author places it manually in a text-heavy
     // paragraph, usually bleeding: <SupportBanner float="right" />. The
     // full-width end-of-article banner is added automatically below.
@@ -523,6 +526,7 @@ export function ArticleRenderer({
     ObceKvPredikceMapa,
     ObceKvVysledkyMapa,
     OkrskyKvMapa,
+    ObceUcastMap,
     SenatVysledkyMapa,
     ZivyPrenos: (props: any) => <ZivyPrenos slug={slug} {...props} />,
 

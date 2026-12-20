@@ -252,12 +252,12 @@ export function HeaderSimple() {
           size="md"
           className={classes.inner}
           flex="flex" 
-          style={{ justifyContent: 'space-between', alignItems: 'center', gap: '20px', paddingBottom: '0', borderBottom: 'none' }}
+          style={{ justifyContent: 'space-between', alignItems: 'center', gap: 'clamp(6px, 2vw, 20px)', paddingBottom: '0', borderBottom: 'none' }}
         >
           <Box style={{ flexShrink: 0 }}>
             <LogoWithText color={logoColor} scrolled={scrolled} />
           </Box>
-          <Group gap={16} wrap="nowrap" style={{ flexShrink: 0 }}>
+          <Group wrap="nowrap" style={{ flexShrink: 0, gap: 'clamp(8px, 2.5vw, 16px)' }}>
             <SupportMenuButton compactOnMobile />
             <Group gap={10} visibleFrom="md" wrap="nowrap">
               {desktopNavItems}

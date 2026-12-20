@@ -61,5 +61,9 @@ export interface TimelineContent {
   theme?: 'trikolora';
   /** RouteTimeline only: shape of the line (seed, amplitude, wavelength; 1 = default). */
   winding?: { seed?: number; amplitude?: number; wavelength?: number };
+  /** RouteTimeline: cards wait dimmed until the line reaches them (default off). */
+  lightUpCards?: boolean;
+  /** RouteTimeline: the line stays where the reader got to until it reaches the end once (default off). */
+  holdLine?: boolean;
   events: TimelineEvent[];
 }
