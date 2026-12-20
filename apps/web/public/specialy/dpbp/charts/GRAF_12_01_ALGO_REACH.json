@@ -1,147 +1,158 @@
 {
- "_source": "Online Risk Labs 2025, analýza DataTimes 2026 · Dosah sítě anonymních účtů kolísá mezi 5 a 9 miliony zhlédnutí týdně; sloupec ukazuje střed odhadu.",
+ "_source": "Online Risk Labs, zpráva z 28. 9. 2025. Přesnější čísla pro srovnání s politiky zpráva neuvádí.",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Týdenní dosah dezinformační sítě vs. politiků na českém TikToku",
- "title": {
-  "text": "286 anonymních účtů má na TikToku větší publikum než politici",
-  "subtitle": "Odhad týdenního dosahu na českém TikToku (miliony zhlédnutí, 2025)"
+ "description": "Tři údaje o síti 286 anonymních účtů s proruským obsahem na českém TikToku v roce 2025",
+ "height": {
+  "step": 50
  },
- "height": 130,
+ "title": {
+  "text": "Proruské účty na českém TikToku",
+  "subtitle": "Co zjistili Online Risk Labs od srpna 2025"
+ },
  "data": {
   "values": [
    {
-    "entity": "286 anonymních účtů šířících prokremelské narativy",
-    "kratky": "286 anonymních účtů",
-    "reach": 7,
-    "label": "5–9 mil. týdně",
-    "c": "dezinfo",
-    "poradi": 1
+    "metric": "ucty",
+    "value": "286 anonymních účtů",
+    "detail": "soustavně zveřejňovaly nebo sdílely proruský obsah"
    },
    {
-    "entity": "Tři nejsledovanější demokratičtí politici dohromady",
-    "kratky": "3 nejsledovanější politici",
-    "reach": 1.5,
-    "label": "≈ 1,5 mil. týdně",
-    "c": "politici",
-    "poradi": 2
+    "metric": "zhlednuti",
+    "value": "5–9 milionů zhlédnutí týdně",
+    "detail": "všechny tyto účty dohromady; zhlédnutí nejsou lidé"
+   },
+   {
+    "metric": "srovnani",
+    "value": "Víc než předsedové stran",
+    "detail": "oficiální účty lídrů největších stran dohromady"
    }
   ]
  },
  "layer": [
   {
    "mark": {
-    "type": "bar",
-    "cornerRadiusEnd": 2,
-    "height": 46
+    "type": "rect",
+    "cornerRadius": 2
    },
    "encoding": {
     "y": {
-     "field": "poradi",
-     "type": "ordinal",
+     "field": "metric",
+     "type": "nominal",
+     "sort": [
+      "ucty",
+      "zhlednuti",
+      "srovnani"
+     ],
      "axis": null
     },
-    "x": {
-     "field": "reach",
-     "type": "quantitative",
-     "title": "miliony zhlédnutí týdně",
-     "axis": {
-      "grid": true,
-      "gridColor": "#e8e8dc",
-      "domain": false,
-      "ticks": false,
-      "values": [
-       0,
-       2,
-       4
-      ],
-      "titleAngle": 0,
-      "titleAnchor": "end",
-      "titleAlign": "right",
-      "titlePadding": -14,
-      "titleFontWeight": "bold"
-     }
-    },
     "color": {
-     "field": "c",
+     "field": "metric",
      "type": "nominal",
-     "legend": null,
      "scale": {
       "domain": [
-       "dezinfo",
-       "politici"
+       "ucty",
+       "zhlednuti",
+       "srovnani"
       ],
       "range": [
        "#de1743",
+       "#f76800",
        "#0e839e"
       ]
-     }
-    },
-    "tooltip": [
-     {
-      "field": "entity",
-      "title": "Kdo"
      },
-     {
-      "field": "label",
-      "title": "Týdenní dosah"
-     }
-    ]
-   }
-  },
-  {
-   "transform": [
-    {
-     "filter": "datum.c == 'dezinfo'"
-    }
-   ],
-   "mark": {
-    "type": "text",
-    "align": "left",
-    "dx": 12,
-    "fontWeight": "bold",
-    "fontSize": 12,
-    "color": "#ffffff"
-   },
-   "encoding": {
-    "y": {
-     "field": "poradi",
-     "type": "ordinal",
-     "axis": null
+     "legend": null
+    },
+    "opacity": {
+     "value": 0.14
     },
     "x": {
-     "value": 0
+     "datum": 0,
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       1
+      ]
+     },
+     "axis": null
     },
-    "text": {
-     "value": "286 anonymních účtů · 5–9 mil. zhlédnutí týdně"
+    "x2": {
+     "datum": 1
     }
    }
   },
   {
-   "transform": [
-    {
-     "filter": "datum.c == 'politici'"
-    }
-   ],
    "mark": {
     "type": "text",
     "align": "left",
-    "dx": 10,
+    "baseline": "middle",
+    "dy": -9,
+    "fontSize": 15,
+    "color": "#1a1a1a",
     "fontWeight": "bold",
-    "fontSize": 12,
-    "color": "#06677d"
+    "dx": 10
    },
    "encoding": {
     "y": {
-     "field": "poradi",
-     "type": "ordinal",
+     "field": "metric",
+     "type": "nominal",
+     "sort": [
+      "ucty",
+      "zhlednuti",
+      "srovnani"
+     ],
      "axis": null
     },
     "x": {
-     "field": "reach",
-     "type": "quantitative"
+     "datum": 0,
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       1
+      ]
+     },
+     "axis": null
     },
     "text": {
-     "value": "3 nejsledovanější politici dohromady · ≈ 1,5 mil."
+     "field": "value"
+    }
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "baseline": "middle",
+    "dy": 11,
+    "fontSize": 11,
+    "color": "#333333",
+    "dx": 10
+   },
+   "encoding": {
+    "y": {
+     "field": "metric",
+     "type": "nominal",
+     "sort": [
+      "ucty",
+      "zhlednuti",
+      "srovnani"
+     ],
+     "axis": null
+    },
+    "x": {
+     "datum": 0,
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       1
+      ]
+     },
+     "axis": null
+    },
+    "text": {
+     "field": "detail"
     }
    }
   }
@@ -149,6 +160,9 @@
  "config": {
   "view": {
    "stroke": "transparent"
+  },
+  "scale": {
+   "bandPaddingInner": 0.12
   }
  }
 }
