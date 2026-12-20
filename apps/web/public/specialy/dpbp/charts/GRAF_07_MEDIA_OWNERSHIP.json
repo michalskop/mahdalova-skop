@@ -1,7 +1,7 @@
 {
- "_source": "Euromedia Ownership Monitor 2025; Media Pluralism Monitor 2025",
+ "_source": "[Media Pluralism Monitor 2026](https://cmpf.eui.eu/country/the-czech-republic-2026/); [ÚOHS, změna vlastníka Mafry (2026)](https://uohs.gov.cz/cs/informacni-centrum/tiskove-zpravy/hospodarska-soutez/4514-uohs-schvalil-zmenu-vlastnika-poloviny-skupiny-mafra.html); [MediaGuru, vlastníci českých médií](https://www.mediaguru.cz/medialni-vlastnici-a-jejich-aktualni-podily-na-trhu)",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Mapa hlavních soukromých pramenů zpráv a mimomediálních zájmů v ČR",
+ "description": "Hlavní soukromí vydavatelé v Česku a jejich vlastníci",
  "width": 450,
  "height": 230,
  "padding": {
@@ -16,8 +16,8 @@
  },
  "background": "#fdfbf7",
  "title": {
-  "text": "Kdo drží prameny zpráv",
-  "subtitle": "Soukromá zdrojová média a hlavní mimomediální sektory",
+  "text": "Komu patří hlavní soukromé redakce",
+  "subtitle": "Vydavatel, hlavní média a vlastník (stav v prosinci 2026)",
   "font": "Roboto Slab",
   "fontSize": 13,
   "fontWeight": "bold",
@@ -33,37 +33,37 @@
    {
     "x": 1,
     "y": 5,
-    "skupina": "CMI / CNC",
+    "skupina": "Czech News Center",
     "media": "Blesk, Reflex, e15",
-    "sektor": "energetika"
+    "vlastnik": "Křetínský, Tkáč"
    },
    {
     "x": 1,
     "y": 4,
     "skupina": "Mafra",
-    "media": "MF DNES, iDnes",
-    "sektor": "chemie / energetika"
+    "media": "MF Dnes, iDnes",
+    "vlastnik": "Kaprain a Tykač"
    },
    {
     "x": 1,
     "y": 3,
-    "skupina": "PPF / CME",
-    "media": "Nova, Oneplay",
-    "sektor": "finance / telco"
+    "skupina": "CME",
+    "media": "Nova",
+    "vlastnik": "PPF"
    },
    {
     "x": 1,
     "y": 2,
-    "skupina": "Penta / VLM",
-    "media": "Deník, regiony",
-    "sektor": "finance / zdravotnictví"
+    "skupina": "Vltava Labe Media",
+    "media": "Deník",
+    "vlastnik": "Penta"
    },
    {
     "x": 1,
     "y": 1,
     "skupina": "Seznam.cz",
-    "media": "homepage, SZ, Novinky",
-    "sektor": "vyhledávání / reklama"
+    "media": "Seznam Zprávy, Novinky",
+    "vlastnik": "Lukačovič"
    }
   ]
  },
@@ -176,7 +176,7 @@
      "axis": null
     },
     "text": {
-     "field": "sektor"
+     "field": "vlastnik"
     }
    }
   },
@@ -186,12 +186,12 @@
      {
       "x": 158,
       "y": 5.55,
-      "text": "zdrojová média"
+      "text": "hlavní média"
      },
      {
       "x": 320,
       "y": 5.55,
-      "text": "hlavní sektor mimo média"
+      "text": "vlastník"
      }
     ]
    },
