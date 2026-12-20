@@ -18,9 +18,9 @@ const KRESBY = {
     const zel = '#4fd6b4', cer = '#ff5c4a';
     const nahoru = (x, c) => `<path d="M ${x} 40 L ${x + 135} 200 L ${x + 62} 200 L ${x + 62} 440 L ${x - 62} 440 L ${x - 62} 200 L ${x - 135} 200 Z" fill="${c}"/>`;
     const dolu = (x, c) => `<path d="M ${x} 440 L ${x + 135} 280 L ${x + 62} 280 L ${x + 62} 40 L ${x - 62} 40 L ${x - 62} 280 L ${x - 135} 280 Z" fill="${c}"/>`;
-    let o = nahoru(240, zel) + dolu(760, cer);
-    o += text(240, 505, 48, 'výplata', { c: zel }) + text(760, 505, 48, 'na život', { c: cer });
-    o += rucne(500, 180, ['dvě třetiny', 'z přidaného', 'jdou', 'věřitelům'], T.fg, 52);
+    let o = nahoru(195, zel) + dolu(805, cer);
+    o += text(195, 505, 48, 'výplata', { c: zel }) + text(805, 505, 48, 'na život', { c: cer });
+    o += rucne(500, 150, ['dvě třetiny', 'z přidaného', 'seberou', 'a může klesnout', 'i dávka'], T.fg, 50);
     return { vb: [1000, 540], o };
   },
   chudoba(T) {
@@ -103,7 +103,7 @@ const KRESBY = {
   },
   zeme(T) {
     let o = sloupce(T, [
-      [210, 70, T.tlum, '70 %', 'USA', (x, y, r) => vlajka(x, y, r, 'us')],
+      [210, 70, '#33b9d9', '70 %', 'USA', (x, y, r) => vlajka(x, y, r, 'us')],
       [500, 68, T.akcent, '68 %', 'Švédsko', (x, y, r) => vlajka(x, y, r, 'se')],
       [790, 59, '#ff5c4a', '59 %', 'Česko', (x, y, r) => vlajka(x, y, r, 'cz')],
     ], { base: 500, k: 5.6, sirka: 184 });
@@ -115,7 +115,7 @@ const KRESBY = {
 // [..] v titulku = zvýrazněné slovo
 const DEF = {
   'one-pager': { barvy: 'vino', tema: 'Exekuce v Česku', titulek: 'Zhruba [600 tisíc lidí] stále čelí exekucím', kresba: 'exekuce', zdroj: 'Exekutorská komora, říjen 2026' },
-  '02-dluhy': { barvy: 'navy', tema: 'Dluhy v Česku', titulek: 'V oddlužení můžete vydělat víc, a na život vám přitom [zbude míň]', kresba: 'sipky', zdroj: 'PAQ Research' },
+  '02-dluhy': { barvy: 'navy', tema: 'Dluhy v Česku', titulek: 'V oddlužení můžete vydělávat víc, a na život vám přitom [zbude míň]', kresba: 'sipky', zdroj: 'PAQ Research' },
   '03-mobilita': { barvy: 'modra', tema: 'Chudoba v Česku', titulek: 'Kdo má rodiče [se základkou], je chudý třikrát častěji než dítě vysokoškoláků', pod: 'Kolik dospělých je chudých podle vzdělání jejich rodičů', kresba: 'chudoba', zdroj: 'Eurostat' },
   '04-majetkova-koncentrace': { barvy: 'ametyst', tema: 'Majetek v Česku', titulek: 'Rovnostářské Česko? [U majetku] to neplatí', pod: '1 tečka = 1 % majetku všech domácností', kresba: 'majetek', zdroj: 'odhady World Inequality Database a PAQ Research' },
   '05-francie-majetkova-dan': { barvy: 'petrol', tema: 'Daně v Evropě', titulek: '[Francie] zrušila daň z bohatství. Slíbené investice se neukázaly', pod: 'Z majetku a kapitálu vybírá Česko 1,2 % HDP, EU v průměru 3,1 %', kresba: 'francie', zdroj: 'France Stratégie, IPP, PAQ Research' },
@@ -124,7 +124,7 @@ const DEF = {
   '07-realne-prijmy-a-dane': { barvy: 'oranzova', tema: 'Příjmy v Česku', titulek: 'Třetina domácností je na tom [hůř] než před pěti lety', pod: 'Příjem po započtení zdražování, 2026 proti roku 2021', kresba: 'mzdy', zdroj: 'PAQ Research 2026' },
   '08-davky-necerpani': { barvy: 'rubin', tema: 'Sociální dávky', titulek: 'Superdávka je [průšvih]: papíry dokola, čekání a pro mnohé méně peněz', kresba: 'papiry', zdroj: 'ČT24, Seznam Zprávy, prosinec 2026' },
   'explainer-gini': { barvy: 'more', tema: 'Příjmy v Česku', titulek: 'Nejbohatší pětina Čechů má [třikrát větší] příjem než nejchudší', kresba: 'petiny', zdroj: 'Eurostat 2025' },
-  'svet-usa-vs-skandinavie': { barvy: 'les', tema: 'Majetek ve světě', titulek: 'I v [rovném Švédsku] má desetina lidí dvě třetiny majetku', pod: 'Kolik majetku drží nejbohatší desetina lidí', kresba: 'zeme', zdroj: 'World Inequality Database, 2024' },
+  'svet-usa-vs-skandinavie': { barvy: 'noc', tema: 'Majetek ve světě', titulek: 'I v [rovnostářském Švédsku] má desetina lidí dvě třetiny majetku', pod: 'Kolik majetku drží nejbohatší desetina lidí', kresba: 'zeme', zdroj: 'World Inequality Database, 2024' },
 };
 
 S.vyrobit({ kapitola: '06-ekonomicka-nerovnost', DEF, KRESBY });

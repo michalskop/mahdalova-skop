@@ -35,6 +35,7 @@ const BARVY = {
   rubin: tema('#de1743', [ZLUTA, NAVY], ZLUTA, '#ffb3c0'),
   more: tema('#023440', [ZLUTA, NAVY], ZLUTA, '#5fcce6'),
   vino: tema('#431320', [ZLUTA, NAVY], ZLUTA, '#e87c91'),
+  noc: tema('#101432', [ZLUTA, NAVY], ZLUTA, '#8f9dc9'),
   les: tema('#2a3f04', [ORANZ, BILA], ORANZ, '#acde8b'),
   cokolada: tema('#53361e', [ZLUTA, NAVY], ZLUTA, '#d4b89e'),
   karmin: tema('#a81134', [ZLUTA, NAVY], ZLUTA, '#ff8099'),
