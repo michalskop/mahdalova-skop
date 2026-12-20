@@ -657,7 +657,7 @@ Dva snímky téhož místa přes sebe, čtenář posouvá svislou čáru zprava 
 ```
 
 - Snímky musí být zarovnané a stejně velké, `pomer` = jejich šířka/výška v pixelech.
-- `poDatum` vynechat, když je datum vypálené ve fotce vpravo nahoře.
+- Starší snímek (`pred`) nesmí mít datum vypálené ve fotce, ukazuje ho jen štítek vlevo nahoře (Kateřina 20. 12. 2026). U novějšího vynechat `poDatum`, když je datum ve fotce vpravo nahoře.
 - Popisky: první odstavec vlevo, ostatní vpravo; na mobilu pod sebou.
 
 ### `RouteTimeline` – vlnovka (`apps/web`)
