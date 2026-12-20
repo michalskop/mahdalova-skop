@@ -5,6 +5,23 @@ platí `docs/redakcni-styl/DISTRIBUCNI_FORMATY.md` (Tweet-stories) a
 `tools/social-cards/prompts/bluesky-thread.md`. Tady je jen to, co hlídá
 automat.
 
+## Účty (Kateřina 19. 12. 2026)
+
+| Klíč | Účet | Co tam patří |
+|---|---|---|
+| `cz` | datatimescz.bsky.social (DataTimes CZ) | české články z mahdalova-skop.cz, jazyk `cs` |
+| `org` | datatimes.bsky.social (DataTimes ORG) | anglické články z datajournalism.studio, jazyk `en` |
+| `katerina` | katemahdalova.bsky.social | jen přesdílení hotového příspěvku, žádná vlastní kopie |
+
+Český obsah nikdy nejde na ORG a anglický na CZ; skript to pozná podle adresy
+odkazu a návrh odmítne. Stejný příspěvek se nevydává dvakrát: kdo sleduje oba
+účty, viděl by ho zdvojený.
+
+```
+node tools/social-publish/bluesky.mjs navrh [slug] --ucet org
+node tools/social-publish/bluesky.mjs sdilet <soubor> --ucet katerina --schvalil "Kateřina"
+```
+
 ## Tok
 
 1. **Článek vyjde na webu** → objeví se v `https://www.mahdalova-skop.cz/rss.xml`.
@@ -52,7 +69,7 @@ node tools/social-publish/bluesky.mjs vlakno <soubor> --schvalil "Jméno"
 - Nejvýš **300 znaků** (limit Bluesky); skript delší text odmítne.
 - Odkaz na článek nese **náhledová karta** s coverem `cover-og.jpg` (skript
   ji připojí sám), do textu se adresa nepíše.
-- Jazyk příspěvku `cs`.
+- Jazyk příspěvku se řídí účtem: `cz` česky, `org` anglicky.
 - Profese v obou rodech (lékaři a lékařky), na konci titulků bez tečky.
 - Oprava čísla v článku = oprava nebo smazání příspěvku.
 
@@ -62,9 +79,13 @@ Heslo pro aplikaci (App Password) se **nikdy neukládá do repa**. Leží
 v `C:\Users\datov\.datatimes\bluesky.env`:
 
 ```
-BLUESKY_HANDLE=datatimes.bsky.social
-BLUESKY_APP_PASSWORD=xxxx-xxxx-xxxx-xxxx
+BLUESKY_CZ_APP_PASSWORD=xxxx-xxxx-xxxx-xxxx
+BLUESKY_ORG_APP_PASSWORD=xxxx-xxxx-xxxx-xxxx
+BLUESKY_KATERINA_APP_PASSWORD=xxxx-xxxx-xxxx-xxxx
 ```
 
-Pro ostrý provoz (nezávisle na notebooku) se stejné dvě hodnoty uloží jako
+Heslo pro aplikaci vzniká v Bluesky: Nastavení → Soukromí a zabezpečení → Hesla
+aplikací. Do souboru ho vkládá Kateřina nebo Michal, nikdy Claude a nikdy do chatu.
+
+Pro ostrý provoz (nezávisle na notebooku) se stejné hodnoty uloží jako
 tajné proměnné (Secrets) do GitHubu a skript poběží v GitHub Actions.

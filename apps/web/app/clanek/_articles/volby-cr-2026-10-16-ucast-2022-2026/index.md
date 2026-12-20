@@ -25,7 +25,13 @@ Do srovnání nevstupují obce, kde se v jednom z obou let nevolilo, protože ta
 
 Malé obce mají velké výkyvy. Ve vesnici se 150 voliči změní účast o 10 p. b., když přijde o 15 lidí víc nebo míň, a ve 223 obcích pod 200 voličů se účast změnila o víc než 20 p. b. Mapa proto po otevření ukazuje jen obce s 1 000 a více voliči, na mobilu s 5 000 a více. Ostatní se zobrazí přepnutím velikosti obce na „Všechny“.
 
-<HtmlEmbed file="mapa-embed.html" />
+<ObceUcastMap
+  geoUrl="/clanek/_articles/volby-cr-2026-09-24-mista-kde-neexistuje-politicka-konkurence/obce-geo.json"
+  dataUrl="/clanek/_articles/volby-cr-2026-10-16-ucast-2022-2026/ucast-mapa.json"
+  title="Účast většinou stoupla, klesala hlavně ve městech na Karvinsku a na severozápadě Čech"
+  subtitle="Změna účasti v komunálních volbách 2026 proti roku 2022 po obcích, v procentních bodech. Najeďte na obec pro podrobnosti."
+  source="[volby.gov.cz – otevřená data](https://volby.gov.cz/opendata/kv2026/kv2026_opendata.htm) komunálních voleb 2022 a 2026 (zápisy okrskových komisí) a senátních voleb 2022 a 2026; hranice obcí: ČSÚ, volební okrsky 2022; výpočet DataTimes.cz"
+/>
 
 Šipka vzhůru doprava znamená, že účast vzrostla, šipka dolů doprava, že klesla. Délka šipky odpovídá rozdílu v procentních bodech a po najetí myší na obec se ukáže účast v obou letech, počet voličů a to, zda se ten den volilo i do Senátu. Ve výchozím pohledu se šipky poklesu shlukují ve městech na Karvinsku, Mostecku, Chomutovsku, Teplicku a Sokolovsku. Pohled po okresech sečte všechny obce okresu: účast klesla v 10 ze 77 okresů, nejvíc v okrese Karviná (−2,0 p. b.) a Most (−1,6 p. b.).
 

@@ -1,0 +1,563 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "V {Česku|#de1743} zátěž nájemníků po roce 2019 znovu stoupla, v {průměru EU|#101432} a ve {Španělsku|#6267a3} klesá",
+  "subtitle": "Podíl lidí v tržním nájmu, kteří za bydlení dávají přes 40 % disponibilního příjmu, v %, EU-SILC 2015–2025. Ročník šetření zachycuje příjmy z předchozího roku"
+ },
+ "width": "container",
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "data": {
+  "values": [
+   {
+    "rok": 2015,
+    "kde": "Česko",
+    "podil": 31.0,
+    "t": "31,0 %"
+   },
+   {
+    "rok": 2016,
+    "kde": "Česko",
+    "podil": 29.3,
+    "t": "29,3 %"
+   },
+   {
+    "rok": 2017,
+    "kde": "Česko",
+    "podil": 28.3,
+    "t": "28,3 %"
+   },
+   {
+    "rok": 2018,
+    "kde": "Česko",
+    "podil": 27.9,
+    "t": "27,9 %"
+   },
+   {
+    "rok": 2019,
+    "kde": "Česko",
+    "podil": 24.1,
+    "t": "24,1 %"
+   },
+   {
+    "rok": 2020,
+    "kde": "Česko",
+    "podil": 25.8,
+    "t": "25,8 %"
+   },
+   {
+    "rok": 2021,
+    "kde": "Česko",
+    "podil": 26.1,
+    "t": "26,1 %"
+   },
+   {
+    "rok": 2022,
+    "kde": "Česko",
+    "podil": 26.1,
+    "t": "26,1 %"
+   },
+   {
+    "rok": 2023,
+    "kde": "Česko",
+    "podil": 27.4,
+    "t": "27,4 %"
+   },
+   {
+    "rok": 2024,
+    "kde": "Česko",
+    "podil": 30.6,
+    "t": "30,6 %"
+   },
+   {
+    "rok": 2025,
+    "kde": "Česko",
+    "podil": 26.0,
+    "t": "26,0 %"
+   },
+   {
+    "rok": 2015,
+    "kde": "Průměr EU",
+    "podil": 26.4,
+    "t": "26,4 % (odhad)"
+   },
+   {
+    "rok": 2016,
+    "kde": "Průměr EU",
+    "podil": 27.0,
+    "t": "27,0 % (odhad)"
+   },
+   {
+    "rok": 2017,
+    "kde": "Průměr EU",
+    "podil": 25.1,
+    "t": "25,1 % (odhad)"
+   },
+   {
+    "rok": 2018,
+    "kde": "Průměr EU",
+    "podil": 25.1,
+    "t": "25,1 % (odhad)"
+   },
+   {
+    "rok": 2019,
+    "kde": "Průměr EU",
+    "podil": 24.2,
+    "t": "24,2 %"
+   },
+   {
+    "rok": 2020,
+    "kde": "Průměr EU",
+    "podil": 20.9,
+    "t": "20,9 %"
+   },
+   {
+    "rok": 2021,
+    "kde": "Průměr EU",
+    "podil": 21.8,
+    "t": "21,8 %"
+   },
+   {
+    "rok": 2022,
+    "kde": "Průměr EU",
+    "podil": 20.8,
+    "t": "20,8 %"
+   },
+   {
+    "rok": 2023,
+    "kde": "Průměr EU",
+    "podil": 20.3,
+    "t": "20,3 %"
+   },
+   {
+    "rok": 2024,
+    "kde": "Průměr EU",
+    "podil": 19.2,
+    "t": "19,2 %"
+   },
+   {
+    "rok": 2025,
+    "kde": "Průměr EU",
+    "podil": 18.5,
+    "t": "18,5 %"
+   },
+   {
+    "rok": 2015,
+    "kde": "Španělsko",
+    "podil": 43.3,
+    "t": "43,3 %"
+   },
+   {
+    "rok": 2016,
+    "kde": "Španělsko",
+    "podil": 43.0,
+    "t": "43,0 %"
+   },
+   {
+    "rok": 2017,
+    "kde": "Španělsko",
+    "podil": 42.1,
+    "t": "42,1 %"
+   },
+   {
+    "rok": 2018,
+    "kde": "Španělsko",
+    "podil": 38.1,
+    "t": "38,1 %"
+   },
+   {
+    "rok": 2019,
+    "kde": "Španělsko",
+    "podil": 37.4,
+    "t": "37,4 %"
+   },
+   {
+    "rok": 2020,
+    "kde": "Španělsko",
+    "podil": 35.9,
+    "t": "35,9 %"
+   },
+   {
+    "rok": 2021,
+    "kde": "Španělsko",
+    "podil": 40.9,
+    "t": "40,9 %"
+   },
+   {
+    "rok": 2022,
+    "kde": "Španělsko",
+    "podil": 39.4,
+    "t": "39,4 %"
+   },
+   {
+    "rok": 2023,
+    "kde": "Španělsko",
+    "podil": 30.6,
+    "t": "30,6 %"
+   },
+   {
+    "rok": 2024,
+    "kde": "Španělsko",
+    "podil": 28.1,
+    "t": "28,1 %"
+   },
+   {
+    "rok": 2025,
+    "kde": "Španělsko",
+    "podil": 26.8,
+    "t": "26,8 %"
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "line",
+    "strokeWidth": 2.5
+   },
+   "encoding": {
+    "x": {
+     "field": "rok",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       2014.6,
+       2025.6
+      ]
+     },
+     "axis": {
+      "title": null,
+      "format": "d",
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "values": [
+       2015,
+       2019,
+       2022,
+       2025
+      ]
+     }
+    },
+    "y": {
+     "field": "podil",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       50
+      ]
+     },
+     "axis": {
+      "title": null,
+      "grid": true,
+      "gridColor": "#d4d4c8",
+      "domain": false,
+      "ticks": false,
+      "values": [
+       0,
+       10,
+       20,
+       30,
+       40,
+       50
+      ],
+      "labelExpr": "datum.value + ' %'"
+     }
+    },
+    "color": {
+     "field": "kde",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "Česko",
+       "Průměr EU",
+       "Španělsko"
+      ],
+      "range": [
+       "#de1743",
+       "#101432",
+       "#6267a3"
+      ]
+     }
+    },
+    "tooltip": [
+     {
+      "field": "kde",
+      "title": "Kde"
+     },
+     {
+      "field": "rok",
+      "title": "Rok"
+     },
+     {
+      "field": "t",
+      "title": "Nad 40 % příjmu"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "circle",
+    "size": 55,
+    "opacity": 1
+   },
+   "transform": [
+    {
+     "filter": "datum.rok == 2015 || datum.rok == 2025"
+    }
+   ],
+   "encoding": {
+    "x": {
+     "field": "rok",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       2014.6,
+       2025.6
+      ]
+     },
+     "axis": {
+      "title": null,
+      "format": "d",
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "values": [
+       2015,
+       2019,
+       2022,
+       2025
+      ]
+     }
+    },
+    "y": {
+     "field": "podil",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       50
+      ]
+     },
+     "axis": {
+      "title": null,
+      "grid": true,
+      "gridColor": "#d4d4c8",
+      "domain": false,
+      "ticks": false,
+      "values": [
+       0,
+       10,
+       20,
+       30,
+       40,
+       50
+      ],
+      "labelExpr": "datum.value + ' %'"
+     }
+    },
+    "color": {
+     "field": "kde",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "Česko",
+       "Průměr EU",
+       "Španělsko"
+      ],
+      "range": [
+       "#de1743",
+       "#101432",
+       "#6267a3"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "dy": -12,
+    "fontSize": 11,
+    "fontWeight": 700
+   },
+   "transform": [
+    {
+     "filter": "datum.rok == 2015 || datum.rok == 2025"
+    },
+    {
+     "filter": "!(datum.kde == 'Průměr EU' || (datum.kde == 'Česko' && datum.rok == 2025))"
+    }
+   ],
+   "encoding": {
+    "x": {
+     "field": "rok",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       2014.6,
+       2025.6
+      ]
+     },
+     "axis": {
+      "title": null,
+      "format": "d",
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "values": [
+       2015,
+       2019,
+       2022,
+       2025
+      ]
+     }
+    },
+    "y": {
+     "field": "podil",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       50
+      ]
+     },
+     "axis": {
+      "title": null,
+      "grid": true,
+      "gridColor": "#d4d4c8",
+      "domain": false,
+      "ticks": false,
+      "values": [
+       0,
+       10,
+       20,
+       30,
+       40,
+       50
+      ],
+      "labelExpr": "datum.value + ' %'"
+     }
+    },
+    "color": {
+     "field": "kde",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "Česko",
+       "Průměr EU",
+       "Španělsko"
+      ],
+      "range": [
+       "#de1743",
+       "#101432",
+       "#6267a3"
+      ]
+     }
+    },
+    "text": {
+     "field": "podil",
+     "format": ".1f"
+    }
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "dy": 14,
+    "fontSize": 11,
+    "fontWeight": 700
+   },
+   "transform": [
+    {
+     "filter": "datum.rok == 2015 || datum.rok == 2025"
+    },
+    {
+     "filter": "datum.kde == 'Průměr EU' || (datum.kde == 'Česko' && datum.rok == 2025)"
+    }
+   ],
+   "encoding": {
+    "x": {
+     "field": "rok",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       2014.6,
+       2025.6
+      ]
+     },
+     "axis": {
+      "title": null,
+      "format": "d",
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "values": [
+       2015,
+       2019,
+       2022,
+       2025
+      ]
+     }
+    },
+    "y": {
+     "field": "podil",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       50
+      ]
+     },
+     "axis": {
+      "title": null,
+      "grid": true,
+      "gridColor": "#d4d4c8",
+      "domain": false,
+      "ticks": false,
+      "values": [
+       0,
+       10,
+       20,
+       30,
+       40,
+       50
+      ],
+      "labelExpr": "datum.value + ' %'"
+     }
+    },
+    "color": {
+     "field": "kde",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "Česko",
+       "Průměr EU",
+       "Španělsko"
+      ],
+      "range": [
+       "#de1743",
+       "#101432",
+       "#6267a3"
+      ]
+     }
+    },
+    "text": {
+     "field": "podil",
+     "format": ".1f"
+    }
+   }
+  }
+ ],
+ "_source": "[Eurostat ilc_lvho07c](https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07c/default/table?lang=en)",
+ "height": 260
+}

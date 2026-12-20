@@ -1,105 +1,63 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
-    "text": "S batoletem pracuje v {Česku|#de1743} pětina matek, ve školkovém věku dítěte jsou Češky na {průměru EU|#bcbcb0}",
-    "subtitle": "Zaměstnanost matek podle věku nejmladšího dítěte, ženy 15–64 let (%, 2021)"
+    "text": "S batoletem pracuje v {Česku|#de1743} pětina matek, ve školkovém věku dítěte jsou Češky na {průměru EU|#6267a3}",
+    "subtitle": "Zaměstnané matky podle věku nejmladšího dítěte (roky), ženy 15–64 let (%, 2021)"
   },
   "width": "container",
-  "height": 240,
-  "config": {
-    "view": {
-      "stroke": null
-    }
-  },
+  "height": 230,
+  "_toggle_legend": true,
   "data": {
     "values": [
       {
-        "skupina": "Dítě 0–2 roky",
+        "skupina": "0–2 roky",
         "oblast": "Česko",
-        "hodnota": 20.4,
-        "t": "20,4 %"
+        "n": 20.4,
+        "t": "20,4 %",
+        "minpx": 61.2
       },
       {
-        "skupina": "Dítě 3–5 let",
+        "skupina": "0–2 roky",
+        "oblast": "Průměr EU",
+        "n": 64.9,
+        "t": "64,9 %",
+        "minpx": 61.2
+      },
+      {
+        "skupina": "3–5 let",
         "oblast": "Česko",
-        "hodnota": 74.5,
-        "t": "74,5 %"
+        "n": 74.5,
+        "t": "74,5 %",
+        "minpx": 61.2
       },
       {
-        "skupina": "Dítě 6–14 let",
+        "skupina": "3–5 let",
+        "oblast": "Průměr EU",
+        "n": 73.7,
+        "t": "73,7 %",
+        "minpx": 61.2
+      },
+      {
+        "skupina": "6–14 let",
         "oblast": "Česko",
-        "hodnota": 91.8,
-        "t": "91,8 %"
+        "n": 91.8,
+        "t": "91,8 %",
+        "minpx": 61.2
       },
       {
-        "skupina": "Dítě 0–2 roky",
+        "skupina": "6–14 let",
         "oblast": "Průměr EU",
-        "hodnota": 64.9,
-        "t": "64,9 %"
-      },
-      {
-        "skupina": "Dítě 3–5 let",
-        "oblast": "Průměr EU",
-        "hodnota": 73.7,
-        "t": "73,7 %"
-      },
-      {
-        "skupina": "Dítě 6–14 let",
-        "oblast": "Průměr EU",
-        "hodnota": 79.6,
-        "t": "79,6 %"
+        "n": 79.6,
+        "t": "79,6 %",
+        "minpx": 61.2
       }
     ]
   },
   "encoding": {
-    "y": {
-      "field": "skupina",
-      "type": "nominal",
-      "sort": [
-        "Dítě 0–2 roky",
-        "Dítě 3–5 let",
-        "Dítě 6–14 let"
-      ],
-      "axis": {
-        "title": null,
-        "labelLimit": 200,
-        "domain": false,
-        "ticks": false
-      }
-    },
-    "yOffset": {
-      "field": "oblast",
-      "sort": [
-        "Česko",
-        "Průměr EU"
-      ]
-    },
-    "x": {
-      "field": "hodnota",
-      "type": "quantitative",
-      "scale": {
-        "domain": [
-          0,
-          100
-        ]
-      },
-      "axis": {
-        "title": "% zaměstnaných",
-        "grid": false,
-        "domain": false,
-        "values": [
-          0,
-          20,
-          40,
-          60,
-          80,
-          100
-        ]
-      }
-    },
     "color": {
       "field": "oblast",
       "type": "nominal",
+      "legend": null,
       "scale": {
         "domain": [
           "Česko",
@@ -107,10 +65,9 @@
         ],
         "range": [
           "#de1743",
-          "#bcbcb0"
+          "#6267a3"
         ]
-      },
-      "legend": null
+      }
     }
   },
   "layer": [
@@ -120,38 +77,255 @@
         "cornerRadiusEnd": 3
       },
       "encoding": {
-        "tooltip": [
-          {
-            "field": "oblast",
-            "title": "Oblast"
+        "y": {
+          "field": "skupina",
+          "type": "nominal",
+          "sort": [
+            "0–2 roky",
+            "3–5 let",
+            "6–14 let"
+          ],
+          "axis": {
+            "title": null,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12.5,
+            "labelPadding": 8,
+            "labelLimit": 220
           },
-          {
-            "field": "skupina",
-            "title": "Skupina"
-          },
-          {
-            "field": "t",
-            "title": "Zaměstnané"
+          "scale": {
+            "paddingInner": 0.25
           }
-        ]
+        },
+        "yOffset": {
+          "field": "oblast",
+          "sort": [
+            "Česko",
+            "Průměr EU"
+          ],
+          "scale": {
+            "paddingInner": 0.1
+          }
+        },
+        "x": {
+          "field": "n",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": null,
+            "grid": true,
+            "gridColor": "#d4d4c8",
+            "domain": false,
+            "ticks": false,
+            "values": [
+              0,
+              25,
+              50,
+              75,
+              100
+            ],
+            "labelExpr": "datum.value + ' %'"
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "dx": -7,
+        "fontSize": 12.5,
+        "fontWeight": 700
+      },
+      "encoding": {
+        "y": {
+          "field": "skupina",
+          "type": "nominal",
+          "sort": [
+            "0–2 roky",
+            "3–5 let",
+            "6–14 let"
+          ],
+          "axis": {
+            "title": null,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12.5,
+            "labelPadding": 8,
+            "labelLimit": 220
+          },
+          "scale": {
+            "paddingInner": 0.25
+          }
+        },
+        "yOffset": {
+          "field": "oblast",
+          "sort": [
+            "Česko",
+            "Průměr EU"
+          ],
+          "scale": {
+            "paddingInner": 0.1
+          }
+        },
+        "x": {
+          "field": "n",
+          "type": "quantitative"
+        },
+        "color": {
+          "value": "#ffffff"
+        },
+        "text": {
+          "value": {
+            "expr": "datum.n / 100 * width > datum.minpx ? datum.t : ''"
+          }
+        }
       }
     },
     {
       "mark": {
         "type": "text",
         "align": "left",
-        "dx": 5,
-        "fontWeight": 700,
-        "fontSize": 11
+        "dx": 6,
+        "fontSize": 12.5,
+        "fontWeight": 700
       },
       "encoding": {
+        "y": {
+          "field": "skupina",
+          "type": "nominal",
+          "sort": [
+            "0–2 roky",
+            "3–5 let",
+            "6–14 let"
+          ],
+          "axis": {
+            "title": null,
+            "domain": false,
+            "ticks": false,
+            "labelFontSize": 12.5,
+            "labelPadding": 8,
+            "labelLimit": 220
+          },
+          "scale": {
+            "paddingInner": 0.25
+          }
+        },
+        "yOffset": {
+          "field": "oblast",
+          "sort": [
+            "Česko",
+            "Průměr EU"
+          ],
+          "scale": {
+            "paddingInner": 0.1
+          }
+        },
+        "x": {
+          "field": "n",
+          "type": "quantitative"
+        },
+        "color": {
+          "value": "#101432"
+        },
         "text": {
-          "field": "hodnota",
-          "type": "quantitative",
-          "format": ".1f"
+          "value": {
+            "expr": "datum.n / 100 * width > datum.minpx ? '' : datum.t"
+          }
         }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "skupina": "0–2 roky",
+            "Česko": "20,4 %",
+            "Průměr EU": "64,9 %"
+          },
+          {
+            "skupina": "3–5 let",
+            "Česko": "74,5 %",
+            "Průměr EU": "73,7 %"
+          },
+          {
+            "skupina": "6–14 let",
+            "Česko": "91,8 %",
+            "Průměr EU": "79,6 %"
+          }
+        ]
+      },
+      "params": [
+        {
+          "name": "hov",
+          "select": {
+            "type": "point",
+            "fields": [
+              "skupina"
+            ],
+            "on": "mouseover",
+            "clear": "mouseout"
+          }
+        }
+      ],
+      "mark": {
+        "type": "bar",
+        "cursor": "default"
+      },
+      "encoding": {
+        "y": {
+          "field": "skupina",
+          "type": "nominal",
+          "sort": [
+            "0–2 roky",
+            "3–5 let",
+            "6–14 let"
+          ]
+        },
+        "x": {
+          "datum": 0
+        },
+        "x2": {
+          "datum": 100
+        },
+        "color": {
+          "value": "#101432"
+        },
+        "fillOpacity": {
+          "condition": {
+            "param": "hov",
+            "empty": false,
+            "value": 0.06
+          },
+          "value": 0
+        },
+        "tooltip": [
+          {
+            "field": "skupina",
+            "title": "Nejmladší dítě"
+          },
+          {
+            "field": "Česko",
+            "title": "Česko"
+          },
+          {
+            "field": "Průměr EU",
+            "title": "Průměr EU"
+          }
+        ]
       }
     }
   ],
-  "_source": "[OECD Family Database, ukazatel LMF1.2 Maternal employment](https://www.oecd.org/en/data/datasets/oecd-family-database.html), data 2021, ženy 15–64 let (Chart LMF1.2.C)"
+  "_source": "[OECD Family Database, LMF1.2](https://www.oecd.org/en/data/datasets/oecd-family-database.html)",
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  }
 }

@@ -2,10 +2,10 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/images/cover-homepage.png",
-      "otisk": "34fa951b2aef5a3d",
+      "otisk": "e4e06521dd728e7a",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/cover.config.cjs": "ffb3eb7aeefb7e58",
-        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/motiv-homepage.svg": "3a2da11ff3a7d3bc"
+        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/cover.config.cjs": "c288b1064768e77f",
+        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/motiv-homepage.svg": "68ee912305e2c5e1"
       },
       "kontrola": {
         "chyby": [],
@@ -15,10 +15,10 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/images/cover-og.jpg",
-      "otisk": "2da4ca8096fa292c",
+      "otisk": "5a079d80fcd450e7",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/cover.config.cjs": "ffb3eb7aeefb7e58",
-        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/motiv-og.svg": "b73b8d6c6032df85"
+        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/cover.config.cjs": "c288b1064768e77f",
+        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/motiv-og.svg": "8cfc82ac4ced80d4"
       },
       "kontrola": {
         "chyby": [],
@@ -28,10 +28,10 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/images/cover-square.png",
-      "otisk": "590bb7f7fd12f522",
+      "otisk": "e0d4c7ddb79ce1af",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/cover.config.cjs": "ffb3eb7aeefb7e58",
-        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/motiv-square.svg": "ab4b16c375997909"
+        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/cover.config.cjs": "c288b1064768e77f",
+        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/motiv-square.svg": "a421c417d0a0253e"
       },
       "kontrola": {
         "chyby": [],
@@ -41,10 +41,10 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/images/cover-instagram.png",
-      "otisk": "682f6ead9653bd25",
+      "otisk": "dc9ecdd690727384",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/cover.config.cjs": "ffb3eb7aeefb7e58",
-        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/motiv-instagram.svg": "ceb1fd584d4e48fa"
+        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/cover.config.cjs": "c288b1064768e77f",
+        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/motiv-instagram.svg": "b36cd50bd9ae951a"
       },
       "kontrola": {
         "chyby": [],
@@ -54,10 +54,23 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/images/cover-story.png",
-      "otisk": "cbbf2e13b3d36f24",
+      "otisk": "02d508b1be524903",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/cover.config.cjs": "ffb3eb7aeefb7e58",
-        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/motiv-story.svg": "7f134cbeeb2bc1f4"
+        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/cover.config.cjs": "c288b1064768e77f",
+        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/motiv-story.svg": "a8bf3f494d82b2a3"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/images/cover-web.png",
+      "otisk": "2639de913eb99463",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/cover.config.cjs": "c288b1064768e77f",
+        "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/motiv-homepage.svg": "68ee912305e2c5e1"
       },
       "kontrola": {
         "chyby": [],
@@ -67,13 +80,13 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-11-09T11:38:31.632Z",
+  "vyrenderovano": "2026-12-19T19:25:59.946Z",
   "clanek": "apps/web/app/clanek/_articles/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope/index.md",
-  "titulekClanku": "S batoletem pracuje na Slovensku a v Maďarsku podobně málo matek jako v Česku. Statistika je jen vede jinak",
+  "titulekClanku": "Dvě střední Evropy: Česko, Slovensko a Maďarsko drží matky batolat doma, v Polsku, Německu a Rakousku jich pracuje třikrát víc",
   "texty": {
     "stitek": "Matky a práce • Střední Evropa",
     "nadtitulek": "",
-    "titulek": "Stejně málo, jen jinak spočítané",
-    "podtitulek": "S dítětem do tří let skutečně pracuje 11 % Češek, 9 % Slovenek a 16 % Maďarek"
+    "titulek": "Dvě střední Evropy",
+    "podtitulek": "Česko, Slovensko a Maďarsko drží matky batolat doma. V Polsku, Německu a Rakousku jich pracuje zhruba třikrát víc"
   }
 }

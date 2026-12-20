@@ -1,0 +1,89 @@
+<div class="dth" id="dth-mapa">
+  <div class="tabs">
+    <button class="on" data-m="model">Co čekal model</button>
+    <button data-m="vysledek">Jak to dopadlo</button>
+    <button data-m="omyl">Kde se model spletl</button>
+  </div>
+  <svg></svg>
+  <div class="legend lg-model">
+    <span><i style="background:#4a51ab"></i>jistě D</span><span><i style="background:#697fe6"></i>velmi pravděp. D</span><span><i style="background:#a9b5f0"></i>pravděp. D</span>
+    <span><i style="background:#ece6d3;border:1px solid #c9c7bf"></i>nejisté</span>
+    <span><i style="background:#efa0af"></i>pravděp. R</span><span><i style="background:#d85a74"></i>velmi pravděp. R</span><span><i style="background:#a03250"></i>jistě R</span>
+  </div>
+  <div class="legend lg-vysledek" style="display:none">
+    <span><i style="background:#4a51ab"></i>vyhráli demokraté</span><span><i style="background:#a03250"></i>vyhráli republikáni</span>
+    <span><i style="background:#fff;border:2.5px solid #101432"></i>obvod změnil stranu</span>
+  </div>
+  <div class="legend lg-omyl" style="display:none">
+    <span><i style="background:#4a51ab"></i>model čekal republikány, vyhráli demokraté</span><span><i style="background:#a03250"></i>model čekal demokraty, vyhráli republikáni</span>
+  </div>
+  <div class="note">Tečka je jeden obvod, leží zhruba v jeho středu. Ve městech, kde je obvodů hodně vedle sebe, jsou tečky rozestrčené. Státy, které před volbami překreslily hranice obvodů, mají tečky podle dřívějších hranic. Najetím zobrazíte kandidáty, klepnutím otevřete souboj v grafu níže.</div>
+  <div class="tip"></div>
+</div>
+<script>
+(function () {
+  var root = document.getElementById('dth-mapa');
+  if (!root || root.dataset.init) return;
+  root.dataset.init = '1';
+  var M = __MAP__, D = __DATA__, U = window.DTH;
+  var svg = root.querySelector('svg');
+  svg.setAttribute('viewBox', '0 0 ' + M.w + ' ' + M.h);
+  U.el('path', { d: M.nation, fill: '#f4f3ef', stroke: '#d9d6cb', 'stroke-width': 0.8 }, svg);
+  U.el('path', { d: M.borders, fill: 'none', stroke: '#fff', 'stroke-width': 1.4 }, svg);
+  var g = U.el('g', {}, svg);
+  var dots = D.map(function (d) {
+    var p = M.pts[d.id];
+    var c = U.el('circle', { cx: p[0], cy: p[1], r: M.r, 'data-id': d.id, style: 'cursor:pointer' }, g);
+    c._d = d;
+    return c;
+  });
+  var mode = 'model';
+  function predD(d) { return d.p >= 0.5; }
+  function render() {
+    dots.forEach(function (c) {
+      var d = c._d, fill, stroke = 'none', sw = 0, op = 1;
+      if (mode === 'model') {
+        fill = U.probColor(d.p); stroke = d.p >= .35 && d.p < .65 ? '#c9c7bf' : 'none'; sw = .8;
+      } else if (mode === 'vysledek') {
+        fill = d.win === 'D' ? '#4a51ab' : d.win === 'R' ? '#a03250' : '#c9c7bf';
+        var flip = (d.inc === 'Democratic' && d.win === 'R') || (d.inc === 'Republican' && d.win === 'D');
+        if (flip) { stroke = '#101432'; sw = 2; }
+      } else {
+        var miss = (d.win === 'D' || d.win === 'R') && predD(d) !== (d.win === 'D');
+        fill = miss ? (d.win === 'D' ? '#4a51ab' : '#a03250') : '#dedbd1'; op = miss ? 1 : .6;
+      }
+      c.setAttribute('fill', fill); c.setAttribute('stroke', stroke); c.setAttribute('stroke-width', sw); c.setAttribute('opacity', op);
+    });
+    ['model', 'vysledek', 'omyl'].forEach(function (m) { root.querySelector('.lg-' + m).style.display = m === mode ? '' : 'none'; });
+  }
+  root.querySelectorAll('.tabs button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      root.querySelectorAll('.tabs button').forEach(function (o) { o.classList.toggle('on', o === b); });
+      mode = b.dataset.m; render();
+    });
+  });
+  render();
+  var tip = U.tip(root);
+  function line(name, party, pct, won) {
+    if (!name) return '';
+    var col = party === 'D' ? '#4a51ab' : '#a03250';
+    return '<i style="background:' + col + '"></i>' + (won ? '<b>' + name + '</b>' : name) + (pct != null ? ' ' + U.fmt(pct, 1) + ' %' : '') + '<br>';
+  }
+  g.addEventListener('mousemove', function (e) {
+    var c = e.target.closest('circle'); if (!c) return tip.hide();
+    var d = c._d;
+    var body = line(d.dn, 'D', d.dp, d.win === 'D') + line(d.rn, 'R', d.rp, d.win === 'R');
+    if (!d.fx) body += '<span style="color:#5b5f73">Model: demokraté ' + U.pct(d.p) + ', republikáni ' + U.pct(1 - d.p) + '</span>';
+    else body += '<span style="color:#5b5f73">Bez soupeře z druhé strany</span>';
+    if (d.win === 'TBD') body += '<br><span style="color:#5b5f73">Rozhodne druhé kolo</span>';
+    tip.show(e, U.obvod(d), body, d.win === 'D' ? '#4a51ab' : d.win === 'R' ? '#a03250' : '#5b5f73');
+  });
+  g.addEventListener('mouseleave', tip.hide);
+  g.addEventListener('click', function (e) {
+    var c = e.target.closest('circle'); if (!c || c._d.fx) return;
+    window.dispatchEvent(new CustomEvent('dth-obvod', { detail: c._d.id }));
+    var t = document.getElementById('dth-souboj');
+    if (t) t.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+})();
+</script>
