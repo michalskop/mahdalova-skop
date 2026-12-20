@@ -1,0 +1,152 @@
+{
+ "povolenka": {
+  "2024": {
+   "eur_za_t": 64.76,
+   "kurz": 25.118,
+   "kc_za_kwh_min_stred_max": [
+    1.56,
+    1.67,
+    1.79
+   ],
+   "denni_trh_eur": 85.1,
+   "denni_trh_kc_za_kwh": 2.14
+  },
+  "2025": {
+   "eur_za_t": 73.45,
+   "kurz": 24.693,
+   "kc_za_kwh_min_stred_max": [
+    1.74,
+    1.86,
+    2.0
+   ],
+   "denni_trh_eur": 97.1,
+   "denni_trh_kc_za_kwh": 2.4
+  },
+  "2026": {
+   "eur_za_t": 79.53,
+   "kurz": 24.302,
+   "kc_za_kwh_min_stred_max": [
+    1.85,
+    1.98,
+    2.13
+   ],
+   "denni_trh_eur": 133.5,
+   "denni_trh_kc_za_kwh": 3.24
+  }
+ },
+ "bilance": {
+  "2016": {
+   "vyroba": 83.3,
+   "jadro": 24.1,
+   "uhli": 41.9,
+   "fve": 2.13,
+   "podil_uhli_proc": 50.4,
+   "spotreba": 72.4
+  },
+  "2017": {
+   "vyroba": 87.0,
+   "jadro": 28.3,
+   "uhli": 41.4,
+   "fve": 2.2,
+   "podil_uhli_proc": 47.6,
+   "spotreba": 73.8
+  },
+  "2018": {
+   "vyroba": 88.0,
+   "jadro": 29.9,
+   "uhli": 41.2,
+   "fve": 2.34,
+   "podil_uhli_proc": 46.8,
+   "spotreba": 73.9
+  },
+  "2019": {
+   "vyroba": 87.0,
+   "jadro": 30.2,
+   "uhli": 37.3,
+   "fve": 2.29,
+   "podil_uhli_proc": 42.9,
+   "spotreba": 73.9
+  },
+  "2020": {
+   "vyroba": 81.5,
+   "jadro": 30.0,
+   "uhli": 31.0,
+   "fve": 2.29,
+   "podil_uhli_proc": 38.0,
+   "spotreba": 71.4
+  },
+  "2021": {
+   "vyroba": 85.0,
+   "jadro": 30.7,
+   "uhli": 34.2,
+   "fve": 2.24,
+   "podil_uhli_proc": 40.2,
+   "spotreba": 73.7
+  },
+  "2022": {
+   "vyroba": 84.7,
+   "jadro": 31.0,
+   "uhli": 36.7,
+   "fve": 2.49,
+   "podil_uhli_proc": 43.4,
+   "spotreba": 70.9
+  },
+  "2023": {
+   "vyroba": 76.9,
+   "jadro": 30.4,
+   "uhli": 29.7,
+   "fve": 2.9,
+   "podil_uhli_proc": 38.6,
+   "spotreba": 67.9
+  },
+  "2024": {
+   "vyroba": 73.9,
+   "jadro": 29.7,
+   "uhli": 26.5,
+   "fve": 3.61,
+   "podil_uhli_proc": 35.9,
+   "spotreba": 67.2
+  },
+  "2025": {
+   "vyroba": 76.4,
+   "jadro": 32.1,
+   "uhli": 26.4,
+   "fve": 4.37,
+   "podil_uhli_proc": 34.5,
+   "spotreba": 68.7
+  }
+ },
+ "mesice_2025": {
+  "leden": {
+   "celkem": 7658.96653859115,
+   "uhli": 3407.0,
+   "jadro": 2701.69865,
+   "fve": 99.68282861994084,
+   "ostatni": 1450.5,
+   "podil_fve_proc": 1.3
+  },
+  "cervenec": {
+   "celkem": 5570.226244908455,
+   "uhli": 1745.1,
+   "jadro": 2283.1923199999997,
+   "fve": 518.4154844098381,
+   "ostatni": 1023.6,
+   "podil_fve_proc": 9.3
+  }
+ },
+ "plocha": {
+  "uhli_twh": 26.4,
+  "vynos_novy": 1056.09,
+  "vynos_skutecny": 985,
+  "novy_park": {
+   "gwp": 25.0,
+   "km2_pri_1ha": 250,
+   "km2_pri_2ha": 500
+  },
+  "dnesni_flotila": {
+   "gwp": 26.8,
+   "km2_pri_1ha": 268,
+   "km2_pri_2ha": 536
+  }
+ }
+}

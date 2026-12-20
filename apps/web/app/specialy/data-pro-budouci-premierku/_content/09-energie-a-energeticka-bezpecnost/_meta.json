@@ -16,10 +16,10 @@
   },
   "introChart": "CHART_COAL_PRICE",
   "intro": {
-    "title": "Elektřina naším odchodem z burzy nezlevní, cesta budoucí premiérky musí vést jinudy",
-    "textBefore": "„Opustíme lipskou burzu, to je náš plán. Elektřina vyráběná v České republice by měla zůstat českým občanům a až následné přebytky by se měly vyvážet,“ slíbil v červnu 2025 předseda hnutí ANO Andrej Babiš. Zní to jako selský rozum: máme vlastní elektrárny, tak proč platit německé ceny? Energetika roku 2025 ale naráží na fyziku a ekonomiku, které politici v kampani nezmiňují.",
-    "textAfter": "Jen za právo vypustit kouř z uhlí zaplatíme v roce 2025 víc, než kolik stojí samotné palivo i práce horníků. Uhlí je drahé samo o sobě, ne kvůli burze – a to platí i po případném odchodu z Lipska. Skutečná otázka pro budoucí premiérku tedy nezní „jak se odstřihnout od Evropy“, ale „jak rychle nahradit drahé uhlí levnějšími zdroji“.",
-    "textClosing": "Suverenita roku 2030 se neměří politickými gesty, ale megawatthodinami a kilometry drátů. V této kapitole se proto díváme na to, kde Česko skutečně ztrácí energetickou nezávislost, jak si stojí ve srovnání s Francií, Polskem a Finskem, a jaké konkrétní kroky – od brownfieldů po rychlejší povolování větru – data podporují bez ohledu na to, co se hodí do volební kampaně."
+    "title": "Odchod z burzy by elektřinu nezlevnil. Drahé uhlí by zůstalo",
+    "textBefore": "Lipská burza je v české politice vděčný viník. Andrej Babiš v červnu 2025 ve Sněmovně k menšinovým akcionářům ČEZ řekl, že stát je měl vyplatit, a dodal: „A potom bychom mohli odejít z lipské burzy.“ Zní to rozumně, elektrárny přece máme vlastní. Jenže část ceny vzniká jinde než na burze.",
+    "textAfter": "Jen emisní povolenka stála v roce 2025 hnědouhelnou elektrárnu podle našeho přepočtu kolem 1,9 Kč na každou kilowatthodinu. Ten náklad by po odchodu z burzy nezmizel, protože povolenky platí v celé Evropské unii. Otázka pro budoucí premiérku proto nezní jen, kde elektřinu prodávat, ale čím a jak rychle nahradit uhlí.",
+    "textClosing": "V kapitole se díváme, co může a nemůže změnit odchod z burzy, kdy může přijít nový blok v Dukovanech, jak na šok po roce 2022 reagovaly Francie, Polsko a Finsko, co dokázalo Německo a kolik místa by potřebovaly solární elektrárny. O dokončení prvního nového bloku do roku 2037 mluvil ministr v prosinci 2026. O elektřině v nejbližších deseti letech tak rozhodnou hlavně jiné zdroje, sítě a dovoz."
   },
   "tiles": [
     { "slug": "explainer-merit-order", "topic": "Explainer" },

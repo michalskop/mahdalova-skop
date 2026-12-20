@@ -1,11 +1,11 @@
 {
   "id": "SPINA",
-  "number": "2,20",
+  "number": "1,9",
   "unit": "Kč",
   "perUnit": "",
-  "label": "Náklad na emise v každé kWh",
-  "sublabel": "Náklad na emise v každé kWh",
-  "context": "Jen za právo vypustit kouř z uhlí zaplatíme v roce 2025 víc, než kolik stojí samotné palivo i práce horníků. Uhlí je drahé samo o sobě, ne kvůli burze.",
-  "source": "EU ETS Market 2025 / ERÚ",
+  "label": "Povolenka na kWh z hnědého uhlí",
+  "sublabel": "Povolenka na kWh z hnědého uhlí",
+  "context": "Tolik v roce 2025 stálo právo vypustit CO₂ při výrobě jedné kilowatthodiny z hnědého uhlí, podle účinnosti elektrárny 1,7 až 2 Kč. Na denním trhu se elektřina v tom roce prodávala v průměru za 2,4 Kč.",
+  "source": "Vlastní přepočet z dat EEX, ČNB, Ember a nařízení EU 2018/2066",
   "accent": "#de1743"
 }
