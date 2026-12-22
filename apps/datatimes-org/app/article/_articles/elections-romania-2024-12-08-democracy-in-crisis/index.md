@@ -3,9 +3,16 @@ title: "Romania: a crisis of democracy in the presidential election"
 date: "2024-12-08"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "The annulment of the presidential election over a hybrid attack exposes how vulnerable democratic processes are."
-coverImage: "images/Rumunsko-volby-zruseno-2024.png"
+coverImage: "https://media.datatimes.org/datatimes-org/articles/2024/12/elections-romania-2024-12-08-democracy-in-crisis/cover-homepage.png"
+homepageImage: "https://media.datatimes.org/datatimes-org/articles/2024/12/elections-romania-2024-12-08-democracy-in-crisis/cover-web.png"
+ogImage: "https://media.datatimes.org/datatimes-org/articles/2024/12/elections-romania-2024-12-08-democracy-in-crisis/cover-og.jpg"
+squareImage: "https://media.datatimes.org/datatimes-org/articles/2024/12/elections-romania-2024-12-08-democracy-in-crisis/cover-square.png"
+instagramImage: "https://media.datatimes.org/datatimes-org/articles/2024/12/elections-romania-2024-12-08-democracy-in-crisis/cover-instagram.png"
+storyImage: "https://media.datatimes.org/datatimes-org/articles/2024/12/elections-romania-2024-12-08-democracy-in-crisis/cover-story.png"
+coverTitulek: "Romania’s crisis<br>of democracy"
+coverPodtitulek: "<span style='display:inline-grid;grid-template-columns:auto auto;column-gap:1.1em;row-gap:.1em'><span style='white-space:nowrap'><i style='display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#bcbcb0;margin-right:.4em'></i>Georgescu</span><span style='white-space:nowrap'><i style='display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#de1743;margin-right:.4em'></i>Ciolacu</span><span style='white-space:nowrap'><i style='display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#ffcf02;margin-right:.4em'></i>Ciucă</span><span style='white-space:nowrap'><i style='display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#0e926a;margin-right:.4em'></i>Kelemen</span><span style='white-space:nowrap'><i style='display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#f76800;margin-right:.4em'></i>Simion</span><span style='white-space:nowrap'><i style='display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#4a51ab;margin-right:.4em'></i>Lasconi</span></span>"
 filter: ["context"]
-tags: ["international", "romania", "democracy", "elections", "hybrid war", "cybersecurity"]
+tags: ["romania", "democracy", "elections", "hybrid war", "cybersecurity"]
 promoted: 1
 translator: "Translated from Czech with AI assistance"
 original: "https://www.datatimes.cz/clanek/volby-rumunsko-2024-12-08-rumunsko-volby"
@@ -71,5 +78,7 @@ Further reading:
 - More than 21 million people live in Romania – twice as many as in Czechia.
 - According to [Eurostat](https://ec.europa.eu/eurostat), Romania is the cheapest country in the EU.
 - Large minorities: the Hungarian and Roma populations make up 10% of the population.
+
+_The map in the cover image is based on a [map of the first-round results](https://commons.wikimedia.org/wiki/File:Romanian_Presidential_Elections_2024_-_Annulled_First_Round_-_U.A.T._level.svg) by Cdrei (Wikimedia Commons, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), redrawn by DataTimes._
 
 <RelatedArticles heading="🔻🔻🔻" />

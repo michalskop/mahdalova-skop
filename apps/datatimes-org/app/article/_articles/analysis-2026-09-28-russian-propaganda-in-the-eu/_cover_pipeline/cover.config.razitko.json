@@ -1,0 +1,94 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/images/cover-homepage.png",
+      "otisk": "2bc895c9ad9a3630",
+      "vstupy": {
+        "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/_cover_pipeline/cover.config.cjs": "e417f998f6bd060b",
+        "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/_cover_pipeline/motiv.cjs": "9344016a5f168076"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": []
+      }
+    },
+    "og": {
+      "soubor": "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/images/cover-og.jpg",
+      "otisk": "dcfaab4174174f44",
+      "vstupy": {
+        "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/_cover_pipeline/cover.config.cjs": "e417f998f6bd060b",
+        "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/_cover_pipeline/motiv.cjs": "9344016a5f168076"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "square": {
+      "soubor": "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/images/cover-square.png",
+      "otisk": "20fdb65af67ad516",
+      "vstupy": {
+        "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/_cover_pipeline/cover.config.cjs": "e417f998f6bd060b",
+        "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/_cover_pipeline/motiv.cjs": "9344016a5f168076"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "instagram": {
+      "soubor": "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/images/cover-instagram.png",
+      "otisk": "40c7599249800df7",
+      "vstupy": {
+        "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/_cover_pipeline/cover.config.cjs": "e417f998f6bd060b",
+        "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/_cover_pipeline/motiv.cjs": "9344016a5f168076"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "web": {
+      "soubor": "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/images/cover-web.png",
+      "otisk": "131edf6d1989adb4",
+      "vstupy": {
+        "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/_cover_pipeline/cover.config.cjs": "e417f998f6bd060b",
+        "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/_cover_pipeline/motiv.cjs": "9344016a5f168076"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "story": {
+      "soubor": "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/images/cover-story.png",
+      "otisk": "cc653343990324aa",
+      "vstupy": {
+        "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/_cover_pipeline/cover.config.cjs": "e417f998f6bd060b",
+        "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/_cover_pipeline/motiv.cjs": "9344016a5f168076"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-20T23:56:36.954Z",
+  "clanek": "apps/datatimes-org/app/article/_articles/analysis-2026-09-28-russian-propaganda-in-the-eu/index.md",
+  "titulekClanku": "In Slovakia, 40 per cent blame Russia for the war, in Poland 85. The Kremlin does best in the EU where people are least resilient to disinformation",
+  "texty": {
+    "stitek": "Analysis • Czech Republic and the EU",
+    "nadtitulek": "",
+    "titulek": "Where Russian propaganda works",
+    "podtitulek": "Two thirds of Czechs back sanctions, fewer than a third weapons for Ukraine"
+  }
+}

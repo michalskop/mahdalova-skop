@@ -1,0 +1,96 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/images/cover-homepage.png",
+      "otisk": "f50fbd94e5c9a25b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/cover.config.cjs": "d4a17c30fa32931d",
+        "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/motiv.cjs": "34990a36e917ebc9"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": [
+          "logo: přesunuto do druhého dolního rohu"
+        ]
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/images/cover-og.jpg",
+      "otisk": "8e27dea97e6461be",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/cover.config.cjs": "d4a17c30fa32931d",
+        "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/motiv.cjs": "34990a36e917ebc9"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/images/cover-square.png",
+      "otisk": "ab9036fcc1fb440e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/cover.config.cjs": "d4a17c30fa32931d",
+        "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/motiv.cjs": "34990a36e917ebc9"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/images/cover-instagram.png",
+      "otisk": "cd98f9bb22d16cc9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/cover.config.cjs": "d4a17c30fa32931d",
+        "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/motiv.cjs": "34990a36e917ebc9"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/images/cover-web.png",
+      "otisk": "5fe5d837af6fb170",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/cover.config.cjs": "d4a17c30fa32931d",
+        "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/motiv.cjs": "34990a36e917ebc9"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/images/cover-story.png",
+      "otisk": "ede481e7d9a652d6",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/cover.config.cjs": "d4a17c30fa32931d",
+        "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/motiv.cjs": "34990a36e917ebc9"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-20T23:54:40.620Z",
+  "clanek": "apps/web/app/clanek/_articles/volby-rumunsko-2024-12-08-rumunsko-volby/index.md",
+  "titulekClanku": "Rumunsko: Krize demokracie u prezidentských voleb",
+  "texty": {
+    "stitek": "Kontext • Rumunsko",
+    "nadtitulek": "",
+    "titulek": "Krize demokracie v Rumunsku",
+    "podtitulek": "GeorgescuCiolacuCiucăKelemenSimionLasconi"
+  }
+}

@@ -5,7 +5,7 @@ author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Hybrid campaigns, algorithm manipulation and influence operations show how democratic processes can be destabilised."
 coverImage: "images/main.webp"
 filter: ["context"]
-tags: ["international", "romania", "tiktok", "elections", "disinformation", "democracy", "hybrid war", "cybersecurity"]
+tags: ["romania", "tiktok", "elections", "disinformation", "democracy", "hybrid war", "cybersecurity"]
 promoted: 1
 translator: "Translated from Czech with AI assistance"
 original: "https://www.datatimes.cz/clanek/volby-rumunsko-2024-12-20-rumunsko-volby-eu"
