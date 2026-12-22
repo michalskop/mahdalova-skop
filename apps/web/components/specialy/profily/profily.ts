@@ -1,6 +1,7 @@
 // Řada Profily – osobnosti na kartě „archiv profilů“ (komponenta ProfilyKarta).
 // Pravidla (Kateřina 28. 11. 2026):
-// - vpředu u obličeje hotové profily (s odkazem `href`), nejnovější první; za nimi plánované v pořadí zásobníku,
+// - na /specialy/profily jsou hotové profily (s odkazem `href`) seřazené podle data vydání, nejnovější první (Kateřina 20. 12. 2026;
+//   řadí page.tsx a ProfilyHlavicka, pořadí v tomto seznamu na to nemá vliv); za nimi plánované v pořadí zásobníku,
 // - `zeme` = země politické funkce, ne bydliště („Karin Kneissl, Rakousko“),
 // - `funkce` = funkce bez přívlastku země a bez let, v pořadí, jak šly, každá jen jednou („premiér, prezident“);
 //   roky funkcí a života patří až do článku (Kateřina 3. 12. 2026: popisek u listu má být klidný a jednotný).
@@ -66,6 +67,19 @@ export const PROFILY: Profil[] = [
   { jmeno: 'Giorgia Meloni', zeme: 'Itálie', funkce: ['premiérka'], href: '/clanek/profil-giorgia-meloni' },
   { jmeno: 'Karol Nawrocki', zeme: 'Polsko', funkce: ['prezident'], href: '/clanek/profil-karol-nawrocki' },
   { jmeno: 'Nicușor Dan', zeme: 'Rumunsko', funkce: ['prezident'], href: '/clanek/profil-nicusor-dan' },
+  // další várka (20. 12. 2026): panovníci, podnikatelka, showbyznys a Epsteinův okruh
+  { jmeno: 'Alžběta II.', zeme: 'Velká Británie', funkce: ['královna'], href: '/clanek/profil-alzbeta-ii' },
+  { jmeno: 'Karel III.', zeme: 'Velká Británie', funkce: ['král'], href: '/clanek/profil-karel-iii' },
+  { jmeno: 'Princezna Diana', zeme: 'Velká Británie', funkce: ['princezna z Walesu'], href: '/clanek/profil-princezna-diana' },
+  { jmeno: 'Ronald Reagan', zeme: 'USA', funkce: ['herec', 'guvernér', 'prezident'], href: '/clanek/profil-ronald-reagan' },
+  { jmeno: 'Estée Lauder', zeme: 'USA', funkce: ['podnikatelka'], href: '/clanek/profil-estee-lauder' },
+  { jmeno: 'Madonna', zeme: 'USA', funkce: ['zpěvačka'], href: '/clanek/profil-madonna' },
+  { jmeno: 'Simon Cowell', zeme: 'Velká Británie', funkce: ['hudební producent', 'porotce'], href: '/clanek/profil-simon-cowell' },
+  { jmeno: 'Heidi Klum', zeme: 'Německo', funkce: ['modelka', 'moderátorka'], href: '/clanek/profil-heidi-klum' },
+  { jmeno: 'David Walliams', zeme: 'Velká Británie', funkce: ['komik', 'spisovatel'], href: '/clanek/profil-david-walliams' },
+  { jmeno: 'Jeffrey Epstein', zeme: 'USA', funkce: ['finančník'], href: '/clanek/profil-jeffrey-epstein' },
+  { jmeno: 'Ghislaine Maxwell', zeme: 'Velká Británie', funkce: ['Epsteinova spolupachatelka'], href: '/clanek/profil-ghislaine-maxwell' },
+  { jmeno: 'Andrew Mountbatten-Windsor', zeme: 'Velká Británie', funkce: ['princ', 'obchodní zmocněnec'], href: '/clanek/profil-andrew-mountbatten-windsor' },
   { jmeno: 'Lula da Silva', zeme: 'Brazílie', funkce: ['prezident'] },
   { jmeno: 'Klan Bolsonarů', zeme: 'Brazílie', funkce: ['rodina prezidenta Jaira Bolsonara'] },
 ];

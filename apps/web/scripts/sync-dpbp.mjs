@@ -37,6 +37,13 @@ function readEnvLocal() {
   return vars;
 }
 
+// Pojistka (20. 12. 2026): kapitoly speciálu se po revizích upravují přímo v _content.
+// Synchronizace ze starého zdrojového projektu a dpbp-config.json by opravy přepsala.
+if (!process.argv.includes('--force')) {
+  console.error('✗ sync:dpbp by přepsal ručně revidované články, karty a _meta.json speciálu starými údaji.\n  Opravy se dělají přímo v _content. Jen pokud přepsání opravdu chcete: npm run sync:dpbp -- --force');
+  process.exit(1);
+}
+
 const envLocal = readEnvLocal();
 const SOURCE = process.env.DPBP_SOURCE || envLocal.DPBP_SOURCE;
 

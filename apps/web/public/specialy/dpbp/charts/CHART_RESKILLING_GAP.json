@@ -1,7 +1,7 @@
 {
- "_source": "MPSV, Strategie reskillingu 2030",
+ "_source": "[BCG a Aspen Institute CE, Budoucnost českého pracovního trhu, 2022](https://s3.eu-central-1.amazonaws.com/uploads.mangoweb.org/shared-prod/aspeninstitutece.org/uploads/2022/08/budoucnost-ceskeho-pracovniho-trhu.pdf), [Hospodářské noviny, leden 2026](https://archiv.hn.cz/c1-67836460-kurzy-digitalnich-dovednosti-pro-verejnost-budou-pokracovat-stat-planuje-rozdelit-az-dve-miliardy-ale-zprisni-pravidla)",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Propast v rekvalifikaci: Současná kapacita vs. skutečná potřeba (2030)",
+ "description": "Odhad potřeby zlepšit digitální dovednosti do roku 2030 a dokončené státní digitální kurzy",
  "width": 450,
  "height": 200,
  "autosize": {
@@ -12,42 +12,28 @@
  "data": {
   "values": [
    {
-    "cat": "Dosud proškoleno (kurzy NPO)",
-    "val": 110000,
+    "cat": "Potřeba do roku 2030",
+    "val": 2200000,
+    "label": "až 2,2 mil.",
+    "color": "#de1743"
+   },
+   {
+    "cat": "Z toho noví absolventi",
+    "val": 900000,
+    "label": "až 900 tis.",
     "color": "#bcbcb0"
    },
    {
-    "cat": "Potřeba rekvalifikace do 2030",
-    "val": 2200000,
-    "color": "#de1743"
+    "cat": "Dokončené státní kurzy",
+    "val": 140000,
+    "label": "asi 140 tis.",
+    "color": "#4a51ab"
    }
   ]
  },
- "mark": {
-  "type": "bar",
-  "tooltip": true,
-  "cornerRadiusEnd": 4
- },
- "encoding": {
-  "y": {
-   "field": "cat",
-   "type": "nominal",
-   "title": null
-  },
-  "x": {
-   "field": "val",
-   "type": "quantitative",
-   "title": "Počet osob"
-  },
-  "color": {
-   "field": "color",
-   "type": "nominal",
-   "scale": null
-  }
- },
  "config": {
   "view": {
-   "stroke": "transparent"
+   "stroke": null
   },
   "title": {
    "font": "Roboto Slab",
@@ -61,11 +47,73 @@
   },
   "axis": {
    "titleColor": "#6267a3"
-  },
-  "legend": {}
+  }
  },
  "title": {
-  "text": "Proškolena zatím dvacetina. Zbývá přes dva miliony lidí",
-  "subtitle": "Účastníci státních digitálních kurzů vs. odhad potřeby rekvalifikací do roku 2030"
- }
+  "text": "Státní digitální kurzy dokončilo asi 140 tisíc lidí",
+  "subtitle": "Pracující, kteří by si měli zlepšit digitální dovednosti (odhad z roku 2022), a dokončené kurzy 2023–2025. Kurz neznamená, že je potřeba splněná."
+ },
+ "encoding": {
+  "y": {
+   "field": "cat",
+   "type": "nominal",
+   "title": null,
+   "sort": null,
+   "axis": {
+    "domain": false,
+    "ticks": false,
+    "labelLimit": 200
+   }
+  },
+  "x": {
+   "field": "val",
+   "type": "quantitative",
+   "axis": null,
+   "scale": {
+    "domain": [
+     0,
+     2800000
+    ]
+   }
+  }
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 4
+   },
+   "encoding": {
+    "color": {
+     "field": "color",
+     "type": "nominal",
+     "scale": null
+    },
+    "tooltip": [
+     {
+      "field": "cat",
+      "title": "Ukazatel"
+     },
+     {
+      "field": "label",
+      "title": "Počet lidí"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 6,
+    "fontWeight": "bold",
+    "color": "#272a59"
+   },
+   "encoding": {
+    "text": {
+     "field": "label"
+    }
+   }
+  }
+ ]
 }

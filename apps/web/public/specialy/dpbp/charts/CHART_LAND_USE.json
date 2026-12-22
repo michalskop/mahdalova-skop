@@ -1,7 +1,7 @@
 {
- "_source": "ČÚZK (2024), ŘSD (Délka vozovek), CzechInvest (Brownfieldy)",
+ "_source": "ČÚZK (stav k 31. 12. 2025), Eurostat (řepka 2025), CzechInvest (brownfieldy 2025), soláry: přepočet DataTimes",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Srovnání plochy v ČR: Doprava vs. Energetika",
+ "description": "Plocha řepky, silnic, brownfieldů a solárních elektráren potřebných na roční výrobu z uhlí",
  "width": 450,
  "height": 200,
  "padding": {
@@ -16,72 +16,205 @@
  },
  "background": "#fdfbf7",
  "title": {
-  "text": "Silnice zabírají trojnásobek plochy, kterou by chtěly soláry",
-  "subtitle": "Zábor plochy v km² (ČÚZK 2024; FVE = odhad plochy pro náhradu uhlí)"
+  "text": "Soláry za uhlí by zabraly zlomek plochy, na které roste řepka",
+  "anchor": "start",
+  "subtitle": [
+   "Plocha v km², Česko",
+   "Světlejší část u solárů ukazuje horní odhad"
+  ]
  },
  "data": {
   "values": [
    {
-    "cat": "Dopravní sítě celkem",
-    "val": 2950,
+    "cat": "Řepka (2025)",
+    "val": 3360,
+    "text": "3 360 km²",
     "color": "#bcbcb0"
    },
    {
-    "cat": "Silnice a dálnice (Vozovka)",
-    "val": 1270,
-    "color": "#272a59"
-   },
-   {
-    "cat": "Parkoviště a manipulace",
-    "val": 705,
+    "cat": "Místní a jiné cesty",
+    "val": 1715,
+    "text": "1 715 km²",
     "color": "#6267a3"
    },
    {
-    "cat": "FVE pro náhradu uhlí",
-    "val": 400,
+    "cat": "Dálnice a silnice",
+    "val": 780,
+    "text": "780 km²",
+    "color": "#272a59"
+   },
+   {
+    "cat": "Soláry za uhlí",
+    "val": 540,
+    "text": "250 až 540 km²",
     "color": "#de1743"
    },
    {
-    "cat": "Brownfieldy v ČR",
-    "val": 380,
+    "cat": "Brownfieldy v databázi",
+    "val": 168,
+    "text": "168 km²",
     "color": "#ffcf02"
    }
   ]
  },
- "mark": {
-  "type": "bar",
-  "tooltip": true,
-  "cornerRadiusEnd": 4
- },
- "encoding": {
-  "y": {
-   "field": "cat",
-   "type": "nominal",
-   "title": null,
-   "sort": "-x",
-   "axis": {
-    "ticks": false,
-    "domain": false
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 4
+   },
+   "encoding": {
+    "y": {
+     "field": "cat",
+     "type": "nominal",
+     "title": null,
+     "sort": [
+      "Řepka (2025)",
+      "Místní a jiné cesty",
+      "Dálnice a silnice",
+      "Soláry za uhlí",
+      "Brownfieldy v databázi"
+     ],
+     "axis": {
+      "ticks": false,
+      "domain": false,
+      "labelLimit": 200,
+      "labelPadding": 8
+     }
+    },
+    "x": {
+     "field": "val",
+     "type": "quantitative",
+     "title": null,
+     "scale": {
+      "domain": [
+       0,
+       4200
+      ]
+     },
+     "axis": null
+    },
+    "color": {
+     "field": "color",
+     "type": "nominal",
+     "scale": null
+    },
+    "opacity": {
+     "condition": {
+      "test": "datum.cat == 'Soláry za uhlí'",
+      "value": 0.45
+     },
+     "value": 1
+    },
+    "tooltip": [
+     {
+      "field": "cat",
+      "title": "Plocha"
+     },
+     {
+      "field": "text",
+      "title": "Rozloha"
+     }
+    ]
    }
   },
-  "x": {
-   "field": "val",
-   "type": "quantitative",
-   "title": "Plocha v km²",
-   "axis": {
-    "gridColor": "#e8e8dc",
-    "domain": false
+  {
+   "transform": [
+    {
+     "filter": "datum.cat == 'Soláry za uhlí'"
+    },
+    {
+     "calculate": "250",
+     "as": "dolni"
+    }
+   ],
+   "mark": {
+    "type": "bar",
+    "color": "#de1743"
+   },
+   "encoding": {
+    "y": {
+     "field": "cat",
+     "type": "nominal",
+     "title": null,
+     "sort": [
+      "Řepka (2025)",
+      "Místní a jiné cesty",
+      "Dálnice a silnice",
+      "Soláry za uhlí",
+      "Brownfieldy v databázi"
+     ],
+     "axis": {
+      "ticks": false,
+      "domain": false,
+      "labelLimit": 200,
+      "labelPadding": 8
+     }
+    },
+    "x": {
+     "field": "dolni",
+     "type": "quantitative",
+     "title": null,
+     "scale": {
+      "domain": [
+       0,
+       4200
+      ]
+     },
+     "axis": null
+    }
    }
   },
-  "color": {
-   "field": "color",
-   "type": "nominal",
-   "scale": null
+  {
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "baseline": "middle",
+    "dx": 5,
+    "fontSize": 11,
+    "fontWeight": "bold",
+    "color": "#1a1a1a"
+   },
+   "encoding": {
+    "y": {
+     "field": "cat",
+     "type": "nominal",
+     "title": null,
+     "sort": [
+      "Řepka (2025)",
+      "Místní a jiné cesty",
+      "Dálnice a silnice",
+      "Soláry za uhlí",
+      "Brownfieldy v databázi"
+     ],
+     "axis": {
+      "ticks": false,
+      "domain": false,
+      "labelLimit": 200,
+      "labelPadding": 8
+     }
+    },
+    "x": {
+     "field": "val",
+     "type": "quantitative",
+     "title": null,
+     "scale": {
+      "domain": [
+       0,
+       4200
+      ]
+     },
+     "axis": null
+    },
+    "text": {
+     "field": "text"
+    }
+   }
   }
- },
+ ],
  "config": {
   "view": {
-   "stroke": "transparent"
+   "stroke": null
   }
  }
 }

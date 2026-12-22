@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-david-walliams/images/cover-homepage.jpg",
+      "otisk": "b43af448bb21c7b4",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-david-walliams/_cover_pipeline/cover.config.cjs": "9714e3db8f2ac133"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-david-walliams/images/cover-og.jpg",
+      "otisk": "b7ee153e1f92aa75",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-david-walliams/_cover_pipeline/cover.config.cjs": "9714e3db8f2ac133"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-david-walliams/images/cover-square.jpg",
+      "otisk": "e863777161a6bec9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-david-walliams/_cover_pipeline/cover.config.cjs": "9714e3db8f2ac133"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-david-walliams/images/cover-instagram.jpg",
+      "otisk": "6d5e9c98c1988cc9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-david-walliams/_cover_pipeline/cover.config.cjs": "9714e3db8f2ac133"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-david-walliams/images/cover-web.png",
+      "otisk": "ecde7074d3bc26e2",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-david-walliams/_cover_pipeline/cover.config.cjs": "9714e3db8f2ac133"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-david-walliams/images/cover-story.jpg",
+      "otisk": "3c90c97414131a9f",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-david-walliams/_cover_pipeline/cover.config.cjs": "9714e3db8f2ac133"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-david-walliams/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-20T05:33:01.732Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-david-walliams/index.md",
+  "titulekClanku": "Z šikanovaného kluka se stal miláček britských rodin. Když se ozvaly ženy, které ho obviňují, chtěl psaní zakázat soudem",
+  "texty": {
+    "stitek": "Profil • Velká Británie",
+    "nadtitulek": "",
+    "titulek": "David Walliams",
+    "podtitulek": "Z šikanovaného kluka se stal miláček britských rodin. Když se ozvaly ženy, které ho obviňují, chtěl psaní zakázat soudem"
+  }
+}

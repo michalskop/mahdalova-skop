@@ -1,7 +1,7 @@
 {
- "_source": "ČEPS MAF CZ 2023 (scénář Respondentní), analýza DataTimes 2026",
+ "_source": "ERÚ, roční zpráva o provozu elektrizační soustavy 2025",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Energetické vakuum 2030-2036: Odchod uhlí vs. náběh nového jádra",
+ "description": "Výroba elektřiny v ČR z uhlí, jádra a ostatních zdrojů, 2016 až 2025",
  "width": 450,
  "height": 280,
  "padding": {
@@ -16,8 +16,8 @@
  },
  "background": "#fdfbf7",
  "title": {
-  "text": "Energetické vakuum 2030–2036",
-  "subtitle": "Odchod uhlí vs. náběh EDU II (TWh)",
+  "text": "Uhlí ubývá, v roce 2025 ale dalo pořád třetinu elektřiny",
+  "subtitle": "Výroba elektřiny brutto v Česku, TWh",
   "font": "Roboto Slab",
   "fontSize": 13,
   "fontWeight": "bold",
@@ -31,70 +31,190 @@
  "data": {
   "values": [
    {
+    "year": "2016",
+    "source": "Uhlí",
+    "val": 41.9,
+    "order": 1
+   },
+   {
+    "year": "2016",
+    "source": "Jádro",
+    "val": 24.1,
+    "order": 2
+   },
+   {
+    "year": "2016",
+    "source": "Ostatní",
+    "val": 17.3,
+    "order": 3
+   },
+   {
+    "year": "2017",
+    "source": "Uhlí",
+    "val": 41.4,
+    "order": 1
+   },
+   {
+    "year": "2017",
+    "source": "Jádro",
+    "val": 28.3,
+    "order": 2
+   },
+   {
+    "year": "2017",
+    "source": "Ostatní",
+    "val": 17.3,
+    "order": 3
+   },
+   {
+    "year": "2018",
+    "source": "Uhlí",
+    "val": 41.2,
+    "order": 1
+   },
+   {
+    "year": "2018",
+    "source": "Jádro",
+    "val": 29.9,
+    "order": 2
+   },
+   {
+    "year": "2018",
+    "source": "Ostatní",
+    "val": 16.9,
+    "order": 3
+   },
+   {
+    "year": "2019",
+    "source": "Uhlí",
+    "val": 37.3,
+    "order": 1
+   },
+   {
+    "year": "2019",
+    "source": "Jádro",
+    "val": 30.2,
+    "order": 2
+   },
+   {
+    "year": "2019",
+    "source": "Ostatní",
+    "val": 19.5,
+    "order": 3
+   },
+   {
+    "year": "2020",
+    "source": "Uhlí",
+    "val": 31.0,
+    "order": 1
+   },
+   {
+    "year": "2020",
+    "source": "Jádro",
+    "val": 30.0,
+    "order": 2
+   },
+   {
+    "year": "2020",
+    "source": "Ostatní",
+    "val": 20.5,
+    "order": 3
+   },
+   {
+    "year": "2021",
+    "source": "Uhlí",
+    "val": 34.2,
+    "order": 1
+   },
+   {
+    "year": "2021",
+    "source": "Jádro",
+    "val": 30.7,
+    "order": 2
+   },
+   {
+    "year": "2021",
+    "source": "Ostatní",
+    "val": 20.1,
+    "order": 3
+   },
+   {
+    "year": "2022",
+    "source": "Uhlí",
+    "val": 36.7,
+    "order": 1
+   },
+   {
+    "year": "2022",
+    "source": "Jádro",
+    "val": 31.0,
+    "order": 2
+   },
+   {
+    "year": "2022",
+    "source": "Ostatní",
+    "val": 17.0,
+    "order": 3
+   },
+   {
+    "year": "2023",
+    "source": "Uhlí",
+    "val": 29.7,
+    "order": 1
+   },
+   {
+    "year": "2023",
+    "source": "Jádro",
+    "val": 30.4,
+    "order": 2
+   },
+   {
+    "year": "2023",
+    "source": "Ostatní",
+    "val": 16.8,
+    "order": 3
+   },
+   {
+    "year": "2024",
+    "source": "Uhlí",
+    "val": 26.5,
+    "order": 1
+   },
+   {
     "year": "2024",
     "source": "Jádro",
-    "val": 30
+    "val": 29.7,
+    "order": 2
    },
    {
     "year": "2024",
+    "source": "Ostatní",
+    "val": 17.7,
+    "order": 3
+   },
+   {
+    "year": "2025",
     "source": "Uhlí",
-    "val": 24
+    "val": 26.4,
+    "order": 1
    },
    {
-    "year": "2027",
+    "year": "2025",
     "source": "Jádro",
-    "val": 30
+    "val": 32.1,
+    "order": 2
    },
    {
-    "year": "2027",
-    "source": "Uhlí",
-    "val": 12
-   },
-   {
-    "year": "2030",
-    "source": "Jádro",
-    "val": 29
-   },
-   {
-    "year": "2030",
-    "source": "Uhlí",
-    "val": 2
-   },
-   {
-    "year": "2033",
-    "source": "Jádro",
-    "val": 29
-   },
-   {
-    "year": "2033",
-    "source": "Uhlí",
-    "val": 0
-   },
-   {
-    "year": "2036",
-    "source": "Jádro",
-    "val": 29
-   },
-   {
-    "year": "2036",
-    "source": "Nové Jádro",
-    "val": 9
-   },
-   {
-    "year": "2040",
-    "source": "Jádro",
-    "val": 29
-   },
-   {
-    "year": "2040",
-    "source": "Nové Jádro",
-    "val": 15
+    "year": "2025",
+    "source": "Ostatní",
+    "val": 17.9,
+    "order": 3
    }
   ]
  },
  "mark": {
   "type": "bar",
-  "width": 40,
+  "width": 30,
   "tooltip": true,
   "stroke": "#fdfbf7",
   "strokeWidth": 1
@@ -119,13 +239,13 @@
    "type": "nominal",
    "scale": {
     "domain": [
+     "Uhlí",
      "Jádro",
-     "Nové Jádro",
-     "Uhlí"
+     "Ostatní"
     ],
     "range": [
+     "#de1743",
      "#272a59",
-     "#4a51ab",
      "#bcbcb0"
     ]
    },
@@ -136,11 +256,15 @@
     "symbolType": "square",
     "padding": 10
    }
+  },
+  "order": {
+   "field": "order",
+   "type": "quantitative"
   }
  },
  "config": {
   "view": {
-   "stroke": "transparent"
+   "stroke": null
   }
  }
 }

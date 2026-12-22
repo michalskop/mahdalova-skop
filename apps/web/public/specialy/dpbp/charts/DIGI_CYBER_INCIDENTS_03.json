@@ -2,8 +2,8 @@
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
  "background": "#fdfbf7",
  "title": {
-  "text": "Kyberincidenty evidované NÚKIB rostou",
-  "subtitle": "2024: 268 incidentů, o 84 % více než v roce 2022",
+  "text": "Po třech letech růstu incidentů v roce 2025 ubylo",
+  "subtitle": "Kybernetické incidenty evidované NÚKIB",
   "anchor": "start",
   "font": "Roboto Slab",
   "fontSize": 13,
@@ -23,13 +23,18 @@
    },
    {
     "rok": "2023",
-    "incidenty": 220,
-    "label": "220"
+    "incidenty": 262,
+    "label": "262"
    },
    {
     "rok": "2024",
     "incidenty": 268,
     "label": "268"
+   },
+   {
+    "rok": "2025",
+    "incidenty": 203,
+    "label": "203"
    }
   ]
  },
@@ -87,27 +92,6 @@
      "field": "label"
     }
    }
-  },
-  {
-   "transform": [
-    {
-     "filter": "datum.rok == '2024'"
-    }
-   ],
-   "mark": {
-    "type": "text",
-    "align": "center",
-    "baseline": "top",
-    "dy": 18,
-    "fontSize": 11,
-    "fontWeight": 700,
-    "color": "#de1743"
-   },
-   "encoding": {
-    "text": {
-     "value": "+84 % od roku 2022"
-    }
-   }
   }
  ],
  "config": {
@@ -116,8 +100,8 @@
   },
   "axis": {}
  },
- "_source": "NÚKIB, Zprávy o stavu kybernetické bezpečnosti ČR",
+ "_source": "NÚKIB, zprávy o stavu kybernetické bezpečnosti ČR za roky 2023–2025 (podle zpravodajských citací)",
  "usermeta": {
-  "note": "NÚKIB evidoval 146 incidentů v roce 2022, 220 v roce 2023 a 268 v roce 2024."
+  "note": "146 incidentů v roce 2022, 262 v roce 2023, 268 v roce 2024 a 203 v roce 2025."
  }
 }

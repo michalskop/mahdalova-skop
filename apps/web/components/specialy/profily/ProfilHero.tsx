@@ -213,7 +213,7 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
         ` }} />
         <div className="ph22-hlava" style={{ fontFamily: ibmPlexSans.style.fontFamily }}>
           <a className="ph22-stitek" href={PROFILY_HREF}>Profil</a>
-          <p className="ph22-jmeno" style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>{jmeno}</p>
+          <p className="ph22-jmeno" style={{ fontFamily: ibmPlexSerif.style.fontFamily, ...(jmeno.length > 20 ? { whiteSpace: 'normal' as const, textWrap: 'balance' as const } : {}) }}>{jmeno}</p>
         </div>
         <div className="ph22-obraz">
           {/* eslint-disable-next-line @next/next/no-img-element */}

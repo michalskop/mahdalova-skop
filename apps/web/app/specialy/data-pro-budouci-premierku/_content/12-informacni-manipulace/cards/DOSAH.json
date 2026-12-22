@@ -1,11 +1,11 @@
 {
   "id": "DOSAH",
-  "number": "9",
+  "number": "5–9",
   "unit": "mil.",
   "perUnit": "",
-  "label": "Zhlédnutí týdně na TikToku",
-  "sublabel": "Zhlédnutí týdně na TikToku",
-  "context": "Koordinovaná síť dezinformačních účtů na TikToku dosáhne v ČR až 9 milionů zobrazení týdně. To je víc, než dokáží všichni demokratičtí lídři dohromady.",
-  "source": "Online Risk Labs 2025",
+  "label": "Zhlédnutí týdně u proruských účtů na TikToku",
+  "sublabel": "Zhlédnutí týdně u proruských účtů na TikToku",
+  "context": "Tolik v létě 2025 dohromady sbíralo 286 anonymních účtů na českém TikToku. Bylo to víc než na oficiálních účtech předsedů největších stran. Jde o zhlédnutí, ne o počet lidí.",
+  "source": "Online Risk Labs, září 2025",
   "accent": "#de1743"
 }

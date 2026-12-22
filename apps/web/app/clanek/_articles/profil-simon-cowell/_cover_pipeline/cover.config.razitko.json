@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-simon-cowell/images/cover-homepage.jpg",
+      "otisk": "16af45eeb7fc9eb4",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-simon-cowell/_cover_pipeline/cover.config.cjs": "66afec895d289372"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-simon-cowell/images/cover-og.jpg",
+      "otisk": "d13cb5aa5a30d063",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-simon-cowell/_cover_pipeline/cover.config.cjs": "66afec895d289372"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-simon-cowell/images/cover-square.jpg",
+      "otisk": "cb6cfac341021f4c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-simon-cowell/_cover_pipeline/cover.config.cjs": "66afec895d289372"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-simon-cowell/images/cover-instagram.jpg",
+      "otisk": "f4916d18d4449781",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-simon-cowell/_cover_pipeline/cover.config.cjs": "66afec895d289372"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-simon-cowell/images/cover-web.png",
+      "otisk": "a8129a873f6265dd",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-simon-cowell/_cover_pipeline/cover.config.cjs": "66afec895d289372"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-simon-cowell/images/cover-story.jpg",
+      "otisk": "d18654e8a225ab5b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-simon-cowell/_cover_pipeline/cover.config.cjs": "66afec895d289372"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-simon-cowell/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-20T05:39:21.595Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-simon-cowell/index.md",
+  "titulekClanku": "Zkrachoval a vrátil se k rodičům s pěti librami. Pak přišel na to, že desky neprodává hlas, ale televize",
+  "texty": {
+    "stitek": "Profil • Velká Británie",
+    "nadtitulek": "",
+    "titulek": "Simon Cowell",
+    "podtitulek": "Zkrachoval a vrátil se k rodičům s pěti librami. Pak přišel na to, že desky neprodává hlas, ale televize"
+  }
+}

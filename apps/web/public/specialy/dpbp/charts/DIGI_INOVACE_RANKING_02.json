@@ -2,8 +2,8 @@
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
  "background": "#fdfbf7",
  "title": {
-  "text": "Kolik rizikového kapitálu má český nápad?",
-  "subtitle": "VC investice přepočtené na 100 000 Kč HDP",
+  "text": "Na výzkum dává Česko menší díl HDP než EU",
+  "subtitle": "Výdaje na výzkum a vývoj v % HDP, 2025",
   "anchor": "start",
   "font": "Roboto Slab",
   "fontSize": 13,
@@ -13,26 +13,38 @@
   "subtitleColor": "#272a59"
  },
  "width": 450,
- "height": 210,
+ "height": 230,
  "data": {
   "values": [
    {
-    "oblast": "Česko",
-    "kc": 70,
-    "label": "70 Kč",
-    "role": "Česko"
-   },
-   {
-    "oblast": "Evropský průměr",
-    "kc": 170,
-    "label": "170 Kč",
+    "oblast": "Švédsko",
+    "hdp": 3.52,
+    "label": "3,52 %",
     "role": "Srovnání"
    },
    {
-    "oblast": "Evropská ambice",
-    "kc": 1000,
-    "label": "1 000 Kč",
-    "role": "Cíl"
+    "oblast": "Finsko",
+    "hdp": 3.32,
+    "label": "3,32 %",
+    "role": "Srovnání"
+   },
+   {
+    "oblast": "Dánsko",
+    "hdp": 3.12,
+    "label": "3,12 %",
+    "role": "Srovnání"
+   },
+   {
+    "oblast": "EU",
+    "hdp": 2.23,
+    "label": "2,23 %",
+    "role": "EU"
+   },
+   {
+    "oblast": "Česko",
+    "hdp": 1.85,
+    "label": "1,85 %",
+    "role": "Česko"
    }
   ]
  },
@@ -41,9 +53,11 @@
    "field": "oblast",
    "type": "nominal",
    "sort": [
-    "Česko",
-    "Evropský průměr",
-    "Evropská ambice"
+    "Švédsko",
+    "Finsko",
+    "Dánsko",
+    "EU",
+    "Česko"
    ],
    "title": null,
    "axis": {
@@ -53,13 +67,13 @@
    }
   },
   "x": {
-   "field": "kc",
+   "field": "hdp",
    "type": "quantitative",
-   "title": "Rizikový kapitál na 100 000 Kč HDP",
+   "title": "% HDP",
    "scale": {
     "domain": [
      0,
-     1050
+     4
     ]
    },
    "axis": {
@@ -67,7 +81,15 @@
     "titleColor": "#272a59",
     "gridColor": "#e8e8dc",
     "domainColor": "#e8e8dc",
-    "tickColor": "#e8e8dc"
+    "tickColor": "#e8e8dc",
+    "values": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "format": "d"
    }
   }
  },
@@ -85,13 +107,13 @@
      "scale": {
       "domain": [
        "Česko",
-       "Srovnání",
-       "Cíl"
+       "EU",
+       "Srovnání"
       ],
       "range": [
        "#de1743",
-       "#6267a3",
-       "#0e839e"
+       "#0e839e",
+       "#6267a3"
       ]
      },
      "legend": null
@@ -113,7 +135,7 @@
      "field": "label"
     },
     "x": {
-     "field": "kc",
+     "field": "hdp",
      "type": "quantitative"
     }
    }
@@ -125,8 +147,9 @@
   },
   "axis": {}
  },
- "_source": "Czech Founders / State of European Tech 2024",
+ "_source": "Eurostat, rd_e_gerdtot, údaje za rok 2025 (Česko předběžné)",
  "usermeta": {
-  "note": "Přepočet z VC investic jako podílu HDP: ČR 0,07 %, Evropa 0,17 %, evropská ambice 1 % HDP."
- }
+  "note": "ČR 1,85 %, EU 2,23 %, Dánsko 3,12 %, Finsko 3,32 %, Švédsko 3,52 % HDP."
+ },
+ "description": "Výdaje na výzkum a vývoj v procentech HDP, 2025"
 }

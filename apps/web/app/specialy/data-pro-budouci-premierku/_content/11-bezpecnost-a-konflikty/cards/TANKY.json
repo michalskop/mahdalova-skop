@@ -1,11 +1,11 @@
 {
   "id": "TANKY",
-  "number": "19 : 1",
+  "number": "12 : 1",
   "unit": "",
   "perUnit": "",
   "label": "Roztříštěnost Evropy",
   "sublabel": "Roztříštěnost Evropy",
-  "context": "Evropské armády používají 19 různých typů tanků. USA pouze jeden. Tato logistická noční můra prodražuje evropskou obranu o desítky miliard EUR ročně.",
-  "source": "Mnichovská bezpečnostní konference 2024",
+  "context": "Státy EU provozují 12 typů bojových tanků, Spojené státy jeden. Každý typ potřebuje vlastní výcvik, náhradní díly a opravny.",
+  "source": "Evropská obranná agentura",
   "accent": "#de1743"
 }

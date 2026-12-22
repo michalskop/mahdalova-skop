@@ -352,6 +352,18 @@ Aktuální stav řady a **postup pro každý další portrét**. Sítotisk a por
 přiblížení podle obličeje a uzlu kravaty; (4) kontrola pohledu a strany textu (`KRESBY_F22`, případně zrcadlo); (5) arch náhledu Kateřině; (6) po
 schválení WebP na CDN, covery generátorem, nové verze do frontmatteru; (7) build, push na pokyn, úklid.
 
+### 10.2c Stránka všech profilů `/specialy/profily` (nový návrh, Kateřina 20. 12. 2026)
+- **Úvod:** celoplošná žlutá, velké „Profily“, jedna seriózní věta, krátká rukopisná poznámka se šipkou (Caveat) a slunečnice
+  z portrétů. Poznámka říká něco o lidech, **nikdy nevysvětluje grafiku** („uprostřed nejnovější, na kraji nejstarší“ = zamítnuto).
+- **Stěna portrétů:** jemné linky, krémový papír `#f8f6f0` a **sítotisk v původních barvách jako na coverech**. Dlaždice ani
+  sítotisk se nepřebarvují (celoplošné barvy zamítnuty). Na mobilu se strany střídají podle pohledu portrétu (cikcak).
+- Řazení vždy od nejnovějšího. `radky()` skládá plné řady; širokou dlaždici dostane jen ten, kdo má poznámku v `poznamky.ts`
+  (údaj musí stát v článku; u obětí, obvinění a vyšetřování žádná poznámka).
+- Obrázky vyrábí `Profily/f22/skripty/dlazdice.py <kresby.ts> <výstup>` → `shared/profily/stena-v1/{dlazdice,hlavy}/<slug>.webp`.
+  Změněný portrét = nová verze složky. Náhled bez nahrání: `NEXT_PUBLIC_PROFILY_STENA_BASE` v `.env.local`.
+- Nová osobnost: řádek v `profily.ts` a `kresby.ts`, článek, dlaždice a hlava, případně poznámka.
+- Jméno delší než 20 znaků (Andrew Mountbatten-Windsor) se v hlavičce článku smí zalomit, jinak se uřízne o okraj.
+
 ### 10.2b Starší motivy (do 12. 12. 2026, záložní kompozice bez F2.2)
 - Vzor: portrét Stewarta Leeho na titulce thenerve.news, dále risograf (přesazené kruhy) a Lichtensteinův rastr
   (přechod velikosti teček). Naše covery Svobodná média (retro televize) jsou jen vedlejší inspirace.

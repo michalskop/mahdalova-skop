@@ -1,11 +1,11 @@
 {
   "id": "JADRO",
-  "number": "14",
+  "number": "11",
   "unit": "let",
   "perUnit": "",
-  "label": "Průměrné zpoždění JE v EU",
-  "sublabel": "Průměrné zpoždění JE v EU",
-  "context": "Žádný moderní reaktor v Evropě se za posledních 20 let neotevřel včas. Slibovat nové bloky na rok 2036 bez plánu pro mezeru je hazard se stabilitou.",
-  "source": "Analýza výstavby JE (Olkiluoto, Flamanville) 2005–2025",
+  "label": "Průměrné zpoždění čtyř nových bloků",
+  "sublabel": "Průměrné zpoždění čtyř nových bloků",
+  "context": "Bloky Olkiluoto 3, Flamanville 3, Mochovce 3 a americký Vogtle 3 se rozběhly o 7 až 14 let později, než se plánovalo. Nové Dukovany se mají začít stavět v roce 2029.",
+  "source": "World Nuclear Association a americká EIA; vlastní výpočet",
   "accent": "#de1743"
 }

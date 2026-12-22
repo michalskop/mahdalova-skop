@@ -1,33 +1,38 @@
 ---
-title: "Skrytá cena technologického dluhu"
-excerpt: "Stát v letech 2020 až 2024 investoval do digitalizace přes 50 miliard korun, velká část ale jen záplatuje zastaralé systémy, které nikdo plně neovládá. Evidovaných kybernetických incidentů mezitím přibylo o 84 %."
+title: "Staré systémy drží stát v ručním přepisování"
+excerpt: "Důchodová agenda běží v jazyce COBOL a úředníci v ní data přepisují ručně. Daňový systém pochází z 90. let. Výměnu starých systémů stát dlouho nezvládá."
 author: "Kateřina Mahdalová & Michal Škop"
 date: "2026-05-12"
 primaryChart: "DIGI_CYBER_INCIDENTS_03"
 ---
-Cíl se dá říct jednou větou: stát, který vládne svým datům, ne svým dodavatelům.
+Stát vydal za informační technologie v letech 2020 až 2024 asi 102 miliard korun, z toho přes 50 miliard šlo na projekty rozvoje digitalizace ([Nejvyšší kontrolní úřad](https://www.nku.cz/assets/publikace-a-dokumenty/ostatni-publikace/souhrnna-zprava-digitalizace-verejne-spravy-2026.pdf)). Část agend přesto stojí na systémech, které úřady neumějí vyměnit.
 
-V roce 2024 evidoval [NÚKIB rekordních 268 kybernetických bezpečnostních incidentů](https://nukib.gov.cz/download/publikace/zpravy_o_stavu/Zpr%C3%A1va_o_stavu_kyberneticke_bezpecnosti_CR_za_rok_2024.pdf). Samo o sobě by to číslo mnoho neříkalo; podstatný je trend. O dva roky dříve šlo o 146 incidentů, takže evidovaný objem narostl zhruba o **84 %**. To je symptom státu, který digitalizuje naivně a bez hloubkové inventury. Budujeme moderní fasádu (eDoklady, portály), ale pod ní se skrývá neviditelný, nebezpečný a drahý **technologický dluh**.
+## Dva příklady z kontrol
 
-### Legacy dluh: Neviditelný požírač rozpočtů
-Technologický dluh (Legacy Debt) jsou zastaralé IT systémy, které stát kdysi nakoupil a dnes je nedokáže snadno vyměnit, protože na nich závisí kritické agendy. [NKÚ uvádí](https://www.nku.cz/assets/publikace-a-dokumenty/ostatni-publikace/souhrnna-zprava-digitalizace-verejne-spravy-2026.pdf), že stát v letech 2020–2024 investoval do digitalizace přes **50 miliard Kč**, ale velká část těchto peněz jen „lepí díry“ v systémech, které nikdo plně neovládá (tzv. vendor lock-in).
+**Důchody.** Česká správa sociálního zabezpečení je obsluhuje systémem v programovacím jazyce COBOL, který ovládá stále méně odborníků. Některé klíčové postupy jsou dokonce napsané ve strojovém kódu závislém na konkrétní verzi operačního systému. Provoz a podpora stály v letech 2018 až 2023 přes 3,4 miliardy korun. Úředníci data z jedné části systému do druhé přepisují ručně.
 
-Pokud úřad neumí vyměnit dodavatele IT systému, aniž by riskoval jeho kolaps, stát ztrácí suverenitu. Budoucí premiérka tak nezdědí jen moderní aplikace, ale i „shnilé základy“ – kód, kterému nikdo nerozumí a jehož údržba požírá 70–80 % IT rozpočtů, které by jinak mohly jít do inovací.
+**Daně.** Automatizovaný daňový informační systém pochází z 90. let. NKÚ upozorňoval na závislost finanční správy na dodavateli už dříve a systém se dosud nepodařilo nahradit.
 
-### Kybernetická válka v reálném čase
-Česko je primárním cílem hybridních operací. Většina útoků (DDoS) je připisována ruskojazyčným hacktivistickým skupinám. V digitálním věku je kybernetický útok na katastr nemovitostí nebo registry obyvatel stejně nebezpečný jako fyzický útok na rozvodnu elektřiny.
+Oba příklady popisuje [souhrnná zpráva NKÚ](https://www.nku.cz/assets/publikace-a-dokumenty/ostatni-publikace/souhrnna-zprava-digitalizace-verejne-spravy-2026.pdf). Takovému stavu se říká technologický dluh: za dřívější kompromisy se platí dražším provozem a ruční prací.
 
-Zatímco my řešíme, zda aplikace eDoklady vypadá hezky, útočníci hledají slabá místa v nepropojených a špatně zabezpečených legacy databázích ministerstev. Modernizace základních registrů (stojící přes 230 mil. Kč) je jen prvním krokem. Skutečná odolnost vyžaduje centrální architekturu a jednotné bezpečnostní standardy.
+## Kyberútoky: rekord v roce 2024, loni pokles
+
+Národní úřad pro kybernetickou a informační bezpečnost evidoval v roce 2022 celkem 146 incidentů, o rok později 262 a v roce 2024 rekordních 268. Za většinou útoků typu DDoS, které zahltí server dotazy, tehdy podle úřadu stály [ruskojazyčné hacktivistické skupiny](https://www.ceskenoviny.cz/zpravy/pocet-kybernetickych-incidentu-byl-loni-znovu-rekordni-stoupl-na-268/2619438).
+
+V roce 2025 počet [klesl na 203](https://zpravy.kurzy.cz/872219-nukib-vydal-zpravu-o-stavu-kyberneticke-bezpecnosti-cr-za-rok-2025-incidentu-ubylo/), hlavně proto, že ubylo DDoS útoků. Ředitel úřadu Lukáš Kintr k tomu uvedl, že [bezpečněji kvůli tomu není](https://cz.ict-nn.com/nukib-kybernetickych-incidentu-v-cr-ubylo-utoky-jsou-ale-sofistikovanejsi/). Velmi významné incidenty byly dva, o rok dříve jeden.
 
 <VegaChart chartId="DIGI_CYBER_INCIDENTS_03" />
 
-### Suverenita v cloudu: Na čí půdě hrajeme?
-Evropa (a Česko s ní) řeší kritickou závislost na amerických hyperscalerech (AWS, Azure, Google). US CLOUD Act umožňuje americkým úřadům přístup k datům, i když jsou uložena v EU. To je pro digitální stát nepřijatelné riziko.
+Pravidla se mezitím zpřísnila. Od listopadu 2025 platí [nový zákon o kybernetické bezpečnosti](https://www.lupa.cz/clanky/regulace-podle-nis2-zakon-o-kyberbezpecnosti-zacal-platit-registrovat-se-musite-sami-pozor-na-pokuty/), který přenáší evropskou směrnici NIS2 a dopadá na více než šest tisíc organizací.
 
-[Evropská reakce (Cloud and AI Development Act 2026)](https://digital-strategy.ec.europa.eu/en/policies/cloud-computing) a budování „Sovereign Cloud“ řešení nejsou projevem protekcionismu, ale bezpečnostní nutností. Budoucí premiérka musí rozhodnout, které agendy (obrana, vnitro, justice) **nesmí nikdy opustit evropskou jurisdikci**.
+## Na čím cloudu stát stojí
 
-### Verdikt pro premiérku
-Bezpečnost není „vlastnost“, kterou k digitalizaci přidáte na konci. Je to její základ.
-1. **Inventura legacy dluhu:** Nařídit audit všech kritických systémů státu. Musíme vědět, kde nás drží dodavatelé pod krkem.
-2. **Priorita pro NÚKIB:** Kyberbezpečnost není náklad, ale investice do suverenity. NIS2 musí být implementována bez politických ústupků.
-3. **Sovereign Infrastructure:** Investovat do evropské cloudové kapacity. Nemůžeme stavět digitální stát na cizím (a potenciálně zranitelném) hardware.
+Amazon, Microsoft a Google drží dohromady [zhruba šest z deseti dolarů](https://www.crnasia.com/news-network/2026/cloud-market-share-q3-google-cloud-gains-as-aws-loses-ground-anthropic-and-spacex-crack-into-top-10) na světovém trhu cloudových infrastrukturních služeb. Jde o americké firmy a americký CLOUD Act jim ukládá vydat na základě zákonného příkazu data, která mají pod kontrolou, [i když leží mimo USA](https://www.justice.gov/criminal/media/999616/dl). Stát by proto měl u citlivých agend vědět, kde data jsou a kdo se k nim může dostat. Evropská komise v červnu 2026 [navrhla akt o rozvoji cloudu a umělé inteligence](https://digital-strategy.ec.europa.eu/en/policies/cloud-computing), zatím jde jen o návrh.
+
+## Verdikt pro premiérku
+
+1. **Soupis starých systémů.** Vědět, které kritické agendy na nich stojí, kdo je umí spravovat a kdy a za kolik se vymění.
+2. **Zákon o kyberbezpečnosti uvést do praxe.** Úřady a firmy, na které dopadá, potřebují lidi a peníze na splnění povinností.
+3. **Pravidla pro cloud.** Určit, která data a agendy musejí zůstat pod evropskou kontrolou.
+
+*Aktualizováno 19. 12. 2026. Doplnili jsme údaje o incidentech za rok 2025 a nový kybernetický zákon. Dřívější graf uváděl za rok 2023 chybně 220 incidentů místo 262. Vypustili jsme tvrzení, že údržba starých systémů spotřebuje 70 až 80 % rozpočtů na informační technologie, protože ho zpráva NKÚ ani jiný nalezený zdroj nedokládá.*

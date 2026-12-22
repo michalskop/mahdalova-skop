@@ -1,0 +1,95 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-andrew-mountbatten-windsor/images/cover-homepage.jpg",
+      "otisk": "58bc396937ddd48a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-andrew-mountbatten-windsor/_cover_pipeline/cover.config.cjs": "4da27790e048035f"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "štítek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje",
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-andrew-mountbatten-windsor/images/cover-og.jpg",
+      "otisk": "cd46a84e68636af1",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-andrew-mountbatten-windsor/_cover_pipeline/cover.config.cjs": "4da27790e048035f"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-andrew-mountbatten-windsor/images/cover-square.jpg",
+      "otisk": "e949a9350ed1bafe",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-andrew-mountbatten-windsor/_cover_pipeline/cover.config.cjs": "4da27790e048035f"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-andrew-mountbatten-windsor/images/cover-instagram.jpg",
+      "otisk": "dfc000eb3a65f980",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-andrew-mountbatten-windsor/_cover_pipeline/cover.config.cjs": "4da27790e048035f"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-andrew-mountbatten-windsor/images/cover-web.png",
+      "otisk": "d321d3250e9cd1ce",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-andrew-mountbatten-windsor/_cover_pipeline/cover.config.cjs": "4da27790e048035f"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-andrew-mountbatten-windsor/images/cover-story.jpg",
+      "otisk": "40f39e17c3db2b69",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-andrew-mountbatten-windsor/_cover_pipeline/cover.config.cjs": "4da27790e048035f"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-andrew-mountbatten-windsor/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-20T05:32:31.855Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-andrew-mountbatten-windsor/index.md",
+  "titulekClanku": "Z Falkland se vrátil s růží v zubech. V den 66. narozenin si pro něj přijela policie",
+  "texty": {
+    "stitek": "Profil • Velká Británie",
+    "nadtitulek": "",
+    "titulek": "Andrew Mountbatten-Windsor",
+    "podtitulek": "Z Falkland se vrátil s růží v zubech. V den 66. narozenin si pro něj přijela policie"
+  }
+}

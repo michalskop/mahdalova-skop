@@ -1,23 +1,23 @@
 {
- "_source": "WNA, IEA, výroční zprávy ČEZ a KHNP (stav k 2025)",
+ "_source": "World Nuclear Association, U.S. EIA; Flamanville a Mochovce: připojení do sítě, Olkiluoto a Vogtle: běžný provoz",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Jaderný optimismus vs. Evropská realita: Zpoždění staveb",
+ "description": "Plánovaný a skutečný rok spuštění čtyř jaderných bloků",
  "width": 450,
- "height": 280,
+ "height": 200,
+ "background": "#fdfbf7",
  "padding": {
   "top": 20,
   "left": 10,
-  "right": 10,
-  "bottom": 60
+  "right": 20,
+  "bottom": 20
  },
  "autosize": {
   "type": "pad",
   "resize": true
  },
- "background": "#fdfbf7",
  "title": {
-  "text": "Jádro: Sliby vs. realita výstavby",
-  "subtitle": "Délka výstavby v letech: Původní plán + zpoždění",
+  "text": "Čtyři nové jaderné bloky se zpozdily o 7 až 14 let",
+  "subtitle": "Rok, kdy měl blok běžet, a rok, kdy se opravdu rozběhl",
   "font": "Roboto Slab",
   "fontSize": 13,
   "fontWeight": "bold",
@@ -28,125 +28,306 @@
   "subtitleColor": "#6267a3",
   "offset": 10
  },
- "data": {
-  "values": [
-   {
-    "project": "Olkiluoto 3 (Finsko)",
-    "type": "Původní plán",
-    "years": 4,
-    "order": 1
-   },
-   {
-    "project": "Olkiluoto 3 (Finsko)",
-    "type": "Zpoždění",
-    "years": 14,
-    "order": 2
-   },
-   {
-    "project": "Flamanville 3 (Francie)",
-    "type": "Původní plán",
-    "years": 5,
-    "order": 1
-   },
-   {
-    "project": "Flamanville 3 (Francie)",
-    "type": "Zpoždění",
-    "years": 14,
-    "order": 2
-   },
-   {
-    "project": "Vogtle 3 (USA)",
-    "type": "Původní plán",
-    "years": 7,
-    "order": 1
-   },
-   {
-    "project": "Vogtle 3 (USA)",
-    "type": "Zpoždění",
-    "years": 7,
-    "order": 2
-   },
-   {
-    "project": "Mochovce 3 (Slovensko)",
-    "type": "Původní plán",
-    "years": 4,
-    "order": 1
-   },
-   {
-    "project": "Mochovce 3 (Slovensko)",
-    "type": "Zpoždění",
-    "years": 11,
-    "order": 2
-   },
-   {
-    "project": "Dukovany II (CZ - Slib)",
-    "type": "Původní plán",
-    "years": 7,
-    "order": 1
-   }
-  ]
- },
- "mark": {
-  "type": "bar",
-  "size": 25,
-  "cornerRadiusEnd": 4,
-  "tooltip": true,
-  "stroke": "#fdfbf7",
-  "strokeWidth": 1
- },
- "encoding": {
-  "y": {
-   "field": "project",
-   "type": "nominal",
-   "title": null,
-   "sort": {
-    "field": "years",
-    "op": "sum",
-    "order": "descending"
-   },
-   "axis": {
-    "ticks": false,
-    "domain": false
-   }
-  },
-  "x": {
-   "field": "years",
-   "type": "quantitative",
-   "title": "Celková délka výstavby (roky)",
-   "axis": {
-    "gridColor": "#e8e8dc",
-    "domain": false
-   }
-  },
-  "color": {
-   "field": "type",
-   "type": "nominal",
-   "scale": {
-    "domain": [
-     "Původní plán",
-     "Zpoždění"
-    ],
-    "range": [
-     "#272a59",
-     "#de1743"
+ "layer": [
+  {
+   "data": {
+    "values": [
+     {
+      "projekt": "Olkiluoto 3 (Finsko)",
+      "plan": 2009,
+      "skutecnost": 2023,
+      "zpozdeni": "+14 let"
+     },
+     {
+      "projekt": "Flamanville 3 (Francie)",
+      "plan": 2012,
+      "skutecnost": 2024,
+      "zpozdeni": "+12 let"
+     },
+     {
+      "projekt": "Mochovce 3 (Slovensko)",
+      "plan": 2012,
+      "skutecnost": 2023,
+      "zpozdeni": "+11 let"
+     },
+     {
+      "projekt": "Vogtle 3 (USA)",
+      "plan": 2016,
+      "skutecnost": 2023,
+      "zpozdeni": "+7 let"
+     }
     ]
    },
-   "legend": {
-    "title": null,
-    "orient": "bottom",
-    "offset": 20,
-    "symbolType": "square",
-    "padding": 10
+   "mark": {
+    "type": "rule",
+    "strokeWidth": 4,
+    "color": "#bcbcb0"
+   },
+   "encoding": {
+    "y": {
+     "field": "projekt",
+     "type": "nominal",
+     "title": null,
+     "sort": [
+      "Olkiluoto 3 (Finsko)",
+      "Flamanville 3 (Francie)",
+      "Mochovce 3 (Slovensko)",
+      "Vogtle 3 (USA)"
+     ],
+     "axis": {
+      "domain": false,
+      "ticks": false,
+      "labelPadding": 8,
+      "labelLimit": 200
+     }
+    },
+    "x": {
+     "field": "plan",
+     "type": "quantitative",
+     "title": null,
+     "scale": {
+      "domain": [
+       2008,
+       2027
+      ],
+      "zero": false
+     },
+     "axis": {
+      "format": "d",
+      "values": [
+       2010,
+       2015,
+       2020,
+       2025
+      ],
+      "grid": true,
+      "gridColor": "#e8e8dc",
+      "domain": false,
+      "ticks": false
+     }
+    },
+    "x2": {
+     "field": "skutecnost"
+    }
    }
   },
-  "order": {
-   "field": "order",
-   "type": "quantitative"
+  {
+   "data": {
+    "values": [
+     {
+      "projekt": "Olkiluoto 3 (Finsko)",
+      "rok": 2009,
+      "co": "Plánovaný rok"
+     },
+     {
+      "projekt": "Olkiluoto 3 (Finsko)",
+      "rok": 2023,
+      "co": "Skutečný rok"
+     },
+     {
+      "projekt": "Flamanville 3 (Francie)",
+      "rok": 2012,
+      "co": "Plánovaný rok"
+     },
+     {
+      "projekt": "Flamanville 3 (Francie)",
+      "rok": 2024,
+      "co": "Skutečný rok"
+     },
+     {
+      "projekt": "Mochovce 3 (Slovensko)",
+      "rok": 2012,
+      "co": "Plánovaný rok"
+     },
+     {
+      "projekt": "Mochovce 3 (Slovensko)",
+      "rok": 2023,
+      "co": "Skutečný rok"
+     },
+     {
+      "projekt": "Vogtle 3 (USA)",
+      "rok": 2016,
+      "co": "Plánovaný rok"
+     },
+     {
+      "projekt": "Vogtle 3 (USA)",
+      "rok": 2023,
+      "co": "Skutečný rok"
+     }
+    ]
+   },
+   "mark": {
+    "type": "circle",
+    "size": 140,
+    "opacity": 1
+   },
+   "encoding": {
+    "y": {
+     "field": "projekt",
+     "type": "nominal",
+     "title": null,
+     "sort": [
+      "Olkiluoto 3 (Finsko)",
+      "Flamanville 3 (Francie)",
+      "Mochovce 3 (Slovensko)",
+      "Vogtle 3 (USA)"
+     ],
+     "axis": {
+      "domain": false,
+      "ticks": false,
+      "labelPadding": 8,
+      "labelLimit": 200
+     }
+    },
+    "x": {
+     "field": "rok",
+     "type": "quantitative",
+     "title": null,
+     "scale": {
+      "domain": [
+       2008,
+       2027
+      ],
+      "zero": false
+     },
+     "axis": {
+      "format": "d",
+      "values": [
+       2010,
+       2015,
+       2020,
+       2025
+      ],
+      "grid": true,
+      "gridColor": "#e8e8dc",
+      "domain": false,
+      "ticks": false
+     }
+    },
+    "color": {
+     "field": "co",
+     "type": "nominal",
+     "scale": {
+      "domain": [
+       "Plánovaný rok",
+       "Skutečný rok"
+      ],
+      "range": [
+       "#272a59",
+       "#de1743"
+      ]
+     },
+     "legend": {
+      "title": null,
+      "orient": "bottom",
+      "offset": 12
+     }
+    },
+    "tooltip": [
+     {
+      "field": "projekt",
+      "title": "Blok"
+     },
+     {
+      "field": "co",
+      "title": "Údaj"
+     },
+     {
+      "field": "rok",
+      "title": "Rok"
+     }
+    ]
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "projekt": "Olkiluoto 3 (Finsko)",
+      "plan": 2009,
+      "skutecnost": 2023,
+      "zpozdeni": "+14 let"
+     },
+     {
+      "projekt": "Flamanville 3 (Francie)",
+      "plan": 2012,
+      "skutecnost": 2024,
+      "zpozdeni": "+12 let"
+     },
+     {
+      "projekt": "Mochovce 3 (Slovensko)",
+      "plan": 2012,
+      "skutecnost": 2023,
+      "zpozdeni": "+11 let"
+     },
+     {
+      "projekt": "Vogtle 3 (USA)",
+      "plan": 2016,
+      "skutecnost": 2023,
+      "zpozdeni": "+7 let"
+     }
+    ]
+   },
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 10,
+    "fontSize": 12,
+    "fontWeight": "bold",
+    "color": "#1a1a1a"
+   },
+   "encoding": {
+    "y": {
+     "field": "projekt",
+     "type": "nominal",
+     "title": null,
+     "sort": [
+      "Olkiluoto 3 (Finsko)",
+      "Flamanville 3 (Francie)",
+      "Mochovce 3 (Slovensko)",
+      "Vogtle 3 (USA)"
+     ],
+     "axis": {
+      "domain": false,
+      "ticks": false,
+      "labelPadding": 8,
+      "labelLimit": 200
+     }
+    },
+    "x": {
+     "field": "skutecnost",
+     "type": "quantitative",
+     "title": null,
+     "scale": {
+      "domain": [
+       2008,
+       2027
+      ],
+      "zero": false
+     },
+     "axis": {
+      "format": "d",
+      "values": [
+       2010,
+       2015,
+       2020,
+       2025
+      ],
+      "grid": true,
+      "gridColor": "#e8e8dc",
+      "domain": false,
+      "ticks": false
+     }
+    },
+    "text": {
+     "field": "zpozdeni"
+    }
+   }
   }
- },
+ ],
  "config": {
   "view": {
-   "stroke": "transparent"
+   "stroke": null
   }
  }
 }

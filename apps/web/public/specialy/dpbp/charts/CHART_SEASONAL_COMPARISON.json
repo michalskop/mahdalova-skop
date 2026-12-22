@@ -1,7 +1,7 @@
 {
- "_source": "ERÚ, Měsíční zprávy o provozu ES ČR (Leden a Červenec 2024)",
+ "_source": "ERÚ, roční zpráva o provozu elektrizační soustavy 2025",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Sezónní propast: Výroba elektřiny v ČR (Leden vs. Červenec 2024)",
+ "description": "Výroba elektřiny v ČR podle zdrojů, leden a červenec 2025",
  "width": 200,
  "height": 200,
  "padding": {
@@ -16,50 +16,50 @@
  },
  "background": "#fdfbf7",
  "title": {
-  "text": "Slunce: v lednu setina výroby, v červenci desetina",
-  "subtitle": "Výroba elektřiny podle zdrojů, leden vs. červenec 2024 (TWh)"
+  "text": "Slunce dalo v lednu 1 % elektřiny, v červenci 9 %",
+  "subtitle": "Výroba elektřiny brutto podle zdrojů, leden a červenec 2025, TWh"
  },
  "data": {
   "values": [
    {
     "period": "ZIMA (Leden)",
     "source": "Jádro",
-    "value": 2.9
+    "value": 2.7
    },
    {
     "period": "ZIMA (Leden)",
     "source": "Uhlí",
-    "value": 3.19
+    "value": 3.41
    },
    {
     "period": "ZIMA (Leden)",
     "source": "Slunce (FVE)",
-    "value": 0.05
+    "value": 0.1
    },
    {
     "period": "ZIMA (Leden)",
-    "source": "Ostatní (Plyn, Vítr, Bio)",
-    "value": 1.29
+    "source": "Ostatní zdroje",
+    "value": 1.45
    },
    {
     "period": "LÉTO (Červenec)",
     "source": "Jádro",
-    "value": 2.58
+    "value": 2.28
    },
    {
     "period": "LÉTO (Červenec)",
     "source": "Uhlí",
-    "value": 2.01
+    "value": 1.75
    },
    {
     "period": "LÉTO (Červenec)",
     "source": "Slunce (FVE)",
-    "value": 0.55
+    "value": 0.52
    },
    {
     "period": "LÉTO (Červenec)",
-    "source": "Ostatní (Plyn, Vítr, Bio)",
-    "value": 0.54
+    "source": "Ostatní zdroje",
+    "value": 1.02
    }
   ]
  },
@@ -93,7 +93,7 @@
      "Jádro",
      "Uhlí",
      "Slunce (FVE)",
-     "Ostatní (Plyn, Vítr, Bio)"
+     "Ostatní zdroje"
     ],
     "axis": {}
    },
@@ -120,7 +120,7 @@
       "Jádro",
       "Uhlí",
       "Slunce (FVE)",
-      "Ostatní (Plyn, Vítr, Bio)"
+      "Ostatní zdroje"
      ],
      "range": [
       "#272a59",
@@ -142,7 +142,7 @@
  },
  "config": {
   "view": {
-   "stroke": "transparent"
+   "stroke": null
   }
  }
 }

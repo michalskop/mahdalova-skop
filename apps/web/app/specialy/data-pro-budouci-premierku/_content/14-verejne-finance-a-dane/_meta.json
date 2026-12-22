@@ -14,23 +14,53 @@
   },
   "introChart": "CHART_TAX_WEDGE",
   "intro": {
-    "title": "Česko daní práci jako málokdo v Evropě. Majetek skoro vůbec",
-    "textBefore": "Když se řekne, že Česko vybírá daně „v evropském průměru“, zní to jako uklidňující zpráva. Toto agregátní číslo ale skrývá, z čeho přesně peníze pocházejí – a tady se český systém od většiny Evropy výrazně odlišuje.",
-    "textAfter": "Český daňový klín pro bezdětného jednotlivce na průměrné mzdě patří k nejvyšším v OECD – ne kvůli dani z příjmu, ale kvůli povinným odvodům na sociální a zdravotní pojištění. Naopak daň z nemovitého majetku, ekonomicky méně škodlivý zdroj příjmů, vybírá Česko v jednom z nejnižších objemů v celé OECD. Otázka pro budoucí premiérku tedy nezní, jak vybrat víc daní celkem, ale odkud je vybírat, aby to nejméně škodilo zaměstnanosti.",
-    "textClosing": "Estonsko a Nový Zéland ukazují dvě různé cesty ke stejnému cíli – jednoduchý, méně narušující daňový systém. Evropské srovnání daně z nemovitosti zase ukazuje, kde Česko nechává nevyužitý fiskální prostor ležet ladem."
+    "title": "Skoro polovina českých daní je pojistné, z majetku necelé procento",
+    "textBefore": "O českých daních se často říká, že se pohybují kolem průměru. Platí to jen ve srovnání se všemi zeměmi OECD. V Evropské unii patří celkový výběr k nejnižším: v roce 2024 šlo na daně a pojistné 34,1 % HDP a z 22 unijních zemí OECD vybraly méně jen Irsko a Litva.",
+    "textAfter": "Výrazně se liší hlavně skladba. Sociální a zdravotní pojistné tvořilo v roce 2024 45,9 % daňových příjmů, nejvíc ze všech zemí OECD, kde je průměr 25,7 %. Daně z majetku přinesly 0,8 %, v průměru OECD 5,1 %. Daňový klín zaměstnance bez dětí s průměrnou mzdou, tedy podíl daní a pojistného na nákladech práce, byl v roce 2025 41,2 %: nad průměrem OECD, ale na úrovni průměru Unie. Otázka pro budoucí premiérku zní, odkud peníze brát, aby to co nejméně škodilo práci.",
+    "textClosing": "Dlaždice níže ukazují, kolik z rozpočtu je dané předem, kolik uniká na DPH a jak daně z nemovitostí, DPH a daňová přiznání řeší jinde."
   },
   "tiles": [
-    { "slug": "explainer-danovy-mix", "topic": "Explainer" },
-    { "slug": "svet-estonsko-dan", "topic": "Svět" },
-    { "slug": "evropa-dan-z-nemovitosti", "topic": "Evropa" },
-    { "slug": "01-danovy-klin", "topic": "Analýza" },
-    { "slug": "02-mandatorni-vydaje", "topic": "Analýza" },
-    { "slug": "03-dph-mezera", "topic": "Analýza" },
-    { "slug": "05-overili-nejvyssi-klin", "topic": "Investigace" },
-    { "slug": "06-novy-zeland-gst", "topic": "Komparace" }
+    {
+      "slug": "explainer-danovy-mix",
+      "topic": "Explainer"
+    },
+    {
+      "slug": "svet-estonsko-dan",
+      "topic": "Svět"
+    },
+    {
+      "slug": "evropa-dan-z-nemovitosti",
+      "topic": "Evropa"
+    },
+    {
+      "slug": "01-danovy-klin",
+      "topic": "Analýza"
+    },
+    {
+      "slug": "02-mandatorni-vydaje",
+      "topic": "Analýza"
+    },
+    {
+      "slug": "03-dph-mezera",
+      "topic": "Analýza"
+    },
+    {
+      "slug": "05-overili-nejvyssi-klin",
+      "topic": "Investigace"
+    },
+    {
+      "slug": "06-novy-zeland-gst",
+      "topic": "Komparace"
+    }
   ],
   "postSupportTiles": [
-    { "web": "volby-cr-2026-08-31-co-rozhoduji-radnice", "topic": "Explainer" },
-    { "web": "analyza-2026-09-24-navrat-karencni-doby-nedava-smysl", "topic": "Analýza" }
+    {
+      "web": "volby-cr-2026-08-31-co-rozhoduji-radnice",
+      "topic": "Explainer"
+    },
+    {
+      "web": "analyza-2026-09-24-navrat-karencni-doby-nedava-smysl",
+      "topic": "Analýza"
+    }
   ]
 }

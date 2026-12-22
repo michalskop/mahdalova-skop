@@ -1,38 +1,38 @@
 {
- "_source": "Evropská komise, Digital Decade Report 2025",
+ "_source": "Eurostat, isoc_sk_dskl_i21 a isoc_ciegi_ac, údaje za rok 2026",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Digitální dovednosti obyvatel vs. využití e-governmentu, ČR a EU",
+ "description": "Digitální dovednosti a jednání s úřady přes internet, ČR a EU, 2026",
  "title": {
-  "text": "Lidé digitální dovednosti mají, služby státu za nimi zaostávají",
-  "subtitle": "Podíl obyvatel se základními digitálními dovednostmi a využití e-governmentu, ČR vs. EU (2025)"
+  "text": "V dovednostech i jednání s úřady online je Česko nad EU",
+  "subtitle": "Podíl lidí ve věku 16–74 let, Eurostat 2026"
  },
  "height": 240,
  "background": "#f8f6f0",
  "data": {
   "values": [
    {
-    "m": "Adopce e-governmentu",
+    "m": "S úřady přes internet",
     "e": "EU průměr",
-    "v": 82,
-    "lab": "82 %"
+    "v": 58,
+    "lab": "58 %"
    },
    {
-    "m": "Adopce e-governmentu",
+    "m": "S úřady přes internet",
     "e": "ČR",
-    "v": 78,
-    "lab": "78 %"
+    "v": 74,
+    "lab": "74 %"
    },
    {
     "m": "Digitální dovednosti",
     "e": "EU průměr",
-    "v": 56,
-    "lab": "56 %"
+    "v": 62,
+    "lab": "62 %"
    },
    {
     "m": "Digitální dovednosti",
     "e": "ČR",
-    "v": 69,
-    "lab": "69 %"
+    "v": 74,
+    "lab": "74 %"
    }
   ]
  },
@@ -61,7 +61,7 @@
      "field": "m",
      "type": "nominal",
      "sort": [
-      "Adopce e-governmentu",
+      "S úřady přes internet",
       "Digitální dovednosti"
      ],
      "axis": null,
@@ -162,7 +162,7 @@
      "field": "m",
      "type": "nominal",
      "sort": [
-      "Adopce e-governmentu",
+      "S úřady přes internet",
       "Digitální dovednosti"
      ]
     },
@@ -216,7 +216,7 @@
      "field": "m",
      "type": "nominal",
      "sort": [
-      "Adopce e-governmentu",
+      "S úřady přes internet",
       "Digitální dovednosti"
      ]
     },
@@ -238,7 +238,7 @@
  ],
  "config": {
   "view": {
-   "stroke": "transparent"
+   "stroke": null
   },
   "legend": {
    "layout": {

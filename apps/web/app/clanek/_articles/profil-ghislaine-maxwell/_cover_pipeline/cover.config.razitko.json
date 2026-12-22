@@ -1,0 +1,95 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ghislaine-maxwell/images/cover-homepage.jpg",
+      "otisk": "1dd9b3155f1c385f",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ghislaine-maxwell/_cover_pipeline/cover.config.cjs": "249b475c822ddb11"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "štítek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje",
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ghislaine-maxwell/images/cover-og.jpg",
+      "otisk": "7d829ac281389048",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ghislaine-maxwell/_cover_pipeline/cover.config.cjs": "249b475c822ddb11"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ghislaine-maxwell/images/cover-square.jpg",
+      "otisk": "f9eff324a3d335d3",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ghislaine-maxwell/_cover_pipeline/cover.config.cjs": "249b475c822ddb11"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ghislaine-maxwell/images/cover-instagram.jpg",
+      "otisk": "cce2a44cd6715bd9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ghislaine-maxwell/_cover_pipeline/cover.config.cjs": "249b475c822ddb11"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ghislaine-maxwell/images/cover-web.png",
+      "otisk": "888ea774e7688caa",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ghislaine-maxwell/_cover_pipeline/cover.config.cjs": "249b475c822ddb11"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ghislaine-maxwell/images/cover-story.jpg",
+      "otisk": "893baa2c0bb872b7",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ghislaine-maxwell/_cover_pipeline/cover.config.cjs": "249b475c822ddb11"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-ghislaine-maxwell/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-20T05:34:07.427Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-ghislaine-maxwell/index.md",
+  "titulekClanku": "Získávala důvěru dívek a vodila je k Epsteinovi. Teď nabízí výpověď výměnou za milost",
+  "texty": {
+    "stitek": "Profil • Velká Británie",
+    "nadtitulek": "",
+    "titulek": "Ghislaine Maxwell",
+    "podtitulek": "Získávala důvěru dívek a vodila je k Epsteinovi. Teď nabízí výpověď výměnou za milost"
+  }
+}

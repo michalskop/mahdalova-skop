@@ -1,5 +1,5 @@
 {
- "_source": "HZS ČR / ČT24, stálé úkryty v ČR pojmou přibližně 3 % obyvatel; research audit kapitoly 05.",
+ "_source": "HZS ČR, stav k 31. 12. 2025 (1 569 stálých úkrytů, 316 811 osob), podle Ekonomického deníku. Nezahrnuje metro ani improvizované úkryty.",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
  "description": "Civilní ochrana: 100 ikon obyvatel, 3 s místem ve stálém úkrytu",
  "width": 450,
@@ -16,8 +16,8 @@
  },
  "background": "#fdfbf7",
  "title": {
-  "text": "Civilní ochrana: 3 ze 100 mají místo v krytu",
-  "subtitle": "Kapacita stálých úkrytů v ČR jako podíl populace",
+  "text": "Stálý úkryt je jen pro 3 lidi ze 100",
+  "subtitle": "Kapacita stálých úkrytů v ČR k počtu obyvatel, konec roku 2025",
   "font": "Roboto Slab",
   "fontSize": 13,
   "fontWeight": "bold",

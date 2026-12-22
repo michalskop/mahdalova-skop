@@ -1,106 +1,137 @@
 {
- "_source": "EDGAR (Emissions Database for Global Atmospheric Research) 2025, Eurostat",
+ "_source": "[EDGAR 2026, Společné výzkumné středisko EK](https://edgar.jrc.ec.europa.eu/report_2026)",
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
- "description": "Historický zlom: Emise na obyvatele (t CO2eq / os)",
- "width": 450,
- "height": 220,
- "padding": {
-  "top": 20,
-  "left": 10,
-  "right": 10,
-  "bottom": 20
- },
+ "width": "container",
  "autosize": {
-  "type": "pad",
-  "resize": true
+  "type": "fit-x",
+  "contains": "padding"
  },
- "background": "#fdfbf7",
+ "height": 220,
  "title": {
-  "text": "Historický zlom: Čína nás předběhla",
-  "subtitle": "Emise skleníkových plynů na obyvatele (tuny CO2eq / rok)",
-  "font": "Roboto Slab",
-  "fontSize": 13,
-  "fontWeight": "bold",
-  "anchor": "start",
-  "color": "#272a59",
-  "subtitleFont": "Work Sans",
-  "subtitleFontSize": 10,
-  "subtitleColor": "#6267a3",
-  "offset": 10
+  "text": "Průměrný Číňan vypouští víc než průměrný Čech",
+  "subtitle": "Emise skleníkových plynů na obyvatele v roce 2025, tuny CO₂ekv (bez lesů a využití půdy)",
+  "anchor": "start"
  },
  "data": {
   "values": [
    {
-    "cat": "Čína (2024/25)",
-    "val": 10.8,
-    "color": "#de1743"
+    "zeme": "Čína",
+    "t": 11.1
    },
    {
-    "cat": "Česká republika (2024)",
-    "val": 8.3,
-    "color": "#272a59"
+    "zeme": "Česko",
+    "t": 9.7
    },
    {
-    "cat": "Francie (Benchmark)",
-    "val": 5.8,
-    "color": "#6267a3"
+    "zeme": "EU",
+    "t": 7.1
    },
    {
-    "cat": "Indie (Srovnání)",
-    "val": 2.1,
-    "color": "#bcbcb0"
+    "zeme": "Svět",
+    "t": 6.6
+   },
+   {
+    "zeme": "Francie",
+    "t": 5.6
+   },
+   {
+    "zeme": "Švédsko",
+    "t": 5.3
+   },
+   {
+    "zeme": "Indie",
+    "t": 3.1
    }
   ]
  },
- "mark": {
-  "type": "bar",
-  "tooltip": true,
-  "cornerRadiusEnd": 4,
-  "size": 30
- },
  "encoding": {
   "y": {
-   "field": "cat",
+   "field": "zeme",
    "type": "nominal",
    "title": null,
-   "sort": "-x",
-   "axis": {
-    "ticks": false,
-    "domain": false
-   }
+   "sort": [
+    "Čína",
+    "Česko",
+    "EU",
+    "Svět",
+    "Francie",
+    "Švédsko",
+    "Indie"
+   ]
   },
   "x": {
-   "field": "val",
+   "field": "t",
    "type": "quantitative",
-   "title": "Tuny CO2eq na obyvatele",
-   "axis": {
-    "gridColor": "#e8e8dc",
-    "domain": false
-   }
-  },
-  "color": {
-   "field": "color",
-   "type": "nominal",
-   "scale": null
+   "title": null,
+   "axis": null
   }
  },
+ "layer": [
+  {
+   "mark": {
+    "type": "bar"
+   },
+   "encoding": {
+    "color": {
+     "field": "zeme",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "Čína",
+       "Česko",
+       "EU",
+       "Svět",
+       "Francie",
+       "Švédsko",
+       "Indie"
+      ],
+      "range": [
+       "#272a59",
+       "#de1743",
+       "#6267a3",
+       "#bcbcb0",
+       "#bcbcb0",
+       "#bcbcb0",
+       "#bcbcb0"
+      ]
+     }
+    },
+    "tooltip": [
+     {
+      "field": "zeme",
+      "title": "Země"
+     },
+     {
+      "field": "t",
+      "title": "t CO₂ekv na obyvatele"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 4
+   },
+   "encoding": {
+    "text": {
+     "field": "t",
+     "type": "quantitative",
+     "format": ".1f"
+    }
+   }
+  }
+ ],
  "config": {
   "view": {
    "stroke": "transparent"
   },
-  "title": {
-   "font": "Roboto Slab",
-   "fontWeight": "bold",
-   "fontSize": 13,
-   "anchor": "start",
-   "color": "#272a59",
-   "subtitleFont": "Work Sans",
-   "subtitleFontSize": 10,
-   "subtitleColor": "#6267a3"
-  },
   "axis": {
-   "titleColor": "#6267a3"
-  },
-  "legend": {}
+   "domain": false,
+   "ticks": false,
+   "gridColor": "#e8e8dc"
+  }
  }
 }

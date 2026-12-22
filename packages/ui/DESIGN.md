@@ -650,6 +650,24 @@ Data comes from a `scrollytelling.yaml` file next to the article's `index.md`. L
 
 ---
 
+### `PredPo` – posuvník před a po (`apps/web`)
+
+Dva snímky téhož místa přes sebe, čtenář posouvá svislou čáru zprava doleva a zpět. **Na srovnávací dvojice (satelitní snímky, před a po) vždy `PredPo`, ne `ScrollyTelling`** (Kateřina 20. 12. 2026: scroll srovnávání nepomáhá). Vzor: článek `analyza-2026-09-29-mapy-ukazuji-jak-se-promenila-gaza`.
+
+```mdx
+<PredPo kicker="1 / 9" title="Místo" predDatum="květen 2024" poDatum="únor 2026" pomer="757/1049" pred="images/a.webp" po="images/b.webp" predAlt="…" poAlt="…">
+
+**Květen 2024.** Popisek staršího snímku.
+
+**Únor 2026.** Popisek novějšího snímku.
+
+</PredPo>
+```
+
+- Snímky musí být zarovnané a stejně velké, `pomer` = jejich šířka/výška v pixelech.
+- Starší snímek (`pred`) nesmí mít datum vypálené ve fotce, ukazuje ho jen štítek vlevo nahoře (Kateřina 20. 12. 2026). U novějšího vynechat `poDatum`, když je datum ve fotce vpravo nahoře.
+- Popisky: první odstavec vlevo, ostatní vpravo; na mobilu pod sebou.
+
 ### `RouteTimeline` – vlnovka (`apps/web`)
 The wavy alternative to `Timeline` and the base for its modernisation. Cards alternate left / right; a thin scroll-drawn line (`ScrollRoute`) winds freely between them through a donut-logo stop beside each card's title. Live on `/o-nas`, `/podporte-nas`, `/specialy/kviff` (historie) and in articles and profiles.
 
