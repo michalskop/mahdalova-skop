@@ -1,0 +1,94 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-reshma-kewalramani/images/cover-homepage.jpg",
+      "otisk": "9102c7cc7d435e3a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-reshma-kewalramani/_cover_pipeline/cover.config.cjs": "d2b2ce71f02acfc0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-reshma-kewalramani/images/cover-og.jpg",
+      "otisk": "830b0ebae3a29aa7",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-reshma-kewalramani/_cover_pipeline/cover.config.cjs": "d2b2ce71f02acfc0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-reshma-kewalramani/images/cover-square.jpg",
+      "otisk": "20d62a5b99a7e26c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-reshma-kewalramani/_cover_pipeline/cover.config.cjs": "d2b2ce71f02acfc0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-reshma-kewalramani/images/cover-instagram.jpg",
+      "otisk": "da0f60e416369819",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-reshma-kewalramani/_cover_pipeline/cover.config.cjs": "d2b2ce71f02acfc0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-reshma-kewalramani/images/cover-web.png",
+      "otisk": "404495af92d61773",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-reshma-kewalramani/_cover_pipeline/cover.config.cjs": "d2b2ce71f02acfc0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-reshma-kewalramani/images/cover-story.jpg",
+      "otisk": "4645141ee89a1e60",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-reshma-kewalramani/_cover_pipeline/cover.config.cjs": "d2b2ce71f02acfc0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-reshma-kewalramani/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-23T14:32:03.093Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-reshma-kewalramani/index.md",
+  "titulekClanku": "Jako holka pomáhala otci za pultem obchodu. Teď prodává léčbu za víc než dva miliony dolarů",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Reshma Kewalramani",
+    "podtitulek": "Jako holka pomáhala otci za pultem obchodu. Teď prodává léčbu za víc než dva miliony dolarů"
+  }
+}

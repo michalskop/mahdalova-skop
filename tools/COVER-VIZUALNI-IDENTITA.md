@@ -313,6 +313,7 @@ Aktuální stav řady a **postup pro každý další portrét**. Sítotisk a por
 - Vždy z původního `<slug>-f5.png`, v jednom kroku, nikdy z dřívějšího výstupu nebo coveru.
 - Podklad, který končí hned pod límcem (Jackson, Zeman), nejde oddálit bez posunutí temene pod jméno → požádat
   Kateřinu o kresbu s rameny a kravatou.
+- **Hlavičky v kroužcích landing page `/specialy/profily`** (Kateřina 22.–23. 12. 2026: „aby u každého byl vidět krk, nos zhruba uprostřed“): výřez z portrétu f5 skriptem `Profily/f22/skripty/hlavy-v3.py` – střed = nos (`hlava_x`, temeno + 385 px), polovina čtverce 470 px, takže je vidět celá hlava i krk. Hlavy otočené do strany (Ada Lovelace, Chanel, Woolf, Franklin, Mečiar…) posunout ručně v `stena-v3/rucne.json`. Kontrola: arch kroužků s křížkem uprostřed, nos musí ležet na křížku. Natěsno oříznuté v1 (polovina 330) uřezávaly temena i brady. Nová várka = CDN `shared/profily/stena-v<N>/hlavy/` pod novou verzí a `HLAVY` v `ProfilyStena.tsx`.
 - Nová kresba od Kateřiny = vyměnit jen portrét, sítotisk nechat; napasovat na polohu hlavy předchozí kresby.
 
 **Strana textu a zrcadlo.**

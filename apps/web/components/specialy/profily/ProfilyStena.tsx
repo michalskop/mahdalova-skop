@@ -29,8 +29,8 @@ export type Dlazdice = {
 };
 
 const BASE = process.env.NEXT_PUBLIC_PROFILY_STENA_BASE ?? 'https://media.datatimes.org/shared/profily/stena-v1/';
-/** hlavičky v kroužcích: širší výřez, aby byly vidět celé tváře (Kateřina 22. 12. 2026) */
-const HLAVY = 'https://media.datatimes.org/shared/profily/stena-v2/hlavy/';
+/** hlavičky v kroužcích: nos uprostřed, celý obličej i krk (Kateřina 23. 12. 2026; skript Profily/f22/skripty/hlavy-v3.py) */
+const HLAVY = 'https://media.datatimes.org/shared/profily/stena-v3/hlavy/';
 const INK = '#101432';
 const ZLUTA = '#ffcf02';
 const PAPIR = '#f8f6f0';

@@ -1,0 +1,94 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-sydney-mclaughlin-levrone/images/cover-homepage.jpg",
+      "otisk": "502aa99b1b6d830e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-sydney-mclaughlin-levrone/_cover_pipeline/cover.config.cjs": "512c3d899de4eba6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-sydney-mclaughlin-levrone/images/cover-og.jpg",
+      "otisk": "9b6e73d64e4649f5",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-sydney-mclaughlin-levrone/_cover_pipeline/cover.config.cjs": "512c3d899de4eba6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-sydney-mclaughlin-levrone/images/cover-square.jpg",
+      "otisk": "76e598328f1bddb2",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-sydney-mclaughlin-levrone/_cover_pipeline/cover.config.cjs": "512c3d899de4eba6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-sydney-mclaughlin-levrone/images/cover-instagram.jpg",
+      "otisk": "2f07a44753b9f13e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-sydney-mclaughlin-levrone/_cover_pipeline/cover.config.cjs": "512c3d899de4eba6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-sydney-mclaughlin-levrone/images/cover-web.png",
+      "otisk": "fec411e8cd00ce0e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-sydney-mclaughlin-levrone/_cover_pipeline/cover.config.cjs": "512c3d899de4eba6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-sydney-mclaughlin-levrone/images/cover-story.jpg",
+      "otisk": "1e2bca1a3bca3bd8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-sydney-mclaughlin-levrone/_cover_pipeline/cover.config.cjs": "512c3d899de4eba6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-sydney-mclaughlin-levrone/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-23T14:34:07.160Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-sydney-mclaughlin-levrone/index.md",
+  "titulekClanku": "Dlouho běhala se strachem, že zklame ostatní. Pak šestkrát překonala světový rekord",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Sydney McLaughlin-Levrone",
+    "podtitulek": "Dlouho běhala se strachem, že zklame ostatní. Pak šestkrát překonala světový rekord"
+  }
+}
