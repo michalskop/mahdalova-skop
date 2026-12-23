@@ -21,7 +21,7 @@ export type Profil = {
 };
 
 export const PROFILY: Profil[] = [
-  { jmeno: 'Nicolas Sarkozy', zeme: 'Francie', funkce: ['prezident'] }, // href '/clanek/profil-nicolas-sarkozy' doplnit až s vydáním článku (2. 12. 2026)
+  { jmeno: 'Nicolas Sarkozy', zeme: 'Francie', funkce: ['prezident'], href: '/clanek/profil-nicolas-sarkozy' },
   { jmeno: 'Dolly Parton', zeme: 'USA', funkce: ['zpěvačka'], href: '/clanek/kontext-2026-08-27-dolly-parton' },
   // Kneissl: článek z 1. 7. 2025 je překlad z Guardianu (Amanda Coakley) – zůstává jako kontext, vlastní profil je profil-karin-kneissl (Kateřina 30. 11. 2026).
   { jmeno: 'Karin Kneissl', zeme: 'Rakousko', funkce: ['ministryně zahraničí'], href: '/clanek/profil-karin-kneissl' },
@@ -29,7 +29,7 @@ export const PROFILY: Profil[] = [
   { jmeno: 'Barack Obama', zeme: 'USA', funkce: ['prezident'], href: '/clanek/profil-barack-obama' },
   { jmeno: 'Michelle Obama', zeme: 'USA', funkce: ['první dáma'], href: '/clanek/profil-michelle-obama' },
   { jmeno: 'Michael Jackson', zeme: 'USA', funkce: ['zpěvák'], href: '/clanek/profil-michael-jackson' },
-  { jmeno: 'Elon Musk', zeme: 'USA', funkce: ['podnikatel'] },
+  { jmeno: 'Elon Musk', zeme: 'USA', funkce: ['podnikatel'], href: '/clanek/profil-elon-musk' },
   { jmeno: 'Peter Thiel', zeme: 'USA', funkce: ['investor'], href: '/clanek/profil-peter-thiel' },
   { jmeno: 'Donald Trump', zeme: 'USA', funkce: ['prezident'], href: '/clanek/profil-donald-trump' },
   { jmeno: 'Mirek Topolánek', zeme: 'Česko', funkce: ['premiér'], href: '/clanek/profil-mirek-topolanek' },
@@ -102,7 +102,7 @@ export const PROFILY: Profil[] = [
   { jmeno: 'Beyoncé', zeme: 'USA', funkce: ['zpěvačka', 'podnikatelka'], href: '/clanek/profil-beyonce' },
   { jmeno: 'Chloé Zhao', zeme: 'USA', funkce: ['režisérka'], href: '/clanek/profil-chloe-zhao' },
   { jmeno: 'Sydney McLaughlin-Levrone', zeme: 'USA', funkce: ['atletka'], href: '/clanek/profil-sydney-mclaughlin-levrone' },
-  { jmeno: 'Lula da Silva', zeme: 'Brazílie', funkce: ['prezident'] },
+  { jmeno: 'Lula da Silva', zeme: 'Brazílie', funkce: ['prezident'], href: '/clanek/profil-luiz-inacio-lula-da-silva' },
   { jmeno: 'Klan Bolsonarů', zeme: 'Brazílie', funkce: ['rodina prezidenta Jaira Bolsonara'] },
 ];
 
