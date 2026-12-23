@@ -1,0 +1,50 @@
+textAlignment: right
+
+defaultContent:
+  type: image
+  src: https://media.datatimes.org/datatimes-cz/articles/2026/12/profil-nicolas-sarkozy/kaddafi-1-v1.svg
+  alt: Časová osa vztahu Sarkozyho a Kaddáfího režimu 2005–2011.
+  bgColor: '#101432'
+
+steps:
+  - text: >-
+      <p class="dt-step-kicker">říjen 2005</p><p class="dt-step-title">Šéf kabinetu v Tripolisu</p>
+      <p>Claude Guéant, tehdy šéf Sarkozyho kabinetu na ministerstvu vnitra, jede do Libye. Soud v roce 2025 popsal, že se tam setkal i s Abdalláhem Senussím, šéfem tajných služeb, kterého Francie v nepřítomnosti odsoudila na doživotí za bombový útok na letadlo UTA v roce 1989.</p>
+    content: { type: image, src: https://media.datatimes.org/datatimes-cz/articles/2026/12/profil-nicolas-sarkozy/kaddafi-1-v1.svg, alt: Zvýrazněná cesta Clauda Guéanta do Tripolisu v říjnu 2005. }
+    bgColor: '#101432'
+
+  - text: >-
+      <p class="dt-step-kicker">prosinec 2005</p><p class="dt-step-title">Druhá schůzka se Senussím</p>
+      <p>S tímtéž mužem jedná v Tripolisu Brice Hortefeux, Sarkozyho dlouholetý přítel a ministr. Prostředníkem obou cest byl podnikatel Ziad Takieddine.</p>
+    content: { type: image, src: https://media.datatimes.org/datatimes-cz/articles/2026/12/profil-nicolas-sarkozy/kaddafi-2-v1.svg, alt: Zvýrazněná schůzka Brice Hortefeuxe se Senussím v prosinci 2005. }
+    bgColor: '#101432'
+
+  - text: >-
+      <p class="dt-step-kicker">2006</p><p class="dt-step-title">Peníze na účtech prostředníka</p>
+      <p>Z Libye odcházejí na účty Takieddineho miliony eur, podle AFP zhruba šest. Soud ale nenašel důkaz, že peníze skončily v Sarkozyho kampani.</p>
+    content: { type: image, src: https://media.datatimes.org/datatimes-cz/articles/2026/12/profil-nicolas-sarkozy/kaddafi-3-v1.svg, alt: Zvýrazněné převody peněz v roce 2006. }
+    bgColor: '#101432'
+
+  - text: >-
+      <p class="dt-step-kicker">6. 5. 2007</p><p class="dt-step-title">Prezident</p>
+      <p>Sarkozy vyhrává volby.</p>
+    content: { type: image, src: https://media.datatimes.org/datatimes-cz/articles/2026/12/profil-nicolas-sarkozy/kaddafi-4-v1.svg, alt: Zvýrazněné zvolení Sarkozyho prezidentem. }
+    bgColor: '#101432'
+
+  - text: >-
+      <p class="dt-step-kicker">24. 7. 2007</p><p class="dt-step-title">Sestry na svobodě</p>
+      <p>Libye propouští bulharské zdravotní sestry a palestinského lékaře, kteří byli osm let ve vězení. Pro ně do Tripolisu letí Cécilia Sarkozy a Claude Guéant. Elysejský palác pak odmítne, aby Cécilia vypovídala před parlamentní komisí, která vyšetřovala, co za propuštění Francie slíbila.</p>
+    content: { type: image, src: https://media.datatimes.org/datatimes-cz/articles/2026/12/profil-nicolas-sarkozy/kaddafi-5-v1.svg, alt: Zvýrazněné propuštění bulharských sester. }
+    bgColor: '#101432'
+
+  - text: >-
+      <p class="dt-step-kicker">10. 12. 2007</p><p class="dt-step-title">Stan u Elysejského paláce</p>
+      <p>Kaddáfí přijíždí na pětidenní státní návštěvu a staví si beduínský stan v zahradě rezidence pro vládní hosty. Francie ohlašuje obchody s Airbusy a jadernou spolupráci.</p>
+    content: { type: image, src: https://media.datatimes.org/datatimes-cz/articles/2026/12/profil-nicolas-sarkozy/kaddafi-6-v1.svg, alt: Zvýrazněná Kaddáfího návštěva Paříže. }
+    bgColor: '#101432'
+
+  - text: >-
+      <p class="dt-step-kicker">19. 3. 2011</p><p class="dt-step-title">Nálety</p>
+      <p>Francie vede mezinárodní zásah proti Kaddáfího vojskům. Britský parlamentní výbor pro zahraniční věci později mezi Sarkozyho motivy uvedl i snahu zlepšit si postavení doma. Domněnku, že válka měla zakrýt financování, nikdo nedoložil.</p>
+    content: { type: image, src: https://media.datatimes.org/datatimes-cz/articles/2026/12/profil-nicolas-sarkozy/kaddafi-7-v1.svg, alt: Zvýrazněné francouzské nálety na Libyi v březnu 2011. }
+    bgColor: '#101432'

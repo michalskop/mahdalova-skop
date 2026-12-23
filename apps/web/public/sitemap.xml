@@ -761,6 +761,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-elon-musk</loc>
+    <lastmod>2026-09-28T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.mahdalova-skop.cz/clanek/profil-estee-lauder</loc>
     <lastmod>2026-07-08T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -875,6 +881,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-luiz-inacio-lula-da-silva</loc>
+    <lastmod>2026-11-04T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.mahdalova-skop.cz/clanek/profil-madonna</loc>
     <lastmod>2026-08-16T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -913,6 +925,12 @@
   <url>
     <loc>https://www.mahdalova-skop.cz/clanek/profil-mirek-topolanek</loc>
     <lastmod>2026-09-19T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/profil-nicolas-sarkozy</loc>
+    <lastmod>2026-12-02T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

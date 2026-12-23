@@ -1,0 +1,95 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-elon-musk/images/cover-homepage.jpg",
+      "otisk": "5d11461adf925af6",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-elon-musk/_cover_pipeline/cover.config.cjs": "05ded8c4914107c0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "štítek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje",
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-elon-musk/images/cover-og.jpg",
+      "otisk": "34d9f251ee2cc68a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-elon-musk/_cover_pipeline/cover.config.cjs": "05ded8c4914107c0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-elon-musk/images/cover-square.jpg",
+      "otisk": "0a306525d640895d",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-elon-musk/_cover_pipeline/cover.config.cjs": "05ded8c4914107c0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-elon-musk/images/cover-instagram.jpg",
+      "otisk": "94e7d41ceabc7a28",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-elon-musk/_cover_pipeline/cover.config.cjs": "05ded8c4914107c0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-elon-musk/images/cover-web.png",
+      "otisk": "4527ea1ee9f8cec6",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-elon-musk/_cover_pipeline/cover.config.cjs": "05ded8c4914107c0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-elon-musk/images/cover-story.jpg",
+      "otisk": "988db73970cdfa39",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-elon-musk/_cover_pipeline/cover.config.cjs": "05ded8c4914107c0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-elon-musk/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-20T07:05:58.651Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-elon-musk/index.md",
+  "titulekClanku": "Elon Musk platí republikánské kampaně, federální vláda platí pětinu tržeb SpaceX",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Elon Musk",
+    "podtitulek": "Elon Musk platí republikánské kampaně, federální vláda platí pětinu tržeb SpaceX"
+  }
+}
