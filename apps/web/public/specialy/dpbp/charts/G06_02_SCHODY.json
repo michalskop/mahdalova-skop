@@ -1,0 +1,842 @@
+{
+ "_source": "Výpočet DataTimes podle pravidel pro srážky ze mzdy 2026 ([Ministerstvo spravedlnosti](https://exekuce.justice.cz/vypocet-srazek-ze-mzdy/), nařízení vlády č. 548/2025 Sb.), člověk bez vyživovaných osob. Nezapočítává ztrátu dávek.",
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "description": "Kolik člověku zůstane z čisté mzdy s exekucí a bez ní",
+ "width": 460,
+ "height": 280,
+ "title": {
+  "text": "Z čisté výplaty 32 tisíc mu zůstane 26 tisíc, nebo jen 20",
+  "subtitle": "Kolik člověku bez vyživovaných osob zůstane z čisté měsíční mzdy, pravidla 2026; nad 45 600 Kč se sráží všechno"
+ },
+ "data": {
+  "values": [
+   {
+    "mzda": 12000,
+    "situace": "Bez exekuce",
+    "zustane": 12000
+   },
+   {
+    "mzda": 12000,
+    "situace": "Běžná exekuce",
+    "zustane": 12000
+   },
+   {
+    "mzda": 12000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 12000
+   },
+   {
+    "mzda": 13000,
+    "situace": "Bez exekuce",
+    "zustane": 13000
+   },
+   {
+    "mzda": 13000,
+    "situace": "Běžná exekuce",
+    "zustane": 13000
+   },
+   {
+    "mzda": 13000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 13000
+   },
+   {
+    "mzda": 14000,
+    "situace": "Bez exekuce",
+    "zustane": 14000
+   },
+   {
+    "mzda": 14000,
+    "situace": "Běžná exekuce",
+    "zustane": 14000
+   },
+   {
+    "mzda": 14000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 14000
+   },
+   {
+    "mzda": 15000,
+    "situace": "Bez exekuce",
+    "zustane": 15000
+   },
+   {
+    "mzda": 15000,
+    "situace": "Běžná exekuce",
+    "zustane": 14700
+   },
+   {
+    "mzda": 15000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 14401
+   },
+   {
+    "mzda": 16000,
+    "situace": "Bez exekuce",
+    "zustane": 16000
+   },
+   {
+    "mzda": 16000,
+    "situace": "Běžná exekuce",
+    "zustane": 15367
+   },
+   {
+    "mzda": 16000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 14734
+   },
+   {
+    "mzda": 17000,
+    "situace": "Bez exekuce",
+    "zustane": 17000
+   },
+   {
+    "mzda": 17000,
+    "situace": "Běžná exekuce",
+    "zustane": 16034
+   },
+   {
+    "mzda": 17000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 15068
+   },
+   {
+    "mzda": 18000,
+    "situace": "Bez exekuce",
+    "zustane": 18000
+   },
+   {
+    "mzda": 18000,
+    "situace": "Běžná exekuce",
+    "zustane": 16700
+   },
+   {
+    "mzda": 18000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 15401
+   },
+   {
+    "mzda": 19000,
+    "situace": "Bez exekuce",
+    "zustane": 19000
+   },
+   {
+    "mzda": 19000,
+    "situace": "Běžná exekuce",
+    "zustane": 17367
+   },
+   {
+    "mzda": 19000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 15734
+   },
+   {
+    "mzda": 20000,
+    "situace": "Bez exekuce",
+    "zustane": 20000
+   },
+   {
+    "mzda": 20000,
+    "situace": "Běžná exekuce",
+    "zustane": 18034
+   },
+   {
+    "mzda": 20000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 16068
+   },
+   {
+    "mzda": 21000,
+    "situace": "Bez exekuce",
+    "zustane": 21000
+   },
+   {
+    "mzda": 21000,
+    "situace": "Běžná exekuce",
+    "zustane": 18700
+   },
+   {
+    "mzda": 21000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 16401
+   },
+   {
+    "mzda": 22000,
+    "situace": "Bez exekuce",
+    "zustane": 22000
+   },
+   {
+    "mzda": 22000,
+    "situace": "Běžná exekuce",
+    "zustane": 19367
+   },
+   {
+    "mzda": 22000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 16734
+   },
+   {
+    "mzda": 23000,
+    "situace": "Bez exekuce",
+    "zustane": 23000
+   },
+   {
+    "mzda": 23000,
+    "situace": "Běžná exekuce",
+    "zustane": 20034
+   },
+   {
+    "mzda": 23000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 17068
+   },
+   {
+    "mzda": 24000,
+    "situace": "Bez exekuce",
+    "zustane": 24000
+   },
+   {
+    "mzda": 24000,
+    "situace": "Běžná exekuce",
+    "zustane": 20700
+   },
+   {
+    "mzda": 24000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 17401
+   },
+   {
+    "mzda": 25000,
+    "situace": "Bez exekuce",
+    "zustane": 25000
+   },
+   {
+    "mzda": 25000,
+    "situace": "Běžná exekuce",
+    "zustane": 21367
+   },
+   {
+    "mzda": 25000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 17734
+   },
+   {
+    "mzda": 26000,
+    "situace": "Bez exekuce",
+    "zustane": 26000
+   },
+   {
+    "mzda": 26000,
+    "situace": "Běžná exekuce",
+    "zustane": 22034
+   },
+   {
+    "mzda": 26000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 18068
+   },
+   {
+    "mzda": 27000,
+    "situace": "Bez exekuce",
+    "zustane": 27000
+   },
+   {
+    "mzda": 27000,
+    "situace": "Běžná exekuce",
+    "zustane": 22700
+   },
+   {
+    "mzda": 27000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 18401
+   },
+   {
+    "mzda": 28000,
+    "situace": "Bez exekuce",
+    "zustane": 28000
+   },
+   {
+    "mzda": 28000,
+    "situace": "Běžná exekuce",
+    "zustane": 23367
+   },
+   {
+    "mzda": 28000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 18734
+   },
+   {
+    "mzda": 29000,
+    "situace": "Bez exekuce",
+    "zustane": 29000
+   },
+   {
+    "mzda": 29000,
+    "situace": "Běžná exekuce",
+    "zustane": 24034
+   },
+   {
+    "mzda": 29000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 19068
+   },
+   {
+    "mzda": 30000,
+    "situace": "Bez exekuce",
+    "zustane": 30000
+   },
+   {
+    "mzda": 30000,
+    "situace": "Běžná exekuce",
+    "zustane": 24700
+   },
+   {
+    "mzda": 30000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 19401
+   },
+   {
+    "mzda": 31000,
+    "situace": "Bez exekuce",
+    "zustane": 31000
+   },
+   {
+    "mzda": 31000,
+    "situace": "Běžná exekuce",
+    "zustane": 25367
+   },
+   {
+    "mzda": 31000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 19734
+   },
+   {
+    "mzda": 32000,
+    "situace": "Bez exekuce",
+    "zustane": 32000
+   },
+   {
+    "mzda": 32000,
+    "situace": "Běžná exekuce",
+    "zustane": 26034
+   },
+   {
+    "mzda": 32000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 20068
+   },
+   {
+    "mzda": 33000,
+    "situace": "Bez exekuce",
+    "zustane": 33000
+   },
+   {
+    "mzda": 33000,
+    "situace": "Běžná exekuce",
+    "zustane": 26700
+   },
+   {
+    "mzda": 33000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 20401
+   },
+   {
+    "mzda": 34000,
+    "situace": "Bez exekuce",
+    "zustane": 34000
+   },
+   {
+    "mzda": 34000,
+    "situace": "Běžná exekuce",
+    "zustane": 27367
+   },
+   {
+    "mzda": 34000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 20734
+   },
+   {
+    "mzda": 35000,
+    "situace": "Bez exekuce",
+    "zustane": 35000
+   },
+   {
+    "mzda": 35000,
+    "situace": "Běžná exekuce",
+    "zustane": 28034
+   },
+   {
+    "mzda": 35000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 21068
+   },
+   {
+    "mzda": 36000,
+    "situace": "Bez exekuce",
+    "zustane": 36000
+   },
+   {
+    "mzda": 36000,
+    "situace": "Běžná exekuce",
+    "zustane": 28700
+   },
+   {
+    "mzda": 36000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 21401
+   },
+   {
+    "mzda": 37000,
+    "situace": "Bez exekuce",
+    "zustane": 37000
+   },
+   {
+    "mzda": 37000,
+    "situace": "Běžná exekuce",
+    "zustane": 29367
+   },
+   {
+    "mzda": 37000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 21734
+   },
+   {
+    "mzda": 38000,
+    "situace": "Bez exekuce",
+    "zustane": 38000
+   },
+   {
+    "mzda": 38000,
+    "situace": "Běžná exekuce",
+    "zustane": 30034
+   },
+   {
+    "mzda": 38000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 22068
+   },
+   {
+    "mzda": 39000,
+    "situace": "Bez exekuce",
+    "zustane": 39000
+   },
+   {
+    "mzda": 39000,
+    "situace": "Běžná exekuce",
+    "zustane": 30700
+   },
+   {
+    "mzda": 39000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 22401
+   },
+   {
+    "mzda": 40000,
+    "situace": "Bez exekuce",
+    "zustane": 40000
+   },
+   {
+    "mzda": 40000,
+    "situace": "Běžná exekuce",
+    "zustane": 31367
+   },
+   {
+    "mzda": 40000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 22734
+   },
+   {
+    "mzda": 41000,
+    "situace": "Bez exekuce",
+    "zustane": 41000
+   },
+   {
+    "mzda": 41000,
+    "situace": "Běžná exekuce",
+    "zustane": 32034
+   },
+   {
+    "mzda": 41000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 23068
+   },
+   {
+    "mzda": 42000,
+    "situace": "Bez exekuce",
+    "zustane": 42000
+   },
+   {
+    "mzda": 42000,
+    "situace": "Běžná exekuce",
+    "zustane": 32700
+   },
+   {
+    "mzda": 42000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 23401
+   },
+   {
+    "mzda": 43000,
+    "situace": "Bez exekuce",
+    "zustane": 43000
+   },
+   {
+    "mzda": 43000,
+    "situace": "Běžná exekuce",
+    "zustane": 33367
+   },
+   {
+    "mzda": 43000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 23734
+   },
+   {
+    "mzda": 44000,
+    "situace": "Bez exekuce",
+    "zustane": 44000
+   },
+   {
+    "mzda": 44000,
+    "situace": "Běžná exekuce",
+    "zustane": 34034
+   },
+   {
+    "mzda": 44000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24068
+   },
+   {
+    "mzda": 45000,
+    "situace": "Bez exekuce",
+    "zustane": 45000
+   },
+   {
+    "mzda": 45000,
+    "situace": "Běžná exekuce",
+    "zustane": 34700
+   },
+   {
+    "mzda": 45000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24401
+   },
+   {
+    "mzda": 46000,
+    "situace": "Bez exekuce",
+    "zustane": 46000
+   },
+   {
+    "mzda": 46000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 46000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   },
+   {
+    "mzda": 47000,
+    "situace": "Bez exekuce",
+    "zustane": 47000
+   },
+   {
+    "mzda": 47000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 47000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   },
+   {
+    "mzda": 48000,
+    "situace": "Bez exekuce",
+    "zustane": 48000
+   },
+   {
+    "mzda": 48000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 48000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   },
+   {
+    "mzda": 49000,
+    "situace": "Bez exekuce",
+    "zustane": 49000
+   },
+   {
+    "mzda": 49000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 49000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   },
+   {
+    "mzda": 50000,
+    "situace": "Bez exekuce",
+    "zustane": 50000
+   },
+   {
+    "mzda": 50000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 50000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   },
+   {
+    "mzda": 51000,
+    "situace": "Bez exekuce",
+    "zustane": 51000
+   },
+   {
+    "mzda": 51000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 51000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   },
+   {
+    "mzda": 52000,
+    "situace": "Bez exekuce",
+    "zustane": 52000
+   },
+   {
+    "mzda": 52000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 52000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   },
+   {
+    "mzda": 53000,
+    "situace": "Bez exekuce",
+    "zustane": 53000
+   },
+   {
+    "mzda": 53000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 53000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   },
+   {
+    "mzda": 54000,
+    "situace": "Bez exekuce",
+    "zustane": 54000
+   },
+   {
+    "mzda": 54000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 54000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   },
+   {
+    "mzda": 55000,
+    "situace": "Bez exekuce",
+    "zustane": 55000
+   },
+   {
+    "mzda": 55000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 55000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   },
+   {
+    "mzda": 56000,
+    "situace": "Bez exekuce",
+    "zustane": 56000
+   },
+   {
+    "mzda": 56000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 56000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   },
+   {
+    "mzda": 57000,
+    "situace": "Bez exekuce",
+    "zustane": 57000
+   },
+   {
+    "mzda": 57000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 57000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   },
+   {
+    "mzda": 58000,
+    "situace": "Bez exekuce",
+    "zustane": 58000
+   },
+   {
+    "mzda": 58000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 58000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   },
+   {
+    "mzda": 59000,
+    "situace": "Bez exekuce",
+    "zustane": 59000
+   },
+   {
+    "mzda": 59000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 59000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   },
+   {
+    "mzda": 60000,
+    "situace": "Bez exekuce",
+    "zustane": 60000
+   },
+   {
+    "mzda": 60000,
+    "situace": "Běžná exekuce",
+    "zustane": 35116
+   },
+   {
+    "mzda": 60000,
+    "situace": "4 a víc exekucí nebo oddlužení",
+    "zustane": 24608
+   }
+  ]
+ },
+ "mark": {
+  "type": "line",
+  "strokeWidth": 3,
+  "interpolate": "linear"
+ },
+ "encoding": {
+  "x": {
+   "field": "mzda",
+   "type": "quantitative",
+   "title": "Čistá měsíční mzda (Kč)",
+   "scale": {
+    "domain": [
+     12000,
+     60000
+    ]
+   },
+   "axis": {
+    "format": ",.0f",
+    "grid": false,
+    "tickCount": 6
+   }
+  },
+  "y": {
+   "field": "zustane",
+   "type": "quantitative",
+   "title": "Zůstane mu (Kč)",
+   "scale": {
+    "domain": [
+     0,
+     60000
+    ]
+   },
+   "axis": {
+    "format": ",.0f",
+    "tickCount": 6
+   }
+  },
+  "color": {
+   "field": "situace",
+   "type": "nominal",
+   "title": null,
+   "scale": {
+    "domain": [
+     "Bez exekuce",
+     "Běžná exekuce",
+     "4 a víc exekucí nebo oddlužení"
+    ],
+    "range": [
+     "#d4d4c8",
+     "#e9788e",
+     "#de1743"
+    ]
+   },
+   "legend": {
+    "orient": "bottom"
+   }
+  },
+  "tooltip": [
+   {
+    "field": "situace",
+    "title": "Situace"
+   },
+   {
+    "field": "mzda",
+    "title": "Čistá mzda",
+    "format": ","
+   },
+   {
+    "field": "zustane",
+    "title": "Zůstane",
+    "format": ","
+   }
+  ]
+ },
+ "config": {
+  "view": {
+   "stroke": "transparent"
+  },
+  "locale": {
+   "number": {
+    "decimal": ",",
+    "thousands": " ",
+    "grouping": [
+     3
+    ],
+    "currency": [
+     "",
+     " Kč"
+    ]
+   }
+  }
+ }
+}

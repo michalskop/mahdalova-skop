@@ -1,0 +1,160 @@
+{
+ "_source": "[Exekutorská komora ČR, otevřená data](https://statistiky.ekcr.info/otevrena-data), stav k 1. 10. 2026; výpočet DataTimes",
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "description": "Lidé v exekuci podle počtu exekucí",
+ "width": 450,
+ "height": 210,
+ "title": {
+  "text": "Víc než polovina lidí v exekuci jich má čtyři a víc",
+  "subtitle": "Lidé v exekuci podle počtu exekucí, celkem 586 tisíc. Od čtyř exekucí se z výplaty sráží víc"
+ },
+ "data": {
+  "values": [
+   {
+    "skupina": "1",
+    "osob": 147134,
+    "label": "147 tisíc (25 %)",
+    "pas": "1 až 3 exekuce",
+    "poradi": 0
+   },
+   {
+    "skupina": "2–3",
+    "osob": 133894,
+    "label": "134 tisíc (23 %)",
+    "pas": "1 až 3 exekuce",
+    "poradi": 1
+   },
+   {
+    "skupina": "4–9",
+    "osob": 219946,
+    "label": "220 tisíc (38 %)",
+    "pas": "4 a víc exekucí",
+    "poradi": 2
+   },
+   {
+    "skupina": "10–19",
+    "osob": 77131,
+    "label": "77 tisíc (13 %)",
+    "pas": "4 a víc exekucí",
+    "poradi": 3
+   },
+   {
+    "skupina": "20 a víc",
+    "osob": 7909,
+    "label": "8 tisíc (1 %)",
+    "pas": "4 a víc exekucí",
+    "poradi": 4
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 3,
+    "height": 30
+   },
+   "encoding": {
+    "x": {
+     "field": "osob",
+     "type": "quantitative",
+     "title": null,
+     "axis": {
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "labels": false
+     },
+     "scale": {
+      "domain": [
+       0,
+       260000
+      ]
+     }
+    },
+    "y": {
+     "field": "skupina",
+     "type": "nominal",
+     "title": "Počet exekucí",
+     "sort": [
+      "1",
+      "2–3",
+      "4–9",
+      "10–19",
+      "20 a víc"
+     ],
+     "axis": {
+      "domain": false,
+      "ticks": false,
+      "labelPadding": 8
+     }
+    },
+    "color": {
+     "field": "pas",
+     "type": "nominal",
+     "title": null,
+     "scale": {
+      "domain": [
+       "1 až 3 exekuce",
+       "4 a víc exekucí"
+      ],
+      "range": [
+       "#d4d4c8",
+       "#de1743"
+      ]
+     },
+     "legend": {
+      "orient": "bottom"
+     }
+    },
+    "tooltip": [
+     {
+      "field": "skupina",
+      "title": "Počet exekucí"
+     },
+     {
+      "field": "label",
+      "title": "Lidí"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "baseline": "middle",
+    "dx": 6,
+    "fontSize": 12
+   },
+   "encoding": {
+    "x": {
+     "field": "osob",
+     "type": "quantitative"
+    },
+    "y": {
+     "field": "skupina",
+     "type": "nominal",
+     "sort": [
+      "1",
+      "2–3",
+      "4–9",
+      "10–19",
+      "20 a víc"
+     ]
+    },
+    "text": {
+     "field": "label"
+    },
+    "color": {
+     "value": "#1a1a1a"
+    }
+   }
+  }
+ ],
+ "config": {
+  "view": {
+   "stroke": "transparent"
+  }
+ }
+}
