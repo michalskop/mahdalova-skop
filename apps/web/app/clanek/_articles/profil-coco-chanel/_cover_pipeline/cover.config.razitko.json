@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-coco-chanel/images/cover-homepage.jpg",
+      "otisk": "eef00883334809ec",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-coco-chanel/_cover_pipeline/cover.config.cjs": "6021fe02b6ae5be2"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-coco-chanel/images/cover-og.jpg",
+      "otisk": "a1ad69065fa6e117",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-coco-chanel/_cover_pipeline/cover.config.cjs": "6021fe02b6ae5be2"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-coco-chanel/images/cover-square.jpg",
+      "otisk": "dd85028ffa35efee",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-coco-chanel/_cover_pipeline/cover.config.cjs": "6021fe02b6ae5be2"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-coco-chanel/images/cover-instagram.jpg",
+      "otisk": "c7e00c6156ddd4f9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-coco-chanel/_cover_pipeline/cover.config.cjs": "6021fe02b6ae5be2"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-coco-chanel/images/cover-web.png",
+      "otisk": "5ce0cfc32827e453",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-coco-chanel/_cover_pipeline/cover.config.cjs": "6021fe02b6ae5be2"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-coco-chanel/images/cover-story.jpg",
+      "otisk": "8759db69f6cf2993",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-coco-chanel/_cover_pipeline/cover.config.cjs": "6021fe02b6ae5be2"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-coco-chanel/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-23T14:21:44.513Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-coco-chanel/index.md",
+  "titulekClanku": "Šít se naučila v sirotčinci u jeptišek. Za okupace chtěla židovským společníkům vzít firmu na parfémy",
+  "texty": {
+    "stitek": "Profil • Francie",
+    "nadtitulek": "",
+    "titulek": "Coco Chanel",
+    "podtitulek": "Šít se naučila v sirotčinci u jeptišek. Za okupace chtěla židovským společníkům vzít firmu na parfémy"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-luiz-inacio-lula-da-silva/images/cover-homepage.jpg",
+      "otisk": "cc4aa2badb15060e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-luiz-inacio-lula-da-silva/_cover_pipeline/cover.config.cjs": "35aa8450432f34fb"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-luiz-inacio-lula-da-silva/images/cover-og.jpg",
+      "otisk": "ef88e76e7a65ec79",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-luiz-inacio-lula-da-silva/_cover_pipeline/cover.config.cjs": "35aa8450432f34fb"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-luiz-inacio-lula-da-silva/images/cover-square.jpg",
+      "otisk": "a96d433ee3328596",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-luiz-inacio-lula-da-silva/_cover_pipeline/cover.config.cjs": "35aa8450432f34fb"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-luiz-inacio-lula-da-silva/images/cover-instagram.jpg",
+      "otisk": "fb9db42af735b300",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-luiz-inacio-lula-da-silva/_cover_pipeline/cover.config.cjs": "35aa8450432f34fb"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-luiz-inacio-lula-da-silva/images/cover-web.png",
+      "otisk": "7893914d6240df27",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-luiz-inacio-lula-da-silva/_cover_pipeline/cover.config.cjs": "35aa8450432f34fb"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-luiz-inacio-lula-da-silva/images/cover-story.jpg",
+      "otisk": "9c8d6b8c8d471888",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-luiz-inacio-lula-da-silva/_cover_pipeline/cover.config.cjs": "35aa8450432f34fb"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-luiz-inacio-lula-da-silva/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-20T07:03:55.607Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-luiz-inacio-lula-da-silva/index.md",
+  "titulekClanku": "Lulovi otevřel cestu zpět k moci Nejvyšší soud. Do něj pak jmenoval svého advokáta i ministra",
+  "texty": {
+    "stitek": "Profil • Brazílie",
+    "nadtitulek": "",
+    "titulek": "Lula da Silva",
+    "podtitulek": "Lulovi otevřel cestu zpět k moci Nejvyšší soud. Do něj pak jmenoval svého advokáta i ministra"
+  }
+}

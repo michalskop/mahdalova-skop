@@ -21,7 +21,7 @@ export type Profil = {
 };
 
 export const PROFILY: Profil[] = [
-  { jmeno: 'Nicolas Sarkozy', zeme: 'Francie', funkce: ['prezident'] }, // href '/clanek/profil-nicolas-sarkozy' doplnit až s vydáním článku (2. 12. 2026)
+  { jmeno: 'Nicolas Sarkozy', zeme: 'Francie', funkce: ['prezident'], href: '/clanek/profil-nicolas-sarkozy' },
   { jmeno: 'Dolly Parton', zeme: 'USA', funkce: ['zpěvačka'], href: '/clanek/kontext-2026-08-27-dolly-parton' },
   // Kneissl: článek z 1. 7. 2025 je překlad z Guardianu (Amanda Coakley) – zůstává jako kontext, vlastní profil je profil-karin-kneissl (Kateřina 30. 11. 2026).
   { jmeno: 'Karin Kneissl', zeme: 'Rakousko', funkce: ['ministryně zahraničí'], href: '/clanek/profil-karin-kneissl' },
@@ -29,7 +29,7 @@ export const PROFILY: Profil[] = [
   { jmeno: 'Barack Obama', zeme: 'USA', funkce: ['prezident'], href: '/clanek/profil-barack-obama' },
   { jmeno: 'Michelle Obama', zeme: 'USA', funkce: ['první dáma'], href: '/clanek/profil-michelle-obama' },
   { jmeno: 'Michael Jackson', zeme: 'USA', funkce: ['zpěvák'], href: '/clanek/profil-michael-jackson' },
-  { jmeno: 'Elon Musk', zeme: 'USA', funkce: ['podnikatel'] },
+  { jmeno: 'Elon Musk', zeme: 'USA', funkce: ['podnikatel'], href: '/clanek/profil-elon-musk' },
   { jmeno: 'Peter Thiel', zeme: 'USA', funkce: ['investor'], href: '/clanek/profil-peter-thiel' },
   { jmeno: 'Donald Trump', zeme: 'USA', funkce: ['prezident'], href: '/clanek/profil-donald-trump' },
   { jmeno: 'Mirek Topolánek', zeme: 'Česko', funkce: ['premiér'], href: '/clanek/profil-mirek-topolanek' },
@@ -80,7 +80,29 @@ export const PROFILY: Profil[] = [
   { jmeno: 'Jeffrey Epstein', zeme: 'USA', funkce: ['finančník'], href: '/clanek/profil-jeffrey-epstein' },
   { jmeno: 'Ghislaine Maxwell', zeme: 'Velká Británie', funkce: ['Epsteinova spolupachatelka'], href: '/clanek/profil-ghislaine-maxwell' },
   { jmeno: 'Andrew Mountbatten-Windsor', zeme: 'Velká Británie', funkce: ['princ', 'obchodní zmocněnec'], href: '/clanek/profil-andrew-mountbatten-windsor' },
-  { jmeno: 'Lula da Silva', zeme: 'Brazílie', funkce: ['prezident'] },
+  // várka žen (21. 12. 2026)
+  { jmeno: 'Angela Merkel', zeme: 'Německo', funkce: ['fyzička', 'kancléřka'], href: '/clanek/profil-angela-merkel' },
+  { jmeno: 'Dilma Rousseff', zeme: 'Brazílie', funkce: ['ekonomka', 'ministryně', 'prezidentka'], href: '/clanek/profil-dilma-rousseff' },
+  { jmeno: 'Marie Curie-Skłodowska', zeme: 'Francie', funkce: ['fyzička', 'chemička'], href: '/clanek/profil-marie-curie-sklodowska' },
+  { jmeno: 'Ada Lovelace', zeme: 'Velká Británie', funkce: ['matematička'], href: '/clanek/profil-ada-lovelace' },
+  { jmeno: 'Rosalind Franklin', zeme: 'Velká Británie', funkce: ['chemička'], href: '/clanek/profil-rosalind-franklin' },
+  { jmeno: 'Eleanor Roosevelt', zeme: 'USA', funkce: ['první dáma', 'diplomatka'], href: '/clanek/profil-eleanor-roosevelt' },
+  { jmeno: 'Malala Júsufzaj', zeme: 'Pákistán', funkce: ['aktivistka'], href: '/clanek/profil-malala-jusufzaj' },
+  { jmeno: 'Milada Horáková', zeme: 'Česko', funkce: ['právnička', 'poslankyně'], href: '/clanek/profil-milada-horakova' },
+  { jmeno: 'Frida Kahlo', zeme: 'Mexiko', funkce: ['malířka'], href: '/clanek/profil-frida-kahlo' },
+  { jmeno: 'Virginia Woolf', zeme: 'Velká Británie', funkce: ['spisovatelka', 'nakladatelka'], href: '/clanek/profil-virginia-woolf' },
+  { jmeno: 'Coco Chanel', zeme: 'Francie', funkce: ['módní návrhářka'], href: '/clanek/profil-coco-chanel' },
+  { jmeno: 'Sanae Takaiči', zeme: 'Japonsko', funkce: ['moderátorka', 'ministryně', 'premiérka'], href: '/clanek/profil-sanae-takaici' },
+  { jmeno: 'Ursula von der Leyen', zeme: 'EU', funkce: ['ministryně', 'předsedkyně Komise'], href: '/clanek/profil-ursula-von-der-leyen' },
+  { jmeno: 'Matka Tereza', zeme: 'Indie', funkce: ['řeholnice'], href: '/clanek/profil-matka-tereza' },
+  { jmeno: 'Claudia Sheinbaum', zeme: 'Mexiko', funkce: ['vědkyně', 'starostka', 'prezidentka'], href: '/clanek/profil-claudia-sheinbaum' },
+  { jmeno: 'Reshma Kewalramani', zeme: 'USA', funkce: ['lékařka', 'šéfka Vertexu'], href: '/clanek/profil-reshma-kewalramani' },
+  { jmeno: 'Melinda French Gates', zeme: 'USA', funkce: ['manažerka', 'filantropka'], href: '/clanek/profil-melinda-french-gates' },
+  { jmeno: 'Safeena Husain', zeme: 'Indie', funkce: ['zakladatelka Educate Girls'], href: '/clanek/profil-safeena-husain' },
+  { jmeno: 'Beyoncé', zeme: 'USA', funkce: ['zpěvačka', 'podnikatelka'], href: '/clanek/profil-beyonce' },
+  { jmeno: 'Chloé Zhao', zeme: 'USA', funkce: ['režisérka'], href: '/clanek/profil-chloe-zhao' },
+  { jmeno: 'Sydney McLaughlin-Levrone', zeme: 'USA', funkce: ['atletka'], href: '/clanek/profil-sydney-mclaughlin-levrone' },
+  { jmeno: 'Lula da Silva', zeme: 'Brazílie', funkce: ['prezident'], href: '/clanek/profil-luiz-inacio-lula-da-silva' },
   { jmeno: 'Klan Bolsonarů', zeme: 'Brazílie', funkce: ['rodina prezidenta Jaira Bolsonara'] },
 ];
 

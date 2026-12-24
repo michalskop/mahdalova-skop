@@ -29,6 +29,8 @@ export type Dlazdice = {
 };
 
 const BASE = process.env.NEXT_PUBLIC_PROFILY_STENA_BASE ?? 'https://media.datatimes.org/shared/profily/stena-v1/';
+/** hlavičky v kroužcích: nos uprostřed, celý obličej i krk (Kateřina 23. 12. 2026; skript Profily/f22/skripty/hlavy-v3.py) */
+const HLAVY = 'https://media.datatimes.org/shared/profily/stena-v3/hlavy/';
 const INK = '#101432';
 const ZLUTA = '#ffcf02';
 const PAPIR = '#f8f6f0';
@@ -176,7 +178,7 @@ export default function ProfilyStena({ dily }: { dily: Dlazdice[] }) {
           <h1 className="ps-h1">Profily</h1>
           <p className="ps-perex">{fixCzechTypography('Co udělali s mocí, penězi a slávou, které získali.')}</p>
           <div className="ps-pozn ps-ruka">
-            <span>{fixCzechTypography(`${dily.length} lidí, kteří ovlivnili svou dobu`)}</span>
+            <span>{fixCzechTypography('Lidé, kteří ovlivnili svou dobu')}</span>
             <Sipka vb="0 0 120 60" w={120} d="M4 44 C34 60 78 50 112 16" hrot="M92 16 L113 15 L109 36" />
           </div>
         </div>
@@ -190,7 +192,7 @@ export default function ProfilyStena({ dily }: { dily: Dlazdice[] }) {
               data-mimo={Boolean(skupina && p.skupina !== skupina)}
               style={{ left: `${body[i].x}%`, top: `${body[i].y}%`, width: `${body[i].d}%`, height: `${body[i].d}%`, background: BARVY_PROFILU[p.barva][0] }}
             >
-              <img src={`${BASE}hlavy/${p.portret}.webp`} alt="" width={160} height={160} decoding="async" />
+              <img src={`${HLAVY}${p.portret}.webp`} alt="" width={160} height={160} decoding="async" />
               <b>{p.jmeno}</b>
             </a>
           ))}

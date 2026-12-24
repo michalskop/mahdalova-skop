@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ada-lovelace/images/cover-homepage.jpg",
+      "otisk": "4bc87177469a9276",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ada-lovelace/_cover_pipeline/cover.config.cjs": "20d7089b684a9cea"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ada-lovelace/images/cover-og.jpg",
+      "otisk": "cf9c91536f1bb92e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ada-lovelace/_cover_pipeline/cover.config.cjs": "20d7089b684a9cea"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ada-lovelace/images/cover-square.jpg",
+      "otisk": "f89928c875ab76b2",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ada-lovelace/_cover_pipeline/cover.config.cjs": "20d7089b684a9cea"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ada-lovelace/images/cover-instagram.jpg",
+      "otisk": "4adb77d15657e1d8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ada-lovelace/_cover_pipeline/cover.config.cjs": "20d7089b684a9cea"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ada-lovelace/images/cover-web.png",
+      "otisk": "14729fec51590455",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ada-lovelace/_cover_pipeline/cover.config.cjs": "20d7089b684a9cea"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-ada-lovelace/images/cover-story.jpg",
+      "otisk": "029b373f1c005451",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-ada-lovelace/_cover_pipeline/cover.config.cjs": "20d7089b684a9cea"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-ada-lovelace/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-23T14:18:54.886Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-ada-lovelace/index.md",
+  "titulekClanku": "Otce nikdy nepoznala. Pohřbít se nechala vedle něj",
+  "texty": {
+    "stitek": "Profil • Velká Británie",
+    "nadtitulek": "",
+    "titulek": "Ada Lovelace",
+    "podtitulek": "Otce nikdy nepoznala. Pohřbít se nechala vedle něj"
+  }
+}

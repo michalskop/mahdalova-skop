@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-virginia-woolf/images/cover-homepage.jpg",
+      "otisk": "c1ee1bea350c9e9c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-virginia-woolf/_cover_pipeline/cover.config.cjs": "1ec94da8fa76aed0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-virginia-woolf/images/cover-og.jpg",
+      "otisk": "9712007b62311713",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-virginia-woolf/_cover_pipeline/cover.config.cjs": "1ec94da8fa76aed0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-virginia-woolf/images/cover-square.jpg",
+      "otisk": "41a12bda1f57bf95",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-virginia-woolf/_cover_pipeline/cover.config.cjs": "1ec94da8fa76aed0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-virginia-woolf/images/cover-instagram.jpg",
+      "otisk": "a98430c2f327a2b8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-virginia-woolf/_cover_pipeline/cover.config.cjs": "1ec94da8fa76aed0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-virginia-woolf/images/cover-web.png",
+      "otisk": "147b80b658f9cff6",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-virginia-woolf/_cover_pipeline/cover.config.cjs": "1ec94da8fa76aed0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-virginia-woolf/images/cover-story.jpg",
+      "otisk": "d3f6f209914e1415",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-virginia-woolf/_cover_pipeline/cover.config.cjs": "1ec94da8fa76aed0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-virginia-woolf/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-23T14:35:09.386Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-virginia-woolf/index.md",
+  "titulekClanku": "Tiskařský lis postavila na jídelní stůl. Ženám pak napsala, že k psaní potřebují peníze a vlastní pokoj",
+  "texty": {
+    "stitek": "Profil • Velká Británie",
+    "nadtitulek": "",
+    "titulek": "Virginia Woolf",
+    "podtitulek": "Tiskařský lis postavila na jídelní stůl. Ženám pak napsala, že k psaní potřebují peníze a vlastní pokoj"
+  }
+}

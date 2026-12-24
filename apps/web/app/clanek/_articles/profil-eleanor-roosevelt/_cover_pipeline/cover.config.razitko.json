@@ -1,0 +1,94 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/images/cover-homepage.jpg",
+      "otisk": "2b09a3e20674c123",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/_cover_pipeline/cover.config.cjs": "c799569573e6bba7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/images/cover-og.jpg",
+      "otisk": "c36feab0ed983a6e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/_cover_pipeline/cover.config.cjs": "c799569573e6bba7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/images/cover-square.jpg",
+      "otisk": "3bb7bf456fc04b78",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/_cover_pipeline/cover.config.cjs": "c799569573e6bba7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/images/cover-instagram.jpg",
+      "otisk": "9be0c727742c2021",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/_cover_pipeline/cover.config.cjs": "c799569573e6bba7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/images/cover-web.png",
+      "otisk": "cec245e9af956688",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/_cover_pipeline/cover.config.cjs": "c799569573e6bba7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/images/cover-story.jpg",
+      "otisk": "2ad8fc1bee1fc705",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/_cover_pipeline/cover.config.cjs": "c799569573e6bba7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-23T14:23:54.471Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/index.md",
+  "titulekClanku": "V manželově kufru našla milostné dopisy. Po jeho smrti prosadila Všeobecnou deklaraci lidských práv",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Eleanor Roosevelt",
+    "podtitulek": "V manželově kufru našla milostné dopisy. Po jeho smrti prosadila Všeobecnou deklaraci lidských práv"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-malala-jusufzaj/images/cover-homepage.jpg",
+      "otisk": "891e390761b14fd8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-malala-jusufzaj/_cover_pipeline/cover.config.cjs": "694b9cc48b7f7e04"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "štítek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje",
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-malala-jusufzaj/images/cover-og.jpg",
+      "otisk": "e48ddeaa2b4f425d",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-malala-jusufzaj/_cover_pipeline/cover.config.cjs": "694b9cc48b7f7e04"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-malala-jusufzaj/images/cover-square.jpg",
+      "otisk": "daf233b5edf922ff",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-malala-jusufzaj/_cover_pipeline/cover.config.cjs": "694b9cc48b7f7e04"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-malala-jusufzaj/images/cover-instagram.jpg",
+      "otisk": "a3f27af59888f8e8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-malala-jusufzaj/_cover_pipeline/cover.config.cjs": "694b9cc48b7f7e04"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-malala-jusufzaj/images/cover-web.png",
+      "otisk": "7c4a120826ea0928",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-malala-jusufzaj/_cover_pipeline/cover.config.cjs": "694b9cc48b7f7e04"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-malala-jusufzaj/images/cover-story.jpg",
+      "otisk": "55b5876d591e563f",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-malala-jusufzaj/_cover_pipeline/cover.config.cjs": "694b9cc48b7f7e04"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-malala-jusufzaj/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-23T14:26:13.963Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-malala-jusufzaj/index.md",
+  "titulekClanku": "Střelili ji kvůli škole pro dívky. Teď chce, aby svět soudil, co Tálibán dělá ženám",
+  "texty": {
+    "stitek": "Profil • Pákistán",
+    "nadtitulek": "",
+    "titulek": "Malala Júsufzaj",
+    "podtitulek": "Střelili ji kvůli škole pro dívky. Teď chce, aby svět soudil, co Tálibán dělá ženám"
+  }
+}

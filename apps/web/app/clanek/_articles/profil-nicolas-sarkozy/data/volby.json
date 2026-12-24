@@ -1,0 +1,138 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "Za pět let ztratil Sarkozy přes dva miliony hlasů",
+  "subtitle": "Druhé kolo prezidentských voleb, podíl platných hlasů"
+ },
+ "width": 600,
+ "height": 120,
+ "data": {
+  "values": [
+   {
+    "rok": "2007",
+    "kandidat": "Nicolas Sarkozy",
+    "hlasy": 18983138,
+    "podil": 53.06,
+    "sarkozy": true,
+    "lab": "Sarkozy 53,06 %"
+   },
+   {
+    "rok": "2007",
+    "kandidat": "Ségolène Royal",
+    "hlasy": 16790440,
+    "podil": 46.94,
+    "sarkozy": false,
+    "lab": "Royal 46,94 %"
+   },
+   {
+    "rok": "2012",
+    "kandidat": "François Hollande",
+    "hlasy": 18000668,
+    "podil": 51.64,
+    "sarkozy": false,
+    "lab": "Hollande 51,64 %"
+   },
+   {
+    "rok": "2012",
+    "kandidat": "Nicolas Sarkozy",
+    "hlasy": 16860685,
+    "podil": 48.36,
+    "sarkozy": true,
+    "lab": "Sarkozy 48,36 %"
+   }
+  ]
+ },
+ "encoding": {
+  "y": {
+   "field": "rok",
+   "type": "nominal",
+   "axis": {
+    "title": null,
+    "domain": false,
+    "ticks": false,
+    "labelFontSize": 13
+   }
+  },
+  "x": {
+   "field": "podil",
+   "type": "quantitative",
+   "stack": "zero",
+   "scale": {
+    "domain": [
+     0,
+     100
+    ]
+   },
+   "axis": null
+  },
+  "color": {
+   "field": "sarkozy",
+   "type": "nominal",
+   "scale": {
+    "domain": [
+     true,
+     false
+    ],
+    "range": [
+     "#de1743",
+     "#a6b0d4"
+    ]
+   },
+   "legend": null
+  },
+  "order": {
+   "field": "sarkozy",
+   "sort": "descending"
+  }
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "height": 34
+   },
+   "encoding": {
+    "tooltip": [
+     {
+      "field": "kandidat",
+      "title": "Kandidát"
+     },
+     {
+      "field": "hlasy",
+      "type": "quantitative",
+      "title": "Hlasy",
+      "format": ",d"
+     },
+     {
+      "field": "podil",
+      "type": "quantitative",
+      "title": "Podíl (%)",
+      "format": ".2f"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 8,
+    "color": "#ffffff",
+    "fontWeight": "bold",
+    "fontSize": 13
+   },
+   "encoding": {
+    "text": {
+     "field": "lab"
+    },
+    "x": {
+     "field": "podil",
+     "type": "quantitative",
+     "stack": "zero",
+     "bandPosition": 0
+    }
+   }
+  }
+ ],
+ "_source": "Conseil constitutionnel, prohlášení výsledků 2007 a 2012"
+}

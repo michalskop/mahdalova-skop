@@ -1,0 +1,56 @@
+textAlignment: left
+
+defaultContent:
+  type: image
+  src: https://media.datatimes.org/datatimes-cz/articles/2026/12/profil-nicolas-sarkozy/spisy-1-v1.svg
+  alt: Časová osa 2004–2027 se čtyřmi soudními kauzami Nicolase Sarkozyho a obdobím jeho prezidentství 2007–2012.
+  bgColor: '#101432'
+
+steps:
+  - text: >-
+      <p class="dt-step-kicker">1 / 5</p><p class="dt-step-title">Čtyři spisy jednoho prezidenta</p>
+      <p>Sarkozy vládl pět let, soudy se jeho jednáním zabývají přes dvanáct. Ze čtyř kauz jsou dvě uzavřené pravomocnými tresty, ve třetí rozhodl odvolací soud a míří ke kasačnímu, čtvrtá na soud teprve čeká.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/profil-nicolas-sarkozy/spisy-1-v1.svg
+      alt: Přehled čtyř kauz na časové ose.
+    bgColor: '#101432'
+
+  - text: >-
+      <p class="dt-step-kicker">2 / 5</p><p class="dt-step-title">Bismuth: soudce za místo v Monaku</p>
+      <p>V roce 2014 vyšetřovatelé odposlouchávali tajný telefon, který si Sarkozy pořídil na jméno Paul Bismuth. Spolu s advokátem Thierrym Herzogem chtěl od soudce kasačního soudu Gilberta Aziberta informace o vlastním řízení a za to mu slíbil přímluvu u místa v Monaku.</p>
+      <p>Kasační soud odsouzení potvrdil <strong>18. prosince 2024</strong>: tři roky, z toho jeden nepodmíněně. Odpykal si ho s elektronickým náramkem, v květnu 2025 byl podmíněně propuštěn.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/profil-nicolas-sarkozy/spisy-2-v1.svg
+      alt: Zvýrazněná kauza Bismuth, skutky 2014, pravomocně 2024.
+    bgColor: '#101432'
+
+  - text: >-
+      <p class="dt-step-kicker">3 / 5</p><p class="dt-step-title">Bygmalion: kampaň za dvojnásobek</p>
+      <p>Kampaň v roce 2012 stála 42,8 milionu eur, téměř dvojnásobek zákonného limitu. Rozdíl měly zakrýt fiktivní faktury agentury Bygmalion. Soud Sarkozyho neusvědčil z toho, že o fakturách věděl, ale jako kandidát odpovídal za překročení limitu.</p>
+      <p>Trest se stal pravomocným <strong>26. listopadu 2025</strong>: rok, z toho šest měsíců podmíněně.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/profil-nicolas-sarkozy/spisy-3-v1.svg
+      alt: Zvýrazněná kauza Bygmalion, skutky 2012, pravomocně 2025.
+    bgColor: '#101432'
+
+  - text: >-
+      <p class="dt-step-kicker">4 / 5</p><p class="dt-step-title">Libye: dohoda s diktátorem</p>
+      <p>Nejtěžší kauza sahá do roku 2005. Soud v prvním stupni rozhodl, že Sarkozy nechal své nejbližší spolupracovníky jednat s Kaddáfího režimem o penězích na kampaň, a odsoudil ho za zločinné spolčení na pět let. Z korupce a nelegálního financování ho osvobodil.</p>
+      <p>Odvolací soud <strong>30. listopadu 2026</strong> trest pěti let potvrdil. Našel i korupční dohodu s Libyí, odsoudit za ni ale Sarkozyho nemohl kvůli prezidentské imunitě. Rozsudek není pravomocný.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/profil-nicolas-sarkozy/spisy-4-v1.svg
+      alt: Zvýrazněná libyjská kauza, skutky 2005–2007, odvolací verdikt 30. 11. 2026.
+    bgColor: '#101432'
+
+  - text: >-
+      <p class="dt-step-kicker">5 / 5</p><p class="dt-step-title">Svědek, který couvl</p>
+      <p>Hlavní svědek libyjské kauzy Ziad Takieddine v roce 2020 svá obvinění odvolal, pak je zase potvrdil. Vyšetřující soudci podezírají Sarkozyho okolí, že odvolání koupilo. Sarkozy i jeho žena Carla Bruni půjdou kvůli tomu k soudu, proces je naplánovaný na <strong>listopad a prosinec 2027</strong>. Oba vinu odmítají.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/profil-nicolas-sarkozy/spisy-5-v1.svg
+      alt: Zvýrazněná kauza odvolaného svědectví, soud od listopadu 2027.
+    bgColor: '#101432'

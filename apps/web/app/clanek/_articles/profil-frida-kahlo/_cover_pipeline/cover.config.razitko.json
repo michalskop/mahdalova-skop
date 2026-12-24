@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-frida-kahlo/images/cover-homepage.jpg",
+      "otisk": "7f22a91fa0ac6781",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-frida-kahlo/_cover_pipeline/cover.config.cjs": "8ed9c8e6c8c174d7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-frida-kahlo/images/cover-og.jpg",
+      "otisk": "b3d525715c1c247b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-frida-kahlo/_cover_pipeline/cover.config.cjs": "8ed9c8e6c8c174d7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-frida-kahlo/images/cover-square.jpg",
+      "otisk": "a4d15f426dc81d0c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-frida-kahlo/_cover_pipeline/cover.config.cjs": "8ed9c8e6c8c174d7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-frida-kahlo/images/cover-instagram.jpg",
+      "otisk": "ea2355005ca0dd39",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-frida-kahlo/_cover_pipeline/cover.config.cjs": "8ed9c8e6c8c174d7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-frida-kahlo/images/cover-web.png",
+      "otisk": "dc7ccc0b3efce736",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-frida-kahlo/_cover_pipeline/cover.config.cjs": "8ed9c8e6c8c174d7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-frida-kahlo/images/cover-story.jpg",
+      "otisk": "c273cfd4aabcf269",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-frida-kahlo/_cover_pipeline/cover.config.cjs": "8ed9c8e6c8c174d7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-frida-kahlo/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-23T14:24:58.123Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-frida-kahlo/index.md",
+  "titulekClanku": "Malovat začala v posteli po nehodě. Obraz její postele se stal nejdražším dílem ženy v aukci",
+  "texty": {
+    "stitek": "Profil • Mexiko",
+    "nadtitulek": "",
+    "titulek": "Frida Kahlo",
+    "podtitulek": "Malovat začala v posteli po nehodě. Obraz její postele se stal nejdražším dílem ženy v aukci"
+  }
+}

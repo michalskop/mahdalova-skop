@@ -1,0 +1,94 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-sanae-takaici/images/cover-homepage.jpg",
+      "otisk": "66dc8dcb561c9b7c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-sanae-takaici/_cover_pipeline/cover.config.cjs": "76c04b193c4e46b0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [
+          "titulek: stín kolem písmen (leží na světlé části motivu)"
+        ],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-sanae-takaici/images/cover-og.jpg",
+      "otisk": "cd0870df0ea79a0f",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-sanae-takaici/_cover_pipeline/cover.config.cjs": "76c04b193c4e46b0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-sanae-takaici/images/cover-square.jpg",
+      "otisk": "eedea252edce8843",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-sanae-takaici/_cover_pipeline/cover.config.cjs": "76c04b193c4e46b0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-sanae-takaici/images/cover-instagram.jpg",
+      "otisk": "83beb22b927aba1c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-sanae-takaici/_cover_pipeline/cover.config.cjs": "76c04b193c4e46b0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-sanae-takaici/images/cover-web.png",
+      "otisk": "80db641f11c37eae",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-sanae-takaici/_cover_pipeline/cover.config.cjs": "76c04b193c4e46b0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-sanae-takaici/images/cover-story.jpg",
+      "otisk": "2f4d686a384d2645",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-sanae-takaici/_cover_pipeline/cover.config.cjs": "76c04b193c4e46b0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-sanae-takaici/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-23T14:33:37.633Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-sanae-takaici/index.md",
+  "titulekClanku": "Slíbila, že bude jen pracovat. Spí někdy dvě hodiny a doma pečuje o muže po mrtvici",
+  "texty": {
+    "stitek": "Profil • Japonsko",
+    "nadtitulek": "",
+    "titulek": "Sanae Takaiči",
+    "podtitulek": "Slíbila, že bude jen pracovat. Spí někdy dvě hodiny a doma pečuje o muže po mrtvici"
+  }
+}

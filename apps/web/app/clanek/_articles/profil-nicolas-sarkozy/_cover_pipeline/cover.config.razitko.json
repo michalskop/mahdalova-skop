@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-nicolas-sarkozy/images/cover-homepage.jpg",
+      "otisk": "8b9ac79e5d36400b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-nicolas-sarkozy/_cover_pipeline/cover.config.cjs": "1f14b51674f429f7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-nicolas-sarkozy/images/cover-og.jpg",
+      "otisk": "8dc60386ddbf9446",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-nicolas-sarkozy/_cover_pipeline/cover.config.cjs": "1f14b51674f429f7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-nicolas-sarkozy/images/cover-square.jpg",
+      "otisk": "6f69d89a8473727d",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-nicolas-sarkozy/_cover_pipeline/cover.config.cjs": "1f14b51674f429f7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-nicolas-sarkozy/images/cover-instagram.jpg",
+      "otisk": "2a25f54f1ee33b75",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-nicolas-sarkozy/_cover_pipeline/cover.config.cjs": "1f14b51674f429f7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-nicolas-sarkozy/images/cover-web.png",
+      "otisk": "89c9eb9900317f2a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-nicolas-sarkozy/_cover_pipeline/cover.config.cjs": "1f14b51674f429f7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-nicolas-sarkozy/images/cover-story.jpg",
+      "otisk": "723c0fd5b9303f14",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-nicolas-sarkozy/_cover_pipeline/cover.config.cjs": "1f14b51674f429f7"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-nicolas-sarkozy/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-20T07:04:44.754Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-nicolas-sarkozy/index.md",
+  "titulekClanku": "Dvakrát pravomocně odsouzený, dál vítaný v Elysejském paláci",
+  "texty": {
+    "stitek": "Profil • Francie",
+    "nadtitulek": "",
+    "titulek": "Nicolas Sarkozy",
+    "podtitulek": "Dvakrát pravomocně odsouzený, dál vítaný v Elysejském paláci"
+  }
+}

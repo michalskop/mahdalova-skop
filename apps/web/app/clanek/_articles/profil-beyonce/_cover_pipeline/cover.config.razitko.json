@@ -1,0 +1,95 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-beyonce/images/cover-homepage.jpg",
+      "otisk": "0800de10c698325e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-beyonce/_cover_pipeline/cover.config.cjs": "b5ae33fe3b5f380c"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [
+          "štítek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje",
+          "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje"
+        ],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-beyonce/images/cover-og.jpg",
+      "otisk": "f8f8b68239a8b7e7",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-beyonce/_cover_pipeline/cover.config.cjs": "b5ae33fe3b5f380c"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-beyonce/images/cover-square.jpg",
+      "otisk": "9718be6fad9cb50d",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-beyonce/_cover_pipeline/cover.config.cjs": "b5ae33fe3b5f380c"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-beyonce/images/cover-instagram.jpg",
+      "otisk": "8abecba8755b589c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-beyonce/_cover_pipeline/cover.config.cjs": "b5ae33fe3b5f380c"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-beyonce/images/cover-web.png",
+      "otisk": "1d4d29544b14d77c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-beyonce/_cover_pipeline/cover.config.cjs": "b5ae33fe3b5f380c"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-beyonce/images/cover-story.jpg",
+      "otisk": "802cddbfa5cdf5a3",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-beyonce/_cover_pipeline/cover.config.cjs": "b5ae33fe3b5f380c"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-beyonce/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-23T14:20:04.178Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-beyonce/index.md",
+  "titulekClanku": "Kdysi se necítila vítaná. Album, které z toho podle ní vzniklo, dostalo nejvyšší cenu Grammy",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Beyoncé",
+    "podtitulek": "Kdysi se necítila vítaná. Album, které z toho podle ní vzniklo, dostalo nejvyšší cenu Grammy"
+  }
+}

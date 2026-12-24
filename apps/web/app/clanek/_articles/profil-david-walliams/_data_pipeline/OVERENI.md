@@ -104,3 +104,17 @@ Guardian, BBC a ITV nešly 20. 12. znovu otevřít; nové údaje jsou z přetisk
 - HarperCollins: cesty k němu domů ve dvou, varování, šest upozornění od 2015, pětimístné odškodnění a mlčenlivost, vztah s níže postavenou zaměstnankyní (podle něj dobrovolný), obtěžování popírá | https://uk.news.yahoo.com/david-walliams-scandal-deepens-former-110000417.html (přetisk, cituje ITV News a Guardian). Telegraph přes Independent uvádí verzi, že k němu domů neměli chodit vůbec; neslučovat.
 - Policie: oznámení jsou oddělená od mediálních, reportáže zároveň prověřuje | https://www.upi.com/Top_News/World-News/2026/11/13/david-walliams-investigated/9051794589477
 - Většina žen starší 18 let a souhlas; „Walliams has not been charged“ k 19. 12. 2026 | https://kesq.com/news/national-world/cnn-world/2026/12/19/in-the-post-metoo-era-some-say-consent-is-not-enough
+
+## DOPLNĚNO 21. 12. 2026 (přepis na lidský příběh)
+
+- Tlustý kluk, vždy v bráně; deprese před Little Britain (9 měsíců bez spánku); drama v Bristolu; „intense self-loathing“ | https://web.archive.org/web/20260517220158/https://www.standard.co.uk/lifestyle/david-walliams-in-at-the-deep-end-6439398.html | „so when it came to picking sides at football I was always put in goal“
+- Smích v deseti: „it made me feel important“; Lucas „jobbing comics“ prvních osm let; Walliams „I like anyone in dresses“, postavy Emily Howard, Marjorie Dawes, Andy na vozíku | https://beyondthejoke.co.uk/content/1506/classic-interview-matt-lucas-david-walliams-%E2%80%93-little-britain?page=0%2C1
+- Šaty na jevišti v 11–12: „It was the first time I felt any kind of power.“; první kniha psaná v letadle, 20 verzí, strach být „another Katie Price“, Quentin Blake „pipe dream“, zpočátku špatný prodej | https://www.theguardian.com/books/2014/jul/07/walliams-blake-the-boy-in-the-dress-how-we-made
+- Dva pilotní díly propadly, při neúspěchu by se rozešli | https://www.chortle.co.uk/news/2005/12/02/530/britain_or_bust
+- Deborah Finding (LSE) 2008: stereotypy „produced from a sense of disgust at people of a different class, sexuality, race or gender“ | https://chortle.co.uk/news/2008/10/29/7682/little_britain_panders_to_prejudice
+- Omluva 13. 6. 2020: „it was wrong & we are very sorry“ (Desiree DeVere, Pastor Jesse King) | https://huffingtonpost.co.uk/entry/david-walliams-matt-lucas-little-britain-blackface_uk_5ee5cd66c5b6d9681c071bb6
+- Kanál pro BBC Sport Relief, 11 měsíců tréninku s Gregem Whytem, šance 50/50, úspěšných méně než 1 z 10 | https://www.chortle.co.uk/news/2006/06/01/4294/little_briton_rules_the_waves
+- Celkem milion liber, zvláštní cena BBC Sports Personality po stížnostech diváků | https://www.chortle.co.uk/news/2006/12/11/4799/bbc_honours_walliams
+- Temže 2011: přes 1,09 mil. liber | https://www.civilsociety.co.uk/news/david-walliams-raises-more-than--1m-for-sport-relief.html
+- Pes Vinny u Cookham Lock, šplouchnutí, nemohl vylézt (dysplazie kyčle); „hero status was further cemented“ | https://www.irishexaminer.com/lifestyle/arid-30520036.html
+- Nepotvrzeno, proto v textu není: motivace plavby, pokus o sebevraždu ve 12 (Camp David, jen útržek), strach ze samoty v autobiografii.
