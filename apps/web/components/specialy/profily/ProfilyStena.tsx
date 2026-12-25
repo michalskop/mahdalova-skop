@@ -90,7 +90,8 @@ const CSS = `
 .ps-kvet{position:relative;width:100%;max-width:580px;aspect-ratio:1;justify-self:center;container-type:inline-size}
 .ps-sem{position:absolute;transform:translate(-50%,-50%);border-radius:50%;transition:transform .35s cubic-bezier(.33,0,.2,1);outline-offset:3px}
 .ps-sem img{display:block;width:100%;height:100%;border-radius:50%}
-.ps-sem b{position:absolute;left:50%;top:100%;margin-top:1px;background:${INK};color:#fff;font:400 4.6px/1.25 ${ibmPlexSans.style.fontFamily};padding:1.6px 3.2px 1.8px;width:max-content;max-width:66px;text-align:center;opacity:0;pointer-events:none;border-radius:1.2px;transform:translateX(-50%) scale(.04);transform-origin:50% 0;transition:transform .35s cubic-bezier(.33,0,.2,1),opacity .2s ease-out}
+.ps-sem b{position:absolute;left:50%;top:100%;margin-top:1px;background:${INK};color:#fff;font:400 4.6px/1.25 ${ibmPlexSans.style.fontFamily};padding:1.6px 3.2px 1.8px;width:max-content;max-width:82px;text-align:center;opacity:0;pointer-events:none;border-radius:1.2px;transform:translateX(-50%) scale(.04);transform-origin:50% 0;transition:transform .35s cubic-bezier(.33,0,.2,1),opacity .2s ease-out}
+.ps-sem b .ps-nw{white-space:nowrap}
 .ps-sem b strong{display:block;font:700 6.2px/1.15 ${ibmPlexSerif.style.fontFamily}}
 /* přiblížení hlavy: při najetí na hlavu i na linii v kartotéce (Kateřina 25. 12. 2026: větší než dřív) */
 /* plynulé přiblížení s krátkým zdržením; štítek roste z tečky spolu s hlavou a je vždy pod ní,
@@ -205,7 +206,7 @@ export default function ProfilyStena({ dily, prochazet }: { dily: Dlazdice[]; pr
             >
               <img src={`${HLAVY}${p.portret}.webp`} alt="" width={160} height={160} decoding="async" />
               <b>
-                <strong>{p.jmeno}</strong>
+                <strong>{p.jmeno.split(' ').map((w, j) => <span key={j}>{j > 0 && ' '}<span className="ps-nw">{w}</span></span>)}</strong>
                 {p.oznaceni}
               </b>
             </a>
