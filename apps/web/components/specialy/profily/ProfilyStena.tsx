@@ -86,15 +86,16 @@ const CSS = `
 .ps-pozn{display:flex;align-items:flex-start;gap:10px;margin-top:44px;font-size:32px}
 .ps-pozn span{max-width:8.6em;text-wrap:balance}
 .ps-kvet{position:relative;width:100%;max-width:580px;aspect-ratio:1;justify-self:center}
-.ps-sem{position:absolute;transform:translate(-50%,-50%);border-radius:50%;transition:transform .18s ease-out;outline-offset:3px}
+.ps-sem{position:absolute;transform:translate(-50%,-50%);border-radius:50%;transition:transform .5s cubic-bezier(.33,0,.2,1);outline-offset:3px}
 .ps-sem img{display:block;width:100%;height:100%;border-radius:50%}
-.ps-sem b{position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:1px;background:${INK};color:#fff;font:400 4.6px/1.25 ${ibmPlexSans.style.fontFamily};padding:1.6px 3.2px 1.8px;width:max-content;max-width:66px;text-align:center;opacity:0;pointer-events:none;border-radius:1.2px}
+.ps-sem b{position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:1px;background:${INK};color:#fff;font:400 4.6px/1.25 ${ibmPlexSans.style.fontFamily};padding:1.6px 3.2px 1.8px;width:max-content;max-width:66px;text-align:center;opacity:0;pointer-events:none;border-radius:1.2px;transition:opacity .2s ease-out}
 .ps-sem b strong{display:block;font:700 6.2px/1.15 ${ibmPlexSerif.style.fontFamily}}
 .ps-sem[data-nahore=true] b{top:auto;bottom:100%;margin:0 0 1px}
 /* přiblížení hlavy: při najetí na hlavu i na linii v kartotéce (Kateřina 25. 12. 2026: větší než dřív) */
-.ps-sem:hover,.ps-sem:focus-visible,.ps-sem[data-pod=true]{transform:translate(-50%,-50%) scale(2.6);z-index:3}
+/* pomalé, plynulé přiblížení s krátkým zdržením, ať se dá hlava zaostřit (Kateřina 25. 12. 2026) */
+.ps-sem:hover,.ps-sem:focus-visible,.ps-sem[data-pod=true]{transform:translate(-50%,-50%) scale(2.6);z-index:3;transition:transform 1.1s cubic-bezier(.22,.61,.36,1) .15s}
 .ps-sem:focus-visible{outline:1px solid ${INK}}
-.ps-sem:hover b,.ps-sem:focus-visible b,.ps-sem[data-pod=true] b{opacity:1}
+.ps-sem:hover b,.ps-sem:focus-visible b,.ps-sem[data-pod=true] b{opacity:1;transition:opacity .5s ease-out .7s}
 .ps-filtr{display:flex;flex-wrap:wrap;gap:4px 26px;padding:18px 40px;background:${INK};color:#fff}
 .ps-filtr button{background:none;border:0;border-bottom:3px solid transparent;color:inherit;font:600 17px/1.3 ${ibmPlexSans.style.fontFamily};padding:8px 0 5px;cursor:pointer}
 .ps-filtr button:hover{border-color:#ffffff66}
@@ -124,7 +125,7 @@ const CSS = `
 .ps-s2[data-text=vpravo] .ps-dp,.ps-s4[data-text=vpravo] .ps-dp{left:auto;right:24px}
 .ps-dp svg{position:absolute;left:78%;bottom:100%;width:74px;height:52px;overflow:visible;filter:drop-shadow(0 0 2px ${PAPIR}) drop-shadow(0 0 3px ${PAPIR})}
 [data-text=vpravo] .ps-dp svg{left:auto;right:84%;transform:scaleX(-1)}
-@media (prefers-reduced-motion:reduce){.ps-sem,.ps-im{transition:none}}
+@media (prefers-reduced-motion:reduce){.ps-sem,.ps-im,.ps-sem[class],.ps-sem[class] b{transition:none!important}}
 @media (max-width:1000px){
   .ps-stena{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ps-d,.ps-d.ps-s2,.ps-d.ps-s4{grid-column:span 1}
