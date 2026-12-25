@@ -14,10 +14,18 @@ All shared components live in `packages/ui/src/`. Both apps consume them via `@r
 
 Fonts are set globally via `ThemeProvider` in each app (`theme.fontFamily` = body,
 `theme.headings.fontFamily` = headings). The webfonts are declared once in
-`apps/web/app/fonts.ts` (`next/font/google`, subsets `latin` + `latin-ext` for
-Czech diacritics). **Do not set `fontFamily` on individual components** – it
+`packages/ui/src/fonts` (self-hosted files, shared by all apps, re-exported from each
+`app/fonts.ts`). **Never use `next/font/google`**: Google occasionally returns a URL Next.js
+cannot parse and the whole build and deploy fails (December 2026, see the README there). **Do not set `fontFamily` on individual components** – it
 inherits automatically. On `apps/web`, body copy is serif and every Mantine
 `Title` (all heading levels) is sans-serif.
+
+### DataTimes.org shares the look of DataTimes.cz
+
+`apps/datatimes-org` has English copies of the homepage and article header: `TopVox` → `frontpage/top/TopStories`,
+`SectionArt` → `frontpage/section/Section`, `ListaDne` → `frontpage/DayLine`, `SlunecniceKarta` → `frontpage/top/SunflowerCard`,
+`ArticleHeroArt` → `article/ArticleHero`. Change the look in both. With fewer than six non-election stories the top block
+drops the row of three and the beige column is topped up with election headlines, so a small archive leaves no holes.
 
 ### Czech typography (`apps/web`)
 

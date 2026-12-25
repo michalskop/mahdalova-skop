@@ -3,7 +3,14 @@ title: "Rumunsko: Krize demokracie u prezidentských voleb"
 date: "2024-12-08"  
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Anulování prezidentských voleb kvůli hybridnímu útoku odhaluje zranitelnost demokratických procesů."  
-coverImage: "images/Rumunsko-volby-zruseno-2024.png"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2024/12/volby-rumunsko-2024-12-08-rumunsko-volby/cover-homepage-v2.png"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2024/12/volby-rumunsko-2024-12-08-rumunsko-volby/cover-web-v2.png"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2024/12/volby-rumunsko-2024-12-08-rumunsko-volby/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2024/12/volby-rumunsko-2024-12-08-rumunsko-volby/cover-square-v2.png"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2024/12/volby-rumunsko-2024-12-08-rumunsko-volby/cover-instagram-v2.png"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2024/12/volby-rumunsko-2024-12-08-rumunsko-volby/cover-story-v2.png"
+coverTitulek: "Krize demokracie<br>v Rumunsku"
+coverPodtitulek: "<span style='display:inline-grid;grid-template-columns:auto auto;column-gap:1.1em;row-gap:.1em'><span style='white-space:nowrap'><i style='display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#bcbcb0;margin-right:.4em'></i>Georgescu</span><span style='white-space:nowrap'><i style='display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#de1743;margin-right:.4em'></i>Ciolacu</span><span style='white-space:nowrap'><i style='display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#ffcf02;margin-right:.4em'></i>Ciucă</span><span style='white-space:nowrap'><i style='display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#0e926a;margin-right:.4em'></i>Kelemen</span><span style='white-space:nowrap'><i style='display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#f76800;margin-right:.4em'></i>Simion</span><span style='white-space:nowrap'><i style='display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#4a51ab;margin-right:.4em'></i>Lasconi</span></span>"
 filter: ["kontext"]  
 tags: ["zahraničí", "Rumunsko", "demokracie", "volby", "hybridní válka", "kybernetická bezpečnost"]  
 promoted: 1
@@ -66,6 +73,8 @@ Více informací:
 
 - V Rumunsku žije přes 21 milionů lidí – dvojnásobek oproti ČR.  
 - Rumunsko je podle [Eurostatu](https://ec.europa.eu/eurostat) nejlevnější zemí EU.  
-- Silné menšiny: Maďarská a romská populace tvoří 10 % obyvatel. 
+- Silné menšiny: Maďarská a romská populace tvoří 10 % obyvatel.
+
+_Mapa na úvodním obrázku vychází z [mapy výsledků prvního kola](https://commons.wikimedia.org/wiki/File:Romanian_Presidential_Elections_2024_-_Annulled_First_Round_-_U.A.T._level.svg) autora Cdrei (Wikimedia Commons, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), překreslila redakce._
 
 <RelatedArticles slugs={["volby-rumunsko-2024-12-20-rumunsko-volby-eu", "volby-rakousko-2024-11-27-kartogramy", "komentar-2025-01-22-dezinformace-jako-nikdy"]} heading="🔻🔻🔻" />

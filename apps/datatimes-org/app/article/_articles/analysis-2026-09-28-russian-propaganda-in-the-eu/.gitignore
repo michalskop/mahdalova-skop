@@ -1,0 +1,4 @@
+# Cover images and rendered motifs live on the CDN media.datatimes.org, not in git (docs/technicke/media-cdn.md).
+images/cover-*
+_cover_pipeline/*.svg
+_cover_pipeline/*.png

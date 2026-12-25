@@ -1,0 +1,180 @@
+{
+ "_source": "[PAQ Research, Reforma dávek míří do finiše](https://www.paqresearch.cz/post/reforma-davek-mire-do-finise-ukazujeme-dva-klicove-problemy-ktere-mohou-poslanci-jeste-opravit/), 11. 3. 2025: výpočet pro jednotlivce v oddlužení podle tehdejšího návrhu superdávky. Schválená superdávka insolvenční srážku při výpočtu dávky také nezohledňuje",
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "description": "Jak se člověku v oddlužení změní příjem, když mu přidají 10 000 Kč",
+ "width": 460,
+ "height": 260,
+ "title": {
+  "text": "Přidali mu 10 tisíc. Nakonec má o víc než tisícovku méně",
+  "subtitle": "Jednotlivec v oddlužení s dávkou: co se stane, když si vydělá o 10 000 Kč čistého víc (výpočet PAQ Research)"
+ },
+ "data": {
+  "values": [
+   {
+    "krok": "Přidaná čistá mzda",
+    "poradi": 0,
+    "od": 0,
+    "do": 10000,
+    "label": "+10 000 Kč",
+    "typ": "plus"
+   },
+   {
+    "krok": "Insolvenční srážka",
+    "poradi": 1,
+    "od": 10000,
+    "do": 3330,
+    "label": "−6 670 Kč",
+    "typ": "minus"
+   },
+   {
+    "krok": "Nižší dávka",
+    "poradi": 2,
+    "od": 3330,
+    "do": -1170,
+    "label": "−4 500 Kč",
+    "typ": "minus"
+   },
+   {
+    "krok": "Výsledek",
+    "poradi": 3,
+    "od": 0,
+    "do": -1170,
+    "label": "asi −1 200 Kč",
+    "typ": "vysledek"
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "rule",
+    "color": "#999"
+   },
+   "encoding": {
+    "y": {
+     "datum": 0
+    }
+   }
+  },
+  {
+   "mark": {
+    "type": "bar",
+    "size": 64,
+    "cornerRadius": 2
+   },
+   "encoding": {
+    "x": {
+     "field": "krok",
+     "type": "nominal",
+     "title": null,
+     "sort": {
+      "field": "poradi"
+     },
+     "axis": {
+      "labelAngle": 0,
+      "domain": false,
+      "ticks": false,
+      "labelLimit": 140
+     }
+    },
+    "y": {
+     "field": "od",
+     "type": "quantitative",
+     "title": "Kč měsíčně",
+     "scale": {
+      "domain": [
+       -2000,
+       11000
+      ]
+     },
+     "axis": {
+      "format": ",.0f",
+      "tickCount": 6
+     }
+    },
+    "y2": {
+     "field": "do"
+    },
+    "color": {
+     "field": "typ",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "plus",
+       "minus",
+       "vysledek"
+      ],
+      "range": [
+       "#d4d4c8",
+       "#e9788e",
+       "#de1743"
+      ]
+     }
+    },
+    "tooltip": [
+     {
+      "field": "krok",
+      "title": "Krok"
+     },
+     {
+      "field": "label",
+      "title": "Změna"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "dy": -8,
+    "fontSize": 12,
+    "fontWeight": "bold",
+    "baseline": "bottom"
+   },
+   "transform": [
+    {
+     "calculate": "max(datum.od, datum.do)",
+     "as": "top"
+    }
+   ],
+   "encoding": {
+    "x": {
+     "field": "krok",
+     "type": "nominal",
+     "sort": {
+      "field": "poradi"
+     }
+    },
+    "y": {
+     "field": "top",
+     "type": "quantitative"
+    },
+    "text": {
+     "field": "label"
+    },
+    "color": {
+     "value": "#1a1a1a"
+    }
+   }
+  }
+ ],
+ "config": {
+  "view": {
+   "stroke": "transparent"
+  },
+  "locale": {
+   "number": {
+    "decimal": ",",
+    "thousands": " ",
+    "grouping": [
+     3
+    ],
+    "currency": [
+     "",
+     " Kč"
+    ]
+   }
+  }
+ }
+}

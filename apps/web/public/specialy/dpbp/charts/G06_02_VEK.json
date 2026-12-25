@@ -1,0 +1,286 @@
+{
+ "_source": "[Exekutorská komora ČR, otevřená data](https://statistiky.ekcr.info/otevrena-data), stav k 1. 10. 2026; výpočet DataTimes. Bez lidí mladších 20 let a bez uvedeného věku (1 761 osob)",
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "description": "Lidé v exekuci podle věku a počtu exekucí",
+ "width": 460,
+ "height": 260,
+ "title": {
+  "text": "Nejvíc dlužníků je v nejlepších letech, kdy by mohli nejvíc vydělat",
+  "subtitle": "Lidé v exekuci podle věku; u lidí mezi 25 a 55 lety má víc než polovina čtyři a víc exekucí"
+ },
+ "data": {
+  "values": [
+   {
+    "vek": "20–25",
+    "poradi": 0,
+    "pas": "1 až 3 exekuce",
+    "osob": 12324,
+    "podil4": 37
+   },
+   {
+    "vek": "20–25",
+    "poradi": 0,
+    "pas": "4 a víc exekucí",
+    "osob": 7232,
+    "podil4": 37
+   },
+   {
+    "vek": "25–30",
+    "poradi": 1,
+    "pas": "1 až 3 exekuce",
+    "osob": 17221,
+    "podil4": 56
+   },
+   {
+    "vek": "25–30",
+    "poradi": 1,
+    "pas": "4 a víc exekucí",
+    "osob": 21609,
+    "podil4": 56
+   },
+   {
+    "vek": "30–35",
+    "poradi": 2,
+    "pas": "1 až 3 exekuce",
+    "osob": 23460,
+    "podil4": 60
+   },
+   {
+    "vek": "30–35",
+    "poradi": 2,
+    "pas": "4 a víc exekucí",
+    "osob": 34868,
+    "podil4": 60
+   },
+   {
+    "vek": "35–40",
+    "poradi": 3,
+    "pas": "1 až 3 exekuce",
+    "osob": 29379,
+    "podil4": 59
+   },
+   {
+    "vek": "35–40",
+    "poradi": 3,
+    "pas": "4 a víc exekucí",
+    "osob": 41606,
+    "podil4": 59
+   },
+   {
+    "vek": "40–45",
+    "poradi": 4,
+    "pas": "1 až 3 exekuce",
+    "osob": 31590,
+    "podil4": 57
+   },
+   {
+    "vek": "40–45",
+    "poradi": 4,
+    "pas": "4 a víc exekucí",
+    "osob": 41632,
+    "podil4": 57
+   },
+   {
+    "vek": "45–50",
+    "poradi": 5,
+    "pas": "1 až 3 exekuce",
+    "osob": 33285,
+    "podil4": 55
+   },
+   {
+    "vek": "45–50",
+    "poradi": 5,
+    "pas": "4 a víc exekucí",
+    "osob": 41454,
+    "podil4": 55
+   },
+   {
+    "vek": "50–55",
+    "poradi": 6,
+    "pas": "1 až 3 exekuce",
+    "osob": 33194,
+    "podil4": 55
+   },
+   {
+    "vek": "50–55",
+    "poradi": 6,
+    "pas": "4 a víc exekucí",
+    "osob": 40573,
+    "podil4": 55
+   },
+   {
+    "vek": "55–60",
+    "poradi": 7,
+    "pas": "1 až 3 exekuce",
+    "osob": 28993,
+    "podil4": 52
+   },
+   {
+    "vek": "55–60",
+    "poradi": 7,
+    "pas": "4 a víc exekucí",
+    "osob": 30798,
+    "podil4": 52
+   },
+   {
+    "vek": "60–65",
+    "poradi": 8,
+    "pas": "1 až 3 exekuce",
+    "osob": 25815,
+    "podil4": 47
+   },
+   {
+    "vek": "60–65",
+    "poradi": 8,
+    "pas": "4 a víc exekucí",
+    "osob": 22940,
+    "podil4": 47
+   },
+   {
+    "vek": "65–70",
+    "poradi": 9,
+    "pas": "1 až 3 exekuce",
+    "osob": 18886,
+    "podil4": 40
+   },
+   {
+    "vek": "65–70",
+    "poradi": 9,
+    "pas": "4 a víc exekucí",
+    "osob": 12503,
+    "podil4": 40
+   },
+   {
+    "vek": "70–75",
+    "poradi": 10,
+    "pas": "1 až 3 exekuce",
+    "osob": 13996,
+    "podil4": 32
+   },
+   {
+    "vek": "70–75",
+    "poradi": 10,
+    "pas": "4 a víc exekucí",
+    "osob": 6641,
+    "podil4": 32
+   },
+   {
+    "vek": "75–80",
+    "poradi": 11,
+    "pas": "1 až 3 exekuce",
+    "osob": 7369,
+    "podil4": 25
+   },
+   {
+    "vek": "75–80",
+    "poradi": 11,
+    "pas": "4 a víc exekucí",
+    "osob": 2453,
+    "podil4": 25
+   },
+   {
+    "vek": "80+",
+    "poradi": 12,
+    "pas": "1 až 3 exekuce",
+    "osob": 3791,
+    "podil4": 14
+   },
+   {
+    "vek": "80+",
+    "poradi": 12,
+    "pas": "4 a víc exekucí",
+    "osob": 641,
+    "podil4": 14
+   }
+  ]
+ },
+ "mark": {
+  "type": "bar",
+  "cornerRadiusEnd": 2
+ },
+ "encoding": {
+  "x": {
+   "field": "vek",
+   "type": "ordinal",
+   "title": "Věk",
+   "sort": {
+    "field": "poradi"
+   },
+   "axis": {
+    "labelAngle": 0,
+    "domain": false,
+    "ticks": false
+   }
+  },
+  "y": {
+   "field": "osob",
+   "type": "quantitative",
+   "stack": true,
+   "title": "Lidí v exekuci",
+   "axis": {
+    "format": ",.0f",
+    "domain": false,
+    "ticks": false
+   }
+  },
+  "color": {
+   "field": "pas",
+   "type": "nominal",
+   "title": null,
+   "scale": {
+    "domain": [
+     "4 a víc exekucí",
+     "1 až 3 exekuce"
+    ],
+    "range": [
+     "#de1743",
+     "#d4d4c8"
+    ]
+   },
+   "legend": {
+    "orient": "bottom"
+   }
+  },
+  "order": {
+   "field": "pas",
+   "sort": "descending"
+  },
+  "tooltip": [
+   {
+    "field": "vek",
+    "title": "Věk"
+   },
+   {
+    "field": "pas",
+    "title": "Skupina"
+   },
+   {
+    "field": "osob",
+    "title": "Lidí",
+    "format": ","
+   },
+   {
+    "field": "podil4",
+    "title": "Podíl se 4+ exekucemi (%)"
+   }
+  ]
+ },
+ "config": {
+  "view": {
+   "stroke": "transparent"
+  },
+  "locale": {
+   "number": {
+    "decimal": ",",
+    "thousands": " ",
+    "grouping": [
+     3
+    ],
+    "currency": [
+     "",
+     " Kč"
+    ]
+   }
+  }
+ }
+}

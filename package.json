@@ -4,6 +4,7 @@
   "workspaces": [
     "apps/web",
     "apps/datajournalism.studio",
+    "apps/datatimes-org",
     "packages/*"
   ],
   "scripts": {

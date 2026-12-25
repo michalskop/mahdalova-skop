@@ -1,0 +1,247 @@
+/* Top of the homepage; copied from apps/web frontpage/voxpot/vox.module.css (keep them in step). */
+.block {
+  --ink: var(--mantine-color-brandNavy-9);
+  --muted: #5a564d;
+  --rule: #e2ddd0;
+  padding: 28px var(--mantine-spacing-md) 44px;
+  background: var(--mantine-color-background-1);
+}
+
+/* ── mřížka ── */
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas:
+    'lead mid side'
+    'row  row side';
+  gap: 28px 28px;
+}
+.lead { grid-area: lead; }
+.mid { grid-area: mid; display: flex; flex-direction: column; gap: 22px; }
+.row { grid-area: row; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; padding-top: 24px; border-top: 1px solid var(--rule); }
+.side { grid-area: side; }
+/* too few articles for the row of three: the block is just lead + two cards + side column */
+.noRow { grid-template-areas: 'lead mid side'; }
+
+/* ── společné prvky ── */
+.meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--mantine-font-family-headings);
+  font-size: 12px;
+  color: var(--muted);
+}
+.chip {
+  font-family: var(--mantine-font-family-headings);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  padding: 4px 8px;
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 70%;
+}
+/* štítek po najetí nemění barvu (Kateřina 11. 12. 2026: přebarvování je na stránce příliš) */
+.date { white-space: nowrap; }
+/* řádek pod titulkem/perexem: štítek tématu, pak autor (odkaz) nebo datum */
+.metaPod {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin-top: 12px;
+  font-family: var(--mantine-font-family-headings);
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.metaPod .by { margin-top: 0; }
+.autor { color: var(--ink); text-decoration: none; }
+.autor:hover,
+.autor:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+.title {
+  margin: 8px 0 0;
+  font-family: var(--mantine-font-family-headings);
+  font-weight: 600;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.title a { color: inherit; text-decoration: none; }
+.item:hover .title a,
+.lead:hover .title a {
+  text-decoration: underline;
+  text-decoration-color: var(--mantine-color-brandRoyalBlue-5);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+.excerpt {
+  margin: 10px 0 0;
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: var(--ink);
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.img { display: block; aspect-ratio: 5 / 4; overflow: hidden; border-radius: 4px; background: #ece8de; margin-top: 12px; }
+.img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s ease; }
+.item:hover .img img,
+.lead:hover .img img { transform: scale(1.025); }
+.by { margin-top: 8px; font-family: var(--mantine-font-family-headings); font-size: 12.5px; color: var(--muted); }
+
+/* pořadí v kartě: obrázek → titulek → téma, autor/ka, doba čtení → perex */
+.lead .img, .mid .img, .row .img { margin-top: 0; }
+.lead .title { font-size: 1.85rem; line-height: 1.15; margin-top: 16px; }
+.mid .title { font-size: 1.05rem; line-height: 1.3; margin-top: 10px; }
+.row .title { font-size: 1.02rem; line-height: 1.3; margin-top: 10px; }
+.lead .metaPod { margin-top: 10px; }
+.mid .metaPod, .row .metaPod { margin-top: 8px; }
+/* perex různě dlouhý podle velikosti karty, aby sloupce dole lícovaly */
+.lead .excerpt { -webkit-line-clamp: 6; }
+/* odsazení prvního řádku každého odstavce perexu (i prvního) */
+.odsazeni { display: inline-block; width: 1.5em; }
+.mid .excerpt, .row .excerpt { font-size: 14.5px; line-height: 1.5; margin-top: 8px; -webkit-line-clamp: 3; }
+
+/* ── béžový sloupec s dalšími texty ── */
+.sideBox {
+  container: dalsi / inline-size; /* široký box (tablet): u titulků i autoři, datum, doba čtení */
+  background: var(--mantine-color-background-3);
+  border-radius: 4px;
+  padding: 16px;
+}
+/* The column never sets the height of the block: it is size-contained, the articles on the left
+   give the height. The box takes what the newsletter and the support card leave free; headlines
+   that do not fit whole wrap into a second flex column, which is clipped. No measuring script. */
+@media (min-width: 768px) {
+  .sideBox { display: flex; flex-direction: column; flex: 1 1 0; min-height: 0; }
+  .sideList { display: flex; flex-flow: column wrap; column-gap: 24px; justify-content: space-between; align-content: flex-start; flex: 1 1 0; min-height: 0; overflow: clip; }
+}
+@media (min-width: 992px) {
+  .side { display: flex; flex-direction: column; contain: size; contain-intrinsic-height: 900px; }
+}
+/* nadpis „Další články“ = tlačítko na archiv: modrý text (stejná modrá jako podtržení titulků),
+   po najetí béžový text v modrém obdélníčku jen kolem nápisu */
+/* heading set into a horizontal line like the section headings (Speciály, Volby) */
+.sideHead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 4px;
+  color: var(--mantine-color-brandRoyalBlue-5);
+}
+.sideHead::before,
+.sideHead::after { content: ''; flex: 1; border-top: 1px solid currentColor; }
+.sideLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 8px;
+  border: 1px solid currentColor; /* rámeček jako nadpisy rubrik (11. 12. 2026) */
+  border-radius: 4px;
+  font-family: var(--mantine-font-family-headings);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mantine-color-brandRoyalBlue-5);
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+/* kostička jako u Speciálů a Voleb; barvou textu, takže v tlačítku po najetí zbéžoví */
+.sideMark { display: none; } /* kostička zrušena 11. 12. 2026 – nadpis drží rámeček */
+.sideLabel:hover,
+.sideLabel:focus-visible {
+  background: var(--mantine-color-brandRoyalBlue-5);
+  color: var(--mantine-color-background-3);
+}
+.sideItem { width: 100%; padding: 12px 0; }
+/* čárkovaná linka mezi položkami: nad každou kromě první, ať poslední viditelná nemá linku pod sebou */
+.sideItem + .sideItem { border-top: 1px dashed #cfc8b6; }
+/* štítek tématu ve stejném rámečku jako u karet vlevo, bez puntíku */
+.sideItem .chip { display: inline-block; max-width: 100%; }
+.sideRadek { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 8px; }
+/* autoři a datum vždy, délka čtení jen v širokém boxu (tablet) */
+.sideMeta [data-cas] { display: none !important; }
+/* authors and date may wrap here: a gap instead of dividers, so none hangs at the start of a line */
+.sideRadek .sideMeta { column-gap: 10px; }
+.sideRadek .sideMeta > span + span::before { display: none; }
+@container dalsi (min-width: 440px) {
+  .sideMeta [data-cas] { display: inline-flex !important; }
+}
+.sideItem .title { font-size: 0.95rem; line-height: 1.32; text-wrap: pretty; } /* řádky do plné šířky, ne vyvážené (balance) */
+
+/* ── tablet / mobil ── */
+@media (max-width: 991.98px) {
+  .grid {
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    grid-template-areas:
+      'lead mid'
+      'row  row'
+      'side side';
+  }
+  .noRow { grid-template-areas: 'lead mid' 'side side'; }
+  /* tablet: Další články a newsletter vedle sebe, ne pod sebou */
+  /* sloupce lícují dole: support banner (Slunečnice) se natáhne na výšku Dalších článků,
+     ať jsou titulky jakkoli dlouhé; když je naopak delší pravý sloupec, natáhne se béžový box */
+  .sideBox { contain: size; contain-intrinsic-height: 480px; }
+  .side { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 28px; align-items: stretch; }
+  .sidePravy { display: flex; flex-direction: column; }
+  .sidePravy .kp { flex: 1 1 auto; }
+}
+@media (max-width: 767.98px) {
+  .block { padding: 20px 16px 32px; }
+  .grid { grid-template-columns: 1fr; grid-template-areas: 'lead' 'mid' 'row' 'side'; }
+  .noRow { grid-template-areas: 'lead' 'mid' 'side'; }
+  .lead .title { font-size: 1.5rem; }
+  .mid { flex-direction: column; }
+  .row { grid-template-columns: 1fr; }
+  .side { grid-template-columns: 1fr; gap: 0; }
+  .sideBox { contain: none; container: dalsi / inline-size; }
+  .sideItem:nth-child(n + 6) { display: none; } /* phone: five headlines, the rest is in the archive */
+  .sidePravy .kp { flex: none; }
+}
+/* široký mobil / úzký tablet (jeden sloupec, 512–768 px): Slunečnice naležato podle obsahu, ne 4 : 5 –
+   na výšku by zbyla obří prázdná plocha (Kateřina 11. 12. 2026); rozvržení naležato řeší SupportPopup.module.css */
+@media (min-width: 512px) and (max-width: 767.98px) { /* 512 = karta ≥ 480 px (okraje 2 × 16), kdy SupportPopup přepne naležato */
+  .sidePravy .kp { aspect-ratio: auto; } /* .sidePravy: přebije základní .kp níž v souboru */
+}
+
+/* ── zakotvená „Slunečnice“ pod newsletterem (po zavření podpůrného okna) ──
+   jen držák čtverce; samotná karta je SlunecniceKarta ze SupportPopup (styly .kotva) */
+.kp {
+  display: grid;
+  aspect-ratio: 4 / 5;
+  margin-top: 16px;
+}
+.sidePravy { min-width: 0; }
+
+/* celá karta je odkaz (jako BBC): titulek se natáhne přes celou kartu,
+   štítek tématu a autor zůstávají samostatnými odkazy nad ním */
+.lead, .mid .item, .row .item { position: relative; cursor: pointer; container: karta / inline-size; }
+.lead .title a::after, .mid .title a::after, .row .title a::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.metaPod .chip, .metaPod .autor { position: relative; z-index: 2; }
+/* obrázek nad odkazem karty, aby šel uložit / zkopírovat pravým tlačítkem */
+.imgOdkaz { position: relative; z-index: 2; display: block; }
+
+/* Desktop without the row of three: the column holds exactly three headlines and takes part in the height
+   of the block, so no headline is clipped and no hole opens between them. */
+@media (min-width: 992px) {
+  .noRow .side { contain: none; }
+  .noRow .sideBox { flex: 1 0 auto; contain: none; container-type: normal; }
+  .noRow .sideList { flex: 1 0 auto; flex-wrap: nowrap; overflow: visible; }
+  .noRow .sideItem:nth-child(n + 4) { display: none; }
+}
+
+/* Tablet without the row of three: there are only a few headlines, so the column takes its natural height
+   (no fixed 480 px box with headlines spread apart) and the support card beside it matches that height. */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .noRow .sideBox { contain: none; container-type: normal; }
+  .noRow .sideList { flex: 0 0 auto; flex-wrap: nowrap; justify-content: flex-start; overflow: visible; }
+}
