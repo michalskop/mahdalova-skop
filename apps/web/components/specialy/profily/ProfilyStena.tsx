@@ -31,6 +31,8 @@ export type Dlazdice = {
   skupina: Skupina;
   /** na mobilu portrét bez prolínání a posunutý pod text */
   zaText?: boolean;
+  /** přiblížení hlavy v obláčku (1 = beze změny) */
+  priblizeni?: number;
 };
 
 const BASE = process.env.NEXT_PUBLIC_PROFILY_STENA_BASE ?? 'https://media.datatimes.org/shared/profily/stena-v1/';
@@ -204,7 +206,7 @@ export default function ProfilyStena({ dily, prochazet }: { dily: Dlazdice[]; pr
               onMouseLeave={() => setPod(null)}
               style={{ left: `${body[i].x}%`, top: `${body[i].y}%`, width: `${body[i].d}%`, height: `${body[i].d}%`, background: BARVY_PROFILU[p.barva][0], ['--posun' as string]: `max(0px, ${(body[i].y + 1.3 * body[i].d - 98).toFixed(2)}cqw + 52px)` }}
             >
-              <img src={`${HLAVY}${p.portret}.webp`} alt="" width={160} height={160} decoding="async" />
+              <img src={`${HLAVY}${p.portret}.webp`} alt="" width={160} height={160} decoding="async" style={p.priblizeni ? { transform: `scale(${p.priblizeni})`, clipPath: `circle(${(50 / p.priblizeni).toFixed(2)}%)` } : undefined} />
               <b>
                 <strong>{p.jmeno.split(' ').map((w, j) => <span key={j}>{j > 0 && ' '}<span className="ps-nw">{w}</span></span>)}</strong>
                 {p.oznaceni}
