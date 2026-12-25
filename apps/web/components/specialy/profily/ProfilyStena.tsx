@@ -158,10 +158,9 @@ const CSS = `
   .ps-d[data-text=vpravo] .ps-im{left:21%;height:224px;-webkit-mask-image:linear-gradient(270deg,transparent 14%,#000 36%),linear-gradient(transparent 58%,#000 74%);mask-image:linear-gradient(270deg,transparent 14%,#000 36%),linear-gradient(transparent 58%,#000 74%)}
   .ps-d[data-text=vpravo] .ps-txt{margin-left:43%;padding:18px 14px 18px 0;width:57%}
   .ps-d[data-text=vpravo] .ps-txt{text-align:right}
-  .ps-d[data-zatext] .ps-im{left:68%;-webkit-mask-image:none;mask-image:none}
-  .ps-d[data-zatext][data-text=vpravo] .ps-im{left:32%}
-  .ps-d[data-zatext] .ps-txt{align-self:start;margin-top:14px;padding:10px 12px 12px;background:rgba(248,246,240,.86);border-radius:2px}
-  .ps-d[data-zatext][data-text=vpravo] .ps-txt{margin-right:10px;width:calc(57% - 10px)}
+  .ps-d[data-zatext] .ps-im{left:74%;-webkit-mask-image:none;mask-image:none}
+  .ps-d[data-zatext][data-text=vpravo] .ps-im{left:20%}
+  .ps-d[data-zatext][data-text=vpravo] .ps-txt{margin-left:50%;width:50%}
 }
 `;
 
