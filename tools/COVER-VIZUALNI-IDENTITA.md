@@ -364,6 +364,16 @@ schválení WebP na CDN, covery generátorem, nové verze do frontmatteru; (7) b
   Změněný portrét = nová verze složky. Náhled bez nahrání: `NEXT_PUBLIC_PROFILY_STENA_BASE` v `.env.local`.
 - Nová osobnost: řádek v `profily.ts` a `kresby.ts`, článek, dlaždice a hlava, případně poznámka.
 - Jméno delší než 20 znaků (Andrew Mountbatten-Windsor) se v hlavičce článku smí zalomit, jinak se uřízne o okraj.
+- **Kartotéka „Všechny profily“** (Kateřina 25. 12. 2026, `ProfilyProchazet.tsx`): pod úvodem stránky i ve spodní části
+  hlavičky každého profilu. Jen nadpis a linie: žádné počítadlo, karta s portrétem ani filtry podle zemí. Na stránce
+  profilů je linie propojená s obláčkem (najetí na linii přiblíží hlavu ×2,6 se štítkem, najetí na hlavu rozsvítí linii);
+  v článku se jméno ukáže v bublině nad linií.
+- **Popisek osobnosti** = pole `popisek` v `profily.ts`: národnost + nejvyšší funkce („český premiér“, „britská královna“),
+  u kontroverzních přesně, co je definuje („americký finančník odsouzený za sexuální delikty“, „bývalý britský princ“).
+- **Strana textu na stěně:** když se portrét na stěně dívá od textu, patří slug do `OBRACENE` v `app/specialy/profily/page.tsx`
+  (otáčí jen stěnu, coveru a kresby se nedotýká). Kresby nikdy nezrcadlit.
+- **Prolínání dlaždic na mobilu** jen v horním pásu se sítotiskem, nikdy přes tělo portrétu (vypadalo nepřirozeně).
+- **Rukopisná šipka** musí na každé šířce mířit na hlavy: na úzkém displeji (≤640 px) je obláček pod textem, šipka se stáčí dolů.
 
 ### 10.2b Starší motivy (do 12. 12. 2026, záložní kompozice bez F2.2)
 - Vzor: portrét Stewarta Leeho na titulce thenerve.news, dále risograf (přesazené kruhy) a Lichtensteinův rastr

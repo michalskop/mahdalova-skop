@@ -12,6 +12,7 @@ import { fixCzechTypography } from '@/lib/remark-czech-typography';
 import { BARVY_PROFILU, type BarvaProfilu } from './kresby';
 import { POZNAMKY } from './poznamky';
 import { rukopis } from './rukopis';
+import ProfilyProchazet, { type PolozkaProchazeni } from './ProfilyProchazet';
 
 export type Skupina = 'cesko' | 'slovensko' | 'svet' | 'koruna' | 'hvezdy';
 export type Dlazdice = {
@@ -20,6 +21,8 @@ export type Dlazdice = {
   jmeno: string;
   titulek: string;
   popis: string;
+  /** jméno doplněné pod přiblíženou hlavou v obláčku: národnost a nejvyšší funkce („francouzský prezident“) */
+  oznaceni: string;
   barva: BarvaProfilu;
   /** jméno souboru portrétu na CDN */
   portret: string;
@@ -35,14 +38,6 @@ const INK = '#101432';
 const ZLUTA = '#ffcf02';
 const PAPIR = '#f8f6f0';
 const LINKA = '#d4b89e'; // brandChocolate.2 – jemná linka mezi dlaždicemi
-
-const SKUPINY: [Skupina, string][] = [
-  ['cesko', 'Česko'],
-  ['slovensko', 'Slovensko'],
-  ['svet', 'Světová politika'],
-  ['koruna', 'Britská koruna'],
-  ['hvezdy', 'Hvězdy a peníze'],
-];
 
 /** Řádky po čtyřech sloupcích v pořadí podle data: 4 úzké, nebo 2 úzké + 1 široká s poznámkou. Vrací šířky dlaždic. */
 export function radky(dily: Dlazdice[]): (1 | 2 | 4)[] {
@@ -93,11 +88,13 @@ const CSS = `
 .ps-kvet{position:relative;width:100%;max-width:580px;aspect-ratio:1;justify-self:center}
 .ps-sem{position:absolute;transform:translate(-50%,-50%);border-radius:50%;transition:transform .18s ease-out;outline-offset:3px}
 .ps-sem img{display:block;width:100%;height:100%;border-radius:50%}
-.ps-sem b{position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:2px;background:${INK};color:#fff;font-size:8px;line-height:1.2;padding:2px 5px;white-space:nowrap;opacity:0;pointer-events:none}
-.ps-sem:hover,.ps-sem:focus-visible{transform:translate(-50%,-50%) scale(1.75);z-index:3}
-.ps-sem:focus-visible{outline:2px solid ${INK}}
-.ps-sem:hover b,.ps-sem:focus-visible b{opacity:1}
-.ps-sem[data-mimo=true]{opacity:.22}
+.ps-sem b{position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:1px;background:${INK};color:#fff;font:400 4.6px/1.25 ${ibmPlexSans.style.fontFamily};padding:1.6px 3.2px 1.8px;width:max-content;max-width:66px;text-align:center;opacity:0;pointer-events:none;border-radius:1.2px}
+.ps-sem b strong{display:block;font:700 6.2px/1.15 ${ibmPlexSerif.style.fontFamily}}
+.ps-sem[data-nahore=true] b{top:auto;bottom:100%;margin:0 0 1px}
+/* přiblížení hlavy: při najetí na hlavu i na linii v kartotéce (Kateřina 25. 12. 2026: větší než dřív) */
+.ps-sem:hover,.ps-sem:focus-visible,.ps-sem[data-pod=true]{transform:translate(-50%,-50%) scale(2.6);z-index:3}
+.ps-sem:focus-visible{outline:1px solid ${INK}}
+.ps-sem:hover b,.ps-sem:focus-visible b,.ps-sem[data-pod=true] b{opacity:1}
 .ps-filtr{display:flex;flex-wrap:wrap;gap:4px 26px;padding:18px 40px;background:${INK};color:#fff}
 .ps-filtr button{background:none;border:0;border-bottom:3px solid transparent;color:inherit;font:600 17px/1.3 ${ibmPlexSans.style.fontFamily};padding:8px 0 5px;cursor:pointer}
 .ps-filtr button:hover{border-color:#ffffff66}
@@ -141,7 +138,9 @@ const CSS = `
 @media (max-width:640px){
   .ps-uvod{grid-template-columns:1fr;padding:28px 18px 20px;gap:18px}
   .ps-pozn{margin-top:22px;font-size:27px}
-  .ps-pozn svg{transform:rotate(62deg) translate(6px,-2px)}
+  /* hlavy jsou pod textem: šipka se stáčí dolů k obláčku (Kateřina 25. 12. 2026) */
+  .ps-pozn{align-items:flex-end}
+  .ps-pozn svg{transform:rotate(160deg) translate(4px,-26px)}
   .ps-pozn span{max-width:none}
   .ps-filtr{padding:10px 18px;gap:0 20px}
   .ps-stena{grid-template-columns:1fr}
@@ -149,8 +148,9 @@ const CSS = `
   .ps-d{height:auto;min-height:236px}
   .ps-d .ps-txt,.ps-d[data-text=vpravo] .ps-txt{width:58%;padding:18px 0 18px 18px}
   .ps-d .ps-jm{font-size:25px}.ps-d .ps-ti{font-size:15px}
-  .ps-d .ps-im{left:79%;height:224px;-webkit-mask-image:linear-gradient(90deg,transparent 22%,#000 36%);mask-image:linear-gradient(90deg,transparent 22%,#000 36%)}
-  .ps-d[data-text=vpravo] .ps-im{left:21%;height:224px;-webkit-mask-image:linear-gradient(270deg,transparent 22%,#000 36%);mask-image:linear-gradient(270deg,transparent 22%,#000 36%)}
+  /* prolíná se jen horní pás vedle hlavy (tečky sítotisku), tělo dole zůstává celé (Kateřina 23. 12. 2026) */
+  .ps-d .ps-im{left:79%;height:224px;-webkit-mask-image:linear-gradient(90deg,transparent 14%,#000 36%),linear-gradient(transparent 58%,#000 74%);mask-image:linear-gradient(90deg,transparent 14%,#000 36%),linear-gradient(transparent 58%,#000 74%)}
+  .ps-d[data-text=vpravo] .ps-im{left:21%;height:224px;-webkit-mask-image:linear-gradient(270deg,transparent 14%,#000 36%),linear-gradient(transparent 58%,#000 74%);mask-image:linear-gradient(270deg,transparent 14%,#000 36%),linear-gradient(transparent 58%,#000 74%)}
   .ps-d[data-text=vpravo] .ps-txt{margin-left:43%;padding:18px 14px 18px 0;width:57%}
 }
 `;
@@ -164,10 +164,10 @@ function Sipka({ d, hrot, vb, w }: { d: string; hrot: string; vb: string; w?: nu
   );
 }
 
-export default function ProfilyStena({ dily }: { dily: Dlazdice[] }) {
-  const [skupina, setSkupina] = useState<Skupina | null>(null);
+export default function ProfilyStena({ dily, prochazet }: { dily: Dlazdice[]; prochazet: PolozkaProchazeni[] }) {
+  const [pod, setPod] = useState<string | null>(null);
   const body = useMemo(() => seminka(dily.length), [dily.length]);
-  const videt = useMemo(() => dily.filter((d) => !skupina || d.skupina === skupina), [dily, skupina]);
+  const videt = dily;
   const sirky = useMemo(() => radky(videt), [videt]);
 
   return (
@@ -189,27 +189,23 @@ export default function ProfilyStena({ dily }: { dily: Dlazdice[] }) {
               className="ps-sem"
               href={p.href}
               aria-label={p.jmeno}
-              data-mimo={Boolean(skupina && p.skupina !== skupina)}
+              data-pod={pod === p.slug}
+              data-nahore={body[i].y > 66}
+              onMouseEnter={() => setPod(p.slug)}
+              onMouseLeave={() => setPod(null)}
               style={{ left: `${body[i].x}%`, top: `${body[i].y}%`, width: `${body[i].d}%`, height: `${body[i].d}%`, background: BARVY_PROFILU[p.barva][0] }}
             >
               <img src={`${HLAVY}${p.portret}.webp`} alt="" width={160} height={160} decoding="async" />
-              <b>{p.jmeno}</b>
+              <b>
+                <strong>{p.jmeno}</strong>
+                {p.oznaceni}
+              </b>
             </a>
           ))}
         </nav>
       </header>
 
-      <div className="ps-filtr" role="group" aria-label="Vybrat okruh">
-        <button type="button" aria-pressed={!skupina} onClick={() => setSkupina(null)}>
-          Všechny<small>{dily.length}</small>
-        </button>
-        {SKUPINY.map(([id, nazev]) => (
-          <button key={id} type="button" aria-pressed={skupina === id} onClick={() => setSkupina(id)}>
-            {nazev}
-            <small>{dily.filter((d) => d.skupina === id).length}</small>
-          </button>
-        ))}
-      </div>
+      <ProfilyProchazet polozky={prochazet} pod={pod} onPod={setPod} />
 
       <div className="ps-stena">
         {videt.map((p, i) => {
