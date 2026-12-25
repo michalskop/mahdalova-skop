@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 
 // Na dlaždicích stěny sedí kresba jinak než na coveru: u těchto se strana textu podle coveru dívala od textu
 // (Kateřina 23. 12. 2026). Mění se jen stěna, cover a hlavička článku zůstávají.
-const OBRACENE = new Set(['beyonce', 'princezna-diana', 'angela-merkel', 'petr-fiala', 'bohuslav-sobotka', 'iveta-radicova', 'vladimir-spidla', 'virginia-woolf', 'chloe-zhao', 'michal-kovac', 'stanislav-gross']);
+const OBRACENE = new Set(['beyonce', 'princezna-diana', 'angela-merkel', 'petr-fiala', 'bohuslav-sobotka', 'iveta-radicova', 'vladimir-spidla', 'virginia-woolf', 'chloe-zhao', 'michal-kovac', 'stanislav-gross', 'andrej-babis', 'luiz-inacio-lula-da-silva', 'eduard-heger', 'jiri-paroubek']);
 
 const POLITIKA = /premiér|prezident|kancléř|ministr/;
 const KORUNA = /^král|^princ/;
