@@ -85,17 +85,17 @@ const CSS = `
 .ps-perex{font-size:clamp(19px,2vw,24px);line-height:1.35;font-weight:500;max-width:19em;margin:30px 0 0;text-wrap:balance}
 .ps-pozn{display:flex;align-items:flex-start;gap:10px;margin-top:44px;font-size:32px}
 .ps-pozn span{max-width:8.6em;text-wrap:balance}
-.ps-kvet{position:relative;width:100%;max-width:580px;aspect-ratio:1;justify-self:center}
-.ps-sem{position:absolute;transform:translate(-50%,-50%);border-radius:50%;transition:transform .5s cubic-bezier(.33,0,.2,1);outline-offset:3px}
+.ps-kvet{position:relative;width:100%;max-width:580px;aspect-ratio:1;justify-self:center;container-type:inline-size}
+.ps-sem{position:absolute;transform:translate(-50%,-50%);border-radius:50%;transition:transform .35s cubic-bezier(.33,0,.2,1);outline-offset:3px}
 .ps-sem img{display:block;width:100%;height:100%;border-radius:50%}
-.ps-sem b{position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:1px;background:${INK};color:#fff;font:400 4.6px/1.25 ${ibmPlexSans.style.fontFamily};padding:1.6px 3.2px 1.8px;width:max-content;max-width:66px;text-align:center;opacity:0;pointer-events:none;border-radius:1.2px;transition:opacity .2s ease-out}
+.ps-sem b{position:absolute;left:50%;top:100%;margin-top:1px;background:${INK};color:#fff;font:400 4.6px/1.25 ${ibmPlexSans.style.fontFamily};padding:1.6px 3.2px 1.8px;width:max-content;max-width:66px;text-align:center;opacity:0;pointer-events:none;border-radius:1.2px;transform:translateX(-50%) scale(.04);transform-origin:50% 0;transition:transform .35s cubic-bezier(.33,0,.2,1),opacity .2s ease-out}
 .ps-sem b strong{display:block;font:700 6.2px/1.15 ${ibmPlexSerif.style.fontFamily}}
-.ps-sem[data-nahore=true] b{top:auto;bottom:100%;margin:0 0 1px}
 /* přiblížení hlavy: při najetí na hlavu i na linii v kartotéce (Kateřina 25. 12. 2026: větší než dřív) */
-/* pomalé, plynulé přiblížení s krátkým zdržením, ať se dá hlava zaostřit (Kateřina 25. 12. 2026) */
-.ps-sem:hover,.ps-sem:focus-visible,.ps-sem[data-pod=true]{transform:translate(-50%,-50%) scale(2.6);z-index:3;transition:transform 1.1s cubic-bezier(.22,.61,.36,1) .15s}
+/* plynulé přiblížení s krátkým zdržením; štítek roste z tečky spolu s hlavou a je vždy pod ní,
+   hlavy u spodního okraje se při přiblížení posunou nahoru o --posun (Kateřina 25. 12. 2026) */
+.ps-sem:hover,.ps-sem:focus-visible,.ps-sem[data-pod=true]{transform:translate(-50%,-50%) translateY(calc(-1 * var(--posun, 0px))) scale(2.6);z-index:3;transition:transform .7s cubic-bezier(.22,.61,.36,1) .08s}
 .ps-sem:focus-visible{outline:1px solid ${INK}}
-.ps-sem:hover b,.ps-sem:focus-visible b,.ps-sem[data-pod=true] b{opacity:1;transition:opacity .5s ease-out .7s}
+.ps-sem:hover b,.ps-sem:focus-visible b,.ps-sem[data-pod=true] b{opacity:1;transform:translateX(-50%) scale(1);transition:transform .7s cubic-bezier(.22,.61,.36,1) .08s,opacity .2s ease-out .08s}
 .ps-filtr{display:flex;flex-wrap:wrap;gap:4px 26px;padding:18px 40px;background:${INK};color:#fff}
 .ps-filtr button{background:none;border:0;border-bottom:3px solid transparent;color:inherit;font:600 17px/1.3 ${ibmPlexSans.style.fontFamily};padding:8px 0 5px;cursor:pointer}
 .ps-filtr button:hover{border-color:#ffffff66}
@@ -191,10 +191,9 @@ export default function ProfilyStena({ dily, prochazet }: { dily: Dlazdice[]; pr
               href={p.href}
               aria-label={p.jmeno}
               data-pod={pod === p.slug}
-              data-nahore={body[i].y > 66}
               onMouseEnter={() => setPod(p.slug)}
               onMouseLeave={() => setPod(null)}
-              style={{ left: `${body[i].x}%`, top: `${body[i].y}%`, width: `${body[i].d}%`, height: `${body[i].d}%`, background: BARVY_PROFILU[p.barva][0] }}
+              style={{ left: `${body[i].x}%`, top: `${body[i].y}%`, width: `${body[i].d}%`, height: `${body[i].d}%`, background: BARVY_PROFILU[p.barva][0], ['--posun' as string]: `max(0px, ${(body[i].y + 1.3 * body[i].d - 98).toFixed(2)}cqw + 52px)` }}
             >
               <img src={`${HLAVY}${p.portret}.webp`} alt="" width={160} height={160} decoding="async" />
               <b>

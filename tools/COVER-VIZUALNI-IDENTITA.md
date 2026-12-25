@@ -367,7 +367,9 @@ schválení WebP na CDN, covery generátorem, nové verze do frontmatteru; (7) b
 - **Kartotéka „Všechny profily“** (Kateřina 25. 12. 2026, `ProfilyProchazet.tsx`): pod úvodem stránky i ve spodní části
   hlavičky každého profilu. Jen nadpis a linie: žádné počítadlo, karta s portrétem ani filtry podle zemí. Na stránce
   profilů je linie propojená s obláčkem (najetí na linii přiblíží hlavu ×2,6 se štítkem, najetí na hlavu rozsvítí linii);
-  v článku se jméno ukáže v bublině nad linií.
+  v článku se jméno ukáže v bublině nad linií. Linie jsou abecedně podle příjmení (panovníci podle jména, `KLIC`
+  v `prochazeni.ts`). Štítek roste z tečky spolu s hlavou a je **vždy pod ní**; hlavy u spodního okraje obláčku se při
+  přiblížení posunou nahoru (`--posun`), štítek se nikdy nepřeklápí nad hlavu. Tempo: přiblížení 0,7 s se zdržením 0,08 s.
 - **Popisek osobnosti** = pole `popisek` v `profily.ts`: národnost + nejvyšší funkce („český premiér“, „britská královna“),
   u kontroverzních přesně, co je definuje („americký finančník odsouzený za sexuální delikty“, „bývalý britský princ“).
 - **Strana textu na stěně:** když se portrét na stěně dívá od textu, patří slug do `OBRACENE` v `app/specialy/profily/page.tsx`
