@@ -120,6 +120,8 @@ const CSS = `
 .ps-s2[data-text=vpravo] .ps-im,.ps-s4[data-text=vpravo] .ps-im{left:29%}
 .ps-s2 .ps-txt,.ps-s4 .ps-txt{width:47%;padding:28px 0 0 28px}
 .ps-s2[data-text=vpravo] .ps-txt,.ps-s4[data-text=vpravo] .ps-txt{margin-left:53%;padding:28px 24px 0 0}
+/* portrét vlevo → text zarovnaný doprava (Kateřina 25. 12. 2026) */
+.ps-s2[data-text=vpravo] .ps-txt,.ps-s4[data-text=vpravo] .ps-txt{text-align:right}
 .ps-s2 .ps-jm,.ps-s4 .ps-jm{font-size:38px}
 .ps-s2 .ps-ti,.ps-s4 .ps-ti{font-size:17px}
 .ps-dp{display:none}
@@ -132,7 +134,7 @@ const CSS = `
   .ps-stena{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ps-d,.ps-d.ps-s2,.ps-d.ps-s4{grid-column:span 1}
   .ps-d:last-child:nth-child(odd){grid-column:span 2}
-  .ps-d .ps-txt,.ps-d[data-text=vpravo] .ps-txt{width:auto;margin:0;padding:22px 20px 0}
+  .ps-d .ps-txt,.ps-d[data-text=vpravo] .ps-txt{width:auto;margin:0;padding:22px 20px 0;text-align:left}
   .ps-d .ps-jm{font-size:28px}.ps-d .ps-ti{font-size:15.5px}
   .ps-d .ps-im,.ps-d[data-text=vpravo] .ps-im{left:50%;height:262px}
   .ps-d .ps-dp{display:none}
@@ -155,6 +157,7 @@ const CSS = `
   .ps-d .ps-im{left:79%;height:224px;-webkit-mask-image:linear-gradient(90deg,transparent 14%,#000 36%),linear-gradient(transparent 58%,#000 74%);mask-image:linear-gradient(90deg,transparent 14%,#000 36%),linear-gradient(transparent 58%,#000 74%)}
   .ps-d[data-text=vpravo] .ps-im{left:21%;height:224px;-webkit-mask-image:linear-gradient(270deg,transparent 14%,#000 36%),linear-gradient(transparent 58%,#000 74%);mask-image:linear-gradient(270deg,transparent 14%,#000 36%),linear-gradient(transparent 58%,#000 74%)}
   .ps-d[data-text=vpravo] .ps-txt{margin-left:43%;padding:18px 14px 18px 0;width:57%}
+  .ps-d[data-text=vpravo] .ps-txt{text-align:right}
   .ps-d[data-zatext] .ps-im{left:68%;-webkit-mask-image:none;mask-image:none}
   .ps-d[data-zatext][data-text=vpravo] .ps-im{left:32%}
   .ps-d[data-zatext] .ps-txt{align-self:start;margin-top:14px;padding:10px 12px 12px;background:rgba(248,246,240,.86);border-radius:2px}
