@@ -88,11 +88,11 @@ save('G06_02_VEK', {
  "mark": {"type": "bar", "cornerRadiusEnd": 2},
  "encoding": {
   "x": {"field": "vek", "type": "ordinal", "title": "Věk", "sort": {"field": "poradi"}, "axis": {"labelAngle": 0, "domain": False, "ticks": False}},
-  "y": {"field": "osob", "type": "quantitative", "stack": True, "title": "Lidí v exekuci", "axis": {"format": "~s", "domain": False, "ticks": False}},
+  "y": {"field": "osob", "type": "quantitative", "stack": True, "title": "Lidí v exekuci", "axis": {"format": ",.0f", "domain": False, "ticks": False}},
   "color": {"field": "pas", "type": "nominal", "title": None, "scale": {"domain": ["4 a víc exekucí", "1 až 3 exekuce"], "range": [RED, GREY]}, "legend": {"orient": "bottom"}},
   "order": {"field": "pas", "sort": "descending"},
   "tooltip": [{"field": "vek", "title": "Věk"}, {"field": "pas", "title": "Skupina"}, {"field": "osob", "title": "Lidí", "format": ","}, {"field": "podil4", "title": "Podíl se 4+ exekucemi (%)"}]},
- "config": {"view": {"stroke": "transparent"}}})
+ "config": {"view": {"stroke": "transparent"}, "locale": {"number": {"decimal": ",", "thousands": " ", "grouping": [3], "currency": ["", " Kč"]}}}})
 
 # 3) kolik zustane z cisté mzdy
 NEZ, HR = 14101.5, 31521
@@ -118,7 +118,7 @@ save('G06_02_SCHODY', {
  "encoding": {
   "x": {"field": "mzda", "type": "quantitative", "title": "Čistá měsíční mzda (Kč)", "scale": {"domain": [12000, 60000]}, "axis": {"format": ",.0f", "grid": False, "tickCount": 6}},
   "y": {"field": "zustane", "type": "quantitative", "title": "Zůstane mu (Kč)", "scale": {"domain": [0, 60000]}, "axis": {"format": ",.0f", "tickCount": 6}},
-  "color": {"field": "situace", "type": "nominal", "title": None, "scale": {"domain": ["Bez exekuce", "Běžná exekuce", "4 a víc exekucí nebo oddlužení"], "range": [GREY, PINK, RED]}, "legend": {"orient": "bottom"}},
+  "color": {"field": "situace", "type": "nominal", "title": None, "scale": {"domain": ["Bez exekuce", "Běžná exekuce", "4 a víc exekucí nebo oddlužení"], "range": [GREY, PINK, RED]}, "legend": {"orient": "bottom", "symbolType": "stroke", "symbolStrokeWidth": 3, "symbolSize": 300, "labelLimit": 320}},
   "tooltip": [{"field": "situace", "title": "Situace"}, {"field": "mzda", "title": "Čistá mzda", "format": ","}, {"field": "zustane", "title": "Zůstane", "format": ","}]},
  "config": {"view": {"stroke": "transparent"}, "locale": {"number": {"decimal": ",", "thousands": " ", "grouping": [3], "currency": ["", " Kč"]}}}})
 

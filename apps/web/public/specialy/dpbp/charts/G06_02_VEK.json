@@ -218,7 +218,7 @@
    "stack": true,
    "title": "Lidí v exekuci",
    "axis": {
-    "format": "~s",
+    "format": ",.0f",
     "domain": false,
     "ticks": false
    }
@@ -268,6 +268,19 @@
  "config": {
   "view": {
    "stroke": "transparent"
+  },
+  "locale": {
+   "number": {
+    "decimal": ",",
+    "thousands": " ",
+    "grouping": [
+     3
+    ],
+    "currency": [
+     "",
+     " Kč"
+    ]
+   }
   }
  }
 }

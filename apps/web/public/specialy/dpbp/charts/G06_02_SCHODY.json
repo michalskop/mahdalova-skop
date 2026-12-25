@@ -801,7 +801,11 @@
     ]
    },
    "legend": {
-    "orient": "bottom"
+    "orient": "bottom",
+    "symbolType": "stroke",
+    "symbolStrokeWidth": 3,
+    "symbolSize": 300,
+    "labelLimit": 320
    }
   },
   "tooltip": [
