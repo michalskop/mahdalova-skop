@@ -2,26 +2,28 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/images/cover-homepage.png",
-      "otisk": "aee82769f362448e",
+      "otisk": "b6a6b89b0cc0d6de",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "6a34d3f11c856845",
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-homepage.svg": "7d9cf1fcb83935ff"
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "141f1e840e2a88eb",
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-homepage.svg": "2cbdc67da1e1ea08"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [
           "titulek zasahuje do rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – v malých kartách ho štítek zakryje",
-          "motiv zabírá 24 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
+          "motiv zabírá 19 % rohu pro štítek rubriky (x ≥ 950, y ≤ 280) – štítek ho v malých kartách zakryje"
         ],
-        "upravy": []
+        "upravy": [
+          "podtitulek: obrys kolem písmen (leží na části motivu)"
+        ]
       }
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/images/cover-og.jpg",
-      "otisk": "e45a991aebfeb618",
+      "otisk": "e8fbf75579b18bc5",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "6a34d3f11c856845",
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-og.svg": "45486defec94e28e"
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "141f1e840e2a88eb",
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-og.svg": "9aa3a75d0329e5b1"
       },
       "kontrola": {
         "chyby": [],
@@ -31,36 +33,40 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/images/cover-square.png",
-      "otisk": "1932fcb6586e61d0",
+      "otisk": "ae791d9dc1b3a132",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "6a34d3f11c856845",
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-square.svg": "51b431fdd0f978c0"
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "141f1e840e2a88eb",
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-square.svg": "bc58ee92961f753a"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": []
+        "upravy": [
+          "podtitulek: obrys kolem písmen (leží na části motivu)"
+        ]
       }
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/images/cover-instagram.png",
-      "otisk": "3ebe9e7569f66076",
+      "otisk": "b85370cbc672c4a2",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "6a34d3f11c856845",
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-instagram.svg": "4282ed262783ef1e"
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "141f1e840e2a88eb",
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-instagram.svg": "c128e2a2e51b64cb"
       },
       "kontrola": {
         "chyby": [],
         "upozorneni": [],
-        "upravy": []
+        "upravy": [
+          "podtitulek: obrys kolem písmen (leží na části motivu)"
+        ]
       }
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/images/cover-web.png",
-      "otisk": "3c566643199870b6",
+      "otisk": "fcb1abe26831d0ec",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "6a34d3f11c856845",
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-homepage.svg": "7d9cf1fcb83935ff"
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "141f1e840e2a88eb",
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-web.svg": "77add8a1650a6230"
       },
       "kontrola": {
         "chyby": [],
@@ -70,10 +76,10 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/images/cover-story.png",
-      "otisk": "f353b592026da1ff",
+      "otisk": "c1457ed89f6d95aa",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "6a34d3f11c856845",
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-story.svg": "d60221118471b9bb"
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "141f1e840e2a88eb",
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-story.svg": "46864afc949e2c7a"
       },
       "kontrola": {
         "chyby": [],
@@ -85,7 +91,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-26T01:42:40.736Z",
+  "vyrenderovano": "2026-12-26T08:16:24.845Z",
   "clanek": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/index.md",
   "titulekClanku": "Ježíšek naděluje ve střední Evropě",
   "texty": {

@@ -8,5 +8,7 @@ module.exports = {
   kicker: { cervene: 'Kontext', dal: 'Vánoce v&nbsp;Evropě' },
   // vínová a tmavý smaragd (slavnostní barvy map) záře, background.2 a brandNavy.1 texty, brand.6 štítek
   barvy: { glowA: '#a81134', glowB: '#084533', kick: '#f8f6f0', sub: '#d2d8e9', stitek: '#de1743' },
-  motiv: { typ: 'svg', opacityOg: 0.9, soubory: Object.fromEntries(['homepage', 'og', 'square', 'instagram', 'story'].map((k) => [k, soubor(k)])) },
+  // web (cover-web.png = obrázek v kartách na webu): bez titulku, mapa přes celou plochu, andílek nad střední Evropou
+  web: { celaPlocha: true },
+  motiv: { typ: 'svg', opacityOg: 0.9, soubory: Object.fromEntries(['homepage', 'web', 'og', 'square', 'instagram', 'story'].map((k) => [k, soubor(k)])) },
 };
