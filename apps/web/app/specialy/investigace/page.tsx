@@ -1,6 +1,6 @@
 // app/special/investigace/page.tsx
 import { getArticles } from '@/components/common/getArticles';
-import { ArticlesSection } from '@/components/common/ArticlesSection';
+import RubrikaArt from '@/components/frontpage/art/RubrikaArt';
 import { Container } from '@mantine/core';
 import SubscribeNewsletter from '@/components/common/SubscribeNewsletter';
 import SupportBanner from '@/components/common/SupportBanner';
@@ -40,11 +40,7 @@ export default async function InvestigacePage() {
       p={0}
       m="0 auto"
     >
-      <ArticlesSection
-        sectionTitle="Investigace"
-        articles={articles}
-        themeColor="#351040"
-      />
+      <RubrikaArt title="M & Š investigace" articles={articles} color="#351040" />
       <SupportBanner />
       <SubscribeNewsletter actionUrl="https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088" />
     </Container>

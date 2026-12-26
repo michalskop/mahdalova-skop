@@ -22,7 +22,7 @@ const cssColor = (spec?: string) => {
   return m ? `var(--mantine-color-${m[1]}-${m[2]})` : spec;
 };
 
-export default function CoverNahled({ src, coverFit, coverBg }: { src?: string; coverFit?: string; coverBg?: string }) {
+export default function CoverNahled({ src, coverFit, coverBg, className = s.img }: { src?: string; coverFit?: string; coverBg?: string; className?: string }) {
   const [auto, setAuto] = useState<'cover' | 'contain'>('cover');
   const ref = useRef<HTMLImageElement>(null);
   const fit = coverFit === 'cover' || coverFit === 'contain' ? coverFit : auto;
@@ -31,7 +31,7 @@ export default function CoverNahled({ src, coverFit, coverBg }: { src?: string; 
     if (el?.naturalWidth) setAuto(fitFor(el.naturalWidth, el.naturalHeight));
   }, [src]);
   return (
-    <span className={s.img} style={fit === 'contain' ? { background: cssColor(coverBg) ?? 'var(--mantine-color-brandNavy-9)' } : undefined}>
+    <span className={className} style={fit === 'contain' ? { background: cssColor(coverBg) ?? 'var(--mantine-color-brandNavy-9)' } : undefined}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img ref={ref} src={src || '/placeholder-image.svg'} alt="" loading="lazy" style={{ objectFit: fit }}
         onLoad={(e) => setAuto(fitFor(e.currentTarget.naturalWidth, e.currentTarget.naturalHeight))} />

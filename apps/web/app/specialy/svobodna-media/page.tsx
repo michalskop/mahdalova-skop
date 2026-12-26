@@ -1,6 +1,6 @@
 // app/specialy/svobodna-media/page.tsx
 import { getArticles } from '@/components/common/getArticles';
-import { ArticlesSection } from '@/components/common/ArticlesSection';
+import RubrikaArt from '@/components/frontpage/art/RubrikaArt';
 import { Container } from '@mantine/core';
 import SubscribeNewsletter from '@/components/common/SubscribeNewsletter';
 import SupportBanner from '@/components/common/SupportBanner';
@@ -33,11 +33,7 @@ export default async function SvobodnaMediaPage() {
 
   return (
     <Container size="lg" bg="background.2" maw="1200px" w="100%" p={0} m="0 auto">
-      <ArticlesSection
-        sectionTitle="Svobodná média"
-        articles={articles}
-        themeColor="#812840"
-      />
+      <RubrikaArt title="Svobodná média" articles={articles} color="#812840" />
       <SupportBanner />
       <SubscribeNewsletter actionUrl="https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088" />
     </Container>

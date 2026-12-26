@@ -1,6 +1,6 @@
 // app/analyzy/page.tsx
 import { getArticles } from '@/components/common/getArticles';
-import { ArticlesSection } from '@/components/common/ArticlesSection';
+import RubrikaArt from '@/components/frontpage/art/RubrikaArt';
 import { Container } from '@mantine/core';
 import SubscribeNewsletter from '@/components/common/SubscribeNewsletter';
 import type { Metadata } from 'next';
@@ -33,11 +33,7 @@ export default async function ArticlesPage() {
       m="0 auto"
     >
       <>
-        <ArticlesSection 
-          sectionTitle="Analýzy"
-          articles={articles}
-          themeColor="brand"
-        />
+        <RubrikaArt title="Analýzy" articles={articles} color="brand.6" />
         
         <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/>
       </>

@@ -1,6 +1,6 @@
 // app/autor/[slug]/page.tsx
 import { getArticles } from '@/components/common/getArticles';
-import { ArticlesSection } from '@/components/common/ArticlesSection';
+import RubrikaArt from '@/components/frontpage/art/RubrikaArt';
 import { Container } from '@mantine/core';
 import SubscribeNewsletter from '@/components/common/SubscribeNewsletter';
 import AuthorProfileCard from '@/components/common/AuthorProfileCard';
@@ -78,7 +78,7 @@ export default async function Page({ params }: PageProps) {
         <AuthorProfileCard name={originalAuthor} />
         {/* Jméno autora už nese person-karta výše; boční nadpis sekce proto
             není jméno (na desktopu by se duplikovalo), ale neutrální „Články". */}
-        <ArticlesSection sectionTitle="Články" articles={articles} themeColor="brandRoyalBlue.3" />
+        <RubrikaArt title="Články" articles={articles} color="brandRoyalBlue.5" heading="h2" />
         <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088' />
       </>
     </Container>

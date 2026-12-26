@@ -1,6 +1,6 @@
 // app/specialy/komunalni-a-senatni-volby-2026/page.tsx – speciál k volbám 2026
 import { getArticles, type Article } from '@/components/common/getArticles';
-import { ArticlesSection } from '@/components/common/ArticlesSection';
+import RubrikaArt from '@/components/frontpage/art/RubrikaArt';
 import { Box, Container, Text, Title } from '@mantine/core';
 import SubscribeNewsletter from '@/components/common/SubscribeNewsletter';
 import SupportBanner from '@/components/common/SupportBanner';
@@ -70,7 +70,7 @@ export default async function Volby2026Page() {
           Volební kalkulačka ↗
         </a>
       </Box>
-      <ArticlesSection sectionTitle="Články a analýzy"articles={articles} themeColor={INK} />
+      <RubrikaArt title="Články a analýzy" articles={articles} color="brand.6" skipTag="volby" heading="h2" />
       <SupportBanner />
       <SubscribeNewsletter actionUrl="https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088" />
     </Container>

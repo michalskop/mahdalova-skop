@@ -1,6 +1,6 @@
 // app/tag/[slug]/page.tsx
 import { getArticles } from '@/components/common/getArticles';
-import { ArticlesSection } from '@/components/common/ArticlesSection';
+import RubrikaArt from '@/components/frontpage/art/RubrikaArt';
 import { Container } from '@mantine/core';
 import SubscribeNewsletter from '@/components/common/SubscribeNewsletter';
 import { normalizeTag } from '@/utils/tagUtils';
@@ -60,13 +60,8 @@ export default async function Page({ params }: PageProps) {
       m="0 auto"
     >
       <>
-        {/* Rubrika Volby má stejný červený pás jako na homepage; ostatní tagy
-            zůstávají v modré. Titulek s velkým počátečním písmenem (Volby). */}
-        <ArticlesSection
-          sectionTitle={originalTag.charAt(0).toUpperCase() + originalTag.slice(1)}
-          articles={articles}
-          themeColor={slug === 'volby' ? 'brand' : 'brandRoyalBlue.3'}
-        />
+        {/* Volby mají stejnou červenou jako na homepage, ostatní štítky modrou. */}
+        <RubrikaArt title={originalTag} articles={articles} color={slug === 'volby' ? 'brand.6' : 'brandRoyalBlue.5'} skipTag={originalTag} />
         <SubscribeNewsletter 
           actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'
         />

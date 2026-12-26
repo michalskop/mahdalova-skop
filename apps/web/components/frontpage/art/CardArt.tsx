@@ -4,6 +4,7 @@ import type { Article } from '@/components/common/getArticles';
 import { fixCzechTypography } from '@/lib/remark-czech-typography';
 import styles from './art.module.css';
 import MetaRadek from './MetaRadek';
+import CoverNahled from '@/components/frontpage/voxpot/CoverNahled';
 
 // NÁHLED facelift podle ČT Art (12/2026): karta bez rámečku a podkladu.
 // Obrázek 5:4 (cover se neořízne), pod ním řádek údajů ve stylu ČT Art:
@@ -32,12 +33,15 @@ function cssColor(spec?: string): string | undefined {
 
 interface Props {
   article: Article;
-  size?: 'big' | 'small';
+  /** 'mid' = výpisy rubrik: jako velká, menší titulek; starší covery mimo 5:4 se ukážou celé. */
+  size?: 'big' | 'mid' | 'small';
   /** Téma, které je už v nadpisu bloku (např. „volby“) – na kartě se přeskočí. */
   skipTag?: string;
+  /** Úroveň nadpisu karty podle osnovy stránky. */
+  titleAs?: 'h2' | 'h3';
 }
 
-export default function CardArt({ article: a, size = 'small', skipTag }: Props) {
+export default function CardArt({ article: a, size = 'small', skipTag, titleAs: Title = 'h3' }: Props) {
   const href = a.href || `/clanek/${a.slug}`;
   const tema = a.tags?.find((t) => !skipTag || !t.toLowerCase().startsWith(skipTag.toLowerCase()));
   const rubrika = rubrikaOf(a);
@@ -46,26 +50,32 @@ export default function CardArt({ article: a, size = 'small', skipTag }: Props) 
   if (rubrika === 'Podcast') a = { ...a, readingTime: undefined };
 
   return (
-    <article className={`${styles.card} ${size === 'big' ? styles.big : styles.small}`}>
+    <article className={`${styles.card} ${styles[size]}`}>
+      {size === 'mid' ? (
+        <Link href={href} className={styles.imgLink} tabIndex={-1} aria-hidden="true">
+          <CoverNahled className={styles.img} src={a.coverImage ?? undefined} coverFit={a.coverFit} coverBg={a.coverBg} />
+        </Link>
+      ) : (
       <Link href={href} className={styles.img} tabIndex={-1} aria-hidden="true"
         style={contain ? { background: cssColor(a.coverBg) ?? '#fff' } : undefined}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={a.coverImage || '/placeholder-image.svg'} alt="" loading="lazy"
           style={{ objectFit: contain ? 'contain' : 'cover' }} />
       </Link>
+      )}
 
       <div className={styles.meta}>
         {tema ? (
           <Link href={`/tag/${normalizeTag(tema)}`} className={styles.chip}>{tema}</Link>
         ) : null}
-        {size === 'big' ? <MetaRadek a={a} /> : null}
+        {size !== 'small' ? <MetaRadek a={a} /> : null}
       </div>
 
-      <h3 className={styles.title}>
+      <Title className={styles.title}>
         <Link href={href}>{fixCzechTypography(a.title)}</Link>
-      </h3>
+      </Title>
 
-      {size === 'big' && a.excerpt ? <p className={styles.excerpt}>{fixCzechTypography(a.excerpt)}</p> : null}
+      {size !== 'small' && a.excerpt ? <p className={styles.excerpt}>{fixCzechTypography(a.excerpt)}</p> : null}
 
       {/* malé karty (čtveřice pod velkými): jen štítek a titulek, bez autora, data a doby čtení (Kateřina 10. 12. 2026) */}
     </article>
