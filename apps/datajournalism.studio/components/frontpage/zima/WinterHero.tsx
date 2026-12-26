@@ -12,7 +12,7 @@ import { useEffect, useRef, useState } from 'react';
 import { NAMES, ORDER, sceneSvg } from './zimniMotivy';
 import s from './WinterHero.module.css';
 
-const D = 20; // jak dlouho zůstane jeden motiv (s)
+const D = 9.4; // délka jednoho motivu (s): 5 s plně vidět + 2 × 2,2 s prolínání
 const F = 2.2; // jak dlouho trvá rozplynutí i vynoření motivu (s)
 const ICE = '#e9ebfa';
 
@@ -44,17 +44,17 @@ function motion(t: number, set: Setter) {
   set('star', null, 0.65 + 0.35 * Math.sin(3 * t));
   /* hýl: větvička se houpe ve větru, dvě vlny přes sebe, ať to nepůsobí jako kyvadlo */
   set('sway', 'rotate(' + (1.3 * Math.sin(2 * Math.PI * u * 2.5) + 0.5 * Math.sin(2 * Math.PI * u * 6.3 + 1)) + ' -8 198)');
-  /* Za soumraku: minutová ručička se v půlce motivu na 10 s rozběhne a tiká jako vteřinová, jednou za sekundu (10 tiků po 6°) */
+  /* Za soumraku: minutová ručička se v půlce motivu na chvíli rozběhne a tiká jako vteřinová (10 tiků po 6°) */
   set('clockMin', 'rotate(' + 6 * Math.floor(10 * clamp((t - 2.5) / 3.5)) + ' 148 119)');
   /* liška: ocas se ve spánku pomalu pohupuje (asi 3 pohyby za motiv) */
   set('tail', 'rotate(' + 2.2 * Math.sin(2 * Math.PI * u * 3) + ' 85 160)');
 }
 
 /* okna městečka: jako ve skutečném městě večer se za celý motiv (20 s) změní jen pár oken
-   (asi 5 %), každé jen jednou a pozvolna – rozsvícení i zhasnutí se prolne během 4 s */
+   (asi 5 %), každé jen jednou a pozvolna – rozsvícení i zhasnutí se prolne během 3 s */
 const GOLD = '#ffcf02';
 const INK = '#161730';
-const FADE = 4; // s
+const FADE = 3; // s
 const hash = (x: number) => {
   const v = Math.sin(x * 12.9898) * 43758.5453;
   return v - Math.floor(v);
@@ -146,13 +146,13 @@ export default function WinterHero() {
         parseFloat(e.style.getPropertyValue('--d')),
         parseFloat(e.style.getPropertyValue('--x')),
       ]);
-      /* vybrat asi 5 % oken; rozsvícené zhasne, tmavé se rozsvítí, každé v jiný okamžik mezi 4. a 15. sekundou */
+      /* vybrat asi 5 % oken; rozsvícené zhasne, tmavé se rozsvítí, každé v jiný okamžik, jakmile je motiv celý vidět */
       twinkle = Array.from(svg.querySelectorAll<SVGElement>('.light'))
         .map((el, i) => ({ el, h: hash(i + 0.5) }))
         .filter(({ h }) => h < 0.05)
         .map(({ el, h }) => {
           const from = el.getAttribute('fill') === GOLD ? GOLD : INK;
-          return { el, from, to: from === GOLD ? INK : GOLD, start: 4 + (h / 0.05) * 11 };
+          return { el, from, to: from === GOLD ? INK : GOLD, start: F + (h / 0.05) * (D - 2 * F - FADE + 2) };
         });
       paint();
     };
