@@ -42,10 +42,12 @@ if(bag[0]===out[out.length-1])bag.push(bag.shift());out.push(...bag)}return out.
 function tree(){let points=[],cols=bulbColors(254);for(let i=0;i<254;i++){let t=i/253,a=t*31,z=Math.sin(a),x=175-(11+91*t)*Math.cos(a),y=45+144*t+z*t*17;points.push([z,dot(x,y,(2.3+1.6*t)*(1+z*.36),cols[i],.71+.29*z,'class="bead" style="--d:'+((1-t)*2.5)+'s;--x:'+(90*Math.sin(a))+'px"')])}
 return snow(49)+points.sort((a,b)=>a[0]-b[0]).map(p=>p[1]).join('')+star(175,27,15,gold)+star(69,105,6,white)+star(269,65,8,ice)}
 function city(){let s=dot(139,100,77,'#ffcf02')+snow(47)+star(263,35,7,white)
-for(let j=0;j<2;j++){let x=-10;while(x<354-j*38){let w=22+Math.floor(rnd()*26),y=98+j*58+rnd()*49,top=y-12-rnd()*22,c=(j?['#2f325c','#4c4f8e','#6267a3']:['#7889be','#c9d0f5','#6267a3'])[Math.floor(rnd()*3)]
-s+='<g transform="translate('+x+' '+y+')">'+path('M0 140V0L'+w/2+' '+(top-y)+'L'+w+' 0V140Z',c)+path('M-3 1L'+w/2+' '+(top-y-4)+'L'+(w+3)+' 1H'+(w-3)+'L'+w/2+' '+(top-y+3)+'L3 1Z',white)
-for(let k=6;k<w-2;k+=9)for(let l=9;l<230-y;l+=12)s+=dot(k,l,2.6,rnd()<.48?gold:ink,1,'class="light" style="--d:'+rnd()*3+'s"')
-s+='</g>';x+=w}}
+/* Za soumraku je vesnice: kostelík je dominanta, kolem pár nízkých venkovských chalup se zasněženou střechou a stromy.
+   Okna mají třídu light, takže se postupně rozsvěcují (WinterHero). Barvy z palety (brandNavy, brandRoyalBlue). */
+s+=pine(104,140,70,violet)+pine(232,152,60,'#2f325c')+pine(-2,150,62,'#2f325c')
+for(const [x,w,top,rh,c] of [[12,42,176,17,'#7889be'],[62,32,186,13,'#6267a3'],[228,40,188,15,'#7889be'],[264,26,196,11,'#6267a3']]){
+s+=path('M'+(x+w*0.68)+' '+(top-rh+5)+'h5v10h-5Z',ink)+path('M'+x+' 230V'+top+'H'+(x+w)+'V230Z',c)+path('M'+(x-4)+' '+(top+1)+'L'+(x+w/2)+' '+(top-rh)+'L'+(x+w+4)+' '+(top+1)+'Z',ink)+path('M'+(x-4)+' '+(top+1)+'L'+(x+w/2)+' '+(top-rh)+'L'+(x+w+4)+' '+(top+1)+'H'+(x+w-2)+'L'+(x+w/2)+' '+(top-rh+5)+'L'+(x+2)+' '+(top+1)+'Z',white)
+for(const fx of w>34?[.25,.5,.75]:[.3,.7])s+=dot(x+w*fx,top+10,3,rnd()<.5?gold:ink,1,'class="light" style="--d:'+rnd()*3+'s"')}
 /* český kostelík: loď se sedlovou střechou a věží s cibulovou bání, lucernou a křížkem; hodiny na věži zůstaly */
 /* kostel stojí na zemi: loď i věž sahají až pod sněhový kopec, takže překryjí domek za sebou a nevisí ve vzduchu */
 return s+path('M160 230V150L188 128L216 150V230Z',ink)+path('M157 151L188 126L219 151H213L188 131L163 151Z',white)+path('M180 175V162Q186 154 192 162V175Z M198 175V162Q204 154 210 162V175Z',gold)+
