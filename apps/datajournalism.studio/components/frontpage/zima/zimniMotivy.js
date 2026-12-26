@@ -126,7 +126,13 @@ group('turn',path('M105 29L145 47Q171 35 201 47L240 29Q235 51 236 77Q244 134 172
 [143,202].map(x=>dot(x,88,33,white)+dot(x,88,24,gold)+group('pupil',dot(x+4,87,14,ink)+dot(x+9,82,4,white))).join('')+
 path('M164 109L173 126L182 109Z',red))+
 many(6,i=>dot(142+i*7+(i>2?25:0),193,4,gold))+
-many(6,i=>dot(270+i*8,193-i*4,5,red))}
+/* místo bobulí smrková větvička se šiškou: na tom sova opravdu sedává. Vše z palety:
+   jehličí brandForestGreen.4 a .6 (#6ec53f, #507e08), větvička zvětšená 1,65×, šiška brandOrange.8 se šupinami brandOrange.7, sníh brandYellow.0 */
+'<g transform="translate(-174 -126) scale(1.65)">'+path('M262 194L322 158L323 161L264 197Z',blue)+
+many(11,i=>{const x=268+i*5,y=191-i*3;return path('M'+x+' '+y+'L'+(x-1)+' '+(y-10)+'L'+(x+2)+' '+(y-1)+'Z',i%2?'#6ec53f':'#507e08')+path('M'+x+' '+y+'L'+(x+9)+' '+(y+5)+'L'+(x+2)+' '+(y+1)+'Z',i%2?'#507e08':'#6ec53f')})+
+path('M283 177Q294 170 306 166Q300 172 285 179Z',white)+
+path('M299 176L300 181',blue)+'<ellipse cx="300" cy="190" rx="6" ry="10" fill="#994800"/>'+
+many(4,i=>path('M294.5 '+(184+i*4)+'Q300 '+(188+i*4)+' 305.5 '+(184+i*4)+'L305 '+(186+i*4)+'Q300 '+(190+i*4)+' 295 '+(186+i*4)+'Z','#cc5f00'))+'</g>'}
 
 const pics = [bird(), tree(), city(), fox(), cable(), tram(), owl()]
 /* pořadí ve smyčce: Strom ze světel, Liška, Lanovka, Hýl, Tramvaj, Sova, Za soumraku (index do pics) */
