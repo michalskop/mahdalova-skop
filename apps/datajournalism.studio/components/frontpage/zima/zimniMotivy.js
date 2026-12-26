@@ -32,10 +32,10 @@ many(14,i=>dot(168+i%5*7,115+Math.floor(i/5)*7-i%5*2,1.5,'#ffa99c'))+'</g>'+star
 /* barevný světelný řetěz jako na opravdovém stromečku, devět barev z palety:
    teplá tmavší žlutá brandYellow.7, oranžová brandOrange.4, červená brand.5, světle zelená brandForestGreen.3,
    tmavě zelená brandForestGreen.5, tyrkysová brandTeal.3, tmavě tyrkysová brandTeal.5,
-   modrá brandRoyalBlue.3, tmavší modrá brandRoyalBlue.5.
+   zlatá brandYellow.8 (místo světle fialkové modré), tmavší modrá brandRoyalBlue.5.
    Rozložení: po devíti žárovičkách vždy každá barva jednou v náhodném pořadí (pevné semínko, ať je strom
    pokaždé stejný), takže jsou barvy promíchané, ale zastoupené stejnou měrou; dvě stejné nikdy vedle sebe. */
-const BULBS=["#efb704","#ff934d","#f01745","#8dd265","#639e0a","#5fcce6","#1a9fbd","#899aeb","#5e66d5"]
+const BULBS=["#efb704","#ff934d","#f01745","#8dd265","#639e0a","#5fcce6","#1a9fbd","#bd9103","#5e66d5"]
 function bulbColors(n){let sd=2026;const r=()=>(sd=sd*16807%2147483647)/2147483647,out=[];
 while(out.length<n){const bag=BULBS.slice();for(let i=bag.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}
 if(bag[0]===out[out.length-1])bag.push(bag.shift());out.push(...bag)}return out.slice(0,n)}
