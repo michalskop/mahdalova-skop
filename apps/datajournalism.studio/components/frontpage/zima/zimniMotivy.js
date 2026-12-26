@@ -78,7 +78,7 @@ many(9,i=>dot(105+i%3*9,108+8*Math.floor(i/3)-i%3*4,2.1,'#ffc89f')))+
 group('tail',path('M75 112Q68 174 172 154Q242 141 279 176Q268 212 144 207Q13 204 75 112','#f01745')+
 path('M207 152L227 164L209 170L232 178L213 187L224 199Q261 197 279 176Q255 153 207 152',white))+
 many(7,i=>dot(58+i*15,202+5*Math.sin(i),2.3,blue))}
-function cable(){return dot(124,88,58,'#ff934d')+snow(53)+star(229,52,7,white)+
+function cable(){return dot(124,88,58,'#ff934d')+snow(53)+
 path('M0 143L65 79L112 129L172 69L324 219H0Z',violet)+
 path('M0 154L65 79L102 119L68 106L52 126L54 109ZM97 144L172 69L223 119L186 105L192 121L166 96Z',ice)+
 path('M0 206L77 121L120 170L155 132L329 230H0Z',blue)+
@@ -88,7 +88,9 @@ group('cab',path('M144 75L145 87L165 103V111H171V100L150 84V73Z',white)+path('M1
 '<rect x="134" y="106" width="68" height="55" rx="14" fill="'+red+'"/>'+
 path('M139 135V122Q139 113 148 113H165V135ZM171 113H189Q197 113 197 122V135H171Z',ink)+
 path('M143 132L156 116H161L148 132ZM175 132L188 116H193L180 132Z',blue)+
-dot(168,147,5,gold)+path('M136 110Q137 101 153 102H191Q198 102 201 110Z',white))}
+dot(168,147,5,gold)+path('M136 110Q137 101 153 102H191Q198 102 201 110Z',white))+
+/* hvězda je pod lanem a kreslí se až nakonec, takže ji lano nepřetíná a kabinka jede za ní */
+star(229,80,7,white)}
 /* tramvaj: most, ulice i trolej teď vedou až k okraji obrázku a vpravo se měkce ztrácejí ve tmě, místo aby byly useknuté */
 function tram(){return '<g>'+snow(58)+dot(92,70,43,gold)+star(291,40,8,ice)+
 path('M0 144V79L29 98L60 79L89 103V100H158V124L195 88L239 126L269 99L311 144Z',violet)+
