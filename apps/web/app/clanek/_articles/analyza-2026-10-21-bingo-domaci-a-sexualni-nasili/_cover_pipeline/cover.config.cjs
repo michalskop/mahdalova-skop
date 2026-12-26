@@ -1,3 +1,5 @@
+// POZOR (26. 12. 2026): na webu je cover STOP-C2 (ručně dodaná sada s rukou dlan-AI.png, motiv zvětšený o 10 %), ne výstup
+// tohoto generátoru. Soubory *-v2 leží na media.datatimes.org; tenhle pipeline vyrábí původní cover z 25. 10.
 // Cover článku (motiv schválila Kateřina 25. 10. 2026): node motiv.cjs && node ../../../../../../tools/cover-generator.cjs cover.config.cjs
 // Zdroj fotky: Desktop/Mahdalova & Skop/Ilustrační obrázky/stop-sexualni-nasili.webp (licenci ověřit před publikací)
 const path = require('path');
