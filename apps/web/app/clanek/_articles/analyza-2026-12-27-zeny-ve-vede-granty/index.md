@@ -52,9 +52,15 @@ Když se přihlásí málo žen, málo jich také uspěje. Tento postoj ale nezo
 
 Ztráty přitom nevznikají až u profesur. Podle monitorovací zprávy ubývá žen na každém přechodu: mezi magisterským a doktorským studiem, mezi doktorátem a prací ve výzkumu i mezi docenty a profesory. Autorky výslovně odmítají vysvětlení, že se nerovnost časem srovná sama.
 
-<VegaChart dataFile="data/mapa-vyzkumnice.json" />
+Celkové číslo ale míchá dva odlišné světy. Na vysokých školách tvoří ženy v průměru unie 44,9 procenta výzkumníků, ve firemním výzkumu jen 23,1 procenta. Kde velkou část výzkumníků zaměstnávají firmy, vychází celkový podíl žen nízko. V Nizozemsku pracují ve firmách skoro tři čtvrtiny výzkumníků, ve Švédsku a Francii zhruba dvě třetiny. V Chorvatsku je to pětina, v Srbsku sedmina. Vědu tam dělají hlavně univerzity a státní ústavy, kde je žen kolem poloviny ([Eurostat, rd_p_femres a rd_p_persocc](https://ec.europa.eu/eurostat/databrowser/view/rd_p_persocc/default/table?lang=en); výpočet DataTimes).
 
-*Ženy mezi výzkumníky a výzkumnicemi, % z počtu osob ve všech sektorech, poslední dostupný rok (2023–2025). Zdroj: [Eurostat, rd_p_femres](https://ec.europa.eu/eurostat/databrowser/view/rd_p_femres/default/table?lang=en).*
+Česko se tím vysvětlit nedá. Je poslední v unii na vysokých školách (35,9 procenta) i ve firmách (16,1 procenta).
+
+<VegaChart dataFile="data/mapa-vyzkumnice-vs.json" />
+
+<VegaChart dataFile="data/mapa-vyzkumnice-firmy.json" />
+
+*Ženy mezi výzkumníky a výzkumnicemi na vysokých školách a ve firmách, % z počtu osob, poslední dostupný rok (2021–2025). Kypr leží mimo výřez mapy, šedé země nemají data. Zdroj: [Eurostat, rd_p_femres](https://ec.europa.eu/eurostat/databrowser/view/rd_p_femres/default/table?lang=en).*
 
 ## Po narození dítěte odchází z vědy každá třetí matka
 
@@ -89,7 +95,7 @@ EXPRO hodnotí obojí, projekt i dosavadní výsledky řešitele za posledních 
 ```infobox
 **Jak to počítáme**
 
-Řešitele podpořených projektů EXPRO jsme převzali ze seznamu na webu GA ČR a z oznámení výsledků soutěží 2023, 2025 a 2027. Pohlaví jsme určili podle křestního jména a u nejasných případů podle profilu na webu instituce. Seznam pro rok 2021 má 15 jmen, výroční zpráva GA ČR uvádí 16 podpořených projektů, z toho dva s řešitelkou. Rok u soutěže je rok zahájení projektů, monitorovací zpráva SOÚ AV ČR stejnou soutěž označuje rokem hodnocení (2024). Podíl žen mezi navrhovateli pochází z výročních zpráv GA ČR, pro EXPRO 2025 z monitorovací zprávy SOÚ AV ČR. Pravděpodobnost, že soutěž skončí bez ženy, jsme spočítali pro situaci, kdy ženy podají stejný podíl návrhů jako v roce 2025 (12,6 procenta) a mají stejnou šanci jako muži. Podíl žen mezi výzkumníky a podíl malých dětí ve formální péči jsou z Eurostatu (rd_p_femres a ilc_caindformal, staženo 25. 12. 2026). Celý výpočet je ve skriptu u článku.
+Řešitele podpořených projektů EXPRO jsme převzali ze seznamu na webu GA ČR a z oznámení výsledků soutěží 2023, 2025 a 2027. Pohlaví jsme určili podle křestního jména a u nejasných případů podle profilu na webu instituce. Seznam pro rok 2021 má 15 jmen, výroční zpráva GA ČR uvádí 16 podpořených projektů, z toho dva s řešitelkou. Rok u soutěže je rok zahájení projektů, monitorovací zpráva SOÚ AV ČR stejnou soutěž označuje rokem hodnocení (2024). Podíl žen mezi navrhovateli pochází z výročních zpráv GA ČR, pro EXPRO 2025 z monitorovací zprávy SOÚ AV ČR. Pravděpodobnost, že soutěž skončí bez ženy, jsme spočítali pro situaci, kdy ženy podají stejný podíl návrhů jako v roce 2025 (12,6 procenta) a mají stejnou šanci jako muži. Podíl žen mezi výzkumníky a podíl malých dětí ve formální péči jsou z Eurostatu (rd_p_femres a ilc_caindformal, staženo 25. 12. 2026). Podíl výzkumníků zaměstnaných ve firmách jsme spočítali z tabulky rd_p_persocc (skript sektory.py u článku). Celý výpočet je ve skriptu u článku.
 ```
 
 Kolik žen se do letošní soutěže EXPRO přihlásilo a jak dopadly v prvním kole hodnocení, zatím víme jen pro starší ročníky. Bez těchto čísel nelze rozhodnout, zda letošní výsledek vznikl hlavně u přihlášek, jako v roce 2021, nebo i při hodnocení, jak naznačuje JUNIOR STAR. Jisté je, že soutěž pro zkušené vědce si vybírá z lidí, kteří ve vědě vydrželi dlouhá léta, a v Česku mezi nimi chybí hodně žen, které cestou odešly k malým dětem.

@@ -73,7 +73,7 @@ function grafZeme(radky, max, top) {
 }
 const vyzkumnice = () => {
   const EU = ['Belgie','Bulharsko','Česko','Dánsko','Německo','Estonsko','Irsko','Řecko','Španělsko','Francie','Chorvatsko','Itálie','Kypr','Lotyšsko','Litva','Lucembursko','Maďarsko','Malta','Nizozemsko','Rakousko','Polsko','Portugalsko','Rumunsko','Slovinsko','Slovensko','Finsko','Švédsko'];
-  const v = data('mapa-vyzkumnice.json').filter((r) => r.v != null && EU.includes(r.zeme)).sort((a, b) => a.v - b.v);
+  const v = data('vyzkumnice-celkem.json').filter((r) => r.v != null && EU.includes(r.zeme)).sort((a, b) => a.v - b.v);
   return grafZeme(v, 55, 500);
 };
 const jesle = () => grafZeme(data('jesle-do-3-let.json'), 70, 500);

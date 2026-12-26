@@ -246,40 +246,63 @@ for name, dct in (('Ženy mezi výzkumníky (HC, všechny sektory)', fem), ('Dě
     log(f'   nevážený průměr: postkomunistické EU {cz(sum(pc)/len(pc))} (n={len(pc)}), ostatní EU {cz(sum(ot)/len(ot))} (n={len(ot)})')
     log(f'   Česko: {cz(dct["CZ"][0])} ({dct["CZ"][1]}), pořadí {[g for g, _, _ in eu].index("CZ")+1}. nejnižší z {len(eu)}')
 
-map_vals = []
-for g, (num, nm, pc) in COUNTRIES.items():
-    if g in fem:
-        v, t = fem[g]
-        map_vals.append({'id': num, 'zeme': nm, 'v': round(v, 1), 't': f'{cz(v)} %', 'rok': str(t)})
-EU_FEM = round(fem['EU27_2020'][0], 1)
-log(f'Mapa: střed škály = průměr EU {cz(EU_FEM)} %')
-europe_box = {'type': 'Feature', 'geometry': {'type': 'Polygon', 'coordinates': [[[-10, 35], [-10, 70], [33, 70], [33, 35], [-10, 35]]]}}
+# --- Mapy: podíl žen mezi výzkumníky zvlášť na vysokých školách (HES) a ve firmách (BES) ---
+# Celkový podíl (fem, TOTAL) míchá oba světy: kde velkou část výzkumníků zaměstnávají firmy, vychází nízko
+# (rozklad a korelace ve skriptu sektory.py). Obě mapy mají stejnou barevnou škálu, aby šly porovnat.
+dims, res = eurostat('rd_p_femres', '&unit=PC_HC')
+fem_s = {sct: latest(dims, res, {'sectperf': sct, 'unit': 'PC_HC'}) for sct in ('HES', 'BES')}
+for sct, jm in (('HES', 'vysoké školy'), ('BES', 'firmy')):
+    eu = sorted(((g, v) for g, (v, t) in fem_s[sct].items() if g in EU27), key=lambda x: x[1])
+    log(f'Mapa {jm}: EU27 {cz(fem_s[sct]["EU27_2020"][0])} ({fem_s[sct]["EU27_2020"][1]}), Česko {cz(fem_s[sct]["CZ"][0])} ({fem_s[sct]["CZ"][1]}), '
+        f'pořadí Česka {[g for g, _ in eu].index("CZ") + 1}. nejnižší z {len(eu)}; nejvýš {COUNTRIES[eu[-1][0]][1]} {cz(eu[-1][1])}')
+celkem_vals = [{'zeme': COUNTRIES[g][1], 'v': round(v, 1), 'rok': str(t)} for g, (v, t) in fem.items() if g in EU27]
+(DATA / 'vyzkumnice-celkem.json').write_text(json.dumps({'data': {'values': celkem_vals}}, ensure_ascii=False, indent=1), encoding='utf-8')
+
+# výřez: EU bez Kypru (leží mimo, uvedeno v popisku), Ukrajina a Turecko jen naznačené na okraji
+europe_box = {'type': 'Feature', 'geometry': {'type': 'Polygon', 'coordinates': [[[-9, 36], [-9, 70], [30, 70], [30, 36], [-9, 36]]]}}
 TOPO = {'url': '/specialy/dpbp/data/world-countries-110m.json', 'format': {'type': 'topojson', 'feature': 'countries'}}
-mapa = {
-    '$schema': 'https://vega.github.io/schema/vega-lite/v5.json',
-    'title': {'text': f'Česko má v EU nejmenší podíl žen mezi výzkumníky. Pobaltí a\u00a0Balkán mají žen nejvíc',
-              'subtitle': 'Ženy mezi výzkumníky a výzkumnicemi (%, počet osob, všechny sektory, poslední dostupný rok). Střed škály je průměr EU, Česko bíle ohraničené. Najeďte myší na zemi'},
-    'width': 'container', 'height': 440,
-    'projection': {'type': 'azimuthalEqualArea', 'rotate': [-12, -52], 'fit': europe_box},
-    'layer': [
-        {'data': TOPO, 'mark': {'type': 'geoshape', 'stroke': '#f8f6f0', 'strokeWidth': 0.5, 'clip': True},
-         'encoding': {'color': {'value': LIGHT}}},
-        {'data': TOPO,
-         'transform': [{'lookup': 'id', 'from': {'data': {'values': map_vals}, 'key': 'id', 'fields': ['zeme', 'v', 't', 'rok']}},
-                       {'filter': 'isValid(datum.v)'}],
-         'mark': {'type': 'geoshape', 'stroke': '#f8f6f0', 'strokeWidth': 0.6, 'clip': True},
-         'encoding': {
-             'color': {'field': 'v', 'type': 'quantitative', 'title': None,
-                       'scale': {'domain': [25, 30, EU_FEM, 44, 55], 'range': ['#522a7a', '#9f319e', '#de1743', '#f76800', '#ffcf02'], 'clamp': True},
-                       'legend': {'orient': 'bottom', 'direction': 'horizontal', 'gradientLength': 220, 'title': None,
-                                  'values': [25, EU_FEM, 55], 'labelExpr': f"datum.value == {EU_FEM} ? 'EU {cz(EU_FEM)} %' : datum.value + ' %'"}},
-             'tooltip': [{'field': 'zeme', 'title': 'Země'}, {'field': 't', 'title': 'Ženy mezi výzkumníky'}, {'field': 'rok', 'title': 'Rok'}]}},
-        {'data': TOPO, 'transform': [{'filter': "datum.id == '203'"}],
-         'mark': {'type': 'geoshape', 'fill': None, 'stroke': '#f8f6f0', 'strokeWidth': 2.6, 'clip': True}},
-    ],
-    'config': {'view': {'stroke': None}},
-}
-(DATA / 'mapa-vyzkumnice.json').write_text(json.dumps(mapa, ensure_ascii=False, indent=1), encoding='utf-8')
+SKALA = {'domain': [15, 25, 35, 45, 55], 'range': ['#522a7a', '#9f319e', '#de1743', '#f76800', '#ffcf02'], 'clamp': True}
+
+
+def mapa_sektor(sct, titulek, podtitulek, soubor):
+    vals = []
+    for g, (num, nm, pc) in COUNTRIES.items():
+        if g in fem_s[sct]:
+            v, t = fem_s[sct][g]
+            vals.append({'id': num, 'zeme': nm, 'v': round(v, 1), 't': f'{cz(v)} %', 'rok': str(t)})
+    spec = {
+        '$schema': 'https://vega.github.io/schema/vega-lite/v5.json',
+        'title': {'text': titulek, 'subtitle': podtitulek},
+        'width': 'container', 'height': 520,
+        'projection': {'type': 'azimuthalEqualArea', 'rotate': [-11, -53], 'fit': europe_box},
+        'layer': [
+            {'data': TOPO, 'mark': {'type': 'geoshape', 'stroke': '#f8f6f0', 'strokeWidth': 0.5, 'clip': True},
+             'encoding': {'color': {'value': LIGHT}}},
+            {'data': TOPO,
+             'transform': [{'lookup': 'id', 'from': {'data': {'values': vals}, 'key': 'id', 'fields': ['zeme', 'v', 't', 'rok']}},
+                           {'filter': 'isValid(datum.v)'}],
+             'mark': {'type': 'geoshape', 'stroke': '#f8f6f0', 'strokeWidth': 0.6, 'clip': True},
+             'encoding': {
+                 'color': {'field': 'v', 'type': 'quantitative', 'title': None, 'scale': SKALA,
+                           'legend': {'orient': 'bottom', 'direction': 'horizontal', 'gradientLength': 240, 'title': None,
+                                      'values': [15, 35, 55], 'labelExpr': "datum.value + ' %'"}},
+                 'tooltip': [{'field': 'zeme', 'title': 'Země'}, {'field': 't', 'title': 'Ženy mezi výzkumníky'}, {'field': 'rok', 'title': 'Rok'}]}},
+            {'data': TOPO, 'transform': [{'filter': "datum.id == '203'"}],
+             'mark': {'type': 'geoshape', 'fill': None, 'stroke': '#f8f6f0', 'strokeWidth': 2.6, 'clip': True}},
+        ],
+        'config': {'view': {'stroke': None}},
+    }
+    (DATA / soubor).write_text(json.dumps(spec, ensure_ascii=False, indent=1), encoding='utf-8')
+
+
+cz_h, eu_h = fem_s['HES']['CZ'][0], fem_s['HES']['EU27_2020'][0]
+cz_b, eu_b = fem_s['BES']['CZ'][0], fem_s['BES']['EU27_2020'][0]
+mapa_sektor('HES', 'Na vysokých školách je výzkumnic v\u00a0Evropě skoro polovina. Česko je poslední',
+            f'Ženy mezi výzkumníky na vysokých školách (%, počet osob, poslední dostupný rok). Průměr EU {cz(eu_h)} %, Česko {cz(cz_h)} %, bíle ohraničené',
+            'mapa-vyzkumnice-vs.json')
+mapa_sektor('BES', 'Ve firemním výzkumu tvoří ženy menšinu všude. V\u00a0Česku jen šestinu',
+            f'Ženy mezi výzkumníky ve firmách (%, počet osob, poslední dostupný rok). Průměr EU {cz(eu_b)} %, Česko {cz(cz_b)} %, bíle ohraničené',
+            'mapa-vyzkumnice-firmy.json')
 
 care_vals = []
 for g in EU27:

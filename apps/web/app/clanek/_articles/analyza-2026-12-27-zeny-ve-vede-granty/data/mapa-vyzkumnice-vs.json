@@ -1,16 +1,16 @@
 {
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
  "title": {
-  "text": "Česko má v EU nejmenší podíl žen mezi výzkumníky. Pobaltí a Balkán mají žen nejvíc",
-  "subtitle": "Ženy mezi výzkumníky a výzkumnicemi (%, počet osob, všechny sektory, poslední dostupný rok). Střed škály je průměr EU, Česko bíle ohraničené. Najeďte myší na zemi"
+  "text": "Na vysokých školách je výzkumnic v Evropě skoro polovina. Česko je poslední",
+  "subtitle": "Ženy mezi výzkumníky na vysokých školách (%, počet osob, poslední dostupný rok). Průměr EU 44,9 %, Česko 35,9 %, bíle ohraničené"
  },
  "width": "container",
- "height": 440,
+ "height": 520,
  "projection": {
   "type": "azimuthalEqualArea",
   "rotate": [
-   -12,
-   -52
+   -11,
+   -53
   ],
   "fit": {
    "type": "Feature",
@@ -19,24 +19,24 @@
     "coordinates": [
      [
       [
-       -10,
-       35
+       -9,
+       36
       ],
       [
-       -10,
+       -9,
        70
       ],
       [
-       33,
+       30,
        70
       ],
       [
-       33,
-       35
+       30,
+       36
       ],
       [
-       -10,
-       35
+       -9,
+       36
       ]
      ]
     ]
@@ -81,253 +81,253 @@
         {
          "id": "040",
          "zeme": "Rakousko",
-         "v": 32.0,
-         "t": "32,0 %",
+         "v": 44.0,
+         "t": "44,0 %",
          "rok": "2023"
         },
         {
          "id": "056",
          "zeme": "Belgie",
-         "v": 34.7,
-         "t": "34,7 %",
+         "v": 44.5,
+         "t": "44,5 %",
          "rok": "2023"
         },
         {
          "id": "100",
          "zeme": "Bulharsko",
-         "v": 47.8,
-         "t": "47,8 %",
+         "v": 55.8,
+         "t": "55,8 %",
          "rok": "2024"
         },
         {
          "id": "191",
          "zeme": "Chorvatsko",
-         "v": 49.0,
-         "t": "49,0 %",
+         "v": 51.4,
+         "t": "51,4 %",
          "rok": "2024"
         },
         {
          "id": "196",
          "zeme": "Kypr",
-         "v": 38.5,
-         "t": "38,5 %",
+         "v": 39.2,
+         "t": "39,2 %",
          "rok": "2024"
         },
         {
          "id": "203",
          "zeme": "Česko",
-         "v": 28.2,
-         "t": "28,2 %",
+         "v": 35.9,
+         "t": "35,9 %",
          "rok": "2025"
         },
         {
          "id": "208",
          "zeme": "Dánsko",
-         "v": 38.0,
-         "t": "38,0 %",
+         "v": 47.2,
+         "t": "47,2 %",
          "rok": "2023"
         },
         {
          "id": "233",
          "zeme": "Estonsko",
-         "v": 41.1,
-         "t": "41,1 %",
+         "v": 50.9,
+         "t": "50,9 %",
          "rok": "2024"
         },
         {
          "id": "246",
          "zeme": "Finsko",
-         "v": 34.2,
-         "t": "34,2 %",
+         "v": 51.1,
+         "t": "51,1 %",
          "rok": "2024"
         },
         {
          "id": "250",
          "zeme": "Francie",
-         "v": 30.8,
-         "t": "30,8 %",
+         "v": 42.6,
+         "t": "42,6 %",
          "rok": "2024"
         },
         {
          "id": "276",
          "zeme": "Německo",
-         "v": 29.6,
-         "t": "29,6 %",
+         "v": 42.7,
+         "t": "42,7 %",
          "rok": "2023"
         },
         {
          "id": "300",
          "zeme": "Řecko",
-         "v": 39.4,
-         "t": "39,4 %",
+         "v": 42.0,
+         "t": "42,0 %",
          "rok": "2024"
         },
         {
          "id": "348",
          "zeme": "Maďarsko",
-         "v": 30.6,
-         "t": "30,6 %",
+         "v": 42.1,
+         "t": "42,1 %",
          "rok": "2024"
         },
         {
          "id": "372",
          "zeme": "Irsko",
-         "v": 40.3,
-         "t": "40,3 %",
+         "v": 50.5,
+         "t": "50,5 %",
          "rok": "2023"
         },
         {
          "id": "380",
          "zeme": "Itálie",
-         "v": 39.5,
-         "t": "39,5 %",
+         "v": 43.8,
+         "t": "43,8 %",
          "rok": "2024"
         },
         {
          "id": "428",
          "zeme": "Lotyšsko",
-         "v": 49.3,
-         "t": "49,3 %",
+         "v": 53.6,
+         "t": "53,6 %",
          "rok": "2024"
         },
         {
          "id": "440",
          "zeme": "Litva",
-         "v": 49.0,
-         "t": "49,0 %",
+         "v": 56.8,
+         "t": "56,8 %",
          "rok": "2024"
         },
         {
          "id": "442",
          "zeme": "Lucembursko",
-         "v": 32.1,
-         "t": "32,1 %",
+         "v": 38.6,
+         "t": "38,6 %",
          "rok": "2023"
         },
         {
          "id": "470",
          "zeme": "Malta",
-         "v": 33.6,
-         "t": "33,6 %",
+         "v": 41.3,
+         "t": "41,3 %",
          "rok": "2024"
         },
         {
          "id": "528",
          "zeme": "Nizozemsko",
-         "v": 30.4,
-         "t": "30,4 %",
+         "v": 45.8,
+         "t": "45,8 %",
          "rok": "2024"
         },
         {
          "id": "616",
          "zeme": "Polsko",
-         "v": 36.6,
-         "t": "36,6 %",
+         "v": 47.6,
+         "t": "47,6 %",
          "rok": "2024"
         },
         {
          "id": "620",
          "zeme": "Portugalsko",
-         "v": 43.3,
-         "t": "43,3 %",
+         "v": 50.9,
+         "t": "50,9 %",
          "rok": "2024"
         },
         {
          "id": "642",
          "zeme": "Rumunsko",
-         "v": 45.9,
-         "t": "45,9 %",
+         "v": 52.8,
+         "t": "52,8 %",
          "rok": "2024"
         },
         {
          "id": "703",
          "zeme": "Slovensko",
-         "v": 39.8,
-         "t": "39,8 %",
+         "v": 48.3,
+         "t": "48,3 %",
          "rok": "2024"
         },
         {
          "id": "705",
          "zeme": "Slovinsko",
-         "v": 36.8,
-         "t": "36,8 %",
+         "v": 47.0,
+         "t": "47,0 %",
          "rok": "2024"
         },
         {
          "id": "724",
          "zeme": "Španělsko",
-         "v": 41.6,
-         "t": "41,6 %",
+         "v": 45.2,
+         "t": "45,2 %",
          "rok": "2024"
         },
         {
          "id": "752",
          "zeme": "Švédsko",
-         "v": 33.6,
-         "t": "33,6 %",
+         "v": 46.8,
+         "t": "46,8 %",
          "rok": "2023"
         },
         {
          "id": "578",
          "zeme": "Norsko",
-         "v": 39.9,
-         "t": "39,9 %",
+         "v": 52.8,
+         "t": "52,8 %",
          "rok": "2024"
         },
         {
          "id": "352",
          "zeme": "Island",
-         "v": 49.1,
-         "t": "49,1 %",
+         "v": 50.9,
+         "t": "50,9 %",
          "rok": "2023"
         },
         {
          "id": "756",
          "zeme": "Švýcarsko",
-         "v": 36.8,
-         "t": "36,8 %",
-         "rok": "2023"
+         "v": 43.0,
+         "t": "43,0 %",
+         "rok": "2024"
         },
         {
          "id": "826",
          "zeme": "Spojené království",
-         "v": 38.6,
-         "t": "38,6 %",
+         "v": 46.4,
+         "t": "46,4 %",
          "rok": "2018"
         },
         {
          "id": "688",
          "zeme": "Srbsko",
-         "v": 52.7,
-         "t": "52,7 %",
+         "v": 54.5,
+         "t": "54,5 %",
          "rok": "2024"
         },
         {
          "id": "499",
          "zeme": "Černá Hora",
-         "v": 48.0,
-         "t": "48,0 %",
+         "v": 47.0,
+         "t": "47,0 %",
          "rok": "2024"
         },
         {
          "id": "807",
          "zeme": "Severní Makedonie",
-         "v": 54.4,
-         "t": "54,4 %",
+         "v": 53.0,
+         "t": "53,0 %",
          "rok": "2022"
         },
         {
          "id": "070",
          "zeme": "Bosna a Hercegovina",
-         "v": 49.2,
-         "t": "49,2 %",
+         "v": 48.2,
+         "t": "48,2 %",
          "rok": "2021"
         },
         {
          "id": "792",
          "zeme": "Turecko",
-         "v": 37.3,
-         "t": "37,3 %",
+         "v": 47.1,
+         "t": "47,1 %",
          "rok": "2024"
         }
        ]
@@ -358,10 +358,10 @@
      "title": null,
      "scale": {
       "domain": [
+       15,
        25,
-       30,
-       34.3,
-       44,
+       35,
+       45,
        55
       ],
       "range": [
@@ -376,14 +376,14 @@
      "legend": {
       "orient": "bottom",
       "direction": "horizontal",
-      "gradientLength": 220,
+      "gradientLength": 240,
       "title": null,
       "values": [
-       25,
-       34.3,
+       15,
+       35,
        55
       ],
-      "labelExpr": "datum.value == 34.3 ? 'EU 34,3 %' : datum.value + ' %'"
+      "labelExpr": "datum.value + ' %'"
      }
     },
     "tooltip": [
