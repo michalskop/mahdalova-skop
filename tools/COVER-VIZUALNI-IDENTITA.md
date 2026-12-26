@@ -372,8 +372,10 @@ schválení WebP na CDN, covery generátorem, nové verze do frontmatteru; (7) b
   přiblížení posunou nahoru (`--posun`), štítek se nikdy nepřeklápí nad hlavu. Tempo: přiblížení 0,7 s se zdržením 0,08 s.
 - **Popisek osobnosti** = pole `popisek` v `profily.ts`: národnost + nejvyšší funkce („český premiér“, „britská královna“),
   u kontroverzních přesně, co je definuje („americký finančník odsouzený za sexuální delikty“, „bývalý britský princ“).
-- **Strana textu na stěně:** když se portrét na stěně dívá od textu, patří slug do `OBRACENE` v `app/specialy/profily/page.tsx`
-  (otáčí jen stěnu, coveru a kresby se nedotýká). Kresby nikdy nezrcadlit.
+- **Strana textu na stěně i v hlavičce článku:** když se portrét dívá od textu, patří slug do `OBRACENE` v `kresby.ts` a jeho posun
+  do `OBRACENE_POSUN` (vnější okraj kresby těsně k okraji hlavičky, titulek nesmí ležet v tečkách). Výpis i hlavička berou stranu
+  z téhož `f22Kresba().strana`; coveru a kresby se to nedotýká. Kresby nikdy nezrcadlit. *Poučení 26. 12. 2026: strana se opravila
+  jen na výpisu a 22 hlaviček zůstalo obráceně. Směr kontrolovat vždy na obou místech.*
 - **Prolínání dlaždic na mobilu** jen v horním pásu se sítotiskem, nikdy přes tělo portrétu (vypadalo nepřirozeně).
 - **Rukopisná šipka** musí na každé šířce mířit na hlavy: na úzkém displeji (≤640 px) je obláček pod textem, šipka se stáčí dolů.
 

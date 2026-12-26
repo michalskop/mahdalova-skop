@@ -210,9 +210,16 @@ const KRESBY_F22_POSUN: Record<string, number> = { 'andrej-kiska': 1.9, 'barack-
 // <slug>-f32-2100-logo-v2.webp, vyrábí Profily/f22/skripty/logo-hlavicky.py. Změněný portrét = nový soubor (CDN je neměnné), přípona sem, např. 'petr-pavel': '-b'.
 const KRESBY_F22_VERZE: Record<string, string> = {};
 
+// Portréty, které se dívají na opačnou stranu, než kam je dala kompozice coveru (Kateřina 23.–26. 12. 2026).
+// Platí pro výpis ve speciálu Profily i pro hlavičku článku; covery ani kresby se tím nemění.
+const OBRACENE = new Set(['beyonce', 'princezna-diana', 'angela-merkel', 'petr-fiala', 'bohuslav-sobotka', 'iveta-radicova', 'vladimir-spidla', 'virginia-woolf', 'chloe-zhao', 'michal-kovac', 'stanislav-gross', 'andrej-babis', 'luiz-inacio-lula-da-silva', 'eduard-heger', 'jiri-paroubek', 'robert-fico', 'mirek-topolanek', 'dolly-parton', 'frida-kahlo', 'karel-iii', 'jozef-moravcik', 'barack-obama']);
+
+// Posun obrácených portrétů: vnější okraj kresby a teček sahá těsně k okraji hlavičky, aby titulek neležel v tečkách (změřeno z obrázků 26. 12. 2026).
+const OBRACENE_POSUN: Record<string, number> = { 'dolly-parton': -0.5, 'andrej-babis': -7.3, 'angela-merkel': -2.2, 'barack-obama': 17.5, 'beyonce': 22.3, 'bohuslav-sobotka': 3.7, 'chloe-zhao': -0.9, 'eduard-heger': -2.4, 'frida-kahlo': -2.2, 'iveta-radicova': 3.8, 'jiri-paroubek': 1.4, 'jozef-moravcik': 13.3, 'karel-iii': -2.4, 'luiz-inacio-lula-da-silva': -2.4, 'michal-kovac': -0.7, 'mirek-topolanek': 21.0, 'petr-fiala': 22.4, 'princezna-diana': -0.9, 'robert-fico': 3.0, 'stanislav-gross': 19.9, 'virginia-woolf': -1.1, 'vladimir-spidla': 15.9 };
+
 /** Obrázek F2.2 ke kresbě profilu (jméno bez -vN), nebo undefined. slug = jméno souboru na CDN. */
 const KRESBY_F22_F5 = true;
-export function f22Kresba(k: Kresba): { slug: string; text: 'vlevo' | 'vpravo'; zrcadlo?: string; posun: number } | undefined {
+export function f22Kresba(k: Kresba): { slug: string; text: 'vlevo' | 'vpravo'; zrcadlo?: string; posun: number; posunMobil: number; strana: 'vlevo' | 'vpravo'; obracene: boolean } | undefined {
   const slug = k.kresba.replace(/-v\d+$/, '');
   // sada F3.2 (Kateřina 13. 12. 2026): sítotisk z exportu DataTimes-F32.html beze změny (pastelové tahy s průhledností,
   // dominantní barva na silnější mřížce) + nové portréty f5 se sjednoceným přiblížením: <slug>-f32.webp, u zrcadlových
@@ -220,7 +227,10 @@ export function f22Kresba(k: Kresba): { slug: string; text: 'vlevo' | 'vpravo'; 
   // takže tahy, mřížky ani ramena nejsou useknuté. KRESBY_F22_SOUBOR a hodnoty KRESBY_F22_ZRCADLO = předchozí soubory pro návrat.
   if (!KRESBY_F22[slug]) return undefined;
   const verze = KRESBY_F22_VERZE[slug] ?? '';
-  return { posun: KRESBY_F22_POSUN[slug] ?? 0, slug: KRESBY_F22_F5 ? `${slug}-f32-2100-logo-v2${verze}` : (KRESBY_F22_SOUBOR[slug] ?? slug), text: KRESBY_F22[slug], zrcadlo: KRESBY_F22_ZRCADLO[slug] && (KRESBY_F22_F5 ? `${slug}-f32-2100-logo-v2${verze}` : KRESBY_F22_ZRCADLO[slug]) };
+  const obracene = OBRACENE.has(slug);
+  const zaklad = KRESBY_F22_ZRCADLO[slug] ? 'vpravo' : KRESBY_F22[slug];
+  const strana = obracene ? (zaklad === 'vlevo' ? 'vpravo' : 'vlevo') : zaklad;
+  return { strana, obracene, posunMobil: KRESBY_F22_POSUN[slug] ?? 0, posun: (obracene ? OBRACENE_POSUN[slug] : KRESBY_F22_POSUN[slug]) ?? 0, slug: KRESBY_F22_F5 ? `${slug}-f32-2100-logo-v2${verze}` : (KRESBY_F22_SOUBOR[slug] ?? slug), text: KRESBY_F22[slug], zrcadlo: KRESBY_F22_ZRCADLO[slug] && (KRESBY_F22_F5 ? `${slug}-f32-2100-logo-v2${verze}` : KRESBY_F22_ZRCADLO[slug]) };
 }
 
 /** Kresba s rovným ořezem ke kresbě profilu (jméno bez -vN), nebo undefined. */
