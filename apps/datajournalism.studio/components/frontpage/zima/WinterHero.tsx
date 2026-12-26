@@ -54,7 +54,16 @@ function motion(t: number, set: Setter) {
    (asi 5 %), každé jen jednou a pozvolna – rozsvícení i zhasnutí se prolne během 3 s */
 const GOLD = '#ffcf02';
 const INK = '#161730';
-const FADE = 3; // s
+const LIGHT_ON = 0.9; // s, jak dlouho se jedno okno rozsvěcí
+/* okna Za soumraku, vše z palety: zhasnuté brandNavy.9; rozsvícené brandYellow.6 (polovina),
+   brandOrange.4 (pětina), brand.5 (necelá pětina) a pár zlatých brandYellow.7 */
+const WIN_OFF = '#101432';
+const WIN_ON = [
+  ...Array(10).fill('#ffcf02'),
+  ...Array(4).fill('#ff934d'),
+  ...Array(3).fill('#f01745'),
+  ...Array(3).fill('#efb704'),
+];
 const hash = (x: number) => {
   const v = Math.sin(x * 12.9898) * 43758.5453;
   return v - Math.floor(v);
@@ -71,10 +80,11 @@ const mix = (a: string, b: string, f: number) => {
 function glow(t: number, d: number, _i: number) {
   /* náhoda podle místa kuličky na řetězu (d), ne podle pořadí vykreslení (to je seřazené odzadu dopředu) */
   const seat = 2 + d; // kdy kulička dosedne
-  const start = seat + 0.3 + hash(d * 131.7 + 0.37) * 1.4; // bliká hned po dosednutí, už během navíjení
+  if (hash(d * 17.1 + 0.9) > 0.3) return 0; // za motiv se rozzáří jen asi třetina žároviček, ať je to klidné
+  const start = seat + 0.3; // může svítit hned, jak dosedne, už při navíjení
   if (t < start) return 0;
-  const rate = 0.7 + hash(d * 71.3 + 0.7) * 1.3; // každá žárovička jiným tempem
-  return 0.7 * Math.max(0, Math.sin((t - start) * rate + 0.6)) ** 18; // krátké, řídké rozsvícení
+  const rate = 0.35 + hash(d * 71.3 + 0.7) * 0.25; // pomalé, klidné rozzáření a pohasnutí (pár vteřin)
+  return 0.7 * Math.max(0, Math.sin((t - start) * rate + hash(d * 131.7 + 0.37) * 6.283)) ** 4 * clamp((t - start) / 1.2); // měkké, pomalé nadechnutí světla; náhodná fáze, takže žádná vlna
 }
 type Win = { el: SVGElement; from: string; to: string; start: number };
 
@@ -146,7 +156,7 @@ export default function WinterHero() {
       });
       if (!p) {
         for (const w of twinkle) {
-          const f = smooth((t - w.start) / FADE);
+          const f = smooth((t - w.start) / LIGHT_ON);
           w.el.setAttribute('fill', f <= 0 ? w.from : f >= 1 ? w.to : mix(w.from, w.to, f));
         }
       }
@@ -166,21 +176,21 @@ export default function WinterHero() {
         if (bead) e.setAttribute('stroke', GOLD);
         return [
           e,
-          parseFloat(e.style.getPropertyValue('--d')),
+          bead ? parseFloat(e.style.getPropertyValue('--d')) : -3, // okna jsou vidět hned od začátku
           parseFloat(e.style.getPropertyValue('--x')),
           Number(e.getAttribute('r')) || 0,
           bead,
           e.getAttribute('fill') || GOLD,
         ];
       });
-      /* vybrat asi 5 % oken; rozsvícené zhasne, tmavé se rozsvítí, každé v jiný okamžik, jakmile je motiv celý vidět */
-      twinkle = Array.from(svg.querySelectorAll<SVGElement>('.light'))
-        .map((el, i) => ({ el, h: hash(i + 0.5) }))
-        .filter(({ h }) => h < 0.05)
-        .map(({ el, h }) => {
-          const from = el.getAttribute('fill') === GOLD ? GOLD : INK;
-          return { el, from, to: from === GOLD ? INK : GOLD, start: F + (h / 0.05) * (D - 2 * F - FADE + 2) };
-        });
+      /* Za soumraku: všechna okna jsou od začátku vidět zhasnutá (tmavě modrá) a asi 55 % z nich se
+         postupně, v náhodném pořadí, rozsvítí do žluté, oranžové, červené nebo zlaté; za necelých 7 s svítí všechna */
+      twinkle = Array.from(svg.querySelectorAll<SVGElement>('.light')).map((el, i) => ({
+        el,
+        from: WIN_OFF,
+        to: hash(i * 2.9 + 0.6) < 0.55 ? WIN_ON[Math.floor(hash(i * 4.1 + 0.3) * WIN_ON.length)] : WIN_OFF,
+        start: 1.2 + hash(i * 1.37 + 0.21) * 5.2,
+      }));
       paint();
     };
     paintRef.current = paint;

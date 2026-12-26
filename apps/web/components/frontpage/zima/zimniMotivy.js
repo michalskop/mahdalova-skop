@@ -30,12 +30,12 @@ path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65','none','stroke="
 path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65',dark)+path('M220 64L244 74L219 81Z',gold)+dot(204,61,4,white,1,'class="blink"')+dot(205,61,2,dark)+'</g>'+
 many(14,i=>dot(168+i%5*7,115+Math.floor(i/5)*7-i%5*2,1.5,'#ffa99c'))+'</g>'+star(86,45,9,gold)+star(281,86,6,white)}
 /* barevný světelný řetěz jako na opravdovém stromečku, devět barev z palety:
-   žlutá brandYellow.6, oranžová brandOrange.4, červená brand.5, světle zelená brandForestGreen.3,
+   teplá tmavší žlutá brandYellow.7, oranžová brandOrange.4, červená brand.5, světle zelená brandForestGreen.3,
    tmavě zelená brandForestGreen.5, tyrkysová brandTeal.3, tmavě tyrkysová brandTeal.5,
    modrá brandRoyalBlue.3, tmavší modrá brandRoyalBlue.5.
    Rozložení: po devíti žárovičkách vždy každá barva jednou v náhodném pořadí (pevné semínko, ať je strom
    pokaždé stejný), takže jsou barvy promíchané, ale zastoupené stejnou měrou; dvě stejné nikdy vedle sebe. */
-const BULBS=["#ffcf02","#ff934d","#f01745","#8dd265","#639e0a","#5fcce6","#1a9fbd","#899aeb","#5e66d5"]
+const BULBS=["#efb704","#ff934d","#f01745","#8dd265","#639e0a","#5fcce6","#1a9fbd","#899aeb","#5e66d5"]
 function bulbColors(n){let sd=2026;const r=()=>(sd=sd*16807%2147483647)/2147483647,out=[];
 while(out.length<n){const bag=BULBS.slice();for(let i=bag.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}
 if(bag[0]===out[out.length-1])bag.push(bag.shift());out.push(...bag)}return out.slice(0,n)}
