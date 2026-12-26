@@ -1,0 +1,41 @@
+== 1. GA ČR – pohlaví navrhovatelů (ověřeno v originálních PDF) ==
+  OK v originálu [EXPRO 2021]: „celkem 121 návrhů projektů. Určit, zda se jedná o muže či ženu, bylo možné u 118 návrhů projektů. Ženami bylo podáno celkem 15 návrhů projektů (tj. 12,7 %), z nichž byly financovány 2 projekty (tj. 12,5 %)“
+  OK v originálu [standardní 2025]: „2 291 návrhů projektů. Ženami v roli navrhovatele bylo podáno celkem 621 návrhů projektů (tj. 27,1 %), z nichž 92 projektům byla přidělena podpora (tj. 21,6 %)“
+  OK v originálu [JUNIOR STAR 2025 – návrhy]: „hodnoceno celkem 159 návrhů projektů. Ženami bylo podáno celkem 52 návrhů projektů (tj. 32,7 %)“
+  OK v originálu [JUNIOR STAR 2025 – podpořené]: „byl financován 1 projekt (tj. 5,3 %)“
+  OK v originálu [EXPRO 2025 (SOÚ: soutěž 2024)]: „U bilaterálních projektů a EXPRO nezískaly ženy žádný grant, přičemž podaly dva bilaterální projekty a 14 projektů EXPRO (muži uspěli v 15 z 97 podaných grantů)“
+  OK v originálu [JUNIOR STAR (SOÚ)]: „V případě JUNIOR STAR je úspěšnost žen 1,8 % oproti 16,5 % u mužů“
+EXPRO 2021: úspěšnost žen 2/15 = 13,3 %, mužů 14/103 = 13,6 %
+EXPRO 2025: ženy 0/14, muži 15/97 = 15,5 %; podíl žen mezi návrhy 14/111 = 12,6 %
+JUNIOR STAR 2025: ženy 1/52 = 1,9 %, muži 18/107 = 16,8 %
+Standardní 2025: podíl žen mezi návrhy 27,1 %, mezi podpořenými 21,6 %
+
+== 2. Řešitelé EXPRO 2019–2027 (expro_resitele.csv) ==
+2019: ženy 3, muži 32
+2020: ženy 1, muži 21
+2021: ženy 2, muži 13
+2023: ženy 1, muži 9
+2025: ženy 0, muži 15
+2027: ženy 0, muži 16
+Celkem: ženy 7 z 113 = 6,2 %
+Pozn.: Zpráva o činnosti 2020 uvádí pro rok 2021 16 podpořených projektů (z toho 2 ženy), seznam na webu má 15 jmen.
+2027: 16 řešitelů v tabulce, příjmení nenalezené v oficiálním PDF: žádné
+2025: 15 řešitelů v tabulce, příjmení nenalezené v oficiálním PDF: žádné
+Pravděpodobnost, že z 16 grantů nezíská žádná žena, při 12,6 % žadatelek a stejné šanci: 11,6 %
+Pravděpodobnost, že z 31 grantů nezíská žádná žena, při 12,6 % žadatelek a stejné šanci: 1,5 %
+Standardní projekty 2025: ženy mezi navrhovateli 27,1 %, mezi podpořenými 21,6 %
+JUNIOR STAR 2025: ženy mezi navrhovateli 32,7 %, mezi podpořenými 5,3 %
+EXPRO 2021: ženy mezi navrhovateli 12,7 %, mezi podpořenými 12,5 %
+EXPRO 2025: ženy mezi navrhovateli 12,6 %, mezi podpořenými 0,0 %
+
+== 4. Evropa (Eurostat) ==
+-- Ženy mezi výzkumníky (HC, všechny sektory): EU27 průměr (34.28, 2023)
+   pořadí EU27 od nejnižší: Česko 28,2 (2025), Německo 29,6 (2023), Nizozemsko 30,4 (2024), Maďarsko 30,6 (2024), Francie 30,8 (2024), Rakousko 32,0 (2023), Lucembursko 32,1 (2023), Malta 33,6 (2024), Švédsko 33,6 (2023), Finsko 34,2 (2024), Belgie 34,7 (2023), Polsko 36,6 (2024), Slovinsko 36,8 (2024), Dánsko 38,0 (2023), Kypr 38,5 (2024), Řecko 39,4 (2024), Itálie 39,5 (2024), Slovensko 39,8 (2024), Irsko 40,3 (2023), Estonsko 41,1 (2024), Španělsko 41,6 (2024), Portugalsko 43,3 (2024), Rumunsko 45,9 (2024), Bulharsko 47,8 (2024), Chorvatsko 49,0 (2024), Litva 49,0 (2024), Lotyšsko 49,3 (2024)
+   nevážený průměr: postkomunistické EU 41,3 (n=11), ostatní EU 35,7 (n=16)
+   Česko: 28,2 (2025), pořadí 1. nejnižší z 27
+-- Děti do 3 let ve formální péči: EU27 průměr (40.6, 2025)
+   pořadí EU27 od nejnižší: Slovensko 1,8 (2025), Česko 7,9 (2025), Rumunsko 11,1 (2025), Polsko 21,0 (2025), Maďarsko 21,1 (2025), Bulharsko 22,2 (2025), Řecko 23,7 (2025), Německo 26,2 (2025), Irsko 27,0 (2025), Rakousko 30,9 (2025), Chorvatsko 32,5 (2025), Estonsko 34,8 (2025), Itálie 35,5 (2025), Kypr 42,4 (2025), Finsko 43,3 (2025), Litva 43,8 (2025), Lotyšsko 45,1 (2025), Belgie 48,1 (2025), Malta 55,9 (2025), Lucembursko 56,4 (2025), Španělsko 56,8 (2025), Portugalsko 57,9 (2025), Francie 59,7 (2025), Švédsko 59,7 (2025), Slovinsko 60,3 (2025), Nizozemsko 66,5 (2025), Dánsko 67,2 (2025)
+   nevážený průměr: postkomunistické EU 27,4 (n=11), ostatní EU 47,3 (n=16)
+   Česko: 7,9 (2025), pořadí 2. nejnižší z 27
+Mapa: střed škály = průměr EU 34,3 %
+Jesle: pod průměrem EU je 8 z 11 postkomunistických zemí
