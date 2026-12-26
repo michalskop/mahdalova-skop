@@ -46,8 +46,8 @@ function motion(t: number, set: Setter) {
   set('sway', 'rotate(' + (1.3 * Math.sin(2 * Math.PI * u * 2.5) + 0.5 * Math.sin(2 * Math.PI * u * 6.3 + 1)) + ' -8 198)');
   /* Za soumraku: minutová ručička se v půlce motivu na chvíli rozběhne a tiká jako vteřinová (10 tiků po 6°) */
   set('clockMin', 'rotate(' + 6 * Math.floor(10 * clamp((t - 2.5) / 3.5)) + ' 148 119)');
-  /* liška: ocas se ve spánku pomalu pohupuje (asi 3 pohyby za motiv) */
-  set('tail', 'rotate(' + 2.2 * Math.sin(2 * Math.PI * u * 3) + ' 85 160)');
+  /* liška: ocas se rozhýbe až asi po 2 s a jen jemně oddychuje (necelý stupeň, jeden nádech zhruba za 4,5 s) */
+  set('tail', 'rotate(' + 0.9 * smooth(clamp((u - 0.2) / 0.2)) * Math.sin(2 * Math.PI * (u - 0.2) * 2.1) + ' 85 160)');
 }
 
 /* okna městečka: jako ve skutečném městě večer se za celý motiv (20 s) změní jen pár oken
