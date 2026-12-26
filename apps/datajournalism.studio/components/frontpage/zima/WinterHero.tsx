@@ -135,13 +135,13 @@ export default function WinterHero() {
         const q = bead && !p ? glow(t, d, i) : 0;
         if (bead) {
           /* bliknutí: žárovička se rozzáří do teplé bílé (brandYellow.0) a trochu zvětší, vepředu i vzadu stejně */
-          el.setAttribute('fill', q > 0.01 ? mix(fill0, '#fffdf0', 0.85 * q) : fill0);
-          const o0 = Number(el.getAttribute('opacity')) || 1; // přední (o0≈1) blikají výrazněji: víc zvětšení a širší záře
-          el.setAttribute('r', String(r0 * (1 + (0.3 + 0.6 * o0) * q)));
-          el.setAttribute('stroke-width', String((3 + 6 * o0) * q));
-          el.setAttribute('stroke-opacity', String((0.3 + 0.35 * o0) * q));
+          el.setAttribute('fill', q > 0.01 ? mix(fill0, '#fffdf0', 0.75 * q) : fill0);
+          // všechny žárovičky (vepředu i vzadu) blikají stejně jemně
+          el.setAttribute('r', String(r0 * (1 + 0.3 * q)));
+          el.setAttribute('stroke-width', String(4 * q));
+          el.setAttribute('stroke-opacity', String(0.3 * q));
         }
-        el.style.opacity = String(f * (bead ? (Number(el.getAttribute('opacity')) || 1) * (1 - 0.5 * q) + 0.5 * q : Number(el.getAttribute('opacity')) || 1));
+        el.style.opacity = String(f * (Number(el.getAttribute('opacity')) || 1));
         if (x) el.setAttribute('transform', 'translate(' + x * (1 - f) ** 3 + ' ' + -48 * (1 - f) ** 3 + ')');
       });
       if (!p) {
