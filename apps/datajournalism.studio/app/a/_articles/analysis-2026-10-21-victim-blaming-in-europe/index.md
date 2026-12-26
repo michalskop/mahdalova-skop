@@ -8,11 +8,12 @@ original: "https://www.datatimes.cz/clanek/analyza-2026-10-21-bingo-domaci-a-sex
 excerpt: "Thirty-two per cent of Czechs believe that a woman who was drunk is at least partly to blame for sexual violence, twice the European Union average. We took the statements from a bingo card circulating on social media and set them against data, research and the law."
 coverTitulek: "Czechs blame victims<br>of violence twice as often<br>as the rest of Europe"
 coverPodtitulek: "We compared common beliefs<br>with the actual data"
-coverImage: "https://media.datatimes.org/datajournalism-studio/articles/2026/10/analysis-2026-10-21-victim-blaming-in-europe/cover.webp"
-homepageImage: "https://media.datatimes.org/datajournalism-studio/articles/2026/10/analysis-2026-10-21-victim-blaming-in-europe/cover.webp"
-ogImage: "https://media.datatimes.org/datajournalism-studio/articles/2026/10/analysis-2026-10-21-victim-blaming-in-europe/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datajournalism-studio/articles/2026/10/analysis-2026-10-21-victim-blaming-in-europe/cover-square.webp"
-instagramImage: "https://media.datatimes.org/datajournalism-studio/articles/2026/10/analysis-2026-10-21-victim-blaming-in-europe/cover-instagram.webp"
+coverImage: "https://media.datatimes.org/datajournalism-studio/articles/2026/10/analysis-2026-10-21-victim-blaming-in-europe/cover-web-v2.png"
+homepageImage: "https://media.datatimes.org/datajournalism-studio/articles/2026/10/analysis-2026-10-21-victim-blaming-in-europe/cover-web-v2.png"
+ogImage: "https://media.datatimes.org/datajournalism-studio/articles/2026/10/analysis-2026-10-21-victim-blaming-in-europe/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datajournalism-studio/articles/2026/10/analysis-2026-10-21-victim-blaming-in-europe/cover-square-v2.png"
+instagramImage: "https://media.datatimes.org/datajournalism-studio/articles/2026/10/analysis-2026-10-21-victim-blaming-in-europe/cover-instagram-v2.png"
+storyImage: "https://media.datatimes.org/datajournalism-studio/articles/2026/10/analysis-2026-10-21-victim-blaming-in-europe/cover-story-v2.png"
 filter: ["blog"]
 tags: ["sexual violence", "domestic violence", "victim blaming", "violence against women", "justice", "europe", "eurobarometer"]
 promoted: 1

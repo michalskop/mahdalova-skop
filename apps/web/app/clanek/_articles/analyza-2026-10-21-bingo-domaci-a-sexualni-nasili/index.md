@@ -4,11 +4,12 @@ date: "2026-10-21"
 time: "10:24"
 author: "Kateřina Mahdalová"
 excerpt: "Že si žena, která byla opilá, může za sexuální násilí aspoň částečně sama, si myslí 32 procent Čechů, dvakrát víc než v průměru Evropské unie. Vzali jsme výroky z binga, které koluje po sociálních sítích, a postavili je proti datům, výzkumům a zákonu."
-coverImage: "images/cover-homepage.png"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-21-bingo-domaci-a-sexualni-nasili/cover-web.png"
-ogImage: "images/cover-og.jpg"
-squareImage: "images/cover-square.png"
-instagramImage: "images/cover-instagram.png"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-21-bingo-domaci-a-sexualni-nasili/cover-web-v2.png"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-21-bingo-domaci-a-sexualni-nasili/cover-web-v2.png"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-21-bingo-domaci-a-sexualni-nasili/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-21-bingo-domaci-a-sexualni-nasili/cover-square-v2.png"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-21-bingo-domaci-a-sexualni-nasili/cover-instagram-v2.png"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/analyza-2026-10-21-bingo-domaci-a-sexualni-nasili/cover-story-v2.png"
 filter: ["analýza"]
 tags: ["sexuální násilí", "domácí násilí", "obviňování obětí", "násilí na ženách", "spravedlnost", "Evropa", "Eurobarometr"]
 ---
