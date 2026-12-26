@@ -33,42 +33,58 @@
   height: 100%;
 }
 
+/* zastavení pohybu (WCAG 2.2.2): malé a tlumené v pravém dolním rohu, plně viditelné při najetí nebo z klávesnice */
 .pause {
   position: absolute;
-  left: 8px;
-  bottom: 8px;
+  right: 6px;
+  bottom: 6px;
   z-index: 2;
-  width: 28px;
-  height: 28px;
+  width: 22px;
+  height: 22px;
   padding: 0;
   border-radius: 4px;
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  background: rgba(23, 25, 49, 0.6);
-  color: #fff;
-  font-size: 11px;
+  border: 0;
+  background: transparent;
+  color: #dce6ff;
+  font-size: 9px;
   line-height: 1;
   cursor: pointer;
   pointer-events: auto;
-  opacity: 0.6;
+  opacity: 0.3;
+  transition: opacity 0.2s;
 }
 .pause:hover,
 .pause:focus-visible {
   opacity: 1;
+  background: rgba(23, 25, 49, 0.6);
 }
 .pause:focus-visible {
   outline: 2px solid #ffcf02;
   outline-offset: 2px;
 }
 
-/* na úzkém displeji by ilustrace kolidovala s nadpisem: zůstane jen sníh */
+/* na desktopu žádné místo navíc */
+.mobileSpace {
+  display: none;
+}
+
+/* mobil: ilustrace nahoře vlevo, nadpis pod ní (vpravo zarovnaný jako dosud) */
 @media (max-width: 760px) {
   .scene {
-    display: none;
+    top: 8px;
+    width: min(58vw, 300px);
+    height: auto;
+  }
+  .mobileSpace {
+    display: block;
+    /* výška ilustrace (šířka × 230/370) minus horní odsazení hlavičky, aby nadpis začínal těsně pod ní */
+    height: calc(min(58vw, 300px) * 0.6216 - 34px);
   }
 }
 
 @media print {
-  .root {
+  .root,
+  .mobileSpace {
     display: none;
   }
 }
