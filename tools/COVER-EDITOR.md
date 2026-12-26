@@ -269,6 +269,7 @@ na oko zbývá motiv, sdělení a celkový dojem:
 
 **Ponaučení z oprav (zapisovat sem, ať se chyby neopakují; co platí obecně, přenést do kapitoly *Kompozice podle
 formátu*):**
+- *26. 12. 2026 – hotová ilustrace s rámečky jako obrázek karty: okraj kvůli zvětšení při najetí (poslankyně ve Sněmovně).* Karty na webu při najetí myší obrázek zvětšují (`scale` 1,02–1,05 od středu, jinde až 1,1), takže ilustrace s rámečky těsně u kraje přišla o boční a spodní linku. Platí: ilustraci s rámečkem nebo důležitým okrajem zmenšit na 88 % a vycentrovat na plátno 1500 × 1200 v barvě jejího pozadí; před nasazením zkontrolovat simulací výřezu při zvětšení 1,1 (`analyza-2026-12-09-postaveni-poslankyn-ve-snemovne`, `cover-web-ilustrace-v2.webp`).
 - *21. 12. 2026 – volební mapa: barvy všech kandidátů, ne jen vítěze (Rumunsko 2024, cs i en).* Starý cover měl
   převzatou mapu s nápisem „ZRUŠENO“ přes ni (v angličtině nepoužitelný). Překreslena v
   `volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/motiv.cjs` z hranic a vítězů obcí v SVG mapy z Wikimedia
