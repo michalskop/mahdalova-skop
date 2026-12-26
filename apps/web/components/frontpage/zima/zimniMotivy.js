@@ -29,7 +29,10 @@ path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65','none','stroke="
 path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65','none','stroke="'+ice+'" stroke-width="2" stroke-linejoin="round" opacity=".35"')+
 path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65',dark)+path('M220 64L244 74L219 81Z',gold)+dot(204,61,4,white,1,'class="blink"')+dot(205,61,2,dark)+'</g>'+
 many(14,i=>dot(168+i%5*7,115+Math.floor(i/5)*7-i%5*2,1.5,'#ffa99c'))+'</g>'+star(86,45,9,gold)+star(281,86,6,white)}
-function tree(){let points=[];for(let i=0;i<254;i++){let t=i/253,a=t*31,z=Math.sin(a),x=175-(11+91*t)*Math.cos(a),y=45+144*t+z*t*17;points.push([z,dot(x,y,(2.3+1.6*t)*(1+z*.36),i%13===0?red:i%7===0?gold:z>0?white:blue,.71+.29*z,'class="bead" style="--d:'+((1-t)*2.5)+'s;--x:'+(90*Math.sin(a))+'px"')])}
+/* barevný světelný řetěz jako na opravdovém stromečku, převážně teplé barvy; vše z palety:
+   brandYellow.6, brandOrange.4, brandForestGreen.3, brand.5, brandTeal.3, brandOrange.5, brandYellow.1 (teplá bílá) */
+const BULBS=["#ffcf02","#ff934d","#8dd265","#f01745","#5fcce6","#ff7f2a","#ffcf02","#fff7d9"]
+function tree(){let points=[];for(let i=0;i<254;i++){let t=i/253,a=t*31,z=Math.sin(a),x=175-(11+91*t)*Math.cos(a),y=45+144*t+z*t*17;points.push([z,dot(x,y,(2.3+1.6*t)*(1+z*.36),BULBS[i%BULBS.length],.71+.29*z,'class="bead" style="--d:'+((1-t)*2.5)+'s;--x:'+(90*Math.sin(a))+'px"')])}
 return snow(49)+points.sort((a,b)=>a[0]-b[0]).map(p=>p[1]).join('')+star(175,27,15,gold)+star(69,105,6,white)+star(269,65,8,ice)}
 function city(){let s=dot(139,100,77,'#ffcf02')+snow(47)+star(263,35,7,white)
 for(let j=0;j<2;j++){let x=-10;while(x<354-j*38){let w=22+Math.floor(rnd()*26),y=98+j*58+rnd()*49,top=y-12-rnd()*22,c=(j?['#2f325c','#4c4f8e','#6267a3']:['#7889be','#c9d0f5','#6267a3'])[Math.floor(rnd()*3)]
