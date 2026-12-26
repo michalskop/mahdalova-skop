@@ -31,11 +31,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       return value.startsWith('http://') || value.startsWith('https://') || value.startsWith('//');
     };
     
-    // Construct the full image URL
-    const imageUrl = article.coverImage 
-      ? (isAbsoluteUrl(article.coverImage)
-          ? article.coverImage
-          : `${baseUrl}/a/_articles/${params.slug}/${article.coverImage}`)
+    // Construct the full image URL – sítím přednostně ogImage (1200 × 630 s titulkem), jinak cover
+    const socialImage = article.ogImage || article.coverImage
+    const imageUrl = socialImage
+      ? (isAbsoluteUrl(socialImage)
+          ? socialImage
+          : `${baseUrl}/a/_articles/${params.slug}/${socialImage}`)
       : `${baseUrl}/default-og-image.jpg` // Fallback image
 
     return {
