@@ -359,6 +359,16 @@ Texty speciálů – kapitoly a články **Dat pro budoucí premiérku**, **Jac�
 
 Rubrikové stránky (`/kontext`, `/analyzy`, `/vyber`, `/tag/…`) a RSS díly speciálů **ukazují dál** (profily v Kontextu, kapitoly Jací jsme byli v Analýzách, DPBP a profily ve Výběru a pod štítky) – rozhodnutí Kateřiny 7. 12. 2026. Každá taková karta musí mít obrázek: díly DPBP berou `homepageImage`, jinak hotový `cover-homepage.png` z `public/specialy/dpbp/og/<kapitola>/<díl>/`, jinak obrázek speciálu (`getDpbpArticles.ts`), nikdy šedý zástupný obrázek. *(7. 12. 2026: na homepage se dostaly čtyři profily do pásu Kontext a článek DPBP o exekucích, který neměl obrázek na kartě, jako hlavní karta Voleb.)*
 
+## Vzhled rubrik a stránka Další články (`/vyber`)
+Rozhodnutí Kateřiny 26. 12. 2026:
+
+- **Výpisy rubrik mají vzhled nové homepage**, ne barevný pás: Kontext, Analýzy, Podcasty, štítky, stránky autorů a autorek a speciály Svobodná média, M & Š investigace, Data o klimatu a Komunální a senátní volby 2026. Obrázek se po najetí mírně přiblíží. Společná komponenta je `apps/web/components/frontpage/art/RubrikaArt.tsx`.
+- **`/vyber` má záložky** v pořadí Analýzy a kontext, Volby, Data pro budoucí premiérku, Profily, Jací jsme byli, jací jsme, Svobodná média, M & Š investigace, Data o klimatu, Festival Karlovy Vary v datech, GIS Day. Po načtení je vždy otevřená první. Viditelný nadpis stránka nemá. Názvy speciálů jsou stejné jako na `/specialy`.
+- V záložce **Analýzy a kontext** nejsou volby ani díly speciálů. Články k médiím, investigaci a klimatu jsou v ní i ve své záložce. Podcasty mají jen vlastní rubriku. Speciály na jiných webech (Sněmovna, Mandáty) záložku nemají.
+- Data pro budoucí premiérku se ukazují jako seznam: datum, kapitola, titulek.
+
+Nová záložka se přidává v `apps/web/components/vyber/zalozky.ts`, zařazení článků řeší `getVyber.ts` ve stejné složce.
+
 ## Skrytý čas publikace (`time`)
 Vedle `date` nese frontmatter nepovinné pole `time: "HH:MM"` (pražský čas). **Nikde se nezobrazuje** – ani v článku, ani v JSON-LD, RSS, sitemapě či llms.txt; slouží jen k řazení článků ze stejného dne a k automatickému pořadí pásů na homepage: z červených **Voleb** a modrého **Výběru** jde hned pod Speciály ten, jehož nejnovější článek je aktuálnější, druhý pod newsletter (při stejném dni rozhoduje `time`, pokud ho mají oba; remíza = Volby nahoře).
 

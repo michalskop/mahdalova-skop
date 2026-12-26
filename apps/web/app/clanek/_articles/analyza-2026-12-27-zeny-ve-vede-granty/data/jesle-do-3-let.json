@@ -1,0 +1,383 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "Česko a Slovensko mají nejméně malých dětí v jeslích a školkách v EU. Pod průměrem je 8 z 11 {postkomunistických zemí|#272a59}",
+  "subtitle": "Děti do 3 let ve formální péči, aspoň hodinu týdně (%, 2025). Šedě ostatní země EU"
+ },
+ "width": "container",
+ "height": {
+  "step": 17
+ },
+ "data": {
+  "values": [
+   {
+    "zeme": "Slovensko",
+    "v": 1.8,
+    "t": "1,8 %",
+    "skupina": "postkomunistická země",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Česko",
+    "v": 7.9,
+    "t": "7,9 %",
+    "skupina": "postkomunistická země",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Rumunsko",
+    "v": 11.1,
+    "t": "11,1 %",
+    "skupina": "postkomunistická země",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Polsko",
+    "v": 21.0,
+    "t": "21,0 %",
+    "skupina": "postkomunistická země",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Maďarsko",
+    "v": 21.1,
+    "t": "21,1 %",
+    "skupina": "postkomunistická země",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Bulharsko",
+    "v": 22.2,
+    "t": "22,2 %",
+    "skupina": "postkomunistická země",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Řecko",
+    "v": 23.7,
+    "t": "23,7 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Německo",
+    "v": 26.2,
+    "t": "26,2 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Irsko",
+    "v": 27.0,
+    "t": "27,0 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Rakousko",
+    "v": 30.9,
+    "t": "30,9 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Chorvatsko",
+    "v": 32.5,
+    "t": "32,5 %",
+    "skupina": "postkomunistická země",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Estonsko",
+    "v": 34.8,
+    "t": "34,8 %",
+    "skupina": "postkomunistická země",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Itálie",
+    "v": 35.5,
+    "t": "35,5 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Průměr EU",
+    "v": 40.6,
+    "t": "40,6 %",
+    "skupina": "průměr",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Kypr",
+    "v": 42.4,
+    "t": "42,4 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Finsko",
+    "v": 43.3,
+    "t": "43,3 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Litva",
+    "v": 43.8,
+    "t": "43,8 %",
+    "skupina": "postkomunistická země",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Lotyšsko",
+    "v": 45.1,
+    "t": "45,1 %",
+    "skupina": "postkomunistická země",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Belgie",
+    "v": 48.1,
+    "t": "48,1 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Malta",
+    "v": 55.9,
+    "t": "55,9 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Lucembursko",
+    "v": 56.4,
+    "t": "56,4 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Španělsko",
+    "v": 56.8,
+    "t": "56,8 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Portugalsko",
+    "v": 57.9,
+    "t": "57,9 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Francie",
+    "v": 59.7,
+    "t": "59,7 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Švédsko",
+    "v": 59.7,
+    "t": "59,7 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Slovinsko",
+    "v": 60.3,
+    "t": "60,3 %",
+    "skupina": "postkomunistická země",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Nizozemsko",
+    "v": 66.5,
+    "t": "66,5 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   },
+   {
+    "zeme": "Dánsko",
+    "v": 67.2,
+    "t": "67,2 %",
+    "skupina": "ostatní EU",
+    "rok": "2025"
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "height": {
+     "band": 0.75
+    }
+   },
+   "encoding": {
+    "y": {
+     "field": "zeme",
+     "type": "nominal",
+     "sort": [
+      "Slovensko",
+      "Česko",
+      "Rumunsko",
+      "Polsko",
+      "Maďarsko",
+      "Bulharsko",
+      "Řecko",
+      "Německo",
+      "Irsko",
+      "Rakousko",
+      "Chorvatsko",
+      "Estonsko",
+      "Itálie",
+      "Průměr EU",
+      "Kypr",
+      "Finsko",
+      "Litva",
+      "Lotyšsko",
+      "Belgie",
+      "Malta",
+      "Lucembursko",
+      "Španělsko",
+      "Portugalsko",
+      "Francie",
+      "Švédsko",
+      "Slovinsko",
+      "Nizozemsko",
+      "Dánsko"
+     ],
+     "axis": {
+      "title": null,
+      "domain": false,
+      "ticks": false,
+      "labelFontSize": 11.5,
+      "labelPadding": 6,
+      "labelColor": {
+       "expr": "datum.value == 'Česko' ? '#de1743' : '#101432'"
+      },
+      "labelFontWeight": {
+       "expr": "datum.value == 'Česko' || datum.value == 'Průměr EU' ? 700 : 400"
+      }
+     }
+    },
+    "x": {
+     "field": "v",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       80
+      ]
+     },
+     "axis": {
+      "title": null,
+      "grid": true,
+      "gridColor": "#d4d4c8",
+      "domain": false,
+      "ticks": false,
+      "values": [
+       0,
+       20,
+       40,
+       60,
+       80
+      ],
+      "labelExpr": "datum.value + ' %'"
+     }
+    },
+    "color": {
+     "field": "skupina",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "postkomunistická země",
+       "ostatní EU",
+       "průměr"
+      ],
+      "range": [
+       "#272a59",
+       "#bcbcb0",
+       "#de1743"
+      ]
+     }
+    },
+    "tooltip": [
+     {
+      "field": "zeme",
+      "title": "Země"
+     },
+     {
+      "field": "t",
+      "title": "Děti do 3 let ve formální péči"
+     },
+     {
+      "field": "rok",
+      "title": "Rok"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 4,
+    "fontSize": 11,
+    "color": "#101432"
+   },
+   "encoding": {
+    "y": {
+     "field": "zeme",
+     "type": "nominal",
+     "sort": [
+      "Slovensko",
+      "Česko",
+      "Rumunsko",
+      "Polsko",
+      "Maďarsko",
+      "Bulharsko",
+      "Řecko",
+      "Německo",
+      "Irsko",
+      "Rakousko",
+      "Chorvatsko",
+      "Estonsko",
+      "Itálie",
+      "Průměr EU",
+      "Kypr",
+      "Finsko",
+      "Litva",
+      "Lotyšsko",
+      "Belgie",
+      "Malta",
+      "Lucembursko",
+      "Španělsko",
+      "Portugalsko",
+      "Francie",
+      "Švédsko",
+      "Slovinsko",
+      "Nizozemsko",
+      "Dánsko"
+     ]
+    },
+    "x": {
+     "field": "v",
+     "type": "quantitative"
+    },
+    "text": {
+     "field": "t"
+    }
+   }
+  }
+ ],
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ }
+}

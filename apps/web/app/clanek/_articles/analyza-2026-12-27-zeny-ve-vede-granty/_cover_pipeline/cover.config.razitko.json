@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/images/cover-homepage.png",
+      "otisk": "0d4bb788173c6d42",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "42340f6a691bd491",
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/motiv-homepage.svg": "053c667c7dc254d2"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/images/cover-og.jpg",
+      "otisk": "6420fcfc8d3e3ddc",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "42340f6a691bd491",
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/motiv-og.svg": "1c8a70b30d522fdd"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/images/cover-square.png",
+      "otisk": "513767a936f132e7",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "42340f6a691bd491",
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/motiv-square.svg": "c4ae20d220599f8e"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/images/cover-instagram.png",
+      "otisk": "a3dbeffa3ebcd37c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "42340f6a691bd491",
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/motiv-instagram.svg": "3aa3a7f2c5e49606"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/images/cover-web.png",
+      "otisk": "6c587c681e4af552",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "42340f6a691bd491",
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/motiv-web.svg": "10fb48eeee33ec80"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/images/cover-story.png",
+      "otisk": "7d3767e32f4e9042",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "42340f6a691bd491",
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/motiv-story.svg": "4c9e248da61cc15e"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-26T01:46:49.385Z",
+  "clanek": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/index.md",
+  "titulekClanku": "Ženy z vědy mizí dřív, než se stihnou přihlásit o grant",
+  "texty": {
+    "stitek": "Analýza • Ženy ve vědě",
+    "nadtitulek": "",
+    "titulek": "Ženy z vědy mizí dřív, než se stihnou přihlásit o grant",
+    "podtitulek": "Všech 16 nových elitních grantů EXPRO povedou muži"
+  }
+}

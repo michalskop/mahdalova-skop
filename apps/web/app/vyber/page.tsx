@@ -1,7 +1,7 @@
 // app/vyber/page.tsx
-import { getArticles } from '@/components/common/getArticles';
-import { ArticlesSection } from '@/components/common/ArticlesSection';
-import { Container } from '@mantine/core';
+import VyberZalozky from '@/components/vyber/VyberZalozky';
+import { getVyber } from '@/components/vyber/getVyber';
+import { Container, VisuallyHidden } from '@mantine/core';
 import SubscribeNewsletter from '@/components/common/SubscribeNewsletter';
 import type { Metadata } from 'next';
 
@@ -47,8 +47,7 @@ export const metadata: Metadata = {
 
 
 export default async function VyberPage() {
-  // Fetch a large number to effectively show all published articles
-  const articles = await getArticles(1000);
+  const articles = await getVyber();
 
   return (
     <Container 
@@ -60,11 +59,9 @@ export default async function VyberPage() {
       p={0}
       m="0 auto"
     >
-      <ArticlesSection 
-        sectionTitle="Výběr"
-        articles={articles}
-        themeColor="#5e66d5"
-      />
+      {/* viditelný nadpis stránka nemá, začíná záložkami (Kateřina 26. 12. 2026) */}
+      <VisuallyHidden component="h1">Články</VisuallyHidden>
+      <VyberZalozky articles={articles} />
 
       <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/>
     </Container>

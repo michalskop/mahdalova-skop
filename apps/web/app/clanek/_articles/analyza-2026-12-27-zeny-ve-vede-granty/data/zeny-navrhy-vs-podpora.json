@@ -1,0 +1,190 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "Do EXPRO podávají ženy jen osminu {návrhů|#bcbcb0}. V JUNIOR STAR ubývají až mezi {podpořenými|#f76800}",
+  "subtitle": "Podíl žen mezi navrhovateli a mezi řešiteli podpořených projektů (%). Rok = zahájení projektů"
+ },
+ "width": "container",
+ "height": {
+  "step": 26
+ },
+ "_toggle_legend": true,
+ "data": {
+  "values": [
+   {
+    "soutez": "Standardní projekty 2025",
+    "rada": "podané návrhy",
+    "v": 27.1,
+    "t": "27,1 %",
+    "pocet": "621 z 2 291 návrhů"
+   },
+   {
+    "soutez": "Standardní projekty 2025",
+    "rada": "podpořené projekty",
+    "v": 21.6,
+    "t": "21,6 %",
+    "pocet": "92 projektů"
+   },
+   {
+    "soutez": "JUNIOR STAR 2025",
+    "rada": "podané návrhy",
+    "v": 32.7,
+    "t": "32,7 %",
+    "pocet": "52 ze 159 návrhů"
+   },
+   {
+    "soutez": "JUNIOR STAR 2025",
+    "rada": "podpořené projekty",
+    "v": 5.3,
+    "t": "5,3 %",
+    "pocet": "1 z 19"
+   },
+   {
+    "soutez": "EXPRO 2021",
+    "rada": "podané návrhy",
+    "v": 12.7,
+    "t": "12,7 %",
+    "pocet": "15 ze 118 návrhů"
+   },
+   {
+    "soutez": "EXPRO 2021",
+    "rada": "podpořené projekty",
+    "v": 12.5,
+    "t": "12,5 %",
+    "pocet": "2 z 16"
+   },
+   {
+    "soutez": "EXPRO 2025",
+    "rada": "podané návrhy",
+    "v": 12.6,
+    "t": "12,6 %",
+    "pocet": "14 ze 111 návrhů"
+   },
+   {
+    "soutez": "EXPRO 2025",
+    "rada": "podpořené projekty",
+    "v": 0.0,
+    "t": "0,0 %",
+    "pocet": "0 z 15"
+   }
+  ]
+ },
+ "encoding": {
+  "y": {
+   "field": "soutez",
+   "type": "nominal",
+   "sort": [
+    "Standardní projekty 2025",
+    "JUNIOR STAR 2025",
+    "EXPRO 2021",
+    "EXPRO 2025"
+   ],
+   "axis": {
+    "title": null,
+    "domain": false,
+    "ticks": false,
+    "labelFontSize": 12.5,
+    "labelPadding": 8,
+    "labelLimit": 220
+   }
+  },
+  "yOffset": {
+   "field": "rada",
+   "sort": [
+    "podané návrhy",
+    "podpořené projekty"
+   ]
+  },
+  "x": {
+   "field": "v",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     0,
+     40
+    ],
+    "nice": false
+   },
+   "axis": {
+    "title": null,
+    "grid": true,
+    "gridColor": "#d4d4c8",
+    "domain": false,
+    "ticks": false,
+    "values": [
+     0,
+     10,
+     20,
+     30,
+     40
+    ],
+    "labelExpr": "datum.value + ' %'"
+   }
+  }
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "height": {
+     "band": 0.85
+    }
+   },
+   "encoding": {
+    "color": {
+     "field": "rada",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "podané návrhy",
+       "podpořené projekty"
+      ],
+      "range": [
+       "#bcbcb0",
+       "#f76800"
+      ]
+     }
+    },
+    "tooltip": [
+     {
+      "field": "soutez",
+      "title": "Soutěž"
+     },
+     {
+      "field": "rada",
+      "title": "Ženy mezi"
+     },
+     {
+      "field": "t",
+      "title": "Podíl"
+     },
+     {
+      "field": "pocet",
+      "title": "Počet"
+     }
+    ]
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 5,
+    "fontSize": 12,
+    "fontWeight": 700,
+    "color": "#101432"
+   },
+   "encoding": {
+    "text": {
+     "field": "t"
+    }
+   }
+  }
+ ],
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ }
+}

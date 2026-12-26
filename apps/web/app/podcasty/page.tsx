@@ -1,6 +1,6 @@
 // app/podcasty/page.tsx
 import { getArticles } from '@/components/common/getArticles';
-import { ArticlesSection } from '@/components/common/ArticlesSection';
+import RubrikaArt from '@/components/frontpage/art/RubrikaArt';
 import { Container } from '@mantine/core';
 import SubscribeNewsletter from '@/components/common/SubscribeNewsletter';
 import type { Metadata } from 'next';
@@ -32,7 +32,7 @@ export default async function PodcastyPage() {
       p={0}
       m="0 auto"
     >
-      <ArticlesSection sectionTitle="Podcasty" articles={articles} themeColor="brandRoyalBlue.9" />
+      <RubrikaArt title="Podcasty" articles={articles} color="brandRoyalBlue.9" skipTag="podcast" />
 
       <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/>
     </Container>

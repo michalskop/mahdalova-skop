@@ -1,0 +1,209 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "Z 113 projektů EXPRO od roku 2019 vedou {ženy|#f76800} 7, {muži|#06677d} 106",
+  "subtitle": "Řešitelé podpořených projektů podle roku zahájení; nad sloupcem počet žen z celku. Od roku 2021 se soutěž vypisuje jednou za dva roky"
+ },
+ "width": "container",
+ "height": 260,
+ "_toggle_legend": true,
+ "data": {
+  "values": [
+   {
+    "rok": "2019",
+    "pohlavi": "ženy",
+    "n": 3
+   },
+   {
+    "rok": "2019",
+    "pohlavi": "muži",
+    "n": 32
+   },
+   {
+    "rok": "2020",
+    "pohlavi": "ženy",
+    "n": 1
+   },
+   {
+    "rok": "2020",
+    "pohlavi": "muži",
+    "n": 21
+   },
+   {
+    "rok": "2021",
+    "pohlavi": "ženy",
+    "n": 2
+   },
+   {
+    "rok": "2021",
+    "pohlavi": "muži",
+    "n": 13
+   },
+   {
+    "rok": "2023",
+    "pohlavi": "ženy",
+    "n": 1
+   },
+   {
+    "rok": "2023",
+    "pohlavi": "muži",
+    "n": 9
+   },
+   {
+    "rok": "2025",
+    "pohlavi": "ženy",
+    "n": 0
+   },
+   {
+    "rok": "2025",
+    "pohlavi": "muži",
+    "n": 15
+   },
+   {
+    "rok": "2027",
+    "pohlavi": "ženy",
+    "n": 0
+   },
+   {
+    "rok": "2027",
+    "pohlavi": "muži",
+    "n": 16
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "width": {
+     "band": 0.7
+    }
+   },
+   "encoding": {
+    "x": {
+     "field": "rok",
+     "type": "ordinal",
+     "axis": {
+      "title": null,
+      "labelAngle": 0,
+      "domain": false,
+      "ticks": false,
+      "labelFontSize": 12.5
+     }
+    },
+    "y": {
+     "field": "n",
+     "type": "quantitative",
+     "stack": true,
+     "axis": {
+      "title": null,
+      "grid": true,
+      "gridColor": "#d4d4c8",
+      "domain": false,
+      "ticks": false,
+      "values": [
+       0,
+       10,
+       20,
+       30
+      ]
+     }
+    },
+    "color": {
+     "field": "pohlavi",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "ženy",
+       "muži"
+      ],
+      "range": [
+       "#f76800",
+       "#06677d"
+      ]
+     }
+    },
+    "order": {
+     "field": "pohlavi",
+     "sort": "descending"
+    },
+    "tooltip": [
+     {
+      "field": "rok",
+      "title": "Rok zahájení"
+     },
+     {
+      "field": "pohlavi",
+      "title": "Řešitelé"
+     },
+     {
+      "field": "n",
+      "title": "Počet"
+     }
+    ]
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "rok": "2019",
+      "celkem": 35,
+      "t": "3 z 35"
+     },
+     {
+      "rok": "2020",
+      "celkem": 22,
+      "t": "1 z 22"
+     },
+     {
+      "rok": "2021",
+      "celkem": 15,
+      "t": "2 z 15"
+     },
+     {
+      "rok": "2023",
+      "celkem": 10,
+      "t": "1 z 10"
+     },
+     {
+      "rok": "2025",
+      "celkem": 15,
+      "t": "0 z 15"
+     },
+     {
+      "rok": "2027",
+      "celkem": 16,
+      "t": "0 z 16"
+     }
+    ]
+   },
+   "mark": {
+    "type": "text",
+    "dy": -9,
+    "fontSize": 12.5,
+    "fontWeight": 700,
+    "color": "#f76800"
+   },
+   "encoding": {
+    "x": {
+     "field": "rok",
+     "type": "ordinal"
+    },
+    "y": {
+     "field": "celkem",
+     "type": "quantitative"
+    },
+    "text": {
+     "field": "t"
+    }
+   }
+  }
+ ],
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ }
+}
