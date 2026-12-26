@@ -47,7 +47,7 @@ export const PROFILY: Profil[] = [
   { jmeno: 'Bohuslav Sobotka', zeme: 'Česko', funkce: ['premiér'], popisek: 'český premiér', href: '/clanek/profil-bohuslav-sobotka' },
   { jmeno: 'Andrej Babiš', zeme: 'Česko', funkce: ['premiér'], popisek: 'český premiér', href: '/clanek/profil-andrej-babis' },
   { jmeno: 'Petr Fiala', zeme: 'Česko', funkce: ['premiér'], popisek: 'český premiér', href: '/clanek/profil-petr-fiala' },
-  { jmeno: 'Václav Havel', zeme: 'Česko', funkce: ['prezident'], popisek: 'český prezident', href: '/clanek/profil-vaclav-havel' },
+  { jmeno: 'Václav Havel', zeme: 'Česko', funkce: ['prezident'], popisek: 'český dramatik a prezident', href: '/clanek/profil-vaclav-havel' },
   { jmeno: 'Petr Pavel', zeme: 'Česko', funkce: ['prezident'], popisek: 'český prezident', href: '/clanek/profil-petr-pavel' },
   { jmeno: 'Vladimír Mečiar', zeme: 'Slovensko', funkce: ['premiér'], popisek: 'slovenský premiér', href: '/clanek/profil-vladimir-meciar' },
   { jmeno: 'Jozef Moravčík', zeme: 'Slovensko', funkce: ['premiér'], popisek: 'slovenský premiér', href: '/clanek/profil-jozef-moravcik' },
