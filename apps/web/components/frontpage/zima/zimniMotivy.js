@@ -117,7 +117,7 @@ many(6,i=>dot(142+i*7+(i>2?25:0),193,4,gold))+
 many(6,i=>dot(270+i*8,193-i*4,5,red))}
 
 const pics = [bird(), tree(), city(), fox(), cable(), tram(), owl()]
-/* pořadí ve smyčce a názvy (index do pics) */
-export const ORDER = [3, 4, 0, 5, 2, 6, 1]
+/* pořadí ve smyčce: Strom ze světel, Liška, Lanovka, Hýl, Tramvaj, Sova, Za soumraku (index do pics) */
+export const ORDER = [1, 3, 4, 0, 5, 6, 2]
 export const NAMES = ['Hýl', 'Strom ze světel', 'Za soumraku', 'Liška', 'Lanovka', 'Tramvaj', 'Sova']
 export function sceneSvg(i) { return pics[i] }
