@@ -117,8 +117,10 @@ many(7,i=>'<rect x="'+(78+i*24)+'" y="125" width="21" height="29" rx="4" fill="'
 path('M72 165H250V168H72Z',gold)+dot(239,175,5,white)+dot(84,175,3,gold))+
 pine(15,100,104,ink)+pine(44,150,62,violet)+'</g>'}
 function owl(){return snow(55)+star(68,58,8,white)+star(290,130,6,gold)+
-path('M0 210Q137 180 303 196L337 176L308 202Q151 193 0 227Z',blue)+
-path('M20 206Q99 180 166 193Z',white)+
+/* větev překreslená podle předlohy Kateřiny, zrcadlově: vlevo uříznutý konec, vpravo větvičky s listím a žaludem */
+path('M98.5 189.3C120 187 140 185.5 148 186.3C160 187 165 188 172 187.8C183 187.5 190 188.5 193 188.5C203 187.5 212 186 222 183L224 186C214 191 208 194 206 196C211 199 215 202 220 206L218 208C213 204 208 201 203.5 199C198 199 195 198.3 193 198.3C185 198 178 197.8 172 197.8C155 198 140 200 130 201.3C120 203 105 207 97.8 209.5C93 205 93 195 98.5 189.3Z',blue)+
+path('M98.5 189.3C93 195 93 205 97.8 209.5C100 204 100 195 98.5 189.3Z',violet)+
+path('M100 189.5C130 186 150 185.8 172 187.2C190 188 205 187 220 183.5L221 185C205 189.5 190 190.5 172 190C150 189 130 189.5 100 192Z',white)+
 path('M99 175Q92 90 132 72H214Q263 107 245 184L217 163Q171 214 126 164Z',violet)+
 path('M123 123Q171 81 221 123Q217 192 172 192Q128 192 123 123',ice)+
 many(15,i=>dot(141+15*(i%5)+Math.floor(i/5)*3,144+Math.floor(i/5)*13+4*(i%2),3.7,blue))+
@@ -127,13 +129,12 @@ group('turn',path('M105 29L145 47Q171 35 201 47L240 29Q235 51 236 77Q244 134 172
 path('M164 109L173 126L182 109Z',red))+
 many(6,i=>dot(142+i*7+(i>2?25:0),193,4,gold))+
 /* zbytky neopadaného listí na větvi (dub a lísteček) a žalud: jen obrysy, vše z palety –
-   hnědá brandOrange.7, béžová brandOrange.2, žlutá brandYellow.7; zrcadlově podle předlohy u pravého konce větve */
+   hnědá brandOrange.7, béžová brandOrange.2, žlutá brandYellow.7; rozmístění podle předlohy, zrcadlově */
 '<g fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'+
-'<path transform="translate(311 200) rotate(-18)" stroke="#cc5f00" d="M0 0Q6 3 5 8Q11 8 9 13Q14 14 11 19Q15 21 10 25L0 31L-10 25Q-15 21-11 19Q-14 14-9 13Q-11 8-5 8Q-6 3 0 0ZM0 2V27"/>'+
-'<path transform="translate(287 205) scale(1.2)" stroke="#efb704" d="M0-4V-8M-6 0Q0-5 6 0L5 3H-5ZM-4 3Q-4 13 0 14Q4 13 4 3"/>'+
-'<path transform="translate(323 185) rotate(215) scale(1.3)" stroke="#ffc89f" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 3V24"/>'+
-'<path transform="translate(262 199) rotate(38) scale(.95)" stroke="#cc5f00" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 3V24"/>'+
-'</g>'}
+'<path transform="translate(223 184) rotate(-138) scale(1.4)" stroke="#ffc89f" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 3V24"/>'+
+'<path transform="translate(219 207) rotate(-64) scale(1.1)" stroke="#cc5f00" d="M0 0Q6 3 5 8Q11 8 9 13Q14 14 11 19Q15 21 10 25L0 31L-10 25Q-15 21-11 19Q-14 14-9 13Q-11 8-5 8Q-6 3 0 0ZM0 2V27"/>'+
+'<path transform="translate(198 205) scale(1.1)" stroke="#cc5f00" d="M0-4V-8M-6 0Q0-5 6 0L5 3H-5ZM-4 3Q-4 13 0 14Q4 13 4 3"/>'+
+'<path transform="translate(131 199.5) rotate(30) scale(.9)" stroke="#efb704" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 3V24"/>'+'</g>'}
 
 const pics = [bird(), tree(), city(), fox(), cable(), tram(), owl()]
 /* pořadí ve smyčce: Strom ze světel, Liška, Lanovka, Hýl, Tramvaj, Sova, Za soumraku (index do pics) */
