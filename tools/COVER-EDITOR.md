@@ -333,6 +333,14 @@ formátu*):**
   s hlavou bez ramen (Dolly Parton) se na rovný ořez nehodí – tečky „na krku“ padnou na bradu; její kopie je proto ve
   složce přejmenovaná a Dolly zůstává na staré kresbě. Postup: náhledy všech formátů přes `--vystup` (archy po formátech),
   teprve po schválení ostrý render, CDN pod novou verzí a URL ve frontmatteru.
+- *26. 12. 2026 – Mapa cizí země má vždy podkres: moře, pobřeží a hranice sousedů (Izrael, Západní břeh, Gaza).* Samotné
+  tečky obcí v prázdné ploše čtenář nezařadí. Kateřina: jemný podkres jako u osad na Západním břehu má být stejně i u voleb
+  v Izraeli a u všeho kolem Gazy, na všech našich webech. Moře = pozadí coveru, souš `#2f325c` (krytí 0,7), hranice `#6267a3`,
+  země, o které článek je, `#4c4f8e` s obrysem `#d2d8e9`, popisky zemí `#8f9dc9` s obrysem v barvě pozadí. Platí pro všech
+  pět formátů i `cover-web`. Hranice z Natural Earth 1:10m, ořez skriptem do JSON. **Natural Earth kreslí Golany, farmy
+  Šibáa a východní Jeruzalém jako Izrael, my ne:** Západní břeh podle obrysu OCHA, Golany čárkovaně s popiskem. Když je
+  vidět okolí, kreslit všechny obce ve výřezu, neořezávat data dřív než mapu. Vzor (kód stejný pro češtinu i angličtinu):
+  `analyza-2026-10-28-izraelske-volby-arabske-strany-rozhodnou/_cover_pipeline/motiv.cjs` + `_data_pipeline/podkres.py`.
 - *26. 12. 2026 – Ve frontmatteru `coverImage` = `cover-web`, ne `cover-homepage`.* Vánoční článek vyšel s `coverImage` na
   `cover-homepage` (s titulkem), takže karty na webu měly titulek dvakrát a malou mapu. Kateřina: obrázek pro web je bez
   titulku, mapa co největší (okraje kontinentu se smějí oříznout). Na CDN proto patří i `cover-web` a do `coverImage` jde

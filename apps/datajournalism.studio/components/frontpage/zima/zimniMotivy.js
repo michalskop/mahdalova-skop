@@ -29,13 +29,25 @@ path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65','none','stroke="
 path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65','none','stroke="'+ice+'" stroke-width="2" stroke-linejoin="round" opacity=".35"')+
 path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65',dark)+path('M220 64L244 74L219 81Z',gold)+dot(204,61,4,white,1,'class="blink"')+dot(205,61,2,dark)+'</g>'+
 many(14,i=>dot(168+i%5*7,115+Math.floor(i/5)*7-i%5*2,1.5,'#ffa99c'))+'</g>'+star(86,45,9,gold)+star(281,86,6,white)}
-function tree(){let points=[];for(let i=0;i<254;i++){let t=i/253,a=t*31,z=Math.sin(a),x=175+(11+91*t)*Math.cos(a),y=45+144*t+z*t*17;points.push([z,dot(x,y,(2.3+1.6*t)*(1+z*.36),i%13===0?red:i%7===0?gold:z>0?white:blue,.71+.29*z,'class="bead" style="--d:'+((1-t)*2.5)+'s;--x:'+(-90*Math.sin(a))+'px"')])}
+/* barevný světelný řetěz jako na opravdovém stromečku, devět barev z palety:
+   teplá tmavší žlutá brandYellow.7, oranžová brandOrange.4, červená brand.5, světle zelená brandForestGreen.3,
+   tmavě zelená brandForestGreen.5, tyrkysová brandTeal.3, tmavě tyrkysová brandTeal.5,
+   zlatá brandYellow.8 (místo světle fialkové modré), tmavší modrá brandRoyalBlue.5.
+   Rozložení: po devíti žárovičkách vždy každá barva jednou v náhodném pořadí (pevné semínko, ať je strom
+   pokaždé stejný), takže jsou barvy promíchané, ale zastoupené stejnou měrou; dvě stejné nikdy vedle sebe. */
+const BULBS=["#efb704","#ff934d","#f01745","#8dd265","#639e0a","#5fcce6","#1a9fbd","#bd9103","#5e66d5"]
+function bulbColors(n){let sd=2026;const r=()=>(sd=sd*16807%2147483647)/2147483647,out=[];
+while(out.length<n){const bag=BULBS.slice();for(let i=bag.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}
+if(bag[0]===out[out.length-1])bag.push(bag.shift());out.push(...bag)}return out.slice(0,n)}
+function tree(){let points=[],cols=bulbColors(254);for(let i=0;i<254;i++){let t=i/253,a=t*31,z=Math.sin(a),x=175-(11+91*t)*Math.cos(a),y=45+144*t+z*t*17;points.push([z,dot(x,y,(2.3+1.6*t)*(1+z*.36),cols[i],.71+.29*z,'class="bead" style="--d:'+((1-t)*2.5)+'s;--x:'+(90*Math.sin(a))+'px"')])}
 return snow(49)+points.sort((a,b)=>a[0]-b[0]).map(p=>p[1]).join('')+star(175,27,15,gold)+star(69,105,6,white)+star(269,65,8,ice)}
 function city(){let s=dot(139,100,77,'#ffcf02')+snow(47)+star(263,35,7,white)
-for(let j=0;j<2;j++){let x=-10;while(x<354-j*38){let w=22+Math.floor(rnd()*26),y=98+j*58+rnd()*49,top=y-12-rnd()*22,c=(j?['#2f325c','#4c4f8e','#6267a3']:['#7889be','#c9d0f5','#6267a3'])[Math.floor(rnd()*3)]
-s+='<g transform="translate('+x+' '+y+')">'+path('M0 140V0L'+w/2+' '+(top-y)+'L'+w+' 0V140Z',c)+path('M-3 1L'+w/2+' '+(top-y-4)+'L'+(w+3)+' 1H'+(w-3)+'L'+w/2+' '+(top-y+3)+'L3 1Z',white)
-for(let k=6;k<w-2;k+=9)for(let l=9;l<230-y;l+=12)s+=dot(k,l,2.6,rnd()<.48?gold:ink,1,'class="light" style="--d:'+rnd()*3+'s"')
-s+='</g>';x+=w}}
+/* Za soumraku je vesnice: kostelík je dominanta, kolem pár nízkých venkovských chalup se zasněženou střechou a stromy.
+   Okna mají třídu light, takže se postupně rozsvěcují (WinterHero). Barvy z palety (brandNavy, brandRoyalBlue). */
+s+=pine(104,140,70,violet)+pine(232,152,60,'#2f325c')+pine(-2,150,62,'#2f325c')
+for(const [x,w,top,rh,c] of [[12,42,176,17,'#7889be'],[62,32,186,13,'#6267a3'],[228,40,188,15,'#7889be'],[264,26,196,11,'#6267a3']]){
+s+=path('M'+(x+w*0.68)+' '+(top-rh+5)+'h5v10h-5Z',ink)+path('M'+x+' 230V'+top+'H'+(x+w)+'V230Z',c)+path('M'+(x-4)+' '+(top+1)+'L'+(x+w/2)+' '+(top-rh)+'L'+(x+w+4)+' '+(top+1)+'Z',ink)+path('M'+(x-4)+' '+(top+1)+'L'+(x+w/2)+' '+(top-rh)+'L'+(x+w+4)+' '+(top+1)+'H'+(x+w-2)+'L'+(x+w/2)+' '+(top-rh+5)+'L'+(x+2)+' '+(top+1)+'Z',white)
+for(const fx of w>34?[.25,.5,.75]:[.3,.7])s+=dot(x+w*fx,top+10,3,rnd()<.5?gold:ink,1,'class="light" style="--d:'+rnd()*3+'s"')}
 /* český kostelík: loď se sedlovou střechou a věží s cibulovou bání, lucernou a křížkem; hodiny na věži zůstaly */
 /* kostel stojí na zemi: loď i věž sahají až pod sněhový kopec, takže překryjí domek za sebou a nevisí ve vzduchu */
 return s+path('M160 230V150L188 128L216 150V230Z',ink)+path('M157 151L188 126L219 151H213L188 131L163 151Z',white)+path('M180 175V162Q186 154 192 162V175Z M198 175V162Q204 154 210 162V175Z',gold)+
@@ -68,7 +80,7 @@ many(9,i=>dot(105+i%3*9,108+8*Math.floor(i/3)-i%3*4,2.1,'#ffc89f')))+
 group('tail',path('M75 112Q68 174 172 154Q242 141 279 176Q268 212 144 207Q13 204 75 112','#f01745')+
 path('M207 152L227 164L209 170L232 178L213 187L224 199Q261 197 279 176Q255 153 207 152',white))+
 many(7,i=>dot(58+i*15,202+5*Math.sin(i),2.3,blue))}
-function cable(){return dot(124,88,58,'#ff934d')+snow(53)+star(229,52,7,white)+
+function cable(){return dot(124,88,58,'#ff934d')+snow(53)+
 path('M0 143L65 79L112 129L172 69L324 219H0Z',violet)+
 path('M0 154L65 79L102 119L68 106L52 126L54 109ZM97 144L172 69L223 119L186 105L192 121L166 96Z',ice)+
 path('M0 206L77 121L120 170L155 132L329 230H0Z',blue)+
@@ -78,10 +90,19 @@ group('cab',path('M144 75L145 87L165 103V111H171V100L150 84V73Z',white)+path('M1
 '<rect x="134" y="106" width="68" height="55" rx="14" fill="'+red+'"/>'+
 path('M139 135V122Q139 113 148 113H165V135ZM171 113H189Q197 113 197 122V135H171Z',ink)+
 path('M143 132L156 116H161L148 132ZM175 132L188 116H193L180 132Z',blue)+
-dot(168,147,5,gold)+path('M136 110Q137 101 153 102H191Q198 102 201 110Z',white))}
+dot(168,147,5,gold)+path('M136 110Q137 101 153 102H191Q198 102 201 110Z',white))+
+/* hvězda je pod lanem a kreslí se až nakonec, takže ji lano nepřetíná a kabinka jede za ní */
+star(229,80,7,white)}
 /* tramvaj: most, ulice i trolej teď vedou až k okraji obrázku a vpravo se měkce ztrácejí ve tmě, místo aby byly useknuté */
-function tram(){return '<defs><linearGradient id="tramFadeG" x1="0" x2="1"><stop offset=".62" stop-color="#fff"/><stop offset=".97" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="tramFade" maskUnits="userSpaceOnUse" x="0" y="0" width="370" height="230"><rect width="370" height="230" fill="url(#tramFadeG)"/></mask></defs><g mask="url(#tramFade)">'+snow(58)+dot(92,70,43,gold)+star(291,40,8,ice)+
-path('M0 144V79L29 98L60 79L89 103V100H158V124L195 88L239 126L269 99L311 144Z',violet)+
+/* činžáky za tramvají: [x, šířka, výška střechy, sedlová?]; barvy z palety brandNavy.7 / .8, okna zlatá nebo brandNavy.9 */
+function houses(){return [[0,26,84],[26,30,96],[56,34,90,1],[154,30,94],[184,26,80],[210,32,98,1],[242,28,86],[270,34,92],[304,26,102,1],[330,40,88]].map(([x,w,top,g],k)=>{
+let h=path('M'+x+' 150V'+top+(g?'L'+(x+w/2)+' '+(top-10)+'L'+(x+w)+' '+top:'H'+(x+w))+'V150Z',k%2?'#2f325c':violet);
+if(!g)h+=path('M'+(x-1)+' '+top+'H'+(x+w+1)+'V'+(top+2)+'H'+(x-1)+'Z',k%2?violet:'#2f325c');
+for(let r=0,y=top+6;y<146;r++,y+=10)for(let c=0,wx=x+5;wx<x+w-4;c++,wx+=7)h+='<rect x="'+wx+'" y="'+y+'" width="3" height="4" fill="'+((k*7+r*5+c*3)%10<2?gold:'#101432')+'"/>';
+return h}).join('')}
+function tram(){return '<g>'+snow(58)+dot(92,70,43,gold)+star(291,40,8,ice)+
+/* město za tramvají: činžáky, většinou s rovnou střechou, pár se sedlovou; okna jako Za soumraku, ale klidná – svítí jen některá */
+houses()+
 /* barokní kostel (inspirace malostranskými kostely): loď, zvonice s cibulovou bání a lucernou, velká kupole s lucernou a křížkem */
 path('M90 144V92H154V144Z'+
 /* zvonice: patra na sebe navazují přes římsy (báň, lucerna, stříška, makovice, křížek), stejně jako věž Za soumraku */
@@ -94,10 +115,10 @@ path('M90 144V92H154V144Z'+
 'M128.5 45.5C130.8 44.3 131.5 41.5 131.7 39H132.3C132.5 41.5 133.2 44.3 135.5 45.5Z M131.6 37.5V30H132.4V37.5Z M130 32.5H134V33.6H130Z'+
 'M110 92Q114 84 119 84V92Z M145 84Q150 84 154 92H145Z',violet)+
 dot(100,29.8,1.4,violet)+dot(132,38.4,1.5,violet)+                     /* makovice */
-path('M98.3 39.4h1.2v4h-1.2Z M100.5 39.4h1.2v4h-1.2Z M130 48.6h1.4v5h-1.4Z M132.6 48.6h1.4v5h-1.4Z',gold)+  /* rozsvícená okénka luceren */many(22,i=>dot(i*12,113+10*(i%2),2.5,gold))+
+path('M98.3 39.4h1.2v4h-1.2Z M100.5 39.4h1.2v4h-1.2Z M130 48.6h1.4v5h-1.4Z M132.6 48.6h1.4v5h-1.4Z',gold)+  /* rozsvícená okénka luceren */
 path('M0 192H370V204H0Z',ice)+path('M0 203H370V230H364C358 194 283 194 277 230H254C250 194 171 194 165 230H139C133 194 54 194 50 230H0Z',blue)+
 path('M0 70H370V72H0Z',blue)+
-group('rail',path('M146 119L120 94L148 72H156L128 94L154 118M150 117L179 94L150 72H158L187 94L157 119',ice)+
+group('rail',path('M146 119L120 94L153.5 64.5V72.5L128 94L154 118ZM150 117L179 94L153.5 72.5V64.5L187 94L157 119Z',ice)+
 dot(105,186,10,dark)+dot(217,186,10,dark)+
 '<rect x="72" y="115" width="178" height="70" rx="15" fill="'+red+'"/>'+
 path('M72 161V131Q72 115 87 115H234Q250 115 250 131V161Z',white)+
@@ -105,8 +126,10 @@ many(7,i=>'<rect x="'+(78+i*24)+'" y="125" width="21" height="29" rx="4" fill="'
 path('M72 165H250V168H72Z',gold)+dot(239,175,5,white)+dot(84,175,3,gold))+
 pine(15,100,104,ink)+pine(44,150,62,violet)+'</g>'}
 function owl(){return snow(55)+star(68,58,8,white)+star(290,130,6,gold)+
-path('M0 210Q137 180 303 196L337 176L308 202Q151 193 0 227Z',blue)+
-path('M20 206Q99 180 166 193Z',white)+
+/* větev překreslená podle předlohy Kateřiny, zrcadlově: vlevo uříznutý konec, vpravo větvičky s listím a žaludem */
+path('M98.5 189.3C120 187 140 185.5 148 186.3C160 187 165 188 172 187.8C183 187.5 190 188.5 193 188.5C203 187.5 212 186 222 183L224 186C214 191 208 194 206 196C211 199 215 202 220 206L218 208C213 204 208 201 203.5 199C198 199 195 198.3 193 198.3C185 198 178 197.8 172 197.8C155 198 140 200 130 201.3C120 203 105 207 97.8 209.5C93 205 93 195 98.5 189.3Z',blue)+
+path('M98.5 189.3C93 195 93 205 97.8 209.5C100 204 100 195 98.5 189.3Z',violet)+
+path('M100 189.5C130 186 150 185.8 172 187.2C190 188 205 187 220 183.5L221 185C205 189.5 190 190.5 172 190C150 189 130 189.5 100 192Z',white)+
 path('M99 175Q92 90 132 72H214Q263 107 245 184L217 163Q171 214 126 164Z',violet)+
 path('M123 123Q171 81 221 123Q217 192 172 192Q128 192 123 123',ice)+
 many(15,i=>dot(141+15*(i%5)+Math.floor(i/5)*3,144+Math.floor(i/5)*13+4*(i%2),3.7,blue))+
@@ -114,10 +137,15 @@ group('turn',path('M105 29L145 47Q171 35 201 47L240 29Q235 51 236 77Q244 134 172
 [143,202].map(x=>dot(x,88,33,white)+dot(x,88,24,gold)+group('pupil',dot(x+4,87,14,ink)+dot(x+9,82,4,white))).join('')+
 path('M164 109L173 126L182 109Z',red))+
 many(6,i=>dot(142+i*7+(i>2?25:0),193,4,gold))+
-many(6,i=>dot(270+i*8,193-i*4,5,red))}
+/* zbytky neopadaného listí na větvi: tři stejné lístky, jen obrysy, vše z palety –
+   hnědá brandOrange.7, béžová brandOrange.2, žlutá brandYellow.7; rozmístění podle předlohy, zrcadlově */
+'<g fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'+
+'<path transform="translate(223 184) rotate(-138) scale(1.4)" stroke="#ffc89f" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 0V28"/>'+
+'<path transform="translate(219 207) rotate(-64) scale(1.1)" stroke="#cc5f00" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 0V28"/>'+
+'<path transform="translate(131 199.5) rotate(30) scale(.9)" stroke="#efb704" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 0V28"/>'+'</g>'}
 
 const pics = [bird(), tree(), city(), fox(), cable(), tram(), owl()]
-/* pořadí ve smyčce a názvy (index do pics) */
-export const ORDER = [3, 4, 0, 5, 2, 6, 1]
+/* pořadí ve smyčce: Strom ze světel, Liška, Lanovka, Hýl, Tramvaj, Sova, Za soumraku (index do pics) */
+export const ORDER = [1, 3, 4, 0, 5, 6, 2]
 export const NAMES = ['Hýl', 'Strom ze světel', 'Za soumraku', 'Liška', 'Lanovka', 'Tramvaj', 'Sova']
 export function sceneSvg(i) { return pics[i] }

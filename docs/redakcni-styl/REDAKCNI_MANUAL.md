@@ -357,7 +357,19 @@ Ptáme se vždy na tři věci:
 ## Speciály na homepage
 Texty speciálů – kapitoly a články **Dat pro budoucí premiérku**, **Jací jsme byli, jací jsme** a další stránky pod `/specialy/…` i díly řady **Profily** (tag `profily`, ač žijí pod `/clanek/`) – se na homepage **nemíchají do volných pásů** Volby, Výběr, Kontext ani Podcasty, i když mají tag `volby` nebo `filter: kontext`. Na homepage je ukazuje jen pás **Speciály** (karta speciálu), čtenář se k jednotlivým dílům dostane přes rozcestník speciálu. Hlídá to `isSpecialContent()` v `apps/web/components/common/getArticles.ts`, použité v `apps/web/app/page.tsx` pro všechny pásy; nový speciál, jehož díly žijí mimo `/specialy/`, tam musí dostat své poznávací znamení (tag). Výjimku (díl speciálu volně na homepage) jen na výslovný pokyn Kateřiny.
 
-Rubrikové stránky (`/kontext`, `/analyzy`, `/vyber`, `/tag/…`) a RSS díly speciálů **ukazují dál** (profily v Kontextu, kapitoly Jací jsme byli v Analýzách, DPBP a profily ve Výběru a pod štítky) – rozhodnutí Kateřiny 7. 12. 2026. Každá taková karta musí mít obrázek: díly DPBP berou `homepageImage`, jinak hotový `cover-homepage.png` z `public/specialy/dpbp/og/<kapitola>/<díl>/`, jinak obrázek speciálu (`getDpbpArticles.ts`), nikdy šedý zástupný obrázek. *(7. 12. 2026: na homepage se dostaly čtyři profily do pásu Kontext a článek DPBP o exekucích, který neměl obrázek na kartě, jako hlavní karta Voleb.)*
+Rubrikové stránky (`/kontext`, `/analyzy`, `/vyber`, `/tag/…`) a RSS díly speciálů **ukazují dál** (kapitoly Jací jsme byli v Analýzách, DPBP a profily ve Výběru a pod štítky) – rozhodnutí Kateřiny 7. 12. 2026. **Výjimka: v rubrice Kontext se profily neukazují,** patří do speciálu `/specialy/profily` (rozhodnutí Kateřiny 26. 12. 2026; hlídá to `isProfile()` v `app/kontext/page.tsx`). Každá taková karta musí mít obrázek: díly DPBP berou `homepageImage`, jinak hotový `cover-homepage.png` z `public/specialy/dpbp/og/<kapitola>/<díl>/`, jinak obrázek speciálu (`getDpbpArticles.ts`), nikdy šedý zástupný obrázek. *(7. 12. 2026: na homepage se dostaly čtyři profily do pásu Kontext a článek DPBP o exekucích, který neměl obrázek na kartě, jako hlavní karta Voleb.)*
+
+## Nejnovější články na homepage
+Horní blok homepage odpovídá na otázku „Co je nového?“, rubriky pod ním na otázku „Co mě zajímá?“. Nikdo proto nemusí při vydání přemýšlet, kam článek zařadit, aby byl vidět: dostane správnou rubriku a homepage se postará o zbytek.
+
+- **Prvních šest článků napříč rubrikami** (tedy i Volby a Kontext) má nahoře kartu s obrázkem: první hlavní, dva vedle něj, tři v řadě pod nimi. Rozhoduje `date` a skrytý `time`.
+- **Dokud je článek v první šestici, v pásu Volby ani Kontext se neopakuje.** Pás se doplní staršími články. Na stránce rubriky je od vydání.
+- **Od sedmého místa** je článek mezi titulky v Dalších článcích a zároveň s obrázkem ve své rubrice. Tohle dvojí zobrazení je záměr.
+- Dva články se stejným hlavním štítkem vedle sebe se prohodí jen uvnitř šestice. Starší článek nikdy nevytlačí novější mezi titulky. Hlavní článek se nepřesouvá.
+- **Speciály, Profily a podcasty** se do horního bloku nemíchají, mají vlastní pásy.
+- **Data Journalism Studio** má stejný princip: nahoře pás *Latest* se čtyřmi nejnovějšími články z obou rubrik, pásy *Elections* a *Context* je neopakují.
+
+Hlídá to `apps/web/app/page.tsx` a `TOP_CARDS` v `apps/web/components/frontpage/voxpot/TopVox.tsx`. *(26. 12. 2026: vánoční článek z 24. 12. v rubrice Kontext byl nejnovější, ale na homepage až dole v pásu Kontext.)*
 
 ## Vzhled rubrik a stránka Další články (`/vyber`)
 Rozhodnutí Kateřiny 26. 12. 2026:
@@ -370,7 +382,7 @@ Rozhodnutí Kateřiny 26. 12. 2026:
 Nová záložka se přidává v `apps/web/components/vyber/zalozky.ts`, zařazení článků řeší `getVyber.ts` ve stejné složce.
 
 ## Skrytý čas publikace (`time`)
-Vedle `date` nese frontmatter nepovinné pole `time: "HH:MM"` (pražský čas). **Nikde se nezobrazuje** – ani v článku, ani v JSON-LD, RSS, sitemapě či llms.txt; slouží jen k řazení článků ze stejného dne a k automatickému pořadí pásů na homepage: z červených **Voleb** a modrého **Výběru** jde hned pod Speciály ten, jehož nejnovější článek je aktuálnější, druhý pod newsletter (při stejném dni rozhoduje `time`, pokud ho mají oba; remíza = Volby nahoře).
+Vedle `date` nese frontmatter nepovinné pole `time: "HH:MM"` (pražský čas). **Nikde se nezobrazuje** – ani v článku, ani v JSON-LD, RSS, sitemapě či llms.txt; slouží jen k řazení článků ze stejného dne, a tím i k pořadí v horním bloku homepage (viz *Nejnovější články na homepage*).
 
 Čas **doplňuje automaticky git hook** při prvním commitu nového `index.md` (`scripts/git-hooks/`); ručně ho píšeme jen u článku commitnutého dopředu a zveřejněného později. Existující `time` hook nepřepisuje, články s budoucím datem přeskakuje. Instalace na novém počítači (jednou): `git config core.hooksPath scripts/git-hooks`.
 

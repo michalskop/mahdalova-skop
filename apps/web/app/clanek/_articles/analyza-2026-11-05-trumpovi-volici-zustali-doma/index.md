@@ -57,8 +57,6 @@ Republikáni v kampani sázeli na témata, která měla demokraty vykreslit jako
 
 Že kampaně selhaly, tvrdí hlavně organizace, které proti nim vystupovaly. Podle průzkumu YouGov pro unii občanských svobod [ACLU](https://www.aclu.org/news/lgbtq-rights/anti-trans-ads-werent-enough-to-distract-from-the-issues-voters-cared-about) zařadila práva trans lidí mezi tři nejdůležitější témata 2 % voličů, poslední místo z 23 nabídnutých. Studie, která by změřila, jestli lidé, kteří spoty viděli, volili jinak než ti, kdo je neviděli, zatím nevyšla. Jisté je jen to, že spoty nezastavily vlnu ani tam, kde do nich republikáni dali nejvíc peněz.
 
-<!-- OVĚŘIT: „téměř 400 milionů“ od HRC nemá uvedený zdroj – nepoužívat. -->
-
 ## Co z toho plyne pro rok 2028
 
 Pro republikány je výsledek dvojznačný. Většina Trumpových voličů jim stranu neprohodila, a v roce 2028 je tedy mohou znovu získat. Ti, kteří zůstali doma, jsou ale převážně lidé, kteří chodí hlavně na prezidentské volby. V roce 2028 sice prezidentské volby budou, Trump v nich ale podle ústavy kandidovat nemůže. Jestli tito voliči přijdou i pro jiného republikána, letošní data neříkají.

@@ -94,6 +94,11 @@ const ARTICLE_HREF_OVERRIDES: Record<string, string> = {
   ...JACI_JSME_HREF,
 };
 
+/** A part of the Profily series (tag „profily“): lives under /clanek/, belongs to /specialy/profily. */
+export function isProfile(article: Pick<Article, 'tags'>): boolean {
+  return (article.tags ?? []).some((t) => t.toLowerCase() === 'profily');
+}
+
 /**
  * Obsah speciálů (Data pro budoucí premiérku, Jací jsme byli…, řada Profily
  * aj.) se na homepage nemíchá do volných pásů (Volby, Výběr, Kontext,
@@ -104,8 +109,7 @@ const ARTICLE_HREF_OVERRIDES: Record<string, string> = {
  */
 export function isSpecialContent(article: Pick<Article, 'href' | 'tags'>): boolean {
   return (
-    (article.href?.startsWith('/specialy/') ?? false) ||
-    (article.tags ?? []).some((t) => t.toLowerCase() === 'profily')
+    (article.href?.startsWith('/specialy/') ?? false) || isProfile(article)
   );
 }
 

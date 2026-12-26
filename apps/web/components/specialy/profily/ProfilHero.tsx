@@ -181,7 +181,7 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
   // Obrázek zvětšený o 20 % od strany kresby (Kateřina 13. 12. 2026: „škoda nevyužít prostor“), štítek a jméno v řádku nad ním vlevo (přes obrázek by šly přes vlasy).
   if (f22) {
     return (
-      <section className="ph22" data-dohleda={f22.text === 'vlevo' ? 'vlevo' : f22.zrcadlo ? 'zrcadlo' : 'vpravo'} aria-label={`Profil: ${jmeno}`} style={{ ['--ph-akcent' as string]: bg, ['--ph-puvod' as string]: f22.text === 'vpravo' && !f22.zrcadlo ? '14.286% 100%' : '85.714% 100%' }}>
+      <section className="ph22" data-dohleda={f22.strana === 'vlevo' ? 'vlevo' : f22.zrcadlo || f22.obracene ? 'zrcadlo' : 'vpravo'} aria-label={`Profil: ${jmeno}`} style={{ ['--ph-akcent' as string]: bg, ['--ph-puvod' as string]: f22.strana === 'vpravo' && !f22.zrcadlo && !f22.obracene ? '14.286% 100%' : '85.714% 100%', ['--ph-puvod-m' as string]: f22.text === 'vpravo' && !f22.zrcadlo ? '14.286% 100%' : '85.714% 100%', ['--ph-ml' as string]: `${-20 + f22.posun}%`, ['--ph-ml-m' as string]: `${-20 + f22.posunMobil}%` }}>
         <style dangerouslySetInnerHTML={{ __html: `
           .ph22{position:relative;display:grid;grid-template-columns:minmax(0,62%) minmax(0,1fr);grid-template-areas:'hlava hlava' 'obraz titulek';column-gap:36px;align-items:center;background:${PAPIR};color:${NAVY};border-radius:6px;overflow:hidden;padding:0 40px 0 0}
           .ph22-hlava{grid-area:hlava;padding:26px 0 4px 32px}
@@ -201,12 +201,14 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
           .ph22-jmeno{font-weight:700;font-size:clamp(24px,2.4vw,32px);line-height:1.15;margin:0;color:var(--ph-akcent);white-space:nowrap}
           .ph22-obraz{grid-area:obraz;position:relative;line-height:0;aspect-ratio:5/4;clip-path:inset(0 -3000px)}
           /* logo DataTimes.cz je vpálené v obrázku (vlevo dole v rámu), aby šlo s ním i při kopírování – Kateřina 17. 12. 2026 */
-          .ph22-obraz>img{width:140%;max-width:none;height:auto;display:block;transform:scale(1.2);transform-origin:var(--ph-puvod)}
+          .ph22-obraz>img{margin-left:var(--ph-ml);width:140%;max-width:none;height:auto;display:block;transform:scale(1.2);transform-origin:var(--ph-puvod)}
           .ph22-titulek{grid-area:titulek;font-weight:700;font-size:clamp(28px,3.1vw,42px);line-height:1.12;margin:0 0 28px;text-wrap:balance;color:${NAVY}}
           @media (max-width:768px){
             .ph22,.ph22[data-dohleda=vlevo],.ph22[data-dohleda=zrcadlo]{grid-template-columns:1fr;grid-template-areas:'hlava' 'obraz' 'titulek';padding:0 22px;row-gap:0;text-align:left}
             .ph22[data-dohleda=vlevo] .ph22-hlava,.ph22[data-dohleda=zrcadlo] .ph22-hlava{padding:18px 0 2px}
             .ph22-obraz{margin:0 -22px}
+            /* na mobilu je text pod obrázkem: poloha podle coveru, aby se neřízlo logo */
+            .ph22-obraz>img{margin-left:var(--ph-ml-m);transform-origin:var(--ph-puvod-m)}
             .ph22-hlava{padding:18px 0 2px}
             .ph22-titulek{font-size:clamp(24px,7vw,32px);margin:18px 0 26px}
           }
@@ -217,7 +219,7 @@ export default function ProfilHero({ kresba: kresbaVstup, jmeno, titulek }: Prop
         </div>
         <div className="ph22-obraz">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={f22.zrcadlo ? `${KRESBY_F22_BASE}${f22.zrcadlo}.webp` : obr.src} alt={`Kresba: ${jmeno}`} width={1680} height={960} style={{ marginLeft: `${-20 + f22.posun}%` }} />
+          <img src={f22.zrcadlo ? `${KRESBY_F22_BASE}${f22.zrcadlo}.webp` : obr.src} alt={`Kresba: ${jmeno}`} width={1680} height={960} />
         </div>
         <h1 className="ph22-titulek" style={{ fontFamily: ibmPlexSerif.style.fontFamily }}>{fixCzechTypography(titulek)}</h1>
       </section>

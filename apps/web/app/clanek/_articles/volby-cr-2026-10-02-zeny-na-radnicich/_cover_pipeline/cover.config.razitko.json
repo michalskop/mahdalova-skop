@@ -1,0 +1,86 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/social/covery/cover-homepage.png",
+      "otisk": "3e031205358fd278",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "b4d4b0ea20c1f77b"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/social/covery/cover-og.jpg",
+      "otisk": "6376eb67ba4e7d18",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "b4d4b0ea20c1f77b"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/social/covery/cover-square.png",
+      "otisk": "ceaa0d668120ed26",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "b4d4b0ea20c1f77b"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/social/covery/cover-instagram.png",
+      "otisk": "d363e0baa264b2f7",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "b4d4b0ea20c1f77b"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/social/covery/cover-web.png",
+      "otisk": "1bf752aaa3e7ecc2",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "b4d4b0ea20c1f77b"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/social/covery/cover-story.png",
+      "otisk": "b7f613d59d82916a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "b4d4b0ea20c1f77b"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-26T13:16:07.908Z",
+  "clanek": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/index.md",
+  "titulekClanku": "Ženy vedou jen čtvrtinu obcí",
+  "texty": {
+    "stitek": "Analýza • Ženy na radnicích",
+    "nadtitulek": "",
+    "titulek": "Ženy vedou jen čtvrtinu obcí",
+    "podtitulek": "Mezi kandidáty tvoří třetinu. Čím vyšší funkce, tím méně žen"
+  }
+}

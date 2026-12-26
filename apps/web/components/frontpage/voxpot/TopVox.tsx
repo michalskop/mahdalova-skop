@@ -35,20 +35,26 @@ function Img({ a }: { a: Article }) {
   );
 }
 
+/** Cards per picture group: the lead, two beside it, the row of three. */
+const GROUPS = [1, 2, 3];
+/** Number of picture cards in the block; the homepage hides these articles from the rubric sections below. */
+export const TOP_CARDS = GROUPS.reduce((sum, n) => sum + n, 0);
+
 /**
- * Rozložení motivů: dva články se stejným hlavním tématem (a tedy obvykle
- * podobným coverem, např. dvě „medaile“) nestojí vedle sebe ve stejné skupině
- * – druhý se vymění s nejbližším dalším článkem jiného tématu. Pořadí podle
- * data se jinak nemění.
+ * Spreads out motifs: two articles with the same main topic (and so usually a
+ * similar cover) do not stand side by side in one group. The second one swaps
+ * with the nearest later article on another topic, but only within the picture
+ * cards: an older article never pushes a newer one out into the headline list.
  */
 function rozlozit<T extends Article>(list: T[], skupiny: number[]): T[] {
   const out = [...list];
+  const cards = skupiny.reduce((sum, n) => sum + n, 0);
   let start = 0;
   for (const delka of skupiny) {
     for (let i = start + 1; i < Math.min(start + delka, out.length); i++) {
       const t = (x: T) => x.tags?.[0]?.toLowerCase();
       if (!t(out[i]) || t(out[i]) !== t(out[i - 1])) continue;
-      const j = out.findIndex((x, k) => k > i && t(x) !== t(out[i - 1]));
+      const j = out.findIndex((x, k) => k > i && k < cards && t(x) !== t(out[i - 1]));
       if (j > 0) [out[i], out[j]] = [out[j], out[i]];
     }
     start += delka;
@@ -89,7 +95,7 @@ export default function TopVox({ articles, topics, newsletterUrl }: { articles: 
   if (!articles.length) return null;
   const [lead, ...rest0] = articles;
   // skupiny: dva vedle hlavního, řada tří; hlavní článek se nikdy nepřesouvá
-  const rest = rozlozit([lead, ...rest0], [1, 2, 3]).slice(1);
+  const rest = rozlozit([lead, ...rest0], GROUPS).slice(1);
   const mid = rest.slice(0, 2);
   const row = rest.slice(2, 5);
   const side = rest.slice(5); // a supply of headlines; CSS shows only those that fit (.sideList)
