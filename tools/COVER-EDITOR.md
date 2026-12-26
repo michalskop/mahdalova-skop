@@ -333,6 +333,12 @@ formátu*):**
   s hlavou bez ramen (Dolly Parton) se na rovný ořez nehodí – tečky „na krku“ padnou na bradu; její kopie je proto ve
   složce přejmenovaná a Dolly zůstává na staré kresbě. Postup: náhledy všech formátů přes `--vystup` (archy po formátech),
   teprve po schválení ostrý render, CDN pod novou verzí a URL ve frontmatteru.
+- *26. 12. 2026 – Ve frontmatteru `coverImage` = `cover-web`, ne `cover-homepage`.* Vánoční článek vyšel s `coverImage` na
+  `cover-homepage` (s titulkem), takže karty na webu měly titulek dvakrát a malou mapu. Kateřina: obrázek pro web je bez
+  titulku, mapa co největší (okraje kontinentu se smějí oříznout). Na CDN proto patří i `cover-web` a do `coverImage` jde
+  jeho URL; `cover-homepage` zůstává jen jako zdroj pro sítě. U motivu s mapou dát formátu `web` vlastní výřez
+  (`motiv.soubory.web`) a `web: { celaPlocha: true }`. Popisky na mapě česky podle kategorií mapy v článku (Děda Mráz,
+  Tři králové, Otec Vánoc), ne v původních jazycích.
 - *11. 12. 2026 – Webový obrázek (cover-web) bez titulku, ale s logem.* Kateřina: na webu je titulek pod obrázkem, takže
   ho obrázek neopakuje; logo DataTimes.cz (kolečko + nápis) ale musí být na každém obrázku kvůli screenshotům – generátor
   ho dává vpravo dole (`web.bezLoga` jen výjimečně). Výchozí: legenda v řádku dole bez tmavého podkladu (halo dělalo na

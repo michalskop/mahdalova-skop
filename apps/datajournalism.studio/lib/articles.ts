@@ -246,5 +246,7 @@ export async function getArticleBySlug(directorySlug: string) {
     original: typeof data.original === 'string' ? data.original : undefined,
     excerpt: data.excerpt || '',
     coverImage: data.coverImage || null,
+    // Obrázek pro sítě (1200 × 630 s titulkem); coverImage bývá karta bez titulku jiného poměru stran.
+    ogImage: typeof data.ogImage === 'string' ? data.ogImage : null,
   };
 }

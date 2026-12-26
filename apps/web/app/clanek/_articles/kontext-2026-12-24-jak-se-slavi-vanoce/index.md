@@ -2,12 +2,12 @@
 title: "Ježíšek naděluje ve střední Evropě"
 date: "2026-12-24"
 author: "Kateřina Mahdalová"
-excerpt: "Ježíšek nosí dárky v Česku, na Slovensku, v Maďarsku, Rakousku a na katolickém jihu Německa. Zbytek Evropy čeká na vousaté dědy, svatého Mikuláše, islandské trolí chasníky, Tři krále nebo Dědu Mráze. A dárky rozbaluje v rozmezí více než měsíce, od 5. prosince do 6. ledna."
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-homepage-v2.png"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-square-v2.png"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-instagram-v2.png"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-story-v2.png"
+excerpt: "Ježíšek nosí dárky v Česku, na Slovensku, v Maďarsku, Rakousku a na katolickém jihu Německa. Zbytek Evropy čeká na vousaté dědy, svatého Mikuláše, islandské trollí chasníky, Tři krále nebo Dědu Mráze. A dárky rozbaluje v rozmezí více než měsíce, od 5. prosince do 6. ledna."
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-web-v3.png"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-og-v3.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-square-v3.png"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-instagram-v3.png"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-story-v3.png"
 coverTitulek: "Ježíšek naděluje<br>ve střední Evropě"
 coverPodtitulek: "Kdo nosí dárky ve zbytku kontinentu a kdy"
 filter: ["kontext"]
@@ -15,7 +15,7 @@ linkColor: '#a47d03'
 tags: ["Vánoce", "tradice", "Evropa", "mapa", "Ježíšek"]
 promoted: 1
 ---
-Ježíšek, který v Česku nosí dárky, má v Evropě překvapivě malé teritorium. Nadělí ještě na Slovensku, v Maďarsku, Rakousku, Lichtenštejnsku, v německy mluvícím Švýcarsku a na katolickém jihu a západě Německa. Zbytek kontinentu čeká na vousaté dědy v kožichu, na svatého Mikuláše, na skřítky a trolí chasníky, na Tři krále nebo na Dědu Mráze. Dárky Evropané rozbalují v rozmezí víc než měsíce: první už večer 5. prosince, poslední 6. ledna.
+Ježíšek, který v Česku nosí dárky, má v Evropě překvapivě malé teritorium. Nadělí ještě na Slovensku, v Maďarsku, Rakousku, Lichtenštejnsku, v německy mluvícím Švýcarsku a na katolickém jihu a západě Německa. Zbytek kontinentu čeká na vousaté dědy v kožichu, na svatého Mikuláše, na skřítky a trollí chasníky, na Tři krále nebo na Dědu Mráze. Dárky Evropané rozbalují v rozmezí víc než měsíce: první už večer 5. prosince, poslední 6. ledna.
 
 Mapa ukazuje, kdo je v které zemi hlavním dárkonošem vánočních svátků. Kde se tradice překrývají, a to je skoro všude, vybrali jsme postavu, která nosí hlavní dárky. Hranice uvnitř Německa a Polska jsou přibližné.
 
