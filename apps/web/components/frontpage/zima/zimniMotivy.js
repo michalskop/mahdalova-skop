@@ -128,12 +128,11 @@ group('turn',path('M105 29L145 47Q171 35 201 47L240 29Q235 51 236 77Q244 134 172
 [143,202].map(x=>dot(x,88,33,white)+dot(x,88,24,gold)+group('pupil',dot(x+4,87,14,ink)+dot(x+9,82,4,white))).join('')+
 path('M164 109L173 126L182 109Z',red))+
 many(6,i=>dot(142+i*7+(i>2?25:0),193,4,gold))+
-/* zbytky neopadaného listí na větvi (dub a lísteček) a žalud: jen obrysy, vše z palety –
+/* zbytky neopadaného listí na větvi: tři stejné lístky, jen obrysy, vše z palety –
    hnědá brandOrange.7, béžová brandOrange.2, žlutá brandYellow.7; rozmístění podle předlohy, zrcadlově */
 '<g fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'+
 '<path transform="translate(223 184) rotate(-138) scale(1.4)" stroke="#ffc89f" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 3V24"/>'+
-'<path transform="translate(219 207) rotate(-64) scale(1.1)" stroke="#cc5f00" d="M0 0Q6 3 5 8Q11 8 9 13Q14 14 11 19Q15 21 10 25L0 31L-10 25Q-15 21-11 19Q-14 14-9 13Q-11 8-5 8Q-6 3 0 0ZM0 2V27"/>'+
-'<path transform="translate(198 205) scale(1.1)" stroke="#cc5f00" d="M0-4V-8M-6 0Q0-5 6 0L5 3H-5ZM-4 3Q-4 13 0 14Q4 13 4 3"/>'+
+'<path transform="translate(219 207) rotate(-64) scale(1.1)" stroke="#cc5f00" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 3V24"/>'+
 '<path transform="translate(131 199.5) rotate(30) scale(.9)" stroke="#efb704" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 3V24"/>'+'</g>'}
 
 const pics = [bird(), tree(), city(), fox(), cable(), tram(), owl()]
