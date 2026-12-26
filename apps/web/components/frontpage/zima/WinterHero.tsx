@@ -67,13 +67,13 @@ const mix = (a: string, b: string, f: number) => {
 /* Strom ze světel: žárovičky na řetězu jemně a nepravidelně problikávají, každá svým tempem,
    jakmile dosedne na místo (žádné společné blesky ani vlny). Záře = mírně větší poloměr a obrys
    v brandYellow.6 (#ffcf02). d = zpoždění kuličky (0 dole, 2,5 s nahoře), i = pořadí kuličky. */
-function glow(t: number, d: number, i: number) {
-  const start = 2.2 + d; // až když kulička sedí
+function glow(t: number, d: number, _i: number) {
+  /* náhoda podle místa kuličky na řetězu (d), ne podle pořadí vykreslení (to je seřazené odzadu dopředu) */
+  const seat = 2 + d; // kdy kulička dosedne
+  const start = seat + 0.3 + hash(d * 131.7 + 0.37) * 1.4; // bliká hned po dosednutí, už během navíjení
   if (t < start) return 0;
-  const rate = 0.7 + hash(i * 3.1 + 0.7) * 1.3; // každá žárovička jiným tempem
-  const phase = hash(i * 7.3 + 0.2) * 6.283;
-  const on = Math.max(0, Math.sin((t - start) * rate + phase)) ** 18; // krátké, řídké rozsvícení
-  return 0.7 * on * clamp((t - start) / 1.5); // nástup pozvolna
+  const rate = 0.7 + hash(d * 71.3 + 0.7) * 1.3; // každá žárovička jiným tempem
+  return 0.7 * Math.max(0, Math.sin((t - start) * rate + 0.6)) ** 18; // krátké, řídké rozsvícení
 }
 type Win = { el: SVGElement; from: string; to: string; start: number };
 
@@ -134,12 +134,13 @@ export default function WinterHero() {
         const q = bead && !p ? glow(t, d, i) : 0;
         if (bead) {
           /* bliknutí: žárovička se rozzáří do teplé bílé (brandYellow.0) a trochu zvětší, vepředu i vzadu stejně */
-          el.setAttribute('fill', q > 0.01 ? mix(fill0, '#fffdf0', 0.75 * q) : fill0);
-          el.setAttribute('r', String(r0 * (1 + 0.35 * q)));
-          el.setAttribute('stroke-width', String(5 * q));
-          el.setAttribute('stroke-opacity', String(0.32 * q));
+          el.setAttribute('fill', q > 0.01 ? mix(fill0, '#fffdf0', 0.85 * q) : fill0);
+          const o0 = Number(el.getAttribute('opacity')) || 1; // přední (o0≈1) blikají výrazněji: víc zvětšení a širší záře
+          el.setAttribute('r', String(r0 * (1 + (0.3 + 0.6 * o0) * q)));
+          el.setAttribute('stroke-width', String((3 + 6 * o0) * q));
+          el.setAttribute('stroke-opacity', String((0.3 + 0.35 * o0) * q));
         }
-        el.style.opacity = String(f * (bead ? Math.min(1, (Number(el.getAttribute('opacity')) || 1) * (1 - q) + q) : Number(el.getAttribute('opacity')) || 1));
+        el.style.opacity = String(f * (bead ? (Number(el.getAttribute('opacity')) || 1) * (1 - 0.5 * q) + 0.5 * q : Number(el.getAttribute('opacity')) || 1));
         if (x) el.setAttribute('transform', 'translate(' + x * (1 - f) ** 3 + ' ' + -48 * (1 - f) ** 3 + ')');
       });
       if (!p) {
