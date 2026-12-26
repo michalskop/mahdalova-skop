@@ -90,7 +90,7 @@ path('M139 135V122Q139 113 148 113H165V135ZM171 113H189Q197 113 197 122V135H171Z
 path('M143 132L156 116H161L148 132ZM175 132L188 116H193L180 132Z',blue)+
 dot(168,147,5,gold)+path('M136 110Q137 101 153 102H191Q198 102 201 110Z',white))}
 /* tramvaj: most, ulice i trolej teď vedou až k okraji obrázku a vpravo se měkce ztrácejí ve tmě, místo aby byly useknuté */
-function tram(){return '<defs><linearGradient id="tramFadeG" x1="0" x2="1"><stop offset=".62" stop-color="#fff"/><stop offset=".97" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="tramFade" maskUnits="userSpaceOnUse" x="0" y="0" width="370" height="230"><rect width="370" height="230" fill="url(#tramFadeG)"/></mask></defs><g mask="url(#tramFade)">'+snow(58)+dot(92,70,43,gold)+star(291,40,8,ice)+
+function tram(){return '<g>'+snow(58)+dot(92,70,43,gold)+star(291,40,8,ice)+
 path('M0 144V79L29 98L60 79L89 103V100H158V124L195 88L239 126L269 99L311 144Z',violet)+
 /* barokní kostel (inspirace malostranskými kostely): loď, zvonice s cibulovou bání a lucernou, velká kupole s lucernou a křížkem */
 path('M90 144V92H154V144Z'+
