@@ -1,8 +1,9 @@
 /* Zimní motivy hlavičky titulní stránky (Hýl, Strom ze světel, Za soumraku, Liška, Lanovka, Tramvaj, Sova).
    Každá funkce vrací obsah SVG pro viewBox 0 0 370 230 jako řetězec.
-   Převzato z náhledu „Zimní hlavička – náhledy/DataTimes-smycka.html“ (prosinec 2026). */
+   Převzato z náhledu „Zimní hlavička – náhledy/DataTimes-smycka.html“ (prosinec 2026).
+   Barvy: výhradně z palety DataTimes (ThemeProvider), např. #161730 = brandRoyalBlue.9, #ffcf02 = brandYellow.6, #f01745 = brand.5. */
 /* eslint-disable */
-const ink='#171931',ice='#dce6ff',white='#fff7e6',blue='#8997db',red='#f43650',gold='#ffcd12',dark='#0b1026'
+const ink='#161730',ice='#e9ebfa',white='#fffdf0',blue='#899aeb',red='#f01745',gold='#ffcf02',dark='#101432' /* brandNavy.9: o stupeň tmavší než pozadí hlavičky, aby hýlova hlava nesplynula */
 let seed=72;const rnd=()=> (seed=seed*16807%2147483647)/2147483647
 function dot(x,y,r,c,a=1,s=''){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" opacity="'+a+'" '+s+'/>'}
 const path=(d,c,s='')=>'<path d="'+d+'" fill="'+c+'" '+s+'/>'
@@ -13,21 +14,25 @@ function snow(n){return '<g class="snow">'+many(n,()=>dot(rnd()*358,rnd()*285,.5
 function bird(){return snow(67)+'<g class="sway">'+
 path('M-8 192 Q118 188 264 138 L325 112 L269 142 Q121 198 -8 204 M211 158 L282 166 L238 164 L260 186 L231 164 Z M-6 120 L68 188 L59 187 L32 151 L-6 139 L-6 136 L26 146Z',blue)+
 path('M0 193 Q35 181 67 186 Q93 175 132 174 Q80 190 0 196 M197 159 Q233 142 267 138Z',white)+
-many(9,i=>{let [x,y]=[[250,183],[268,188],[261,174],[281,170],[291,158],[286,138],[306,128],[46,147],[31,134]][i];return dot(x,y,7.8,i%3?red:'#ff795a')+dot(x-2,y-3,1.6,white)})+
+many(9,i=>{let [x,y]=[[250,183],[268,188],[261,174],[281,170],[291,158],[286,138],[306,128],[46,147],[31,134]][i];return dot(x,y,7.8,i%3?red:'#ff7e6e')+dot(x-2,y-3,1.6,white)})+
 path('M136 142L143 168L135 173H154L147 167L144 142M171 143L179 161L173 165L190 161L183 159L179 139',ice)+
-path('M119 110L35 167L111 147L55 171L152 142Z','#606caa')+
+path('M119 110L35 167L111 147L55 171L152 142Z','#6267a3')+
 path('M84 146Q120 44 185 53Q243 63 213 126Q190 171 122 149Z',white)+
-path('M117 115Q131 51 185 53Q239 66 213 126Q199 151 169 154Q139 151 117 115', '#ff554c')+
+path('M117 115Q131 51 185 53Q239 66 213 126Q199 151 169 154Q139 151 117 115', '#ff5c4a')+
 path('M82 141Q123 46 174 60Q185 130 82 141',blue)+
 path('M76 145Q107 103 154 94Q147 126 76 145',dark)+
 path('M104 116Q126 95 158 93L155 100Q123 106 104 116',white)+
 many(4,i=>dot(128+i*9,88-i*3,2.4,ice))+
-'<g class="head">'+path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65',dark)+path('M220 64L244 74L219 81Z',gold)+dot(204,61,4,white,1,'class="blink"')+dot(205,61,2,dark)+'</g>'+
-many(14,i=>dot(168+i%5*7,115+Math.floor(i/5)*7-i%5*2,1.5,'#ffb18d'))+'</g>'+star(86,45,9,gold)+star(281,86,6,white)}
+'<g class="head">'+
+/* jemná ledová záře kolem tmavé hlavy (brandRoyalBlue.0), aby nesplývala s nočním pozadím: širší slabý lem + užší výraznější kontura */
+path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65','none','stroke="'+ice+'" stroke-width="6" stroke-linejoin="round" opacity=".12"')+
+path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65','none','stroke="'+ice+'" stroke-width="2" stroke-linejoin="round" opacity=".35"')+
+path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65',dark)+path('M220 64L244 74L219 81Z',gold)+dot(204,61,4,white,1,'class="blink"')+dot(205,61,2,dark)+'</g>'+
+many(14,i=>dot(168+i%5*7,115+Math.floor(i/5)*7-i%5*2,1.5,'#ffa99c'))+'</g>'+star(86,45,9,gold)+star(281,86,6,white)}
 function tree(){let points=[];for(let i=0;i<254;i++){let t=i/253,a=t*31,z=Math.sin(a),x=175+(11+91*t)*Math.cos(a),y=45+144*t+z*t*17;points.push([z,dot(x,y,(2.3+1.6*t)*(1+z*.36),i%13===0?red:i%7===0?gold:z>0?white:blue,.71+.29*z,'class="bead" style="--d:'+((1-t)*2.5)+'s;--x:'+(-90*Math.sin(a))+'px"')])}
 return snow(49)+points.sort((a,b)=>a[0]-b[0]).map(p=>p[1]).join('')+star(175,27,15,gold)+star(69,105,6,white)+star(269,65,8,ice)}
-function city(){let s=dot(139,100,77,'#ffc928')+snow(47)+star(263,35,7,white)
-for(let j=0;j<2;j++){let x=-10;while(x<354-j*38){let w=22+Math.floor(rnd()*26),y=98+j*58+rnd()*49,top=y-12-rnd()*22,c=(j?['#292e59','#40487c','#5969ae']:['#7c8dd0','#bbbfe5','#5666a3'])[Math.floor(rnd()*3)]
+function city(){let s=dot(139,100,77,'#ffcf02')+snow(47)+star(263,35,7,white)
+for(let j=0;j<2;j++){let x=-10;while(x<354-j*38){let w=22+Math.floor(rnd()*26),y=98+j*58+rnd()*49,top=y-12-rnd()*22,c=(j?['#2f325c','#4c4f8e','#6267a3']:['#7889be','#c9d0f5','#6267a3'])[Math.floor(rnd()*3)]
 s+='<g transform="translate('+x+' '+y+')">'+path('M0 140V0L'+w/2+' '+(top-y)+'L'+w+' 0V140Z',c)+path('M-3 1L'+w/2+' '+(top-y-4)+'L'+(w+3)+' 1H'+(w-3)+'L'+w/2+' '+(top-y+3)+'L3 1Z',white)
 for(let k=6;k<w-2;k+=9)for(let l=9;l<230-y;l+=12)s+=dot(k,l,2.6,rnd()<.48?gold:ink,1,'class="light" style="--d:'+rnd()*3+'s"')
 s+='</g>';x+=w}}
@@ -47,23 +52,23 @@ dot(148.5,47,2.3,ink)+                                         /* makovice */
 '<rect x="145.3" y="64.5" width="2.2" height="6.5" rx="1.1" fill="'+gold+'"/><rect x="149.5" y="64.5" width="2.2" height="6.5" rx="1.1" fill="'+gold+'"/>'+ /* rozsvícená okénka lucerny */dot(148,119,10,white)+
 /* hodiny: hodinová ručička stojí, minutová se uprostřed motivu chvilku rozběhne jako vteřinová (třída clockMin, pohyb ve WinterHero) */
 path('M147.6 118.2L153.8 121.3L153 122.9L146.8 119.8Z',ink)+
-'<g class="clockMin">'+path('M147.2 110.6H148.8V119.6H147.2Z',ink)+'</g>'+dot(148,119,1.4,ink)+path('M0 208Q85 183 187 207T370 214V230H0Z','#8997db')+path('M0 225Q115 241 242 206T370 230H0Z',ice)+path('M280 230Q348 202 354 111L370 75V230Z',ink)}
-const coral='#ff6347',violet='#505c9e'
+'<g class="clockMin">'+path('M147.2 110.6H148.8V119.6H147.2Z',ink)+'</g>'+dot(148,119,1.4,ink)+path('M0 208Q85 183 187 207T370 214V230H0Z','#899aeb')+path('M0 225Q115 241 242 206T370 230H0Z',ice)+path('M280 230Q348 202 354 111L370 75V230Z',ink)}
+const coral='#ff5c4a',violet='#4c4f8e'
 function group(cls,content){return '<g class="'+cls+'">'+content+'</g>'}
 function pine(x,y,h,c){return '<g transform="translate('+x+' '+y+') scale('+h/100+')">'+path('M0 0L-19 42H-11L-28 70H-18L-36 100H36L18 70H28L11 42H19Z',c)+path('M0 0L-20 43L-3 35L0 39L10 34L19 42Z',ice)+'</g>'}
 function fox(){return snow(56)+star(270,43,9,gold)+pine(38,59,107,violet)+pine(87,89,82,blue)+pine(286,100,63,violet)+
 path('M0 155Q51 133 145 164T341 172Q242 229 0 218Z',ice)+
 group('breath',path('M76 171C60 69 190 44 227 144L214 181Z',coral)+
-path('M151 115L153 54L192 86L225 87L267 51L252 121L213 167Z','#ff8045')+
-path('M159 69L178 89L161 98ZM252 70L244 100L227 94Z','#a62c48')+
+path('M151 115L153 54L192 86L225 87L267 51L252 121L213 167Z','#ff934d')+
+path('M159 69L178 89L161 98ZM252 70L244 100L227 94Z','#a03250')+
 path('M144 110Q190 98 211 148Q226 107 260 111Q246 150 211 166Q167 157 144 110',white)+
 path('M175 110Q186 117 195 108Q186 124 175 110M222 108Q232 116 242 110Q232 124 222 108',ink)+dot(211,147,5,ink)+
-many(9,i=>dot(105+i%3*9,108+8*Math.floor(i/3)-i%3*4,2.1,'#ffb797')))+
+many(9,i=>dot(105+i%3*9,108+8*Math.floor(i/3)-i%3*4,2.1,'#ffc89f')))+
 /* ocas spící lišky se lehce pohupuje (skupina tail, otáčí se kolem kořene ocasu vlevo) */
-group('tail',path('M75 112Q68 174 172 154Q242 141 279 176Q268 212 144 207Q13 204 75 112','#ef3b42')+
+group('tail',path('M75 112Q68 174 172 154Q242 141 279 176Q268 212 144 207Q13 204 75 112','#f01745')+
 path('M207 152L227 164L209 170L232 178L213 187L224 199Q261 197 279 176Q255 153 207 152',white))+
 many(7,i=>dot(58+i*15,202+5*Math.sin(i),2.3,blue))}
-function cable(){return dot(124,88,58,'#ff9065')+snow(53)+star(229,52,7,white)+
+function cable(){return dot(124,88,58,'#ff934d')+snow(53)+star(229,52,7,white)+
 path('M0 143L65 79L112 129L172 69L324 219H0Z',violet)+
 path('M0 154L65 79L102 119L68 106L52 126L54 109ZM97 144L172 69L223 119L186 105L192 121L166 96Z',ice)+
 path('M0 206L77 121L120 170L155 132L329 230H0Z',blue)+
