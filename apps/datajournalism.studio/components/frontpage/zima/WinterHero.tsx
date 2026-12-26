@@ -42,8 +42,8 @@ function motion(t: number, set: Setter) {
   set('head', 'rotate(' + 10 * Math.sin(2 * Math.PI * u) * q + ' 189 91)');
   set('blink', null, Math.abs(t - 3) < 0.09 ? 0 : 1);
   set('star', null, 0.65 + 0.35 * Math.sin(3 * t));
-  /* hýl: větvička se houpe ve větru, dvě vlny přes sebe, ať to nepůsobí jako kyvadlo */
-  set('sway', 'rotate(' + (1.3 * Math.sin(2 * Math.PI * u * 2.5) + 0.5 * Math.sin(2 * Math.PI * u * 6.3 + 1)) + ' -8 198)');
+  /* hýl: větvička se jen jemně a pomalu pohupuje (do 0,7°), dvě vlny přes sebe, ať to nepůsobí jako kyvadlo */
+  set('sway', 'rotate(' + (0.55 * Math.sin(2 * Math.PI * u * 1.4) + 0.15 * Math.sin(2 * Math.PI * u * 3.1 + 1)) + ' -8 198)');
   /* Za soumraku: minutová ručička se v půlce motivu na chvíli rozběhne a tiká jako vteřinová (10 tiků po 6°) */
   set('clockMin', 'rotate(' + 6 * Math.floor(10 * clamp((t - 2.5) / 3.5)) + ' 148 119)');
   /* liška: ocas se rozhýbe až asi po 2 s a jen jemně oddychuje (necelý stupeň, jeden nádech zhruba za 4,5 s) */
