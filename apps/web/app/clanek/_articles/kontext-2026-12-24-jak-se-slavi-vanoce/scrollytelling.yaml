@@ -1,0 +1,144 @@
+# Scrolly 1: kdo nosí dárky. Mapy kreslí _data_pipeline/mapa/render.cjs, podklady a zdroje _data_pipeline/resers.md
+# Jedna myšlenka na krok; zvýraznění = tučně v barvě kategorie z mapy (mapa.config.cjs → kategorie.kdo).
+# Pořadí podle kalendáře: Mikuláš (5.–6. 12.), Lucie (13. 12.), sever (od 12. do 24. 12.), Nový rok, Tři králové.
+textAlignment: left
+
+defaultContent:
+  type: image
+  src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-01-cesko.svg
+  srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-01-cesko-siroka.svg
+  alt: Mapa Evropy, zvýrazněné je jen Česko s nápisem Ježíšek
+  bgColor: '#101432'
+
+steps:
+  - text: |
+      <p>V Česku nosí dárky <strong style="color:#a81134">Ježíšek</strong>. Na Štědrý večer se ohlásí zvonečkem a nikdo ho nevidí.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-01-cesko.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-01-cesko-siroka.svg
+      alt: Mapa Evropy, zvýrazněné je jen Česko s nápisem Ježíšek
+
+  - text: |
+      <p>Kde všude byste hledali Ježíška na mapě Evropy vy? Jen v Česku? Nebo ještě na Slovensku? A co Rakousko, Německo, Švýcarsko nebo Maďarsko? Tipněte si, jak je to v Lichtenštejnsku.</p>
+      <p>Pojďte si s námi projít, kdo a kdy vlastně ve kterých zemích naděluje dárky.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-01-cesko.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-01-cesko-siroka.svg
+      alt: Mapa Evropy, zvýrazněné je jen Česko s nápisem Ježíšek
+
+  - text: |
+      <p>Ježíšek, německy <strong style="color:#a81134">Christkind</strong>, je dárkonoš střední Evropy. Naděluje na Slovensku (<em>Ježiško</em>), v Maďarsku (<em>Jézuska</em>), v Rakousku, Lichtenštejnsku a v německojazyčné části Švýcarska.</p>
+      <p>Chodí i na katolický jih a západ Německa, do Alsaska, Jižního Tyrolska a jižního Polska, kde mu říkají <em>Dzieciątko</em>, Děťátko, nebo <em>Aniołek</em>, andílek.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-02-jezisek.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-02-jezisek-siroka.svg
+      alt: Ježíšek a Christkind nadělují v Česku, na Slovensku, v Maďarsku, Rakousku, na jihu a západě Německa, v německém Švýcarsku a v jižním Polsku
+
+  - text: |
+      <p>Většina Evropy ale čeká na <strong style="color:#0e926a">vousatého staršího muže v kožichu</strong>: v Británii je to <em>Father Christmas</em>, ve Francii <em>Père Noël</em>, v Itálii <em>Babbo Natale</em>, v Rumunsku <em>Moș Crăciun</em>.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-03-dedove.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-03-dedove-siroka.svg
+      alt: Vánoční muži nadělují v západní, severní, jihovýchodní Evropě a v Pobaltí
+
+  - text: |
+      <p>V Pobaltí chodí na Štědrý večer vánoční stařečci. Estonského <em>Jõuluvanu</em> si rodiny na Štědrý den <a style="color:#a47d03" href="https://www.err.ee/1609195948/jouluvana-koju-tellimise-hind-algab-tanavu-75-eurost">často objednávají domů</a> osobně. Lotyšské děti si dárky od <em>Ziemassvētku vecītis</em> <a style="color:#a47d03" href="https://www.baltictimes.com/latvians_celebrate_christmas_eve_tonight/">musí zasloužit básničkou</a> nebo písničkou. V Litvě naděluje <em>Kalėdų Senelis</em>.</p>
+      <p>Bulharské děti čekají na <em>Dyado Koledu</em>, Dědu Koledu. Za komunistů ho <a style="color:#a47d03" href="https://bntnews.bg/news/proverka-na-fakti-dyado-mraz-ili-dyado-koleda-nosi-podaracite-predi-9-septemvri-1944-1261278news.html">vytlačil sovětský Děda Mráz</a>.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-03b-pobalti.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-03b-pobalti-siroka.svg
+      alt: Vánoční muži nadělují v Pobaltí a v Bulharsku
+
+  - text: |
+      <p>Německo se v případě postav, které se spojují s nadělováním dárků, dělí napůl. Na severu a východě chodí <strong style="color:#0e926a">Weihnachtsmann</strong>, Vánoční muž. Na východě ho <a style="color:#a47d03" href="https://www.wissen.de/so-weihnachtet-deutschland-2019">podle průzkumu z roku 2019</a> čeká 87 % domácností. Na jihu Německa naopak 69 % domácností očekává Ježíška (<em>Christkind</em>).</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-03c-nemecko.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-03c-nemecko-siroka.svg
+      alt: Mapa Německa podle průzkumu z roku 2019. Vánočního muže čeká 87 % domácností na východě a 83 % na severu, Ježíška 69 % na jihu a 61 % na západě
+
+  - text: |
+      <p>Všichni vánoční muži mají společného předka: <strong style="color:#a47d03">svatého Mikuláše</strong>, biskupa z Myry na pobřeží dnešního Turecka.</p>
+      <p>V Nizozemsku je ostatně Mikuláš pořád hlavním dárkonošem. Děti rozbalují dárky už večer 5. prosince, kterému se říká <em>pakjesavond</em>, večer balíčků. Ježíšek by tam přišel nadělovat skoro o tři týdny později.</p>
+      <p>Dárky pod stromečkem ale v Nizozemsku přibývají. V listopadovém <a style="color:#a47d03" href="https://www.raisin.com/nl-nl/newsroom/nationale-sint-en-kerst-enquete-2026/">průzkumu finanční platformy Raisin</a> mezi lidmi, kteří chystají prosincové dárky, utrácí 57 % z nich víc na Vánoce než na Mikuláše.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-04-svetci.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-04-svetci-siroka.svg
+      alt: Svatý Mikuláš naděluje v Nizozemsku, Belgii a Lucembursku na začátku prosince
+
+  - text: |
+      <p>V Belgii přijde <strong style="color:#a47d03">svatý Mikuláš</strong> ráno 6. prosince a do bot, které děti večer nachystají, dá <a style="color:#a47d03" href="https://www.brusselstimes.com/art-culture/330209/who-is-sinterklaas-and-how-do-belgians-celebrate-6-december/">sladkosti a dárky</a>. Na <a style="color:#a47d03" href="https://www.brusselstimes.com/1873371/a-belgian-christmas-family-faith-and-festivity">Štědrý večer</a> se rodiny sejdou u slavnostní večeře a dárky pod stromkem rozbalí po jídle nebo po půlnoční. V části Valonska je tradičně nosil <a style="color:#a47d03" href="https://www.brusselstimes.com/2434341/double-santa-why-belgium-celebrates-christmas-twice">Ježíšek, <em>Petit Jésus</em></a>.</p>
+      <p>V Lucembursku přináší „hlavní“ dárky <a style="color:#a47d03" href="https://luxembourg.public.lu/en/society-and-culture/festivals-and-traditions/kleeschen.html"><em>Kleeschen</em></a> v noci na 6. prosince. O Vánocích pak ještě položí dárky pod stromek <a style="color:#a47d03" href="https://luxembourg.public.lu/en/society-and-culture/festivals-and-traditions/christmas-tradition-luxembourg.html"><em>Chrëschtkëndchen</em></a>, lucemburský Ježíšek.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-04-svetci.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-04-svetci-siroka.svg
+      alt: Svatý Mikuláš naděluje v Belgii a Lucembursku 6. prosince
+
+  - text: |
+      <p>Další den, 6. prosince, má <strong style="color:#a47d03">svatý Mikuláš</strong> službu také na Ukrajině. Ve většině Polska ale přijde až na Štědrý večer.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-04b-svetci.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-04b-svetci-siroka.svg
+      alt: Svatý Mikuláš naděluje 6. prosince na Ukrajině a 24. prosince v Polsku
+
+  - text: |
+      <p>Tohle možná netušíte: na severu Itálie, kolem Bergama, Brescie či Verony, nosí dárky v noci na 13. prosince <strong style="color:#a47d03">svatá Lucie</strong>.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-04b-svetci.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-04b-svetci-siroka.svg
+      alt: Svatá Lucie naděluje 13. prosince v několika provinciích severní Itálie
+
+  - text: |
+      <p>Na severu Evropy je to ještě jinak: země mají své vlastní <strong style="color:#4c4f8e">skřítky</strong>. V Norsku naděluje <em>Julenissen</em>, ve Švédsku <em>Jultomten</em>, v Dánsku <em>Julemanden</em> s pomocníky <em>nisser</em>. Ve Finsku chodívá <em>Joulupukki</em>, doslova „vánoční kozel“, osobně zaklepat na dveře.</p>
+      <p>Podle dánské tradice <a style="color:#a47d03" href="https://cphpost.dk/2016-12-25/news/who-is/who-is-julemanden">bydlí</a> <em>Julemanden</em> v Grónsku. Tam se dárky rozbalují na <a style="color:#a47d03" href="https://visitgreenland.com/activities/christmas/">Štědrý večer</a>, tančí se kolem stromku a v oknech svítí vánoční hvězdy.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-05-sever.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-05-sever-siroka.svg
+      alt: Skřítci a vánoční mužíci nadělují na Islandu, v Norsku, Švédsku, Dánsku a ve Finsku
+
+  - text: |
+      <p>Na Islandu jeden skřítek rozhodně nestačí. Od 12. prosince přichází každý večer nadělovat jeden ze <strong style="color:#4c4f8e">třinácti trollích chasníků</strong> (<em>jólasveinar</em>).</p>
+      <p>Hodné děti najdou ráno v botě, kterou nachystaly do okna, nějakou milou drobnost. Zlobivky mají dostat bramboru, ale znáte to, vánoční bytosti se nechávají docela obměkčit.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-05-sever.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-05-sever-siroka.svg
+      alt: Na Islandu nadělí třináct jólasveinar
+
+  - text: |
+      <p>Na východě a jihovýchodě Evropy se dárky nadělují na <strong style="color:#6267a3">Nový rok</strong>. V Rusku a Bělorusku je v noci na 1. ledna nechá pod novoročním stromkem <em>Ded Moroz</em> neboli Děda Mráz, který chodí s vnučkou Sněguročkou, tedy Sněhurkou. Tak je tomu i v Srbsku či Černé Hoře. Pravoslavné Vánoce se tam slaví až 7. ledna.</p>
+      <p>V Řecku a na Kypru přináší dárky 1. ledna <em>Agios Vasilis</em>, svatý Basil.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-07-novy-rok.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-07-novy-rok-siroka.svg
+      alt: Dárci na Nový rok nadělují v Rusku, Bělorusku, na západním Balkáně, v Řecku a na Kypru
+
+  - text: |
+      <p>Španělské děti čekají až na <strong style="color:#9f319e">Tři krále</strong>. <em>Los Reyes Magos</em> projedou 5. ledna večer městy v průvodu a dárky přinesou v noci na 6. ledna.</p>
+      <p>Baskové mají navíc uhlíře <em>Olentzera</em>. Katalánské děti tlučou holí do polena <em>Tió de Nadal</em>, dokud z něj „nevypadnou“ sladkosti.</p>
+      <p>V Itálii přilétá v noci na 6. ledna na koštěti hodná čarodějnice <em>Befana</em>.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-06-kralove.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-06-kralove-siroka.svg
+      alt: Tři králové nadělují ve Španělsku a Andoře
+
+  - text: |
+      <p>Takhle vypadá vánoční Evropa celá. Kde se tradice překrývají, mapa ukazuje hlavního dárkonoše svátků.</p>
+      <p>Hranice v Německu a Polsku jsou přibližné, vánoční postavy se leckdy prolínají i v rámci jedné rodiny.</p>
+    content:
+      type: image
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-08-kdo.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-08-kdo-siroka.svg
+      alt: Souhrnná mapa Evropy podle toho, kdo nosí dárky

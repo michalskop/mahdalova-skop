@@ -60,6 +60,9 @@ const ScrollyTelling: React.FC<ScrollyTellingProps> = ({
   useEffect(() => {
     setMountedUpTo((prev) => Math.max(prev, currentStepIndex + 4));
   }, [currentStepIndex]);
+  // Counts step changes; a fresh overlay URL per activation restarts its animation.
+  const [activation, setActivation] = useState(0);
+  useEffect(() => { setActivation((a) => a + 1); }, [currentStepIndex]);
 
 
   const normalizedWidth = typeof width === 'string' ? width.replace(/\s+/g, '') : undefined;
@@ -87,6 +90,11 @@ const ScrollyTelling: React.FC<ScrollyTellingProps> = ({
     }
   };
 
+  // Desktop may use a wider variant of the image (`srcDesktop`), e.g. a map
+  // with free space on the left for the text cards in the full-width overlay.
+  const pickSrc = (content: { src: string; srcDesktop?: string }) =>
+    !isMobile && content.srcDesktop ? content.srcDesktop : content.src;
+
   const getImagePath = (src: string) => {
     if (src.startsWith('http')) {
       return src;
@@ -104,7 +112,7 @@ const ScrollyTelling: React.FC<ScrollyTellingProps> = ({
     const addLayer = (idx: number) => {
       const content = idx === -1 ? defaultContent : steps[idx]?.content;
       if (!content || content.type !== 'image') return;
-      const src = getImagePath(content.src);
+      const src = getImagePath(pickSrc(content));
       if (seen.has(src)) return;
       seen.add(src);
       layers.push({
@@ -119,8 +127,12 @@ const ScrollyTelling: React.FC<ScrollyTellingProps> = ({
     // Preload a few steps ahead so the next image is ready before it shows.
     const lastIdx = Math.min(steps.length - 1, Math.max(mountedUpTo, currentStepIndex + 4));
     for (let idx = -1; idx <= lastIdx; idx++) addLayer(idx);
-    const activeSrc = currentContent ? getImagePath(currentContent.src) : undefined;
+    const activeSrc = currentContent ? getImagePath(pickSrc(currentContent)) : undefined;
     layers.forEach((layer) => { layer.active = layer.src === activeSrc; });
+    const ov = currentContent && currentContent.type === 'image'
+      ? (!isMobile && currentContent.overlayDesktop) || currentContent.overlay
+      : undefined;
+    const activeLayer = layers.find((l) => l.active);
 
     return (
       <div style={sameWidth
@@ -146,6 +158,23 @@ const ScrollyTelling: React.FC<ScrollyTellingProps> = ({
             }}
           />
         ))}
+        {ov && activeLayer && (
+          <img
+            key={`ov-${activation}`}
+            src={`${getImagePath(ov)}?a=${activation}`}
+            alt=""
+            aria-hidden
+            style={{
+              gridArea: '1 / 1',
+              width: imageFit === 'cover' || sameWidth ? '100%' : activeLayer.width,
+              maxWidth: '100%',
+              maxHeight: sameWidth ? `calc(100vh - ${MOBILE_HEADER_PX + 16}px)` : '100%',
+              height: imageFit === 'cover' ? '100%' : 'auto',
+              objectFit: imageFit,
+              pointerEvents: 'none',
+            }}
+          />
+        )}
       </div>
     );
   };
@@ -227,6 +256,9 @@ const ScrollyTelling: React.FC<ScrollyTellingProps> = ({
     const gutter = 'max(16px, 4vw)';
     const boxWidth = 380;
     const mediaMaxWidth = normalizedWidth || '720px';
+    // width="full": on desktop the graphic spans the whole viewport and the
+    // text cards scroll over its left part (use a wide `srcDesktop` image).
+    const fullWidth = normalizedWidth === 'full';
     const activeContent = currentStepIndex === -1 ? defaultContent : steps[currentStepIndex]?.content;
     const bg = getBackgroundColor();
 
@@ -271,8 +303,9 @@ const ScrollyTelling: React.FC<ScrollyTellingProps> = ({
             position: 'absolute',
             top: headerOffset,
             bottom: 16,
-            right: gutter,
-            width: `min(${mediaMaxWidth}, calc(100% - ${boxWidth}px - 3 * ${gutter}))`,
+            right: fullWidth ? 0 : gutter,
+            left: fullWidth ? 0 : undefined,
+            width: fullWidth ? undefined : `min(${mediaMaxWidth}, calc(100% - ${boxWidth}px - 3 * ${gutter}))`,
           }}>
             {isMobile ? (
               <div style={{ width: MOBILE_COLUMN }}>

@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/images/cover-homepage.png",
+      "otisk": "7aea24baed858212",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/_cover_pipeline/cover.config.cjs": "acfb678cec718a8e",
+        "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/_cover_pipeline/motiv-homepage.svg": "4fa96be12b4af89a"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/images/cover-og.jpg",
+      "otisk": "94a0d804313edd56",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/_cover_pipeline/cover.config.cjs": "acfb678cec718a8e",
+        "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/_cover_pipeline/motiv-og.svg": "f8d6c2c0b5c3dc0a"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/images/cover-square.png",
+      "otisk": "4aa0398f2f464c83",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/_cover_pipeline/cover.config.cjs": "acfb678cec718a8e",
+        "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/_cover_pipeline/motiv-square.svg": "e79bdff7632b0287"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/images/cover-instagram.png",
+      "otisk": "afb2af1b969be394",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/_cover_pipeline/cover.config.cjs": "acfb678cec718a8e",
+        "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/_cover_pipeline/motiv-instagram.svg": "9ba642c47cd0ee52"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/images/cover-web.png",
+      "otisk": "b8830e7a89864166",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/_cover_pipeline/cover.config.cjs": "acfb678cec718a8e",
+        "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/_cover_pipeline/motiv-web.svg": "0c3e860daf7b2cde"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/images/cover-story.png",
+      "otisk": "e0780265e91a4acf",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/_cover_pipeline/cover.config.cjs": "acfb678cec718a8e",
+        "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/_cover_pipeline/motiv-story.svg": "d6af206d09e51859"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-25T10:03:51.304Z",
+  "clanek": "apps/web/app/clanek/_articles/analyza-2026-11-05-trumpovi-volici-zustali-doma/index.md",
+  "titulekClanku": "Trumpovi voliči většinou nepřešli. Zůstali doma",
+  "texty": {
+    "stitek": "Analýza • Volby v USA",
+    "nadtitulek": "",
+    "titulek": "Trumpovi voliči většinou nepřešli. Zůstali doma",
+    "podtitulek": ""
+  }
+}

@@ -269,6 +269,7 @@ na oko zbývá motiv, sdělení a celkový dojem:
 
 **Ponaučení z oprav (zapisovat sem, ať se chyby neopakují; co platí obecně, přenést do kapitoly *Kompozice podle
 formátu*):**
+- *26. 12. 2026 – hotová ilustrace s rámečky jako obrázek karty: okraj kvůli zvětšení při najetí (poslankyně ve Sněmovně).* Karty na webu při najetí myší obrázek zvětšují (`scale` 1,02–1,05 od středu, jinde až 1,1), takže ilustrace s rámečky těsně u kraje přišla o boční a spodní linku. Platí: ilustraci s rámečkem nebo důležitým okrajem zmenšit na 88 % a vycentrovat na plátno 1500 × 1200 v barvě jejího pozadí; před nasazením zkontrolovat simulací výřezu při zvětšení 1,1 (`analyza-2026-12-09-postaveni-poslankyn-ve-snemovne`, `cover-web-ilustrace-v2.webp`).
 - *21. 12. 2026 – volební mapa: barvy všech kandidátů, ne jen vítěze (Rumunsko 2024, cs i en).* Starý cover měl
   převzatou mapu s nápisem „ZRUŠENO“ přes ni (v angličtině nepoužitelný). Překreslena v
   `volby-rumunsko-2024-12-08-rumunsko-volby/_cover_pipeline/motiv.cjs` z hranic a vítězů obcí v SVG mapy z Wikimedia
@@ -332,6 +333,12 @@ formátu*):**
   s hlavou bez ramen (Dolly Parton) se na rovný ořez nehodí – tečky „na krku“ padnou na bradu; její kopie je proto ve
   složce přejmenovaná a Dolly zůstává na staré kresbě. Postup: náhledy všech formátů přes `--vystup` (archy po formátech),
   teprve po schválení ostrý render, CDN pod novou verzí a URL ve frontmatteru.
+- *26. 12. 2026 – Ve frontmatteru `coverImage` = `cover-web`, ne `cover-homepage`.* Vánoční článek vyšel s `coverImage` na
+  `cover-homepage` (s titulkem), takže karty na webu měly titulek dvakrát a malou mapu. Kateřina: obrázek pro web je bez
+  titulku, mapa co největší (okraje kontinentu se smějí oříznout). Na CDN proto patří i `cover-web` a do `coverImage` jde
+  jeho URL; `cover-homepage` zůstává jen jako zdroj pro sítě. U motivu s mapou dát formátu `web` vlastní výřez
+  (`motiv.soubory.web`) a `web: { celaPlocha: true }`. Popisky na mapě česky podle kategorií mapy v článku (Děda Mráz,
+  Tři králové, Otec Vánoc), ne v původních jazycích.
 - *11. 12. 2026 – Webový obrázek (cover-web) bez titulku, ale s logem.* Kateřina: na webu je titulek pod obrázkem, takže
   ho obrázek neopakuje; logo DataTimes.cz (kolečko + nápis) ale musí být na každém obrázku kvůli screenshotům – generátor
   ho dává vpravo dole (`web.bezLoga` jen výjimečně). Výchozí: legenda v řádku dole bez tmavého podkladu (halo dělalo na

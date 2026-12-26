@@ -1,0 +1,90 @@
+/* Zimní vrstva v hlavičce titulní stránky (WinterHero.tsx). Leží pod nadpisem (Container má z-index 1). */
+.root {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ilustrace vlevo, přes celou výšku hlavičky */
+.scene {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  aspect-ratio: 370 / 230;
+}
+.scene svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+/* sníh uvnitř ilustrací nahrazuje sněžení přes celou hlavičku */
+.scene :global(.snow) {
+  display: none;
+}
+
+.snow {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* zastavení pohybu (WCAG 2.2.2): malé a tlumené v pravém dolním rohu, plně viditelné při najetí nebo z klávesnice */
+.pause {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  z-index: 2;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border-radius: 4px;
+  border: 0;
+  background: transparent;
+  color: #e9ebfa;
+  font-size: 9px;
+  line-height: 1;
+  cursor: pointer;
+  pointer-events: auto;
+  opacity: 0.3;
+  transition: opacity 0.2s;
+}
+.pause:hover,
+.pause:focus-visible {
+  opacity: 1;
+  background: rgba(22, 23, 48, 0.6);
+}
+.pause:focus-visible {
+  outline: 2px solid #ffcf02;
+  outline-offset: 2px;
+}
+
+/* na desktopu žádné místo navíc */
+.mobileSpace {
+  display: none;
+}
+
+/* mobil: ilustrace nahoře vlevo, nadpis pod ní (vpravo zarovnaný jako dosud) */
+@media (max-width: 760px) {
+  .scene {
+    top: 8px;
+    width: min(58vw, 300px);
+    height: auto;
+  }
+  .mobileSpace {
+    display: block;
+    /* výška ilustrace (šířka × 230/370) minus horní odsazení hlavičky, aby nadpis začínal těsně pod ní */
+    height: calc(min(58vw, 300px) * 0.6216 - 34px);
+  }
+}
+
+@media print {
+  .root,
+  .mobileSpace {
+    display: none;
+  }
+}

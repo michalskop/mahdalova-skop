@@ -648,6 +648,10 @@ import ScrollyTelling from '@repo/ui/components/ScrollyTelling';
 
 Data comes from a `scrollytelling.yaml` file next to the article's `index.md`. Loaded automatically by `articles.ts`.
 
+**Mapa přes celou šířku (desktop):** `layout="overlay" width="full"` roztáhne grafiku přes celé okno a textové karty jedou přes její levou část. Krok pak dostane vedle `src` (čtverec pro mobil) i `srcDesktop` se širokou verzí obrázku (cca 2400×1400, motiv vpravo, vlevo klidná plocha pod karty). Vzor: `kontext-2026-12-24-jak-se-slavi-vanoce` (`_data_pipeline/mapa/render.cjs`, `SIROKA=1`).
+
+**Animace, která se spustí při každém zobrazení kroku:** krok může mít `overlay` (a `overlayDesktop`) = průhledné SVG stejné velikosti nad obrázkem s CSS animací (např. ručičky hodin). Komponenta ho při každé aktivaci kroku načte s novým `?a=N`, takže animace běží znovu; CSS animace uvnitř obyčejného obrázku by doběhla už při přednačtení. Galerie: ```` ```fotogalerie 6 "Nadpis" ```` dá vlastní nadpis místo „Galerie · N fotek“.
+
 ---
 
 ### `PredPo` – posuvník před a po (`apps/web`)

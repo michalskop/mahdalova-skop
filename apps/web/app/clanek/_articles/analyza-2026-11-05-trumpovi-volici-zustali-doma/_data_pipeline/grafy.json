@@ -1,0 +1,102 @@
+{
+ "analyzy": [
+  {
+   "nazev": "J.L. Partners",
+   "pozn": "průzkum ve volební den",
+   "d": [
+    8,
+    8
+   ],
+   "doma": [
+    35,
+    35
+   ]
+  },
+  {
+   "nazev": "Prolific",
+   "pozn": "stejní lidé před volbami i po nich",
+   "d": [
+    4,
+    5
+   ],
+   "doma": [
+    24,
+    34
+   ]
+  },
+  {
+   "nazev": "Lenny Bronner",
+   "pozn": "model z výsledků okrsků",
+   "d": [
+    4,
+    4
+   ],
+   "doma": [
+    33,
+    33
+   ]
+  }
+ ],
+ "skupiny_jlp": [
+  [
+   "Všichni Trumpovi voliči",
+   52,
+   8,
+   35
+  ],
+  [
+   "18–29 let",
+   42,
+   16,
+   34
+  ],
+  [
+   "30–49 let",
+   55,
+   8,
+   33
+  ],
+  [
+   "50–64 let",
+   56,
+   5,
+   29
+  ],
+  [
+   "65 a více let",
+   48,
+   6,
+   44
+  ],
+  [
+   "s vysokoškolským diplomem",
+   72,
+   9,
+   12
+  ],
+  [
+   "bez diplomu",
+   42,
+   7,
+   46
+  ],
+  [
+   "města",
+   47,
+   14,
+   33
+  ],
+  [
+   "předměstí",
+   56,
+   6,
+   34
+  ],
+  [
+   "venkov",
+   49,
+   5,
+   39
+  ]
+ ]
+}
