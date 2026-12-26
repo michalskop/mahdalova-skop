@@ -3,11 +3,11 @@ title: "Ježíšek naděluje ve střední Evropě"
 date: "2026-12-24"
 author: "Kateřina Mahdalová"
 excerpt: "Ježíšek nosí dárky v Česku, na Slovensku, v Maďarsku, Rakousku a na katolickém jihu Německa. Zbytek Evropy čeká na vousaté dědy, svatého Mikuláše, islandské trollí chasníky, Tři krále nebo Dědu Mráze. A dárky rozbaluje v rozmezí více než měsíce, od 5. prosince do 6. ledna."
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-web-v4.png"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-og-v4.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-square-v4.png"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-instagram-v4.png"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-story-v4.png"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-web-v5.png"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-og-v5.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-square-v5.png"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-instagram-v5.png"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-story-v5.png"
 coverTitulek: "Ježíšek naděluje<br>ve střední Evropě"
 coverPodtitulek: "Kdo nosí dárky ve zbytku kontinentu a kdy"
 filter: ["kontext"]
@@ -68,6 +68,8 @@ Severněji a západněji vládne vepřové. Norové se přou, jestli patří na 
 Islanďané jedí den před Štědrým dnem, na svátek svatého Thorláka, [fermentovaného rejnoka](https://www.visiticeland.com/article/christmas-in-iceland). Na Štědrý večer pak nejčastěji přijde na stůl uzená vepřová pečeně, uzené jehněčí až na Boží hod. Portugalci si dávají k štědrovečerní večeři *consoada* [sušenou tresku *bacalhau* s brambory a zelím](https://www.visitportugal.com/pt-pt/content/consoada-e-missa-do-galo).
 
 V pravoslavných zemích předchází Vánocům půst. Bulhaři prostírají na Štědrý večer [lichý počet postních jídel](https://bnr.bg/en/post/102086767/a-gift-for-a-gift-ritual-breads-and-an-odd-number-of-dishes-on-christmas-eve), obvykle sedm nebo devět: fazole, závitky sarmi s rýží nebo bulgurem a vařenou pšenici. Srbové pečou na Boží hod 7. ledna [chléb *česnica*](https://folklife.si.edu/magazine/foodways-holidays-orthodox-christmas-serbian-cesnica). Kdo v něm najde minci, toho čeká šťastný rok. Podobně Řekové krájejí na Nový rok koláč *vasilopita*, pojmenovaný po svatém Basilovi, který jim nosí dárky.
+
+<VanocniMapa />
 
 <VanocniOkna />
 

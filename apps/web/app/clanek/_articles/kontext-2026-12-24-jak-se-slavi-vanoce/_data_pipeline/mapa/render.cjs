@@ -242,7 +242,7 @@ async function main() {
     }
     if (krok.svitani) {
       parts.push(`<defs><radialGradient id="svitani" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffc89f" stop-opacity="0.55"/><stop offset="0.5" stop-color="#8f9dc9" stop-opacity="0.25"/><stop offset="1" stop-color="#101432" stop-opacity="0"/></radialGradient></defs>`);
-      parts.push(`<ellipse cx="${330 + DX}" cy="700" rx="320" ry="420" fill="url(#svitani)"/>`);
+      { const [sx, sy] = KOTVA([330, 700]); parts.push(`<ellipse cx="${sx.toFixed(1)}" cy="${sy.toFixed(1)}" rx="320" ry="420" fill="url(#svitani)"/>`); }
     }
     for (const { j, c } of vyplne) parts.push(`<path d="${j.d}" fill="${c}" stroke="${c}" stroke-width="0.8" stroke-linejoin="round"/>`);
 

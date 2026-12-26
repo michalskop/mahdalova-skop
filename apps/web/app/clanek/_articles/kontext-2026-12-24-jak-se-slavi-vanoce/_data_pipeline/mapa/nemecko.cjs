@@ -21,8 +21,8 @@ const L = (k) => JSON.parse(fs.readFileSync(path.join(CACHE, `${k}.geojson`), 'u
 
 const barvy = { more: '#101432', soused: '#2f325c', hraniceSoused: '#101432', prazdno: '#4c4f8e', hranice: '#ffffff', text: '#101432', titulek: '#ffffff', podtitulek: '#bcc4df' };
 const KDO = {
-  muz: { barva: '#12b886', text: '#084533', kdo: 'čeká Vánočního muže' },
-  jezisek: { barva: '#a81134', text: '#8b0e2b', kdo: 'čeká Ježíška' },
+  muz: { barva: '#a81134', text: '#8b0e2b', kdo: 'čeká Vánočního muže' },
+  jezisek: { barva: '#a47d03', text: '#53361e', kdo: 'čeká Ježíška' },
 };
 const regiony = [
   { id: 'vychod', nazev: 'Východ', zeme: ['DE8', 'DE4', 'DE3', 'DED', 'DEE', 'DEG'], podil: 86.6, kdo: 'muz', zpozdeni: 0 },

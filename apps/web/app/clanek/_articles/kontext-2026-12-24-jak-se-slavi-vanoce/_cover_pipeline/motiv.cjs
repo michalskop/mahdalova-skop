@@ -126,7 +126,7 @@ const GIRLANDA = new Proxy({}, { get: () => (F) => ramecek(F, F.w / 1500 + 0.3) 
   const mapa = CFG.prirazeni.kdo, kat0 = CFG.kategorie.kdo;
   // Cover: dvě hlavní barvy – červená (Ježíšek) a zlatá; ostatní tlumeně (zlaté, krémové, tmavě modré tóny).
   // Kdo je kdo, říkají popisky. TLUMENE=0 vrátí pestré barvy mapy z článku.
-  const TLUMENE = process.env.TLUMENE !== '0' ? { jezisek: '#a81134', dedvanoc: '#8f6c05', svetci: '#efb704', sever: '#e9e2cc', kralove: '#bd9103', novyrok: '#6267a3' } : null;
+  const TLUMENE = process.env.TLUMENE !== '0' ? { jezisek: '#a47d03', dedvanoc: '#a81134', svetci: '#efb704', sever: '#e8e8dc', kralove: '#cc5f00', novyrok: '#6267a3' } : null;
   const kat = Object.fromEntries(Object.entries(kat0).map(([k, v]) => [k, { ...v, barva: TLUMENE?.[k] ?? v.barva }]));
   const k = (id, zeme) => { for (let x = id; x.length >= 2; x = x.slice(0, -1)) if (mapa[x]) return mapa[x]; return mapa[zeme]; };
 

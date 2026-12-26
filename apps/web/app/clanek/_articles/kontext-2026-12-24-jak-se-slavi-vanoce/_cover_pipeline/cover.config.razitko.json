@@ -2,10 +2,10 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/images/cover-homepage.png",
-      "otisk": "8ed9e7235594c647",
+      "otisk": "8ecd80b7804f7d95",
       "vstupy": {
         "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "801ff8c5090302c2",
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-homepage.svg": "dda75f1ee5e22425"
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-homepage.svg": "2db179f80baa251c"
       },
       "kontrola": {
         "chyby": [],
@@ -20,10 +20,10 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/images/cover-og.jpg",
-      "otisk": "cfa9d49aee57669e",
+      "otisk": "761f5dc0f5bd8e47",
       "vstupy": {
         "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "801ff8c5090302c2",
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-og.svg": "aff7a46cc1f36620"
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-og.svg": "9a84c05d6e7a94e2"
       },
       "kontrola": {
         "chyby": [],
@@ -33,10 +33,10 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/images/cover-square.png",
-      "otisk": "84e3ac68b9cac981",
+      "otisk": "535ca50177cd02b1",
       "vstupy": {
         "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "801ff8c5090302c2",
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-square.svg": "c1633b8efb28e7fa"
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-square.svg": "02ced68564fb92f4"
       },
       "kontrola": {
         "chyby": [],
@@ -48,10 +48,10 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/images/cover-instagram.png",
-      "otisk": "8dd92ce26457ea08",
+      "otisk": "9857694a648d3efe",
       "vstupy": {
         "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "801ff8c5090302c2",
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-instagram.svg": "e68bfff7bc624bca"
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-instagram.svg": "1d56101cb63aae59"
       },
       "kontrola": {
         "chyby": [],
@@ -63,10 +63,10 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/images/cover-web.png",
-      "otisk": "4c8140f6f4e4099c",
+      "otisk": "2d59d2fbb7e2e609",
       "vstupy": {
         "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "801ff8c5090302c2",
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-web.svg": "b1a0e4a3ea13a098"
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-web.svg": "876d662bd19d548d"
       },
       "kontrola": {
         "chyby": [],
@@ -76,10 +76,10 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/images/cover-story.png",
-      "otisk": "065fa5eb54665164",
+      "otisk": "f4c7f96014522e6d",
       "vstupy": {
         "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs": "801ff8c5090302c2",
-        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-story.svg": "1bc82c7d7a44ee69"
+        "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/motiv-story.svg": "d99e5a22a9fa9e2d"
       },
       "kontrola": {
         "chyby": [],
@@ -89,7 +89,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-26T12:24:05.948Z",
+  "vyrenderovano": "2026-12-26T23:38:42.653Z",
   "clanek": "apps/web/app/clanek/_articles/kontext-2026-12-24-jak-se-slavi-vanoce/index.md",
   "titulekClanku": "Ježíšek naděluje ve střední Evropě",
   "texty": {

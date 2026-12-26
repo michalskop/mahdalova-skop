@@ -4,8 +4,8 @@ textAlignment: left
 
 defaultContent:
   type: image
-  src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-09-hodiny-15.svg
-  srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-09-hodiny-15-siroka.svg
+  src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-09-hodiny-15-v3.svg
+  srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-09-hodiny-15-siroka-v3.svg
   overlay: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-09-hodiny-15-hodiny.svg
   overlayDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-09-hodiny-15-siroka-hodiny.svg
   alt: Noční mapa Evropy s hodinami, rozsvícené je Švédsko
@@ -18,8 +18,8 @@ steps:
     bgColor: '#101432'
     content:
       type: image
-      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-09-hodiny-15.svg
-      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-09-hodiny-15-siroka.svg
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-09-hodiny-15-v3.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-09-hodiny-15-siroka-v3.svg
       overlay: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-09-hodiny-15-hodiny.svg
       overlayDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-09-hodiny-15-siroka-hodiny.svg
       alt: Hodiny ukazují 16 hodin Štědrého dne, rozsvícené je Švédsko
@@ -30,8 +30,8 @@ steps:
     bgColor: '#101432'
     content:
       type: image
-      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-10-hodiny-17.svg
-      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-10-hodiny-17-siroka.svg
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-10-hodiny-17-v3.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-10-hodiny-17-siroka-v3.svg
       overlay: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-10-hodiny-17-hodiny.svg
       overlayDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-10-hodiny-17-siroka-hodiny.svg
       alt: Hodiny ukazují 17 hodin, rozsvícené je Finsko, Německo a Rakousko jsou tečkované
@@ -43,8 +43,8 @@ steps:
     bgColor: '#101432'
     content:
       type: image
-      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-11-hodiny-19.svg
-      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-11-hodiny-19-siroka.svg
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-11-hodiny-19-v3.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-11-hodiny-19-siroka-v3.svg
       overlay: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-11-hodiny-19-hodiny.svg
       overlayDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-11-hodiny-19-siroka-hodiny.svg
       alt: Hodiny ukazují 19 hodin, rozsvícená je střední Evropa, Skandinávie, Pobaltí a Balkán po Bulharsko
@@ -55,43 +55,43 @@ steps:
     bgColor: '#101432'
     content:
       type: image
-      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-12-hodiny-21.svg
-      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-12-hodiny-21-siroka.svg
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-12-hodiny-21-v3.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-12-hodiny-21-siroka-v3.svg
       overlay: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-12-hodiny-21-hodiny.svg
       overlayDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-12-hodiny-21-siroka-hodiny.svg
       alt: Hodiny ukazují půl desáté večer, rozsvícené je Dánsko a Litva, Francie je tečkovaná
 
   - text: |
-      <p>O <strong style="color:#a47d03">půlnoci</strong> se rozbaluje v Portugalsku, po štědrovečerní večeři <em>consoada</em>. Děti, které věří na Pai Natal, ale <a style="color:#a47d03" href="https://www.practiceportuguese.com/learning-notes/the-holiday-season-in-portugal/">najdou dárky až ráno</a>.</p>
+      <p>O <strong style="color:#a81134">půlnoci</strong> se rozbaluje v Portugalsku, po štědrovečerní večeři <em>consoada</em>. Děti, které věří na Pai Natal, ale <a style="color:#a47d03" href="https://www.practiceportuguese.com/learning-notes/the-holiday-season-in-portugal/">najdou dárky až ráno</a>.</p>
       <p>Do půlnoci vydrží i <a style="color:#a47d03" href="https://www.geopop.it/regali-di-natale-e-tradizione-storia-significato/">řada italských rodin</a>.</p>
     bgColor: '#101432'
     content:
       type: image
-      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-13-hodiny-pulnoc.svg
-      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-13-hodiny-pulnoc-siroka.svg
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-13-hodiny-pulnoc-v3.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-13-hodiny-pulnoc-siroka-v3.svg
       overlay: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-13-hodiny-pulnoc-hodiny.svg
       overlayDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-13-hodiny-pulnoc-siroka-hodiny.svg
       alt: Hodiny ukazují půlnoc, rozsvícené je Portugalsko, Itálie je tečkovaná
 
   - text: |
-      <p>Britové a Irové musí vydržet do <strong style="color:#a47d03">rána 25. prosince</strong>. Ráno rozbaluje dárky <a style="color:#a47d03" href="https://yougov.com/en-gb/articles/53591-the-yougov-big-survey-on-christmas-christmas-activities-and-routines">72 % britských rodin</a>, na Štědrý den jen 3 %. Irské děti <a style="color:#a47d03" href="https://www.dailyedge.ie/irish-christmas-traditions-1229772-Dec2013/">vstávají nejčastěji mezi šestou a osmou</a>.</p>
+      <p>Britové a Irové musí vydržet do <strong style="color:#a81134">rána 25. prosince</strong>. Ráno rozbaluje dárky <a style="color:#a47d03" href="https://yougov.com/en-gb/articles/53591-the-yougov-big-survey-on-christmas-christmas-activities-and-routines">72 % britských rodin</a>, na Štědrý den jen 3 %. Irské děti <a style="color:#a47d03" href="https://www.dailyedge.ie/irish-christmas-traditions-1229772-Dec2013/">vstávají nejčastěji mezi šestou a osmou</a>.</p>
       <p>Ráno se dočkají i zbylé rodiny ve Francii a Itálii.</p>
     bgColor: '#101432'
     content:
       type: image
-      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-14-hodiny-rano.svg
-      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-14-hodiny-rano-siroka.svg
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-14-hodiny-rano-v3.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-14-hodiny-rano-siroka-v3.svg
       alt: Hodiny ukazují 8 hodin ráno 25. prosince, rozsvícené jsou britské ostrovy, Francie, Itálie a Malta
 
   - text: |
       <p>Zbytek Evropy nadílku na Vánoce nečeká.</p>
       <p>Nizozemci a Belgičané mají dárky za sebou už od <strong style="color:#a47d03">Mikuláše</strong>, děti v okolí Bergama a Verony od svaté Lucie 13. prosince.</p>
-      <p>Na východě a jihovýchodě se dárky rozbalují na <strong style="color:#6267a3">Nový rok</strong>, ve Španělsku až na <strong style="color:#9f319e">Tři krále</strong>.</p>
+      <p>Na východě a jihovýchodě se dárky rozbalují na <strong style="color:#6267a3">Nový rok</strong>, ve Španělsku až na <strong style="color:#cc5f00">Tři krále</strong>.</p>
     bgColor: '#101432'
     content:
       type: image
-      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-15-jindy.svg
-      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-15-jindy-siroka.svg
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-15-jindy-v3.svg
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-15-jindy-siroka-v3.svg
       alt: Dárky se rozbalují 5. nebo 6. prosince v Nizozemsku, Belgii, Lucembursku a na Ukrajině, na Nový rok na východě a jihovýchodě, 6. ledna ve Španělsku
 
   - text: |
@@ -100,6 +100,6 @@ steps:
     bgColor: '#101432'
     content:
       type: image
-      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-16-kdy.png
-      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-16-kdy-siroka.svg
+      src: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-16-kdy-v3.png
+      srcDesktop: https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/mapa-16-kdy-siroka-v3.svg
       alt: Souhrnná mapa Evropy podle toho, kdy se rozbalují dárky; Francie, Rumunsko a Chorvatsko jsou pruhované

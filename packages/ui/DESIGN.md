@@ -1242,6 +1242,8 @@ rules for English sites, so the Czech look never leaks into English text:
 
 ---
 
+*Ponaučení (27. 12. 2026, VanocniMapa – znovu `<style>`):* chyba hydratace se vrátila u nové one-off komponenty, tentokrát kvůli apostrofům (`'IBM Plex Sans'` → `&#x27;`). Platí bez výjimky: CSS v komponentách **nikdy** jako `<style>{`…`}</style>`, vždy `<style dangerouslySetInnerHTML={{ __html: CSS }} />` (vzor `apps/web/components/clanek/VanocniMapa.tsx`).
+
 *Ponaučení (26. 12. 2026, kartogram Evropy, ženy ve vědě):* škála z jedné barvy (světlá → sytá oranžová) Kateřina odmítla: na mapě „nefunguje a neříká informaci“, rozdíly mezi zeměmi se slijí. U kartogramu s podílem nebo průměrem proto **vícebarevná škála v duchu plasma/magma/inferno ze tokenů palety** se středem na srovnávací hodnotě (průměr EU): `#522a7a → #9f319e → #de1743 (průměr) → #f76800 → #ffcf02`, v legendě popsaný střed („EU 34,3 %“). Zvýrazněnou zemi obtáhnout barvou, která na její výplni vynikne (na tmavě fialovém Česku bílý obrys, ne tmavý). Vzor: `analyza-2026-12-27-zeny-ve-vede-granty/_data_pipeline/grafy.py`. A v titulku grafu (Vega `title.text`) dát za jednopísmenné předložky a spojky nezlomitelnou mezeru (`\u00a0`), automatická oprava typografie do SVG grafů nedosáhne.
 
 ## Standard pro mapu světa: `WorldMapViewport`

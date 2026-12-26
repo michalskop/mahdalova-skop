@@ -4,21 +4,22 @@
 
 const evropa = ['AL', 'AD', 'AT', 'BY', 'BE', 'BA', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FO', 'FI', 'FR', 'DE', 'GI', 'EL', 'GG', 'HU', 'IS', 'IE', 'IM', 'IT', 'JE', 'XK', 'LV', 'LI', 'LT', 'LU', 'MT', 'MD', 'MC', 'ME', 'NL', 'MK', 'NO', 'PL', 'PT', 'RO', 'RU', 'SM', 'RS', 'SK', 'SI', 'ES', 'SE', 'CH', 'UA', 'UK', 'VA', 'AX'];
 
+// Paleta jako na coveru (26. 12. 2026, Kateřina; 27. 12. prohozeno: Ježíšek zlatý, Vánoční muži červení): zlatá pro Ježíška, červená pro Vánoční muže, ostatní v oranžových, krémových a modrých tónech.
 const kategorie = {
   kdo: {
-    jezisek: { nazev: 'Ježíšek a andílci', kratce: 'Ježíšek', barva: '#a81134', svetla: '#812840', text: '#8b0e2b' },
-    dedvanoc: { nazev: 'Vánoční muži', kratce: 'Vánoční muž', barva: '#12b886', svetla: '#0e926a', text: '#084533' },
+    jezisek: { nazev: 'Ježíšek a andílci', kratce: 'Ježíšek', barva: '#a47d03', svetla: '#ffcf02', text: '#53361e' },
+    dedvanoc: { nazev: 'Vánoční muži', kratce: 'Vánoční muž', barva: '#a81134', svetla: '#812840', text: '#8b0e2b' },
     svetci: { nazev: 'Mikuláš a Lucie', kratce: 'Mikuláš, Lucie', barva: '#efb704', svetla: '#bd9103', text: '#53361e' },
-    sever: { nazev: 'Skřítci, troli a kozel', kratce: 'Skřítci', barva: '#bcc4df', svetla: '#a6b0d4', text: '#2f325c' },
-    kralove: { nazev: 'Tři králové', barva: '#9f319e', svetla: '#6e227d', text: '#522a7a' },
-    novyrok: { nazev: 'Dárci na Nový rok', kratce: 'Nový rok', barva: '#8f9dc9', svetla: '#6267a3', text: '#101432' },
+    sever: { nazev: 'Skřítci, trollové a kozel', kratce: 'Skřítci', barva: '#e8e8dc', svetla: '#bcbcb0', text: '#2f325c' },
+    kralove: { nazev: 'Tři králové', barva: '#cc5f00', svetla: '#ff934d', text: '#663200' },
+    novyrok: { nazev: 'Dárci na Nový rok', kratce: 'Nový rok', barva: '#6267a3', svetla: '#4c4f8e', text: '#101432' },
   },
   kdy: {
-    d24: { nazev: 'Štědrý večer 24. 12.', kratce: 'Štědrý večer', barva: '#a81134', svetla: '#812840', text: '#8b0e2b' },
-    d25: { nazev: 'V noci a ráno 25. 12.', kratce: 'Noc a ráno 25. 12.', barva: '#12b886', svetla: '#0e926a', text: '#084533' },
+    d24: { nazev: 'Štědrý večer 24. 12.', kratce: 'Štědrý večer', barva: '#a47d03', svetla: '#ffcf02', text: '#53361e' },
+    d25: { nazev: 'V noci a ráno 25. 12.', kratce: 'Noc a ráno 25. 12.', barva: '#a81134', svetla: '#812840', text: '#8b0e2b' },
     d6pros: { nazev: 'Mikuláš (6. 12.) či Lucie (13. 12.)', kratce: 'Mikuláš, Lucie', barva: '#efb704', svetla: '#bd9103', text: '#53361e' },
-    d1led: { nazev: 'Nový rok', barva: '#8f9dc9', svetla: '#6267a3', text: '#101432' },
-    d6led: { nazev: 'Tři králové 6. 1.', kratce: 'Tři králové', barva: '#9f319e', svetla: '#6e227d', text: '#522a7a' },
+    d1led: { nazev: 'Nový rok', barva: '#6267a3', svetla: '#4c4f8e', text: '#101432' },
+    d6led: { nazev: 'Tři králové 6. 1.', kratce: 'Tři králové', barva: '#cc5f00', svetla: '#ff934d', text: '#663200' },
   },
 };
 

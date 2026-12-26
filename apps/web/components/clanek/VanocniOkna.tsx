@@ -4,8 +4,8 @@
 // Každá země je okénko; když doskroluje do obrazu, dvířka se otevřou a za nimi je dětská
 // ilustrace dárkonoše, kdy nadílí a co se jí. Kliknutím jde okénko zavřít a znovu otevřít.
 // Obsah je v DOM pořád (čtečky, vyhledávače), dvířka jsou jen dekorace (aria-hidden).
-// Barvy z palety DataTimes (vínová #a81134, zlatá #a47d03 / #ffcf02, smaragd #12b886,
-// ametyst #9f319e, noční modř #101432 / #4c4f8e, krém #fff0b3).
+// Barvy z palety DataTimes, dvířka jako mapy v článku (27. 12. 2026): Ježíšek zlatá #a47d03, Vánoční muži vínová #a81134, Mikuláš #efb704, Tři králové #cc5f00,
+// Nový rok #6267a3, skřítci noční modř #4c4f8e; pozadí #101432, krém #fff0b3.
 
 import React, { useEffect, useId, useRef, useState } from 'react';
 
@@ -37,8 +37,8 @@ const OKNA: Okno[] = [
 
 // Barva dvířek podle postavy (stejné barvy jako na mapách).
 const BARVA_DVIRKA: Record<Postava, string> = {
-  andel: '#a81134', muz: '#0e926a', biskup: '#a47d03', skritek: '#4c4f8e',
-  kralove: '#9f319e', dedmoroz: '#6267a3', svatyVasil: '#6267a3',
+  andel: '#a47d03', muz: '#a81134', biskup: '#efb704', skritek: '#4c4f8e',
+  kralove: '#cc5f00', dedmoroz: '#6267a3', svatyVasil: '#6267a3',
 };
 
 const INK = '#101432';
