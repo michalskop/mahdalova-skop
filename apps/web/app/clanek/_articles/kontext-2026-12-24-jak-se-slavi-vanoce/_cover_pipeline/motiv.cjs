@@ -60,6 +60,58 @@ function pin(x, y, h) {
 }
 const DEFS = `<defs><radialGradient id="zare"><stop offset="0" stop-color="#ffcf02" stop-opacity="0.55"/><stop offset="0.5" stop-color="#ffcf02" stop-opacity="0.18"/><stop offset="1" stop-color="#ffcf02" stop-opacity="0"/></radialGradient></defs>`;
 
+// Girlanda podél horního okraje: prověšený drát se světýlky (karmínová a červená jako Santa, zlatá, teplá bílá)
+// a snítky cesmíny (tmavě zelené listy, červené bobule) v místech, kde je girlanda zavěšená.
+const SVETLA = ['#de1743', '#efb704'];
+function list(x, y, d, uhel, barva) {
+  // cesmínový list: protáhlý, se třemi páry ostnů, uprostřed žilka
+  const w = d * 0.3, horni = [], dolni = [];
+  for (let i = 0; i <= 6; i++) {
+    const t = i / 6, sir = w * Math.sin(Math.PI * t) * (i % 2 ? 1.25 : 0.7);
+    horni.push([t * d, -sir]); dolni.unshift([t * d, sir]);
+  }
+  const body = [...horni, ...dolni.slice(1, -1)].map(([a, c]) => `${a.toFixed(1)},${c.toFixed(1)}`).join(' ');
+  return `<g transform="translate(${x} ${y}) rotate(${uhel})"><polygon points="${body}" fill="${barva}" stroke="#062b20" stroke-width="${(d * 0.035).toFixed(1)}" stroke-linejoin="round"/><path d="M${d * 0.05} 0 L${d * 0.9} 0" stroke="#7fcfa9" stroke-opacity="0.55" stroke-width="${(d * 0.03).toFixed(1)}"/></g>`;
+}
+function cesmina(x, y, m) {
+  return list(x, y, 58 * m, 160, '#0b6b4e') + list(x, y, 58 * m, 20, '#0e926a') + list(x, y, 50 * m, 95, '#084533') +
+    [[-8, 5], [7, 7], [0, -6]].map(([a, c]) => `<circle cx="${x + a * m}" cy="${y + c * m}" r="${8 * m}" fill="#de1743" stroke="#5c0a1d" stroke-width="${1.6 * m}"/><circle cx="${x + a * m - 2.6 * m}" cy="${y + c * m - 2.6 * m}" r="${2.2 * m}" fill="#ffffff" opacity="0.75"/>`).join('');
+}
+// x0–x1: kudy girlanda vede; y0: výška zavěšení (u spodního okraje se prověšuje nahoru)
+function girlanda(x0, x1, y0, m, nahoru = false) {
+  const n = Math.max(1, Math.round((x1 - x0) / (260 * m))), krok = (x1 - x0) / n, hl = (nahoru ? -1 : 1) * 50 * m, out = [], kvety = [];
+  let k = 0;
+  for (let i = 0; i < n; i++) {
+    const xa = x0 + i * krok, xb = xa + krok, cx = xa + krok / 2;
+    out.push(`<path d="M${xa} ${y0} Q${cx} ${y0 + hl * 2} ${xb} ${y0}" fill="none" stroke="#062b20" stroke-width="${3.2 * m}"/>`);
+    for (const t of [0.2, 0.4, 0.6, 0.8]) {
+      const bx = (1 - t) ** 2 * xa + 2 * (1 - t) * t * cx + t * t * xb, by = (1 - t) ** 2 * y0 + 2 * (1 - t) * t * (y0 + hl * 2) + t * t * y0;
+      const c = SVETLA[k++ % SVETLA.length], r = 10 * m;
+      out.push(`<circle cx="${bx}" cy="${by + r * 1.4}" r="${r * 2.6}" fill="url(#zar-${SVETLA.indexOf(c)})"/><rect x="${bx - r * 0.45}" y="${by - r * 0.15}" width="${r * 0.9}" height="${r * 0.7}" rx="${r * 0.15}" fill="#a47d03" stroke="#101432" stroke-width="${0.8 * m}"/><ellipse cx="${bx}" cy="${by + r * 1.45}" rx="${r * 0.72}" ry="${r}" fill="${c}" stroke="#101432" stroke-width="${1.2 * m}"/><ellipse cx="${bx - r * 0.25}" cy="${by + r * 1.1}" rx="${r * 0.2}" ry="${r * 0.34}" fill="#ffffff" opacity="0.65"/>`);
+    }
+    kvety.push(cesmina(xa, y0, m));
+    if (i === n - 1) kvety.push(cesmina(xb, y0, m));
+  }
+  const zare = SVETLA.map((c, i) => `<radialGradient id="zar-${i}"><stop offset="0" stop-color="${c}" stop-opacity="0.55"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>`).join('');
+  return `<defs>${zare}</defs><g>${out.join('')}${kvety.join('')}</g>`;
+}
+// šňůra světýlek po obvodu (červená a zlatá střídavě), cesmína jen v horních rozích
+function ramecek(F, m) {
+  const e = 16 * m, krok = 64 * m, r = 7 * m, out = [];
+  const body = [];
+  const hrana = (x0, y0, x1, y1) => { const d = Math.hypot(x1 - x0, y1 - y0), n = Math.round(d / krok); for (let i = 0; i < n; i++) body.push([x0 + (x1 - x0) * i / n, y0 + (y1 - y0) * i / n, x1 === x0]); };
+  hrana(e, e, F.w - e, e); hrana(F.w - e, e, F.w - e, F.h - e); hrana(F.w - e, F.h - e, e, F.h - e); hrana(e, F.h - e, e, e);
+  out.push(`<rect x="${e}" y="${e}" width="${F.w - 2 * e}" height="${F.h - 2 * e}" fill="none" stroke="#5c4a12" stroke-width="${2 * m}" stroke-opacity="0.9"/>`);
+  body.forEach(([x, y, svisle], i) => {
+    const c = SVETLA[i % 2], dx = svisle ? (x < F.w / 2 ? r * 1.2 : -r * 1.2) : 0, dy = svisle ? 0 : (y < F.h / 2 ? r * 1.2 : -r * 1.2);
+    out.push(`<circle cx="${x + dx}" cy="${y + dy}" r="${r * 2.4}" fill="url(#zar-${i % 2})"/><circle cx="${x + dx}" cy="${y + dy}" r="${r}" fill="${c}" stroke="#101432" stroke-width="${0.9 * m}"/>`);
+  });
+  out.push(cesmina(e + 14 * m, e + 14 * m, m * 1.1), cesmina(F.w - e - 14 * m, e + 14 * m, m * 1.1));
+  const zare = SVETLA.map((c, i) => `<radialGradient id="zar-${i}"><stop offset="0" stop-color="${c}" stop-opacity="0.45"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>`).join('');
+  return `<defs>${zare}</defs><g>${out.join('')}</g>`;
+}
+const GIRLANDA = new Proxy({}, { get: () => (F) => ramecek(F, F.w / 1500 + 0.3) });
+
 (async () => {
   const d3 = await import(require('url').pathToFileURL(require.resolve('d3-geo', { paths: [root] })).href);
   const L = (k) => JSON.parse(fs.readFileSync(path.join(MAPA, '.cache', `${k}.geojson`), 'utf8')).features;
@@ -71,7 +123,11 @@ const DEFS = `<defs><radialGradient id="zare"><stop offset="0" stop-color="#ffcf
     if (lvl) for (const r of nuts[lvl].filter((n) => n.properties.CNTR_CODE === id)) jednotky.push({ id: r.properties.NUTS_ID, zeme: id, geo: r.geometry });
     else jednotky.push({ id, zeme: id, geo: f.geometry });
   }
-  const mapa = CFG.prirazeni.kdo, kat = CFG.kategorie.kdo;
+  const mapa = CFG.prirazeni.kdo, kat0 = CFG.kategorie.kdo;
+  // Cover: dvě hlavní barvy – červená (Ježíšek) a zlatá; ostatní tlumeně (zlaté, krémové, tmavě modré tóny).
+  // Kdo je kdo, říkají popisky. TLUMENE=0 vrátí pestré barvy mapy z článku.
+  const TLUMENE = process.env.TLUMENE !== '0' ? { jezisek: '#a81134', dedvanoc: '#8f6c05', svetci: '#efb704', sever: '#e9e2cc', kralove: '#bd9103', novyrok: '#6267a3' } : null;
+  const kat = Object.fromEntries(Object.entries(kat0).map(([k, v]) => [k, { ...v, barva: TLUMENE?.[k] ?? v.barva }]));
   const k = (id, zeme) => { for (let x = id; x.length >= 2; x = x.slice(0, -1)) if (mapa[x]) return mapa[x]; return mapa[zeme]; };
 
   for (const [klic, F] of Object.entries(FORMATY)) {
@@ -94,6 +150,7 @@ const DEFS = `<defs><radialGradient id="zare"><stop offset="0" stop-color="#ffcf
       parts.push(`<text x="${x.toFixed(1)}" y="${(y + s * 0.35).toFixed(1)}" text-anchor="middle" font-family="IBM Plex Sans" font-weight="700" font-size="${s}" fill="#f8f6f0" stroke="#101432" stroke-width="${(s * 0.24).toFixed(1)}" stroke-linejoin="round" paint-order="stroke">${p.t}</text>`);
     }
     { const [px, py] = proj([15.0, 49.9]); parts.push(pin(px, py, F.pin)); }
+    parts.push(GIRLANDA[klic](F));
     fs.writeFileSync(path.join(__dirname, `motiv-${klic}.svg`), `<svg xmlns="http://www.w3.org/2000/svg" width="${F.w}" height="${F.h}" viewBox="0 0 ${F.w} ${F.h}">${parts.join('')}</svg>`);
     console.log(`motiv-${klic}.svg`);
   }
