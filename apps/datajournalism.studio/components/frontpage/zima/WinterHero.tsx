@@ -77,14 +77,15 @@ const mix = (a: string, b: string, f: number) => {
 /* Strom ze světel: žárovičky na řetězu jemně a nepravidelně problikávají, každá svým tempem,
    jakmile dosedne na místo (žádné společné blesky ani vlny). Záře = mírně větší poloměr a obrys
    v brandYellow.6 (#ffcf02). d = zpoždění kuličky (0 dole, 2,5 s nahoře), i = pořadí kuličky. */
-function glow(t: number, d: number, _i: number) {
-  /* náhoda podle místa kuličky na řetězu (d), ne podle pořadí vykreslení (to je seřazené odzadu dopředu) */
-  const seat = 2 + d; // kdy kulička dosedne
-  if (hash(d * 17.1 + 0.9) > 0.3) return 0; // za motiv se rozzáří jen asi třetina žároviček, ať je to klidné
-  const start = seat + 0.3; // může svítit hned, jak dosedne, už při navíjení
-  if (t < start) return 0;
-  const rate = 0.35 + hash(d * 71.3 + 0.7) * 0.25; // pomalé, klidné rozzáření a pohasnutí (pár vteřin)
-  return 0.7 * Math.max(0, Math.sin((t - start) * rate + hash(d * 131.7 + 0.37) * 6.283)) ** 4 * clamp((t - start) / 1.2); // měkké, pomalé nadechnutí světla; náhodná fáze, takže žádná vlna
+function glow(t: number, d: number, i: number) {
+  /* za motiv jemně zazáří 10 žároviček, každá jednou: vybrané rovnoměrně odzadu dopředu (žárovičky jsou
+     seřazené podle hloubky), časy rozprostřené po celém motivu v přeházeném pořadí */
+  if (i % 25 !== 12) return 0;
+  const k = (Math.floor(i / 25) * 7) % 10;
+  const at = Math.max(2.3 + d, 2.4 + k * 0.6); // až když žárovička sedí
+  const x = t - at;
+  if (x < 0 || x > 1.3) return 0;
+  return x < 0.3 ? smooth(x / 0.3) : 1 - smooth((x - 0.3) / 1); // rychle se rozzáří, pomalu pohasne
 }
 type Win = { el: SVGElement; from: string; to: string; start: number };
 
