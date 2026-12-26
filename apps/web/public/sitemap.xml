@@ -311,6 +311,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/analyza-2026-11-05-trumpovi-volici-zustali-doma</loc>
+    <lastmod>2026-11-05T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.mahdalova-skop.cz/clanek/analyza-2026-11-09-clo-na-baliky-z-temu-a-shein</loc>
     <lastmod>2026-11-09T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -655,6 +661,12 @@
   <url>
     <loc>https://www.mahdalova-skop.cz/clanek/kontext-2026-11-10-mlceni-za-kamerou-brand</loc>
     <lastmod>2026-11-10T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/kontext-2026-12-24-jak-se-slavi-vanoce</loc>
+    <lastmod>2026-12-24T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

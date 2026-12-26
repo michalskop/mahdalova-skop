@@ -41,6 +41,8 @@ interface PhotoGalleryProps {
   previewCount?: number;
   /** Galerie grafik / map (```fotogalerie 6 mapy): popisek jen „Klikněte pro zvětšení“. */
   grafika?: boolean;
+  /** Vlastní nadpis galerie místo „Galerie · N fotek — klikněte pro zvětšení“ (```fotogalerie 6 "Nadpis"). */
+  nadpis?: string;
   /** UI language of the gallery labels (default Czech; 'en' for datatimes.org). */
   lang?: 'cs' | 'en';
 }
@@ -68,7 +70,7 @@ const CaptionIcon = () => (
   </svg>
 );
 
-export function PhotoGallery({ images, previewCount, grafika = false, lang = 'cs' }: PhotoGalleryProps) {
+export function PhotoGallery({ images, previewCount, grafika = false, nadpis, lang = 'cs' }: PhotoGalleryProps) {
   const t = LABELS[lang];
   const theme = useMantineTheme();
   const { colorScheme } = useMantineColorScheme();
@@ -153,7 +155,7 @@ export function PhotoGallery({ images, previewCount, grafika = false, lang = 'cs
           }}
         >
           {!grafika && <CameraIcon />}
-          <span>{grafika ? t.zoom : t.gallery(images.length)}</span>
+          <span>{nadpis ? <strong>{nadpis}</strong> : grafika ? t.zoom : t.gallery(images.length)}</span>
         </div>
       </div>
     );

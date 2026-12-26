@@ -23,8 +23,8 @@ Mahdalová & Škop je projekt datové žurnalistiky zaměřený na politické a 
 
 ### Volební analýzy a modely
 - [Glosa: Dezinformace jako nikdy](https://www.mahdalova-skop.cz/clanek/komentar-2025-01-22-dezinformace-jako-nikdy)
+- [Trumpovi voliči většinou nepřešli. Zůstali doma](https://www.mahdalova-skop.cz/clanek/analyza-2026-11-05-trumpovi-volici-zustali-doma)
 - [ANO vládne ve velkých městech se sněmovní opozicí. S Motoristy a SPD nikde](https://www.mahdalova-skop.cz/clanek/volby-cr-2026-11-04-ano-vladne-s-opozici)
-- [Velká města se přelila ke Starostům](https://www.mahdalova-skop.cz/clanek/volby-cr-2026-11-04-sila-stran-ve-mestech)
 
 ### Ekonomika a ceny
 - [Neschopenek přibylo, prostonaných dnů ubylo. Návrat karenční doby data nepodporují](https://www.mahdalova-skop.cz/clanek/analyza-2026-09-24-navrat-karencni-doby-nedava-smysl)
@@ -34,7 +34,7 @@ Mahdalová & Škop je projekt datové žurnalistiky zaměřený na politické a 
 ### Mezinárodní politika
 - [V manželově kufru našla milostné dopisy. Po jeho smrti prosadila Všeobecnou deklaraci lidských práv](https://www.mahdalova-skop.cz/clanek/profil-eleanor-roosevelt)
 - [Dvě střední Evropy: Česko, Slovensko a Maďarsko drží matky batolat doma, v Polsku, Německu a Rakousku jich pracuje třikrát víc](https://www.mahdalova-skop.cz/clanek/analyza-2026-11-10-matky-malych-deti-ve-stredni-evrope)
-- [Jak Trump prohrál republikánům Kongres](https://www.mahdalova-skop.cz/clanek/volby-usa-2026-11-04-proc-vyhrali-demokrate)
+- [Trumpovi voliči většinou nepřešli. Zůstali doma](https://www.mahdalova-skop.cz/clanek/analyza-2026-11-05-trumpovi-volici-zustali-doma)
 
 ### Dezinformace a média
 - [Glosa: Dezinformace jako nikdy](https://www.mahdalova-skop.cz/clanek/komentar-2025-01-22-dezinformace-jako-nikdy)

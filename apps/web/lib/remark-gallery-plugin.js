@@ -44,6 +44,9 @@ export function remarkGalleryPlugin() {
       if (m) attributes.push(makeAttr('previewCount', m[1]));
       // ```fotogalerie 6 mapy – galerie grafik/map: popisek jen „Klikněte pro zvětšení“, bez „Galerie · N fotek“
       if (/(mapy|grafy|grafika)/.test(meta)) attributes.push(makeAttr('grafika', 'true'));
+      // ```fotogalerie 6 "Nadpis galerie" – vlastní nadpis místo „Galerie · N fotek“
+      const nadpis = /["„]([^"“]+)["“]/.exec(meta);
+      if (nadpis) attributes.push(makeAttr('nadpis', nadpis[1]));
 
       parent.children[index] = {
         type: 'mdxJsxFlowElement',
