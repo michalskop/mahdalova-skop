@@ -131,9 +131,9 @@ many(6,i=>dot(142+i*7+(i>2?25:0),193,4,gold))+
 /* zbytky neopadaného listí na větvi: tři stejné lístky, jen obrysy, vše z palety –
    hnědá brandOrange.7, béžová brandOrange.2, žlutá brandYellow.7; rozmístění podle předlohy, zrcadlově */
 '<g fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'+
-'<path transform="translate(223 184) rotate(-138) scale(1.4)" stroke="#ffc89f" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 3V24"/>'+
-'<path transform="translate(219 207) rotate(-64) scale(1.1)" stroke="#cc5f00" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 3V24"/>'+
-'<path transform="translate(131 199.5) rotate(30) scale(.9)" stroke="#efb704" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 3V24"/>'+'</g>'}
+'<path transform="translate(223 184) rotate(-138) scale(1.4)" stroke="#ffc89f" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 0V28"/>'+
+'<path transform="translate(219 207) rotate(-64) scale(1.1)" stroke="#cc5f00" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 0V28"/>'+
+'<path transform="translate(131 199.5) rotate(30) scale(.9)" stroke="#efb704" d="M0 0Q11 12 0 28Q-11 12 0 0ZM0 0V28"/>'+'</g>'}
 
 const pics = [bird(), tree(), city(), fox(), cable(), tram(), owl()]
 /* pořadí ve smyčce: Strom ze světel, Liška, Lanovka, Hýl, Tramvaj, Sova, Za soumraku (index do pics) */
