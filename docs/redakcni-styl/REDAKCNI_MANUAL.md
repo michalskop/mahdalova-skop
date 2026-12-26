@@ -370,6 +370,16 @@ Horní blok homepage odpovídá na otázku „Co je nového?“, rubriky pod ní
 
 Hlídá to `apps/web/app/page.tsx` a `TOP_CARDS` v `apps/web/components/frontpage/voxpot/TopVox.tsx`. *(26. 12. 2026: vánoční článek z 24. 12. v rubrice Kontext byl nejnovější, ale na homepage až dole v pásu Kontext.)*
 
+## Vzhled rubrik a stránka Další články (`/vyber`)
+Rozhodnutí Kateřiny 26. 12. 2026:
+
+- **Výpisy rubrik mají vzhled nové homepage**, ne barevný pás: Kontext, Analýzy, Podcasty, štítky, stránky autorů a autorek a speciály Svobodná média, M & Š investigace, Data o klimatu a Komunální a senátní volby 2026. Obrázek se po najetí mírně přiblíží. Společná komponenta je `apps/web/components/frontpage/art/RubrikaArt.tsx`.
+- **`/vyber` má záložky** v pořadí Analýzy a kontext, Volby, Data pro budoucí premiérku, Profily, Jací jsme byli, jací jsme, Svobodná média, M & Š investigace, Data o klimatu, Festival Karlovy Vary v datech, GIS Day. Po načtení je vždy otevřená první. Viditelný nadpis stránka nemá. Názvy speciálů jsou stejné jako na `/specialy`.
+- V záložce **Analýzy a kontext** nejsou volby ani díly speciálů. Články k médiím, investigaci a klimatu jsou v ní i ve své záložce. Podcasty mají jen vlastní rubriku. Speciály na jiných webech (Sněmovna, Mandáty) záložku nemají.
+- Data pro budoucí premiérku se ukazují jako seznam: datum, kapitola, titulek.
+
+Nová záložka se přidává v `apps/web/components/vyber/zalozky.ts`, zařazení článků řeší `getVyber.ts` ve stejné složce.
+
 ## Skrytý čas publikace (`time`)
 Vedle `date` nese frontmatter nepovinné pole `time: "HH:MM"` (pražský čas). **Nikde se nezobrazuje** – ani v článku, ani v JSON-LD, RSS, sitemapě či llms.txt; slouží jen k řazení článků ze stejného dne, a tím i k pořadí v horním bloku homepage (viz *Nejnovější články na homepage*).
 
