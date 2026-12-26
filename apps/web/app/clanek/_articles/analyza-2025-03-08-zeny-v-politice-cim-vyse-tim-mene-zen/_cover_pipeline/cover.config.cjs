@@ -6,11 +6,13 @@ const path = require('path');
 const soubor = (k) => path.join(__dirname, `motiv-${k}.svg`);
 
 module.exports = {
-  vystup: path.join(__dirname, '..', 'images'),
+  vystup: path.join(__dirname, '..', 'social', 'covery'), // mimo git, na web z CDN; staré covery v images/ zůstávají kvůli už sdíleným odkazům
   kicker: { cervene: 'Analýza', dal: 'Ženy v politice' },
-  titulek: 'Čím výš<br>v politice,<br>tím méně žen',
+  // titulek: coverTitulek ve frontmatteru článku
+  format: { homepage: { t: 78 }, og: { t: 56 }, square: { t: 88 }, instagram: { t: 92 }, story: { t: 92 } },
   pod: 'Podíl žen v krajské politice po volbách 2024',
   logo: 'vlevo',
+  ogScrim: false,
   barvy: { glowA: '#2f325c', glowB: '#101432', glowPosA: '0% 0%', sub: '#d2d8e9', stitek: '#de1743' },
   motiv: { typ: 'svg', opacityOg: 1, soubory: Object.fromEntries(['homepage', 'og', 'square', 'instagram', 'story'].map((k) => [k, soubor(k)])) },
 };

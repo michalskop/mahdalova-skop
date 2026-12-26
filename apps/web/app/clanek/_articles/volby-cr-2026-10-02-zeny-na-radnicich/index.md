@@ -1,14 +1,16 @@
 ---
-title: "Ženy tvoří třetinu kandidátů do obcí, ale jen čtvrtinu starostů. Ve velkých městech ještě méně"
+title: "Ženy vedou jen čtvrtinu obcí"
+coverTitulek: "Ženy vedou<br>jen čtvrtinu obcí"
 date: "2026-10-02"
 time: "10:18"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Podíl žen na kandidátkách do obecních zastupitelstev roste od roku 1994 a letos dosáhl 35 %. Mezi zvolenými jich je ale pravidelně o čtyři až pět procentních bodů méně a mezi starosty ještě méně. Čím větší obec a čím vyšší funkce, tím méně žen."
-coverImage: "images/cover-homepage.png"
-homepageImage: "images/cover-homepage.png"
-ogImage: "images/cover-og.jpg"
-squareImage: "images/cover-square.png"
-instagramImage: "images/cover-instagram.png"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-web-v2.png"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-web-v2.png"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-square-v2.png"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-instagram-v2.png"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-story-v2.png"
 filter: ["analýza"]
 tags: ["volby", "volby 2026", "komunální volby 2026", "ženy", "ženy v politice", "obce", "starostky", "data"]
 promoted: 1
