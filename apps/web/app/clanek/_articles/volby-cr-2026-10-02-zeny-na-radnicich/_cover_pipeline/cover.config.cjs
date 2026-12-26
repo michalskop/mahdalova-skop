@@ -14,8 +14,8 @@ const v = (zac) => Math.round(data.find((d) => d.k.startsWith(zac)).v);
 const SLOUPCE = [['kandidátky', v('Kandidátky')], ['zastupitelky', v('Zastupitelky obcí')], ['starostky', v('Starostky')], ['hejtmanky', v('Hejtmanky')]];
 
 // řádky postav (Kateřina 26. 10.: piktogramy, gender rozlišený tvarem i barvou): 1 postava = 5 %, 20 postav na funkci,
-// oranžové ženy zleva, ztlumení muži. Plocha [x0, y0, šířka, postav v řádku] – OG vpravo mimo střední čtverec 2 řádky po 10.
-const PLOCHA = { homepage: [520, 610, 860, 20], square: [70, 650, 940, 20], instagram: [70, 760, 940, 20], story: [80, 1040, 920, 20], og: [930, 150, 250, 10] };
+// oranžové ženy zleva, ztlumení muži. Plocha [x0, y0, šířka, postav v řádku] – OG vpravo od textu, 2 řádky po 10.
+const PLOCHA = { homepage: [520, 610, 860, 20], square: [70, 600, 940, 20], instagram: [70, 760, 940, 20], story: [80, 960, 920, 20], og: [780, 110, 340, 10] };
 
 function radky(k) {
   const [x0, y0, w, vRadku] = PLOCHA[k];
@@ -29,13 +29,15 @@ function radky(k) {
 }
 
 module.exports = {
-  vystup: path.join(__dirname, '..', 'images'),
-  kicker: { cervene: 'Analýza', dal: 'Komunální volby 2026' },
-  titulek: 'Čím výš,<br>tím méně žen',
-  pod: 'Ženy tvoří třetinu kandidátů do obcí,<br>ale jen čtvrtinu starostů',
+  vystup: path.join(__dirname, '..', 'social', 'covery'), // mimo git, na web z CDN; staré covery v images/ zůstávají kvůli už sdíleným odkazům
+  kicker: { cervene: 'Analýza', dal: 'Ženy na radnicích' },
+  // titulek: coverTitulek ve frontmatteru článku
+  format: { homepage: { t: 78 }, og: { t: 56 }, square: { t: 80 }, instagram: { t: 92 }, story: { t: 92 } },
+  pod: 'Mezi kandidáty tvoří třetinu.<br>Čím vyšší funkce, tím méně žen',
   legenda: [[ORANZ, 'ženy'], [`${RING};opacity:.45`, 'muži'], ['transparent', '1 postava = 5 %']],
   legendaPodTextem: true,
   logo: 'vlevo',
+  ogScrim: false,
   // brandTeal.8 / brandAmethyst.8 záře (Kateřina 26. 10.), brandTeal.1 štítek coveru
   barvy: { glowA: '#044d5e', glowB: '#522a7a', kick: '#b8eff6', sub: '#d2d8e9', stitek: '#de1743' },
   motiv: { typ: 'svg', opacityOg: 1, svg: vrstva((k) => radky(k)) },

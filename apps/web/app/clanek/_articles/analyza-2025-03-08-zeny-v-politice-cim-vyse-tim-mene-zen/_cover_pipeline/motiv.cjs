@@ -13,11 +13,11 @@ const PATRA = [['Hejtmanky', 14], ['Radní', 20], ['Zastupitelky', 22], ['Kandid
 
 // x = levý okraj, y = horní okraj grafu, popis = šířka sloupce popisků, w = celková šířka, krok = výška řady
 const FORMATY = {
-  homepage: { W: 1500, H: 1200, x: 180, y: 585, popis: 360, w: 1140, krok: 94 },
+  homepage: { W: 1500, H: 1200, x: 180, y: 500, popis: 360, w: 1140, krok: 112 },
   square: { W: 1080, H: 1080, x: 70, y: 505, popis: 290, w: 940, krok: 84 },
-  instagram: { W: 1080, H: 1350, x: 70, y: 690, popis: 290, w: 940, krok: 112 },
-  story: { W: 1080, H: 1920, x: 90, y: 880, popis: 320, w: 900, krok: 150 },
-  og: { W: 1200, H: 630, x: 300, y: 300, popis: 190, w: 600, krok: 64 },
+  instagram: { W: 1080, H: 1350, x: 70, y: 510, popis: 290, w: 940, krok: 145 },
+  story: { W: 1080, H: 1920, x: 80, y: 680, popis: 300, w: 920, krok: 180 },
+  og: { W: 1200, H: 630, x: 660, y: 110, popis: 150, w: 470, krok: 100 },
 };
 const f1 = (v) => v.toFixed(1);
 module.exports = { FORMATY, ZENY };
