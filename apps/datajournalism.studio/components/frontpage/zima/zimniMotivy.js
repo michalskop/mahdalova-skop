@@ -92,8 +92,15 @@ dot(168,147,5,gold)+path('M136 110Q137 101 153 102H191Q198 102 201 110Z',white))
 /* hvězda je pod lanem a kreslí se až nakonec, takže ji lano nepřetíná a kabinka jede za ní */
 star(229,80,7,white)}
 /* tramvaj: most, ulice i trolej teď vedou až k okraji obrázku a vpravo se měkce ztrácejí ve tmě, místo aby byly useknuté */
+/* činžáky za tramvají: [x, šířka, výška střechy, sedlová?]; barvy z palety brandNavy.7 / .8, okna zlatá nebo brandNavy.9 */
+function houses(){return [[0,26,84],[26,30,96],[56,34,90,1],[154,30,94],[184,26,80],[210,32,98,1],[242,28,86],[270,34,92],[304,26,102,1],[330,40,88]].map(([x,w,top,g],k)=>{
+let h=path('M'+x+' 150V'+top+(g?'L'+(x+w/2)+' '+(top-10)+'L'+(x+w)+' '+top:'H'+(x+w))+'V150Z',k%2?'#2f325c':violet);
+if(!g)h+=path('M'+(x-1)+' '+top+'H'+(x+w+1)+'V'+(top+2)+'H'+(x-1)+'Z',k%2?violet:'#2f325c');
+for(let r=0,y=top+6;y<146;r++,y+=10)for(let c=0,wx=x+5;wx<x+w-4;c++,wx+=7)h+='<rect x="'+wx+'" y="'+y+'" width="3" height="4" fill="'+((k*7+r*5+c*3)%10<2?gold:'#101432')+'"/>';
+return h}).join('')}
 function tram(){return '<g>'+snow(58)+dot(92,70,43,gold)+star(291,40,8,ice)+
-path('M0 144V79L29 98L60 79L89 103V100H158V124L195 88L239 126L269 99L311 144Z',violet)+
+/* město za tramvají: činžáky, většinou s rovnou střechou, pár se sedlovou; okna jako Za soumraku, ale klidná – svítí jen některá */
+houses()+
 /* barokní kostel (inspirace malostranskými kostely): loď, zvonice s cibulovou bání a lucernou, velká kupole s lucernou a křížkem */
 path('M90 144V92H154V144Z'+
 /* zvonice: patra na sebe navazují přes římsy (báň, lucerna, stříška, makovice, křížek), stejně jako věž Za soumraku */
@@ -106,7 +113,7 @@ path('M90 144V92H154V144Z'+
 'M128.5 45.5C130.8 44.3 131.5 41.5 131.7 39H132.3C132.5 41.5 133.2 44.3 135.5 45.5Z M131.6 37.5V30H132.4V37.5Z M130 32.5H134V33.6H130Z'+
 'M110 92Q114 84 119 84V92Z M145 84Q150 84 154 92H145Z',violet)+
 dot(100,29.8,1.4,violet)+dot(132,38.4,1.5,violet)+                     /* makovice */
-path('M98.3 39.4h1.2v4h-1.2Z M100.5 39.4h1.2v4h-1.2Z M130 48.6h1.4v5h-1.4Z M132.6 48.6h1.4v5h-1.4Z',gold)+  /* rozsvícená okénka luceren */many(22,i=>dot(i*12,113+10*(i%2),2.5,gold))+
+path('M98.3 39.4h1.2v4h-1.2Z M100.5 39.4h1.2v4h-1.2Z M130 48.6h1.4v5h-1.4Z M132.6 48.6h1.4v5h-1.4Z',gold)+  /* rozsvícená okénka luceren */
 path('M0 192H370V204H0Z',ice)+path('M0 203H370V230H364C358 194 283 194 277 230H254C250 194 171 194 165 230H139C133 194 54 194 50 230H0Z',blue)+
 path('M0 70H370V72H0Z',blue)+
 group('rail',path('M146 119L120 94L153.5 64.5V72.5L128 94L154 118ZM150 117L179 94L153.5 72.5V64.5L187 94L157 119Z',ice)+
