@@ -64,6 +64,17 @@ const mix = (a: string, b: string, f: number) => {
   const B = rgb(b);
   return 'rgb(' + A.map((v, i) => Math.round(v + (B[i] - v) * f)).join(',') + ')';
 };
+/* Strom ze světel: žárovičky na řetězu jemně a nepravidelně problikávají, každá svým tempem,
+   jakmile dosedne na místo (žádné společné blesky ani vlny). Záře = mírně větší poloměr a obrys
+   v brandYellow.6 (#ffcf02). d = zpoždění kuličky (0 dole, 2,5 s nahoře), i = pořadí kuličky. */
+function glow(t: number, d: number, i: number) {
+  const start = 2.2 + d; // až když kulička sedí
+  if (t < start) return 0;
+  const rate = 0.7 + hash(i * 3.1 + 0.7) * 1.3; // každá žárovička jiným tempem
+  const phase = hash(i * 7.3 + 0.2) * 6.283;
+  const on = Math.max(0, Math.sin((t - start) * rate + phase)) ** 18; // krátké, řídké rozsvícení
+  return 0.7 * on * clamp((t - start) / 1.5); // nástup pozvolna
+}
 type Win = { el: SVGElement; from: string; to: string; start: number };
 
 type Flake = { x: number; y: number; r: number; v: number; ph: number; amp: number; a: number };
@@ -106,7 +117,7 @@ export default function WinterHero() {
     let pos = 0;
     let t = reduce ? 5 : 0.55;
     let els: Record<string, NodeListOf<Element>> = {};
-    let special: [HTMLElement, number, number][] = [];
+    let special: [HTMLElement, number, number, number, boolean][] = [];
     let twinkle: Win[] = [];
 
     const paint = () => {
@@ -118,11 +129,17 @@ export default function WinterHero() {
           else (n as HTMLElement).style.opacity = String(op);
         });
       });
-      for (const [el, d, x] of special) {
+      special.forEach(([el, d, x, r0, bead], i) => {
         const f = clamp((t - 0.3 - d) / 1.7);
-        el.style.opacity = String(f * (Number(el.getAttribute('opacity')) || 1));
+        const q = bead && !p ? glow(t, d, i) : 0;
+        if (bead) {
+          el.setAttribute('r', String(r0 * (1 + 0.25 * q)));
+          el.setAttribute('stroke-width', String(5 * q));
+          el.setAttribute('stroke-opacity', String(0.32 * q));
+        }
+        el.style.opacity = String(f * Math.min(1, (Number(el.getAttribute('opacity')) || 1) + q * 0.5));
         if (x) el.setAttribute('transform', 'translate(' + x * (1 - f) ** 3 + ' ' + -48 * (1 - f) ** 3 + ')');
-      }
+      });
       if (!p) {
         for (const w of twinkle) {
           const f = smooth((t - w.start) / FADE);
@@ -140,11 +157,17 @@ export default function WinterHero() {
       motion(0, (c) => {
         els[c] = svg.querySelectorAll('.' + c);
       });
-      special = Array.from(svg.querySelectorAll<HTMLElement>('.light,.bead')).map((e) => [
-        e,
-        parseFloat(e.style.getPropertyValue('--d')),
-        parseFloat(e.style.getPropertyValue('--x')),
-      ]);
+      special = Array.from(svg.querySelectorAll<HTMLElement>('.light,.bead')).map((e) => {
+        const bead = e.classList.contains('bead');
+        if (bead) e.setAttribute('stroke', GOLD);
+        return [
+          e,
+          parseFloat(e.style.getPropertyValue('--d')),
+          parseFloat(e.style.getPropertyValue('--x')),
+          Number(e.getAttribute('r')) || 0,
+          bead,
+        ];
+      });
       /* vybrat asi 5 % oken; rozsvícené zhasne, tmavé se rozsvítí, každé v jiný okamžik, jakmile je motiv celý vidět */
       twinkle = Array.from(svg.querySelectorAll<SVGElement>('.light'))
         .map((el, i) => ({ el, h: hash(i + 0.5) }))

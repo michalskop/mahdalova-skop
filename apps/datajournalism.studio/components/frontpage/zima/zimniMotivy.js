@@ -29,7 +29,7 @@ path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65','none','stroke="
 path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65','none','stroke="'+ice+'" stroke-width="2" stroke-linejoin="round" opacity=".35"')+
 path('M145 65Q175 23 212 50Q224 61 224 80L204 90Q201 65 145 65',dark)+path('M220 64L244 74L219 81Z',gold)+dot(204,61,4,white,1,'class="blink"')+dot(205,61,2,dark)+'</g>'+
 many(14,i=>dot(168+i%5*7,115+Math.floor(i/5)*7-i%5*2,1.5,'#ffa99c'))+'</g>'+star(86,45,9,gold)+star(281,86,6,white)}
-function tree(){let points=[];for(let i=0;i<254;i++){let t=i/253,a=t*31,z=Math.sin(a),x=175+(11+91*t)*Math.cos(a),y=45+144*t+z*t*17;points.push([z,dot(x,y,(2.3+1.6*t)*(1+z*.36),i%13===0?red:i%7===0?gold:z>0?white:blue,.71+.29*z,'class="bead" style="--d:'+((1-t)*2.5)+'s;--x:'+(-90*Math.sin(a))+'px"')])}
+function tree(){let points=[];for(let i=0;i<254;i++){let t=i/253,a=t*31,z=Math.sin(a),x=175-(11+91*t)*Math.cos(a),y=45+144*t+z*t*17;points.push([z,dot(x,y,(2.3+1.6*t)*(1+z*.36),i%13===0?red:i%7===0?gold:z>0?white:blue,.71+.29*z,'class="bead" style="--d:'+((1-t)*2.5)+'s;--x:'+(90*Math.sin(a))+'px"')])}
 return snow(49)+points.sort((a,b)=>a[0]-b[0]).map(p=>p[1]).join('')+star(175,27,15,gold)+star(69,105,6,white)+star(269,65,8,ice)}
 function city(){let s=dot(139,100,77,'#ffcf02')+snow(47)+star(263,35,7,white)
 for(let j=0;j<2;j++){let x=-10;while(x<354-j*38){let w=22+Math.floor(rnd()*26),y=98+j*58+rnd()*49,top=y-12-rnd()*22,c=(j?['#2f325c','#4c4f8e','#6267a3']:['#7889be','#c9d0f5','#6267a3'])[Math.floor(rnd()*3)]
@@ -97,7 +97,7 @@ dot(100,29.8,1.4,violet)+dot(132,38.4,1.5,violet)+                     /* makovi
 path('M98.3 39.4h1.2v4h-1.2Z M100.5 39.4h1.2v4h-1.2Z M130 48.6h1.4v5h-1.4Z M132.6 48.6h1.4v5h-1.4Z',gold)+  /* rozsvícená okénka luceren */many(22,i=>dot(i*12,113+10*(i%2),2.5,gold))+
 path('M0 192H370V204H0Z',ice)+path('M0 203H370V230H364C358 194 283 194 277 230H254C250 194 171 194 165 230H139C133 194 54 194 50 230H0Z',blue)+
 path('M0 70H370V72H0Z',blue)+
-group('rail',path('M146 119L120 94L148 72H156L128 94L154 118M150 117L179 94L150 72H158L187 94L157 119',ice)+
+group('rail',path('M146 119L120 94L153.5 64.5V72.5L128 94L154 118ZM150 117L179 94L153.5 72.5V64.5L187 94L157 119Z',ice)+
 dot(105,186,10,dark)+dot(217,186,10,dark)+
 '<rect x="72" y="115" width="178" height="70" rx="15" fill="'+red+'"/>'+
 path('M72 161V131Q72 115 87 115H234Q250 115 250 131V161Z',white)+
