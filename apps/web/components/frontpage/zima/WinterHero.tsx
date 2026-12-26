@@ -3,16 +3,17 @@
 /* Zimní hlavička titulní stránky: vlevo se střídají ilustrované zimní motivy (jemné prolínání),
    přes celou hlavičku, i za nápisem, padá sníh. Zobrazuje se jen od 1. 12. do konce února
    (rozhoduje datum v prohlížeči čtenáře, protože web je statický export).
-   Přístupnost: kdo má v systému omezený pohyb, uvidí jen statický obrázek; tlačítko vlevo dole
-   pohyb zastaví (WCAG 2.2.2 – pohyb delší než 5 s musí jít zastavit). */
+   Přístupnost: kdo má v systému omezený pohyb, uvidí jen statický obrázek; tlačítko vpravo dole
+   pohyb zastaví (WCAG 2.2.2 – pohyb delší než 5 s musí jít zastavit).
+   Na mobilu je ilustrace nahoře vlevo a nadpis pod ní. */
 
 import { useEffect, useRef, useState } from 'react';
-import { ORDER, sceneSvg } from './zimniMotivy';
+import { NAMES, ORDER, sceneSvg } from './zimniMotivy';
 import s from './WinterHero.module.css';
 
 const D = 20; // jak dlouho zůstane jeden motiv (s)
 const F = 2.2; // jak dlouho trvá rozplynutí i vynoření motivu (s)
-const ICE = '#dce6ff';
+const ICE = '#e9ebfa';
 
 const clamp = (x: number) => Math.max(0, Math.min(1, x));
 const smooth = (x: number) => {
@@ -40,7 +41,30 @@ function motion(t: number, set: Setter) {
   set('head', 'rotate(' + 10 * Math.sin(2 * Math.PI * u) * q + ' 189 91)');
   set('blink', null, Math.abs(t - 3) < 0.09 ? 0 : 1);
   set('star', null, 0.65 + 0.35 * Math.sin(3 * t));
+  /* hýl: větvička se houpe ve větru, dvě vlny přes sebe, ať to nepůsobí jako kyvadlo */
+  set('sway', 'rotate(' + (1.3 * Math.sin(2 * Math.PI * u * 2.5) + 0.5 * Math.sin(2 * Math.PI * u * 6.3 + 1)) + ' -8 198)');
+  /* Za soumraku: minutová ručička se v půlce motivu na 10 s rozběhne a tiká jako vteřinová, jednou za sekundu (10 tiků po 6°) */
+  set('clockMin', 'rotate(' + 6 * Math.floor(10 * clamp((t - 2.5) / 3.5)) + ' 148 119)');
+  /* liška: ocas se ve spánku pomalu pohupuje (asi 3 pohyby za motiv) */
+  set('tail', 'rotate(' + 2.2 * Math.sin(2 * Math.PI * u * 3) + ' 85 160)');
 }
+
+/* okna městečka: jako ve skutečném městě večer se za celý motiv (20 s) změní jen pár oken
+   (asi 5 %), každé jen jednou a pozvolna – rozsvícení i zhasnutí se prolne během 4 s */
+const GOLD = '#ffcf02';
+const INK = '#161730';
+const FADE = 4; // s
+const hash = (x: number) => {
+  const v = Math.sin(x * 12.9898) * 43758.5453;
+  return v - Math.floor(v);
+};
+const rgb = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+const mix = (a: string, b: string, f: number) => {
+  const A = rgb(a);
+  const B = rgb(b);
+  return 'rgb(' + A.map((v, i) => Math.round(v + (B[i] - v) * f)).join(',') + ')';
+};
+type Win = { el: SVGElement; from: string; to: string; start: number };
 
 type Flake = { x: number; y: number; r: number; v: number; ph: number; amp: number; a: number };
 
@@ -83,6 +107,7 @@ export default function WinterHero() {
     let t = reduce ? 5 : 0.55;
     let els: Record<string, NodeListOf<Element>> = {};
     let special: [HTMLElement, number, number][] = [];
+    let twinkle: Win[] = [];
 
     const paint = () => {
       const p = pausedRef.current;
@@ -97,6 +122,12 @@ export default function WinterHero() {
         const f = clamp((t - 0.3 - d) / 1.7);
         el.style.opacity = String(f * (Number(el.getAttribute('opacity')) || 1));
         if (x) el.setAttribute('transform', 'translate(' + x * (1 - f) ** 3 + ' ' + -48 * (1 - f) ** 3 + ')');
+      }
+      if (!p) {
+        for (const w of twinkle) {
+          const f = smooth((t - w.start) / FADE);
+          w.el.setAttribute('fill', f <= 0 ? w.from : f >= 1 ? w.to : mix(w.from, w.to, f));
+        }
       }
     };
     const show = (p: number, at: number) => {
@@ -114,6 +145,14 @@ export default function WinterHero() {
         parseFloat(e.style.getPropertyValue('--d')),
         parseFloat(e.style.getPropertyValue('--x')),
       ]);
+      /* vybrat asi 5 % oken; rozsvícené zhasne, tmavé se rozsvítí, každé v jiný okamžik mezi 4. a 15. sekundou */
+      twinkle = Array.from(svg.querySelectorAll<SVGElement>('.light'))
+        .map((el, i) => ({ el, h: hash(i + 0.5) }))
+        .filter(({ h }) => h < 0.05)
+        .map(({ el, h }) => {
+          const from = el.getAttribute('fill') === GOLD ? GOLD : INK;
+          return { el, from, to: from === GOLD ? INK : GOLD, start: 4 + (h / 0.05) * 11 };
+        });
       paint();
     };
     paintRef.current = paint;
@@ -193,7 +232,11 @@ export default function WinterHero() {
     });
     io.observe(root);
 
-    show(0, t);
+    /* náhled konkrétního motivu: ?zima=liska (lanovka, hyl, tramvaj, soumrak, sova, strom) */
+    const want = new URLSearchParams(window.location.search).get('zima');
+    const strip = (x: string) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const start = want ? list.findIndex((i) => strip(NAMES[i]).includes(strip(want))) : -1;
+    show(Math.max(0, start), t);
     sizeSnow();
     drawSnow(0);
     raf = requestAnimationFrame(frame);
@@ -209,7 +252,10 @@ export default function WinterHero() {
 
   if (!on) return null;
   return (
-    <div ref={rootRef} className={s.root} aria-hidden="false">
+    <>
+    {/* na mobilu odsune nadpis pod ilustraci (na desktopu skryté) */}
+    <div className={s.mobileSpace} aria-hidden="true" />
+    <div ref={rootRef} className={s.root}>
       <div ref={sceneRef} className={s.scene} aria-hidden="true" />
       <canvas ref={snowRef} className={s.snow} aria-hidden="true" />
       <button
@@ -222,5 +268,6 @@ export default function WinterHero() {
         {paused ? '▶' : '❚❚'}
       </button>
     </div>
+    </>
   );
 }
