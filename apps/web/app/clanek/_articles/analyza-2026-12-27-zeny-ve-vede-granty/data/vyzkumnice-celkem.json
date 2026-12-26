@@ -1,0 +1,141 @@
+{
+ "data": {
+  "values": [
+   {
+    "zeme": "Rakousko",
+    "v": 32.0,
+    "rok": "2023"
+   },
+   {
+    "zeme": "Belgie",
+    "v": 34.7,
+    "rok": "2023"
+   },
+   {
+    "zeme": "Bulharsko",
+    "v": 47.8,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Kypr",
+    "v": 38.5,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Česko",
+    "v": 28.2,
+    "rok": "2025"
+   },
+   {
+    "zeme": "Německo",
+    "v": 29.6,
+    "rok": "2023"
+   },
+   {
+    "zeme": "Dánsko",
+    "v": 38.0,
+    "rok": "2023"
+   },
+   {
+    "zeme": "Estonsko",
+    "v": 41.1,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Řecko",
+    "v": 39.4,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Španělsko",
+    "v": 41.6,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Finsko",
+    "v": 34.2,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Francie",
+    "v": 30.8,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Chorvatsko",
+    "v": 49.0,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Maďarsko",
+    "v": 30.6,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Irsko",
+    "v": 40.3,
+    "rok": "2023"
+   },
+   {
+    "zeme": "Itálie",
+    "v": 39.5,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Litva",
+    "v": 49.0,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Lucembursko",
+    "v": 32.1,
+    "rok": "2023"
+   },
+   {
+    "zeme": "Lotyšsko",
+    "v": 49.3,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Malta",
+    "v": 33.6,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Nizozemsko",
+    "v": 30.4,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Polsko",
+    "v": 36.6,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Portugalsko",
+    "v": 43.3,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Rumunsko",
+    "v": 45.9,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Švédsko",
+    "v": 33.6,
+    "rok": "2023"
+   },
+   {
+    "zeme": "Slovinsko",
+    "v": 36.8,
+    "rok": "2024"
+   },
+   {
+    "zeme": "Slovensko",
+    "v": 39.8,
+    "rok": "2024"
+   }
+  ]
+ }
+}

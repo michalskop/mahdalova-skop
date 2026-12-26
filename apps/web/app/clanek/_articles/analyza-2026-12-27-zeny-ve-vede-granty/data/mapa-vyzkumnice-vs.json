@@ -1,0 +1,432 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "Na vysokých školách je výzkumnic v Evropě skoro polovina. Česko je poslední",
+  "subtitle": "Ženy mezi výzkumníky na vysokých školách (%, počet osob, poslední dostupný rok). Průměr EU 44,9 %, Česko 35,9 %, bíle ohraničené"
+ },
+ "width": "container",
+ "height": 520,
+ "projection": {
+  "type": "azimuthalEqualArea",
+  "rotate": [
+   -11,
+   -53
+  ],
+  "fit": {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -9,
+       36
+      ],
+      [
+       -9,
+       70
+      ],
+      [
+       30,
+       70
+      ],
+      [
+       30,
+       36
+      ],
+      [
+       -9,
+       36
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "layer": [
+  {
+   "data": {
+    "url": "/specialy/dpbp/data/world-countries-110m.json",
+    "format": {
+     "type": "topojson",
+     "feature": "countries"
+    }
+   },
+   "mark": {
+    "type": "geoshape",
+    "stroke": "#f8f6f0",
+    "strokeWidth": 0.5,
+    "clip": true
+   },
+   "encoding": {
+    "color": {
+     "value": "#f3f1e9"
+    }
+   }
+  },
+  {
+   "data": {
+    "url": "/specialy/dpbp/data/world-countries-110m.json",
+    "format": {
+     "type": "topojson",
+     "feature": "countries"
+    }
+   },
+   "transform": [
+    {
+     "lookup": "id",
+     "from": {
+      "data": {
+       "values": [
+        {
+         "id": "040",
+         "zeme": "Rakousko",
+         "v": 44.0,
+         "t": "44,0 %",
+         "rok": "2023"
+        },
+        {
+         "id": "056",
+         "zeme": "Belgie",
+         "v": 44.5,
+         "t": "44,5 %",
+         "rok": "2023"
+        },
+        {
+         "id": "100",
+         "zeme": "Bulharsko",
+         "v": 55.8,
+         "t": "55,8 %",
+         "rok": "2024"
+        },
+        {
+         "id": "191",
+         "zeme": "Chorvatsko",
+         "v": 51.4,
+         "t": "51,4 %",
+         "rok": "2024"
+        },
+        {
+         "id": "196",
+         "zeme": "Kypr",
+         "v": 39.2,
+         "t": "39,2 %",
+         "rok": "2024"
+        },
+        {
+         "id": "203",
+         "zeme": "Česko",
+         "v": 35.9,
+         "t": "35,9 %",
+         "rok": "2025"
+        },
+        {
+         "id": "208",
+         "zeme": "Dánsko",
+         "v": 47.2,
+         "t": "47,2 %",
+         "rok": "2023"
+        },
+        {
+         "id": "233",
+         "zeme": "Estonsko",
+         "v": 50.9,
+         "t": "50,9 %",
+         "rok": "2024"
+        },
+        {
+         "id": "246",
+         "zeme": "Finsko",
+         "v": 51.1,
+         "t": "51,1 %",
+         "rok": "2024"
+        },
+        {
+         "id": "250",
+         "zeme": "Francie",
+         "v": 42.6,
+         "t": "42,6 %",
+         "rok": "2024"
+        },
+        {
+         "id": "276",
+         "zeme": "Německo",
+         "v": 42.7,
+         "t": "42,7 %",
+         "rok": "2023"
+        },
+        {
+         "id": "300",
+         "zeme": "Řecko",
+         "v": 42.0,
+         "t": "42,0 %",
+         "rok": "2024"
+        },
+        {
+         "id": "348",
+         "zeme": "Maďarsko",
+         "v": 42.1,
+         "t": "42,1 %",
+         "rok": "2024"
+        },
+        {
+         "id": "372",
+         "zeme": "Irsko",
+         "v": 50.5,
+         "t": "50,5 %",
+         "rok": "2023"
+        },
+        {
+         "id": "380",
+         "zeme": "Itálie",
+         "v": 43.8,
+         "t": "43,8 %",
+         "rok": "2024"
+        },
+        {
+         "id": "428",
+         "zeme": "Lotyšsko",
+         "v": 53.6,
+         "t": "53,6 %",
+         "rok": "2024"
+        },
+        {
+         "id": "440",
+         "zeme": "Litva",
+         "v": 56.8,
+         "t": "56,8 %",
+         "rok": "2024"
+        },
+        {
+         "id": "442",
+         "zeme": "Lucembursko",
+         "v": 38.6,
+         "t": "38,6 %",
+         "rok": "2023"
+        },
+        {
+         "id": "470",
+         "zeme": "Malta",
+         "v": 41.3,
+         "t": "41,3 %",
+         "rok": "2024"
+        },
+        {
+         "id": "528",
+         "zeme": "Nizozemsko",
+         "v": 45.8,
+         "t": "45,8 %",
+         "rok": "2024"
+        },
+        {
+         "id": "616",
+         "zeme": "Polsko",
+         "v": 47.6,
+         "t": "47,6 %",
+         "rok": "2024"
+        },
+        {
+         "id": "620",
+         "zeme": "Portugalsko",
+         "v": 50.9,
+         "t": "50,9 %",
+         "rok": "2024"
+        },
+        {
+         "id": "642",
+         "zeme": "Rumunsko",
+         "v": 52.8,
+         "t": "52,8 %",
+         "rok": "2024"
+        },
+        {
+         "id": "703",
+         "zeme": "Slovensko",
+         "v": 48.3,
+         "t": "48,3 %",
+         "rok": "2024"
+        },
+        {
+         "id": "705",
+         "zeme": "Slovinsko",
+         "v": 47.0,
+         "t": "47,0 %",
+         "rok": "2024"
+        },
+        {
+         "id": "724",
+         "zeme": "Španělsko",
+         "v": 45.2,
+         "t": "45,2 %",
+         "rok": "2024"
+        },
+        {
+         "id": "752",
+         "zeme": "Švédsko",
+         "v": 46.8,
+         "t": "46,8 %",
+         "rok": "2023"
+        },
+        {
+         "id": "578",
+         "zeme": "Norsko",
+         "v": 52.8,
+         "t": "52,8 %",
+         "rok": "2024"
+        },
+        {
+         "id": "352",
+         "zeme": "Island",
+         "v": 50.9,
+         "t": "50,9 %",
+         "rok": "2023"
+        },
+        {
+         "id": "756",
+         "zeme": "Švýcarsko",
+         "v": 43.0,
+         "t": "43,0 %",
+         "rok": "2024"
+        },
+        {
+         "id": "826",
+         "zeme": "Spojené království",
+         "v": 46.4,
+         "t": "46,4 %",
+         "rok": "2018"
+        },
+        {
+         "id": "688",
+         "zeme": "Srbsko",
+         "v": 54.5,
+         "t": "54,5 %",
+         "rok": "2024"
+        },
+        {
+         "id": "499",
+         "zeme": "Černá Hora",
+         "v": 47.0,
+         "t": "47,0 %",
+         "rok": "2024"
+        },
+        {
+         "id": "807",
+         "zeme": "Severní Makedonie",
+         "v": 53.0,
+         "t": "53,0 %",
+         "rok": "2022"
+        },
+        {
+         "id": "070",
+         "zeme": "Bosna a Hercegovina",
+         "v": 48.2,
+         "t": "48,2 %",
+         "rok": "2021"
+        },
+        {
+         "id": "792",
+         "zeme": "Turecko",
+         "v": 47.1,
+         "t": "47,1 %",
+         "rok": "2024"
+        }
+       ]
+      },
+      "key": "id",
+      "fields": [
+       "zeme",
+       "v",
+       "t",
+       "rok"
+      ]
+     }
+    },
+    {
+     "filter": "isValid(datum.v)"
+    }
+   ],
+   "mark": {
+    "type": "geoshape",
+    "stroke": "#f8f6f0",
+    "strokeWidth": 0.6,
+    "clip": true
+   },
+   "encoding": {
+    "color": {
+     "field": "v",
+     "type": "quantitative",
+     "title": null,
+     "scale": {
+      "domain": [
+       15,
+       25,
+       35,
+       45,
+       55
+      ],
+      "range": [
+       "#522a7a",
+       "#9f319e",
+       "#de1743",
+       "#f76800",
+       "#ffcf02"
+      ],
+      "clamp": true
+     },
+     "legend": {
+      "orient": "bottom",
+      "direction": "horizontal",
+      "gradientLength": 240,
+      "title": null,
+      "values": [
+       15,
+       35,
+       55
+      ],
+      "labelExpr": "datum.value + ' %'"
+     }
+    },
+    "tooltip": [
+     {
+      "field": "zeme",
+      "title": "Země"
+     },
+     {
+      "field": "t",
+      "title": "Ženy mezi výzkumníky"
+     },
+     {
+      "field": "rok",
+      "title": "Rok"
+     }
+    ]
+   }
+  },
+  {
+   "data": {
+    "url": "/specialy/dpbp/data/world-countries-110m.json",
+    "format": {
+     "type": "topojson",
+     "feature": "countries"
+    }
+   },
+   "transform": [
+    {
+     "filter": "datum.id == '203'"
+    }
+   ],
+   "mark": {
+    "type": "geoshape",
+    "fill": null,
+    "stroke": "#f8f6f0",
+    "strokeWidth": 2.6,
+    "clip": true
+   }
+  }
+ ],
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ }
+}
