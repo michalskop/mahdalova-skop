@@ -5,7 +5,7 @@
  "width": 450,
  "height": 170,
  "title": {
-  "text": "Z přidaných 10 tisíc mu zůstanou dvě třetiny, nebo jen třetina",
+  "text": "Z přidaných 10 tisíc mu zůstane 6 667, nebo jen 3 333 korun",
   "subtitle": "Kolik z 10 000 Kč čisté mzdy navíc zůstane člověku bez vyživovaných osob, pravidla 2026"
  },
  "data": {
@@ -20,7 +20,7 @@
    "mark": {"type": "bar", "cornerRadiusEnd": 3, "height": 34},
    "encoding": {
     "x": {"field": "zbyde", "type": "quantitative", "title": null, "scale": {"domain": [0, 10000]}, "axis": {"grid": false, "domain": false, "ticks": false, "labels": false}},
-    "y": {"field": "skupina", "type": "nominal", "title": null, "sort": {"field": "poradi"}, "axis": {"domain": false, "ticks": false, "labelPadding": 8, "labelLimit": 230}},
+    "y": {"field": "skupina", "type": "nominal", "title": null, "sort": ["Bez exekuce", "Běžná exekuce", "4 a více exekucí nebo oddlužení"], "axis": {"domain": false, "ticks": false, "labelPadding": 8, "labelLimit": 230}},
     "color": {"field": "skupina", "type": "nominal", "legend": null, "scale": {"domain": ["Bez exekuce", "Běžná exekuce", "4 a více exekucí nebo oddlužení"], "range": ["#d4d4c8", "#e9788e", "#de1743"]}},
     "tooltip": [{"field": "skupina", "title": "Situace"}, {"field": "label", "title": "Zůstane z 10 000 Kč"}]
    }
@@ -29,7 +29,7 @@
    "mark": {"type": "text", "align": "right", "baseline": "middle", "dx": -8, "fontSize": 12, "fontWeight": "bold"},
    "encoding": {
     "x": {"field": "zbyde", "type": "quantitative", "scale": {"domain": [0, 10000]}},
-    "y": {"field": "skupina", "type": "nominal", "sort": {"field": "poradi"}},
+    "y": {"field": "skupina", "type": "nominal", "sort": ["Bez exekuce", "Běžná exekuce", "4 a více exekucí nebo oddlužení"]},
     "text": {"field": "label"},
     "color": {"condition": {"test": "datum.poradi == 3", "value": "#ffffff"}, "value": "#1a1a1a"}
    }

@@ -1,0 +1,118 @@
+/* RouteTimeline in an article (YAML events). */
+
+.wrapper {
+  margin: 2rem 0;
+}
+
+.header {
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.header h2 {
+  color: var(--mantine-color-brandNavy-9);
+  margin: 0 0 6px;
+}
+
+.header p {
+  color: var(--mantine-color-dimmed);
+  margin: 0;
+}
+
+/* Smaller type than the /o-nas cards: article cards are narrower. */
+.timeline {
+  --route-timeline-title: var(--mantine-color-brandNavy-9);
+}
+
+.timeline h3 {
+  font-size: clamp(1.1rem, 2vw, 1.3rem);
+  margin-bottom: 10px;
+}
+
+.timeline p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.date {
+  color: var(--mantine-color-brand-6);
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.figure {
+  margin: 0 0 14px;
+}
+
+.thumb {
+  border-radius: 3px;
+  display: block;
+  height: 170px;
+  margin: 0;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Photo credit (author, licence) – required for CC BY / BY-SA photos. */
+.credit {
+  color: var(--mantine-color-dimmed);
+  font-family: var(--mantine-font-family-headings);
+  font-size: 0.7rem;
+  line-height: 1.35;
+  margin-top: 5px;
+}
+
+.credit a {
+  color: inherit;
+}
+
+/* `theme: trikolora` in the YAML – a dignified exception for statesman topics:
+   ink-blue panel set apart from the paper page, white line, crimson frames,
+   light beige text. Only the timeline gets the dark ground. */
+.trikolora {
+  background: var(--mantine-color-brandNavy-9);
+  border-radius: 6px;
+  /* a full panel – never let a floated aside (SupportBanner) cut into it */
+  clear: both;
+  padding: clamp(28px, 4vw, 48px) clamp(16px, 3vw, 40px) 8px;
+
+  --route-timeline-bg: var(--mantine-color-brandNavy-9);
+  --route-timeline-card-bg: var(--mantine-color-brandNavy-8);
+  --route-timeline-card-border: var(--mantine-color-brandNavy-7);
+  --route-timeline-frame: var(--mantine-color-brand-6);
+  --scroll-route-ink: var(--mantine-color-background-0);
+  /* the article's own link rule reads this variable */
+  --article-link-color: var(--mantine-color-background-1);
+}
+
+/* .timeline sets its own (navy) title colour – override it on that element. */
+.trikolora .timeline {
+  --route-timeline-title: var(--mantine-color-background-1);
+}
+
+.trikolora .header h2 {
+  color: var(--mantine-color-background-1);
+}
+
+.trikolora .header p,
+.trikolora .timeline p {
+  color: var(--mantine-color-background-3);
+}
+
+.trikolora .timeline a {
+  border-bottom: 1px solid var(--mantine-color-brand-4);
+}
+
+.trikolora .timeline .credit,
+.trikolora .timeline .credit a {
+  border: 0;
+  color: var(--mantine-color-brandNavy-3);
+}
+
+.trikolora .date {
+  color: var(--mantine-color-brand-4);
+}

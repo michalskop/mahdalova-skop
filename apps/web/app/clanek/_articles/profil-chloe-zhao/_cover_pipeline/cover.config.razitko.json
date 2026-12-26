@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-chloe-zhao/images/cover-homepage.jpg",
+      "otisk": "00604eb77405609b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-chloe-zhao/_cover_pipeline/cover.config.cjs": "b5358e6a01df68a6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-chloe-zhao/images/cover-og.jpg",
+      "otisk": "fe7e530d75af9f8f",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-chloe-zhao/_cover_pipeline/cover.config.cjs": "b5358e6a01df68a6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-chloe-zhao/images/cover-square.jpg",
+      "otisk": "f5868575251d33b8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-chloe-zhao/_cover_pipeline/cover.config.cjs": "b5358e6a01df68a6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-chloe-zhao/images/cover-instagram.jpg",
+      "otisk": "046f6ef1d364ab56",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-chloe-zhao/_cover_pipeline/cover.config.cjs": "b5358e6a01df68a6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-chloe-zhao/images/cover-web.png",
+      "otisk": "65e04afb58900df3",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-chloe-zhao/_cover_pipeline/cover.config.cjs": "b5358e6a01df68a6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-chloe-zhao/images/cover-story.jpg",
+      "otisk": "9a46346182b09f80",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-chloe-zhao/_cover_pipeline/cover.config.cjs": "b5358e6a01df68a6"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-chloe-zhao/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-23T14:20:36.348Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-chloe-zhao/index.md",
+  "titulekClanku": "Doma ji nazvali pýchou Číny. O jejím Oscaru pak čínská televize mlčela",
+  "texty": {
+    "stitek": "Profil • USA",
+    "nadtitulek": "",
+    "titulek": "Chloé Zhao",
+    "podtitulek": "Doma ji nazvali pýchou Číny. O jejím Oscaru pak čínská televize mlčela"
+  }
+}

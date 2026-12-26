@@ -1,0 +1,3 @@
+# Cloudflare Pages redirects for datatimes.org (English edition).
+# Intentionally empty: the Czech-site redirects (old /clanek, /specialy URLs)
+# live in apps/web/public/_redirects and do not apply to this domain.

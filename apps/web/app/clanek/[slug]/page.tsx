@@ -15,6 +15,8 @@ import { ArticleJsonLd } from '@/components/seo/ArticleJsonLd';
 import { resolveArticleOgImage } from '@/lib/coverMetadata';
 import { getAuthorKeys } from '@/lib/schema';
 import ProfilHero from '@/components/specialy/profily/ProfilHero';
+import ProfilyProchazet from '@/components/specialy/profily/ProfilyProchazet';
+import { polozkyProchazeni } from '@/components/specialy/profily/prochazeni';
 import { kresbaProSlug } from '@/components/specialy/profily/kresby';
 import { JACI_JSME_ZDROJE } from '@/lib/jaciJsme';
 import ArticleHeroArt from '@/components/clanek/ArticleHeroArt';
@@ -113,6 +115,8 @@ export default async function ArticlePage({ params }: PageProps) {
     const kresba = kresbaProSlug(params.slug);
     // titulek článku je pak H1 v hero hlavičce a pod ní se neopakuje; krátký příběh (coverPodtitulek) jen na coverech
     const profilHero = Boolean(kresba && article.coverTitulek && article.coverPodtitulek);
+    // lišta „Procházet profily“ ve spodní části hero hlavičky (Kateřina 23. 12. 2026)
+    const prochazet = profilHero ? await polozkyProchazeni() : [];
     const imageUrl = resolveArticleOgImage(article.ogImage || article.coverImage, params.slug, baseUrl).url;
 
     return (
@@ -130,7 +134,10 @@ export default async function ArticlePage({ params }: PageProps) {
         />
         {profilHero ? (
           <Container size="lg" maw="1200px" w="100%" px={0} pt="md" m="0 auto">
-            <ProfilHero kresba={kresba!} jmeno={article.coverTitulek!} titulek={article.title} />
+            <div style={{ borderRadius: 6, overflow: 'hidden' }}>
+              <ProfilHero kresba={kresba!} jmeno={article.coverTitulek!} titulek={article.title} />
+              <ProfilyProchazet polozky={prochazet} aktivni={params.slug} odkaz="/specialy/profily" />
+            </div>
           </Container>
         ) : null}
         <div data-pagefind-body>

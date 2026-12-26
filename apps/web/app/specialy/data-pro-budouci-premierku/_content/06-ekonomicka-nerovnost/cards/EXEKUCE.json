@@ -5,7 +5,7 @@
   "perUnit": "",
   "label": "Lidí je v exekuci",
   "sublabel": "Lidí je v exekuci, tři čtvrtiny z nich mají exekucí víc",
-  "context": "Počet k 1. říjnu 2026, fyzické osoby s aspoň jednou exekucí. Srážky z platu berou z každé přidané tisícovky čisté mzdy třetinu až dvě třetiny, takže se legální přivýdělek často nevyplatí.",
+  "context": "Počet k 1. říjnu 2026, fyzické osoby s aspoň jednou exekucí. Z přidaných 10 000 korun čisté mzdy zůstane člověku v exekuci asi 6 700 korun, se čtyřmi a víc exekucemi jen 3 300, takže se legální přivýdělek často nevyplatí.",
   "source": "Exekutorská komora ČR, otevřená data (stav k 1. 10. 2026)",
   "accent": "#de1743"
 }

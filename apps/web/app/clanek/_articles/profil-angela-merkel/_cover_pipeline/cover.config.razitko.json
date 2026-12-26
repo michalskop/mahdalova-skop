@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-angela-merkel/images/cover-homepage.jpg",
+      "otisk": "b8ca4b5fa010420a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-angela-merkel/_cover_pipeline/cover.config.cjs": "77ef6de4f3f258fe"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-angela-merkel/images/cover-og.jpg",
+      "otisk": "087dfd08cf74dc2e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-angela-merkel/_cover_pipeline/cover.config.cjs": "77ef6de4f3f258fe"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-angela-merkel/images/cover-square.jpg",
+      "otisk": "f94c5912b0bd405a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-angela-merkel/_cover_pipeline/cover.config.cjs": "77ef6de4f3f258fe"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-angela-merkel/images/cover-instagram.jpg",
+      "otisk": "82b030d1eedb9def",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-angela-merkel/_cover_pipeline/cover.config.cjs": "77ef6de4f3f258fe"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-angela-merkel/images/cover-web.png",
+      "otisk": "8b059b517ea1754b",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-angela-merkel/_cover_pipeline/cover.config.cjs": "77ef6de4f3f258fe"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-angela-merkel/images/cover-story.jpg",
+      "otisk": "7d55949619514a1e",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-angela-merkel/_cover_pipeline/cover.config.cjs": "77ef6de4f3f258fe"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-angela-merkel/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-23T14:19:30.343Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-angela-merkel/index.md",
+  "titulekClanku": "Putin přivedl na schůzku psa, i když věděl, že se jich bojí. Plyn od něj Německo kupovalo dál",
+  "texty": {
+    "stitek": "Profil • Německo",
+    "nadtitulek": "",
+    "titulek": "Angela Merkel",
+    "podtitulek": "Putin přivedl na schůzku psa, i když věděl, že se jich bojí. Plyn od něj Německo kupovalo dál"
+  }
+}

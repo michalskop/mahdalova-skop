@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/profil-milada-horakova/images/cover-homepage.jpg",
+      "otisk": "f9f24bc83ad04050",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-milada-horakova/_cover_pipeline/cover.config.cjs": "2f8ac984a8abc2ae"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/profil-milada-horakova/images/cover-og.jpg",
+      "otisk": "d9b6d780f24029f4",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-milada-horakova/_cover_pipeline/cover.config.cjs": "2f8ac984a8abc2ae"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/profil-milada-horakova/images/cover-square.jpg",
+      "otisk": "d5b7b985cbda1471",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-milada-horakova/_cover_pipeline/cover.config.cjs": "2f8ac984a8abc2ae"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/profil-milada-horakova/images/cover-instagram.jpg",
+      "otisk": "7ebda3211cb18642",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-milada-horakova/_cover_pipeline/cover.config.cjs": "2f8ac984a8abc2ae"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/profil-milada-horakova/images/cover-web.png",
+      "otisk": "6c7f966eeb6d78e8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-milada-horakova/_cover_pipeline/cover.config.cjs": "2f8ac984a8abc2ae"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/profil-milada-horakova/images/cover-story.jpg",
+      "otisk": "9b78c5471ce18a03",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/profil-milada-horakova/_cover_pipeline/cover.config.cjs": "2f8ac984a8abc2ae"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": [],
+        "vyjimka": "Profily F2.2 (Kateřina 13. 12. 2026): sítotisk navrhla Kateřina, logo smí přes okraj teček se světlým podkreslením"
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/profil-milada-horakova/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-23T14:31:13.037Z",
+  "clanek": "apps/web/app/clanek/_articles/profil-milada-horakova/index.md",
+  "titulekClanku": "Do exilu odejít nechtěla. Poslední dopis dceři pak komunisté čtyřicet let zadržovali",
+  "texty": {
+    "stitek": "Profil • Česko",
+    "nadtitulek": "",
+    "titulek": "Milada Horáková",
+    "podtitulek": "Do exilu odejít nechtěla. Poslední dopis dceři pak komunisté čtyřicet let zadržovali"
+  }
+}

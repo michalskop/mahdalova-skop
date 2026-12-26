@@ -1,0 +1,166 @@
+'use client';
+
+import { useState, useEffect } from 'react';
+import { Box, Container, Group, Burger, Drawer, Stack, useMantineColorScheme, useMantineTheme } from '@mantine/core';
+import { useDisclosure } from '@mantine/hooks';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { IconSearch } from '@tabler/icons-react';
+import LogoWithText from '@/components/common/LogoWithText';
+import { SupportMenuButton } from '@/components/common/SupportMenuButton';
+import classes from './HeaderSimple.module.css';
+
+const navLinks = [
+  { link: '/tag/elections', label: 'Elections' },
+  { link: '/about', label: 'About' },
+];
+
+// Link to the Czech edition (separate site, opens in the same tab).
+const CZECH_EDITION = { href: 'https://www.datatimes.cz', label: 'Czech edition' };
+
+export function HeaderSimple() {
+  const [opened, { toggle, close }] = useDisclosure(false);
+  const pathname = usePathname();
+  const [mounted, setMounted] = useState(false);
+  const { colorScheme, toggleColorScheme } = useMantineColorScheme();
+  const theme = useMantineTheme();
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  useEffect(() => {
+    close();
+  }, [pathname, close]);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 0);
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, []);
+
+  const logoColor = scrolled ? theme.colors.brand[6] : theme.colors.background[9];
+  const headerHeight = scrolled ? '60px' : '56px';
+
+  const desktopNavItems = (
+    <>
+      {/* Search icon – first, right after the Support button. */}
+      <Link
+        href="/search"
+        className={`${classes.link} ${pathname === '/search' ? classes.linkActive : ''}`}
+        aria-label="Search"
+        title="Search"
+        style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', padding: '8px' }}
+      >
+        <IconSearch size={18} stroke={1.8} />
+      </Link>
+
+      {navLinks.map(link => (
+        <Link
+          href={link.link}
+          key={link.label}
+          className={`${classes.link} ${pathname === link.link ? classes.linkActive : ''}`}
+          onClick={close}
+        >
+          {link.label}
+        </Link>
+      ))}
+
+      <a href={CZECH_EDITION.href} className={classes.link} lang="cs">
+        {CZECH_EDITION.label}
+      </a>
+    </>
+  );
+
+  const mobileItems = (
+    <>
+      {navLinks.map(link => (
+        <Link
+          href={link.link}
+          key={link.label}
+          className={`${classes.mobileLink} ${pathname === link.link ? classes.mobileLinkActive : ''}`}
+          onClick={close}
+        >
+          {link.label}
+        </Link>
+      ))}
+      <a href={CZECH_EDITION.href} className={classes.mobileLink} lang="cs">
+        {CZECH_EDITION.label}
+      </a>
+      <Link
+        href="/search"
+        className={`${classes.mobileLink} ${pathname === '/search' ? classes.mobileLinkActive : ''}`}
+        onClick={close}
+        style={{ display: 'flex', alignItems: 'center', gap: '8px' }}
+      >
+        <IconSearch size={18} stroke={1.8} />
+        <span>Search</span>
+      </Link>
+    </>
+  );
+
+  if (!mounted) {
+    return (
+      <header className={classes.header} style={{ height: headerHeight }}>
+        <Container size="md" className={classes.inner}>
+          <LogoWithText color={logoColor} size="md" scrolled={scrolled} />
+          <Group gap={5} visibleFrom="md">
+            {desktopNavItems}
+          </Group>
+        </Container>
+      </header>
+    );
+  }
+
+  return (
+    <>
+      <header 
+        className={classes.header}
+        style={{
+          background: theme.colors.brandRoyalBlue[9],
+          paddingBottom: '0',
+          borderBottom: 'none',
+          height: headerHeight 
+        }}
+      >
+        <Container 
+          size="md"
+          className={classes.inner}
+          flex="flex" 
+          style={{ justifyContent: 'space-between', alignItems: 'center', gap: '20px', paddingBottom: '0', borderBottom: 'none' }}
+        >
+          <Box style={{ flexShrink: 0 }}>
+            <LogoWithText color={logoColor} scrolled={scrolled} />
+          </Box>
+          <Group gap={16} wrap="nowrap" style={{ flexShrink: 0 }}>
+            <SupportMenuButton compactOnMobile />
+            <Group gap={10} visibleFrom="md" wrap="nowrap">
+              {desktopNavItems}
+            </Group>
+            <Burger opened={opened} onClick={toggle} hiddenFrom="md" size="sm" color={theme.colors.brand[5]} />
+          </Group>
+        </Container>
+      </header>
+
+      <Drawer
+        opened={opened}
+        onClose={close}
+        size="100%"
+        padding="md"
+        title="Menu"
+        hiddenFrom="md"
+        zIndex={1000}
+      >
+        <Stack>
+          {mobileItems}
+        </Stack>
+      </Drawer>
+    </>
+  );
+}

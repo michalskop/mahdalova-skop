@@ -1,0 +1,19 @@
+/* ScrollRoute – thin ink line drawn by scroll. Colour and width can be set
+   from the consumer via --scroll-route-ink / --scroll-route-width. */
+
+.route {
+  left: 0;
+  overflow: visible;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.line {
+  fill: none;
+  stroke: var(--scroll-route-ink, var(--mantine-color-brandNavy-9));
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--scroll-route-width, 2);
+}

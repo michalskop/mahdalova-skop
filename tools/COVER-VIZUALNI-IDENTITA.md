@@ -313,6 +313,7 @@ Aktuální stav řady a **postup pro každý další portrét**. Sítotisk a por
 - Vždy z původního `<slug>-f5.png`, v jednom kroku, nikdy z dřívějšího výstupu nebo coveru.
 - Podklad, který končí hned pod límcem (Jackson, Zeman), nejde oddálit bez posunutí temene pod jméno → požádat
   Kateřinu o kresbu s rameny a kravatou.
+- **Hlavičky v kroužcích landing page `/specialy/profily`** (Kateřina 22.–23. 12. 2026: „aby u každého byl vidět krk, nos zhruba uprostřed“): výřez z portrétu f5 skriptem `Profily/f22/skripty/hlavy-v3.py` – střed = nos (`hlava_x`, temeno + 385 px), polovina čtverce 470 px, takže je vidět celá hlava i krk. Hlavy otočené do strany (Ada Lovelace, Chanel, Woolf, Franklin, Mečiar…) posunout ručně v `stena-v3/rucne.json`. Kontrola: arch kroužků s křížkem uprostřed, nos musí ležet na křížku. Natěsno oříznuté v1 (polovina 330) uřezávaly temena i brady. Nová várka = CDN `shared/profily/stena-v<N>/hlavy/` pod novou verzí a `HLAVY` v `ProfilyStena.tsx`.
 - Nová kresba od Kateřiny = vyměnit jen portrét, sítotisk nechat; napasovat na polohu hlavy předchozí kresby.
 
 **Strana textu a zrcadlo.**
@@ -363,6 +364,18 @@ schválení WebP na CDN, covery generátorem, nové verze do frontmatteru; (7) b
   Změněný portrét = nová verze složky. Náhled bez nahrání: `NEXT_PUBLIC_PROFILY_STENA_BASE` v `.env.local`.
 - Nová osobnost: řádek v `profily.ts` a `kresby.ts`, článek, dlaždice a hlava, případně poznámka.
 - Jméno delší než 20 znaků (Andrew Mountbatten-Windsor) se v hlavičce článku smí zalomit, jinak se uřízne o okraj.
+- **Kartotéka „Všechny profily“** (Kateřina 25. 12. 2026, `ProfilyProchazet.tsx`): pod úvodem stránky i ve spodní části
+  hlavičky každého profilu. Jen nadpis a linie: žádné počítadlo, karta s portrétem ani filtry podle zemí. Na stránce
+  profilů je linie propojená s obláčkem (najetí na linii přiblíží hlavu ×2,6 se štítkem, najetí na hlavu rozsvítí linii);
+  v článku se jméno ukáže v bublině nad linií. Linie jsou abecedně podle příjmení (panovníci podle jména, `KLIC`
+  v `prochazeni.ts`). Štítek roste z tečky spolu s hlavou a je **vždy pod ní**; hlavy u spodního okraje obláčku se při
+  přiblížení posunou nahoru (`--posun`), štítek se nikdy nepřeklápí nad hlavu. Tempo: přiblížení 0,7 s se zdržením 0,08 s.
+- **Popisek osobnosti** = pole `popisek` v `profily.ts`: národnost + nejvyšší funkce („český premiér“, „britská královna“),
+  u kontroverzních přesně, co je definuje („americký finančník odsouzený za sexuální delikty“, „bývalý britský princ“).
+- **Strana textu na stěně:** když se portrét na stěně dívá od textu, patří slug do `OBRACENE` v `app/specialy/profily/page.tsx`
+  (otáčí jen stěnu, coveru a kresby se nedotýká). Kresby nikdy nezrcadlit.
+- **Prolínání dlaždic na mobilu** jen v horním pásu se sítotiskem, nikdy přes tělo portrétu (vypadalo nepřirozeně).
+- **Rukopisná šipka** musí na každé šířce mířit na hlavy: na úzkém displeji (≤640 px) je obláček pod textem, šipka se stáčí dolů.
 
 ### 10.2b Starší motivy (do 12. 12. 2026, záložní kompozice bez F2.2)
 - Vzor: portrét Stewarta Leeho na titulce thenerve.news, dále risograf (přesazené kruhy) a Lichtensteinův rastr

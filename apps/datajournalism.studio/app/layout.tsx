@@ -3,6 +3,7 @@ import "@mantine/core/styles.css";
 import "./charts.css";
 import "./globals.css";
 import { robotoCondensed, robotoSlab } from "./fonts";
+import FontPreload from '@repo/ui/fonts/FontPreload';
 import { ColorSchemeScript } from '@mantine/core';
 import Layout from '@/components/Layout';
 import { ThemeProvider } from './providers/ThemeProvider';
@@ -66,6 +67,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <FontPreload />
         <link
           rel="alternate"
           type="application/rss+xml"
