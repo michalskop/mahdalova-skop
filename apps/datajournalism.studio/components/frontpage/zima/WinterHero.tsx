@@ -118,7 +118,7 @@ export default function WinterHero() {
     let pos = 0;
     let t = reduce ? 5 : 0.55;
     let els: Record<string, NodeListOf<Element>> = {};
-    let special: [HTMLElement, number, number, number, boolean][] = [];
+    let special: [HTMLElement, number, number, number, boolean, string][] = [];
     let twinkle: Win[] = [];
 
     const paint = () => {
@@ -130,15 +130,17 @@ export default function WinterHero() {
           else (n as HTMLElement).style.opacity = String(op);
         });
       });
-      special.forEach(([el, d, x, r0, bead], i) => {
+      special.forEach(([el, d, x, r0, bead, fill0], i) => {
         const f = clamp((t - 0.3 - d) / 1.7);
         const q = bead && !p ? glow(t, d, i) : 0;
         if (bead) {
-          el.setAttribute('r', String(r0 * (1 + 0.25 * q)));
+          /* bliknutí: žárovička se rozzáří do teplé bílé (brandYellow.0) a trochu zvětší, vepředu i vzadu stejně */
+          el.setAttribute('fill', q > 0.01 ? mix(fill0, '#fffdf0', 0.75 * q) : fill0);
+          el.setAttribute('r', String(r0 * (1 + 0.35 * q)));
           el.setAttribute('stroke-width', String(5 * q));
           el.setAttribute('stroke-opacity', String(0.32 * q));
         }
-        el.style.opacity = String(f * Math.min(1, (Number(el.getAttribute('opacity')) || 1) + q * 0.5));
+        el.style.opacity = String(f * (bead ? Math.min(1, (Number(el.getAttribute('opacity')) || 1) * (1 - q) + q) : Number(el.getAttribute('opacity')) || 1));
         if (x) el.setAttribute('transform', 'translate(' + x * (1 - f) ** 3 + ' ' + -48 * (1 - f) ** 3 + ')');
       });
       if (!p) {
@@ -167,6 +169,7 @@ export default function WinterHero() {
           parseFloat(e.style.getPropertyValue('--x')),
           Number(e.getAttribute('r')) || 0,
           bead,
+          e.getAttribute('fill') || GOLD,
         ];
       });
       /* vybrat asi 5 % oken; rozsvícené zhasne, tmavé se rozsvítí, každé v jiný okamžik, jakmile je motiv celý vidět */
