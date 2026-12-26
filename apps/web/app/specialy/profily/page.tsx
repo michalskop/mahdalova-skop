@@ -21,7 +21,13 @@ export const metadata: Metadata = {
 
 // Na dlaždicích stěny sedí kresba jinak než na coveru: u těchto se strana textu podle coveru dívala od textu
 // (Kateřina 23. 12. 2026). Mění se jen stěna, cover a hlavička článku zůstávají.
-const OBRACENE = new Set(['beyonce', 'princezna-diana', 'angela-merkel', 'petr-fiala', 'bohuslav-sobotka', 'iveta-radicova', 'vladimir-spidla', 'virginia-woolf', 'chloe-zhao', 'michal-kovac', 'stanislav-gross', 'andrej-babis', 'luiz-inacio-lula-da-silva', 'eduard-heger', 'jiri-paroubek']);
+const OBRACENE = new Set(['beyonce', 'princezna-diana', 'angela-merkel', 'petr-fiala', 'bohuslav-sobotka', 'iveta-radicova', 'vladimir-spidla', 'virginia-woolf', 'chloe-zhao', 'michal-kovac', 'stanislav-gross', 'andrej-babis', 'luiz-inacio-lula-da-silva', 'eduard-heger', 'jiri-paroubek', 'robert-fico', 'mirek-topolanek', 'dolly-parton', 'frida-kahlo', 'karel-iii', 'jozef-moravcik', 'barack-obama']);
+
+// Na mobilu portrét bez prolínání, posunutý víc pod text (Kateřina 25. 12. 2026).
+const ZA_TEXT = new Set(['michelle-obama']);
+
+// Hlavy v obláčku, které mají být víc přiblížené (Kateřina 25. 12. 2026); obrázky na CDN se nemění.
+const PRIBLIZENI: Record<string, number> = { 'simon-cowell': 1.22, 'virginia-woolf': 1.22 };
 
 const POLITIKA = /premiér|prezident|kancléř|ministr/;
 const KORUNA = /^král|^princ/;
@@ -52,6 +58,8 @@ export default async function ProfilyPage() {
       portret: k.kresba.replace(/-v\d+$/, ''),
       text: ((t: 'vlevo' | 'vpravo') => (OBRACENE.has(k.kresba.replace(/-v\d+$/, '')) ? (t === 'vlevo' ? 'vpravo' : 'vlevo') : t))(f.zrcadlo ? 'vpravo' : f.text),
       skupina: skupina(p),
+      priblizeni: PRIBLIZENI[k.kresba.replace(/-v\d+$/, '')],
+      zaText: ZA_TEXT.has(k.kresba.replace(/-v\d+$/, '')) || undefined,
     };
     return [{ d, datum: String(a.date) }];
   })
