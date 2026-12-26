@@ -13,7 +13,7 @@ import AboutK from '@/components/frontpage/kleanity/AboutK';
 import QuotesK from '@/components/frontpage/kleanity/QuotesK';
 import { Mast, TopNY, Row4NY, SplitNY } from '@/components/frontpage/newyorker/HomeNY';
 import QuotesNY from '@/components/frontpage/newyorker/QuotesNY';
-import TopVox from '@/components/frontpage/voxpot/TopVox';
+import TopVox, { TOP_CARDS } from '@/components/frontpage/voxpot/TopVox';
 import ListaDne from '@/components/frontpage/ListaDne';
 import SectionVideo from '@/components/video/SectionVideo';
 
@@ -93,8 +93,22 @@ export default async function HomePage() {
     (articles_elections.length === 0 ||
       comparePublishedAt(getPublishedAt(articles[0]), getPublishedAt(articles_elections[0])) > 0);
   const art = (list: typeof articles) => list.map(withReadingTime);
+
+  // Facelift 'datatimes' / 'voxpot': the top block answers "what is new", the sections below
+  // "what interests me". The top block therefore takes the newest articles across all rubrics
+  // (specials and podcasts keep their own strips). While an article is among the TOP_CARDS
+  // picture cards, it is left out of Volby and Kontext; once newer articles push it down to
+  // the Další články headlines, it also appears in its rubric section.
+  const newestOnTop = FACELIFT === 'datatimes' || FACELIFT === 'voxpot';
+  const newest = notSpecial((await getArticles(1000)).filter((a) => !inRubric(a, "podcast")), 16);
+  const onTop = new Set(newestOnTop ? newest.slice(0, TOP_CARDS).map((a) => a.slug) : []);
+  const belowTop = async (filter?: string, tag?: string) =>
+    notSpecial((await getArticles(1000, filter, false, tag)).filter((a) => !onTop.has(a.slug)));
+  const electionsBelow = await belowTop(undefined, "volby");
+  const contextsBelow = await belowTop("kontext");
+
   const electionsArt = (
-    <SectionArt title="Volby" subtitle="Predikce, výsledky a mapy českých i zahraničních voleb" href="/tag/volby" color="brand.6" skipTag="volby" moreLabel="Všechno o volbách" articles={art(articles_elections)} stred={FACELIFT === 'datatimes'} />
+    <SectionArt title="Volby" subtitle="Predikce, výsledky a mapy českých i zahraničních voleb" href="/tag/volby" color="brand.6" skipTag="volby" moreLabel="Všechno o volbách" articles={art(electionsBelow)} stred={FACELIFT === 'datatimes'} />
   );
   const selectionArt = (
     <SectionArt title="Nejnovější" subtitle="Analýzy a vysvětlení postavená na datech" href="/vyber" color="brandRoyalBlue.5" moreLabel="Všechny články" articles={art(articles)} />
@@ -112,7 +126,7 @@ export default async function HomePage() {
     // ve stylu New Yorkeru (nadpis mezi linkami, šipky, tečky, odkaz). Béžové pozadí.
     // Řádek témat = nejčastější hlavní témata článků, které jsou na titulce (Výběr, Volby, Kontext);
     // bez obecných štítků „volby“ a „data“ (kapitoly speciálů by jinak řádek ovládly).
-    const recent = [...articles, ...articles_elections, ...articles_contexts];
+    const recent = [...newest, ...electionsBelow, ...contextsBelow];
     const counts = new Map<string, number>();
     // jen hlavní téma článku (první štítek, ten na kartě) – řádek je pestřejší
     for (const a of recent) { const t = a.tags?.[0]; if (t) counts.set(t, (counts.get(t) ?? 0) + 1); }
@@ -130,7 +144,7 @@ export default async function HomePage() {
       <Container size="lg" bg="background.2" maw="1200px" w="100%" p={0} m="0 auto">
         {dt ? <HeroTitle /> : null}
         {dt ? <ListaDne /> : null}
-        <TopVox articles={withLead(art(articles))} topics={dt ? [] : topics}
+        <TopVox articles={withLead(art(newest))} topics={dt ? [] : topics}
           newsletterUrl={dt ? 'https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088' : undefined} />
         <SpecialsHero sectionLink="/specialy" variant="ny" />
         {dt ? <SectionVideo /> : null}
@@ -138,7 +152,7 @@ export default async function HomePage() {
         {dt ? null : <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/>}
         {electionsArt}
         {/* 'datatimes': všechna záhlaví jako Speciály – nadpis s kostičkou uprostřed linky, bez podnadpisu a bez tlačítka pod blokem */}
-        <SectionArt title="Kontext" subtitle="Vysvětlení a souvislosti k aktuálním událostem" href="/kontext" color="brandOrange.6" moreLabel="Celý Kontext" articles={art(articles_contexts)} stred={dt} />
+        <SectionArt title="Kontext" subtitle="Vysvětlení a souvislosti k aktuálním událostem" href="/kontext" color="brandOrange.6" moreLabel="Celý Kontext" articles={art(contextsBelow)} stred={dt} />
         <SectionArt title="Podcasty" subtitle="Mahdalky a další podcasty" href="/podcasty" color="brandRoyalBlue.9" skipTag="podcast" moreLabel="Všechny díly" articles={art(articles_podcasts)} big={0} small={4} stred={dt} />
         <TestimonialsArt stred={dt} />
       </Container>

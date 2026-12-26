@@ -1,5 +1,5 @@
 // app/clanek/page.tsx
-import { getArticles } from '@/components/common/getArticles';
+import { getArticles, isProfile } from '@/components/common/getArticles';
 import { ArticlesSection } from '@/components/common/ArticlesSection';
 import { Container } from '@mantine/core';
 import SubscribeNewsletter from '@/components/common/SubscribeNewsletter';
@@ -20,7 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default async function ArticlesPage() {
-  const articles = await getArticles(100, "kontext");
+  // Profiles carry `filter: kontext` but belong only to the special /specialy/profily.
+  // Filter first, limit after, so that they do not use up the places of Kontext articles.
+  const articles = (await getArticles(1000, "kontext")).filter((a) => !isProfile(a)).slice(0, 100);
   
   return (
     <Container 
