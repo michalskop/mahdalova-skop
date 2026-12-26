@@ -15,11 +15,21 @@ export const metadata: Metadata = {
   },
 };
 
+/** FeaturedHero shows one lead card and three compact ones. */
+const LATEST_CARDS = 4;
+
 export default async function HomePage() {
   // getArticles sorts newest first (date + hidden `time`); explicit `promoted`
   // would keep the 2024 evergreen pages on top, so it stays off.
-  const articles_elections = await getArticles(8, 'work');
-  const articles_context = await getArticles(8, 'blog');
+  // Same principle as DataTimes.cz: the top band shows the newest articles across
+  // both rubrics ("what is new"); while an article is there, the rubric bands
+  // below leave it out and fill up with older ones.
+  const articles_latest = await getArticles(LATEST_CARDS, ['work', 'blog']);
+  const onTop = new Set(articles_latest.map((a) => a.slug));
+  const belowTop = async (filter: string) =>
+    (await getArticles(1000, filter)).filter((a) => !onTop.has(a.slug)).slice(0, 8);
+  const articles_elections = await belowTop('work');
+  const articles_context = await belowTop('blog');
 
   // The large card on the left gets follow-on text from the article body so
   // the excerpt fills the card height (see FeaturedHero).
@@ -36,6 +46,17 @@ export default async function HomePage() {
       m="0 auto"
     >
       <HeroTitle />
+
+      {articles_latest.length > 0 ? (
+        <FeaturedHero
+          title="Latest"
+          articles={withLead(articles_latest)}
+          articleBasePath="/a"
+          themeColor="brandNavy.7"
+          locale="en-GB"
+          moreLink="/search"
+          moreLabel="More" />
+      ) : null}
 
       {articles_elections.length > 0 ? (
         <FeaturedHero
