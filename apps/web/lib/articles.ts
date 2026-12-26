@@ -58,5 +58,7 @@ export async function getArticleBySlug(directorySlug: string) {
     // kreslená karta řady Profily (ProfilHero): jméno a krátký příběh = texty coveru
     coverTitulek: (data.coverTitulek as string | undefined) || null,
     coverPodtitulek: (data.coverPodtitulek as string | undefined) || null,
+    // volitelná barva odkazů v těle článku (např. zlatá ve vánočním speciálu), barvy z palety
+    linkColor: (data.linkColor as string | undefined) || undefined,
   };
 }

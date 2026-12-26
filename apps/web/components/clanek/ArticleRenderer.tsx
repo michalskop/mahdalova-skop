@@ -38,6 +38,7 @@ import { BrazilRunoffStates, BrazilRunoffTimeline } from '@/components/charts/Br
 import { BrazilGainsChart, BrazilRegionsChart } from '@/components/charts/BrazilProcCharts'; // one-off: Brazílie 2026, proč vyhrál Lula
 import BrazilMunicipalMap from '@/components/charts/BrazilMunicipalMap';
 import { SerbiaNightTimeline, SerbiaVotesChart } from '@/components/charts/SerbiaElectionCharts'; // one-off: Srbsko 2026
+import VanocniOkna from '@/components/clanek/VanocniOkna'; // one-off: Vánoce 2026, adventní okénka dárkonošů
 import ObceKandidatkyMap from '@/components/charts/ObceKandidatkyMap'; // mapa obcí s jedinou kandidátkou (KV 1994–2026)
 import ObceStranyMap from '@/components/charts/ObceStranyMap'; // mapa obcí: zastupitelé SPD, ANO, Motoristů 2022 → 2026
 import ObceVoliciMap from '@/components/charts/ObceVoliciMap'; // mapa obcí: kolik voličů zastupují zastupitelé strany (KV 2026)
@@ -89,6 +90,7 @@ interface ArticleProps {
   htmlContent?: string | null;
   backgroundColor?: string;  // Optional background color
   textColor?: string;       // Optional text color
+  linkColor?: string;       // Optional link colour only (frontmatter linkColor, e.g. gold in the Christmas special)
   withContainer?: boolean;  // Optional flag to control Container wrapper
   withSupportBanner?: boolean; // Full-width donate strip below the article (default true)
   readingMinutes?: number; // NÁHLED facelift: doba čtení v byline
@@ -108,6 +110,7 @@ export function ArticleRenderer({
   htmlContent,
   backgroundColor,
   textColor,
+  linkColor,
   withContainer = true,  // Default to true for backward compatibility
   withSupportBanner = true,
   hideTitle = false,
@@ -265,7 +268,7 @@ export function ArticleRenderer({
       return <KeyNumbers {...props} />;
     },
     Gauge: (props) => <Gauge {...(props as any)} />,
-    PhotoGallery: ({ images, previewCount, grafika }: any) => {
+    PhotoGallery: ({ images, previewCount, grafika, nadpis }: any) => {
       const parsed: GalleryImage[] =
         typeof images === 'string' ? JSON.parse(images) : Array.isArray(images) ? images : [];
       const resolved = parsed.map((img) => ({
@@ -274,7 +277,7 @@ export function ArticleRenderer({
           ? img.src
           : `/clanek/_articles/${slug}/images/${img.src.replace('images/', '')}`,
       }));
-      return <PhotoGallery images={resolved} previewCount={previewCount ? Number(previewCount) : undefined} grafika={grafika === 'true' || grafika === true} />;
+      return <PhotoGallery images={resolved} previewCount={previewCount ? Number(previewCount) : undefined} grafika={grafika === 'true' || grafika === true} nadpis={nadpis} />;
     },
     TestComponent,
     FlourishEmbed,
@@ -342,7 +345,7 @@ export function ArticleRenderer({
         underline='always'
         target="_blank"
         rel="noopener noreferrer"
-        c={textColor || theme.colors.brand[6]}
+        c={textColor || linkColor || theme.colors.brand[6]}
       > 
         {children}
       </Anchor>
@@ -507,6 +510,7 @@ export function ArticleRenderer({
     BrazilRegionsChart,
     BrazilMunicipalMap,
     SerbiaNightTimeline,
+    VanocniOkna,
     SerbiaVotesChart,
     ObceKandidatkyMap,
     ObceStranyMap,
@@ -613,7 +617,7 @@ export function ArticleRenderer({
       className="article-links"
       style={{
         overflow: 'visible',
-        ...(textColor ? ({ '--article-link-color': textColor } as React.CSSProperties) : {}),
+        ...(textColor || linkColor ? ({ '--article-link-color': textColor || linkColor } as React.CSSProperties) : {}),
       }}
     >
       {content}
