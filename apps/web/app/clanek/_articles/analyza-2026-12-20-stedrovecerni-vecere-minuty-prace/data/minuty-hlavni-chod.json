@@ -1,0 +1,132 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "Losos stojí dvakrát víc práce než řízek",
+  "subtitle": "Minuty práce za průměrnou čistou mzdu a cena surovin na večeři pro čtyři, listopad 2026"
+ },
+ "width": "container",
+ "height": {
+  "step": 44
+ },
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "data": {
+  "values": [
+   {
+    "rok": 2026,
+    "vecere": "vepřový řízek",
+    "kc": 172.5,
+    "min": 45.457,
+    "t_kc": "173 Kč",
+    "t_min": "45 minut",
+    "nazev": "vepřový řízek",
+    "popisek": "45 minut, 173 Kč"
+   },
+   {
+    "rok": 2026,
+    "vecere": "kapr",
+    "kc": 263.7,
+    "min": 69.48,
+    "t_kc": "264 Kč",
+    "t_min": "69 minut",
+    "nazev": "kapr",
+    "popisek": "69 minut, 264 Kč"
+   },
+   {
+    "rok": 2026,
+    "vecere": "rybí filé",
+    "kc": 292.2,
+    "min": 76.987,
+    "t_kc": "292 Kč",
+    "t_min": "77 minut",
+    "nazev": "mražené rybí filé",
+    "popisek": "77 minut, 292 Kč"
+   },
+   {
+    "rok": 2026,
+    "vecere": "losos",
+    "kc": 375.2,
+    "min": 98.861,
+    "t_kc": "375 Kč",
+    "t_min": "99 minut",
+    "nazev": "losos",
+    "popisek": "99 minut, 375 Kč"
+   }
+  ]
+ },
+ "encoding": {
+  "y": {
+   "field": "nazev",
+   "type": "nominal",
+   "sort": [
+    "vepřový řízek",
+    "kapr",
+    "mražené rybí filé",
+    "losos"
+   ],
+   "axis": {
+    "title": null,
+    "domain": false,
+    "ticks": false,
+    "labelFontSize": 13,
+    "labelLimit": 160
+   }
+  },
+  "x": {
+   "field": "min",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     0,
+     180
+    ]
+   },
+   "axis": null
+  },
+  "tooltip": [
+   {
+    "field": "nazev",
+    "title": "Hlavní chod"
+   },
+   {
+    "field": "t_min",
+    "title": "Práce"
+   },
+   {
+    "field": "t_kc",
+    "title": "Suroviny"
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 3,
+    "height": {
+     "band": 0.66
+    },
+    "color": "#6267a3"
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 6,
+    "fontWeight": 700,
+    "fontSize": 12,
+    "color": "#101432"
+   },
+   "encoding": {
+    "text": {
+     "field": "popisek"
+    }
+   }
+  }
+ ],
+ "_source": "ČSÚ, průměrné ceny a mzdy; výpočet DataTimes"
+}

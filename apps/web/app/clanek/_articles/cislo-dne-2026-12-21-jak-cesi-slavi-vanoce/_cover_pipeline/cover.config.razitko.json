@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/images/cover-homepage.png",
+      "otisk": "7f7e39027331985a",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/_cover_pipeline/cover.config.cjs": "be9de5aad43f6843",
+        "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/_cover_pipeline/motiv-homepage.svg": "0613894eab4d5c41"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/images/cover-og.jpg",
+      "otisk": "799c99d5f68641b4",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/_cover_pipeline/cover.config.cjs": "be9de5aad43f6843",
+        "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/_cover_pipeline/motiv-og.svg": "85900cffe669dc80"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/images/cover-square.png",
+      "otisk": "677dd7a16e9e6f69",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/_cover_pipeline/cover.config.cjs": "be9de5aad43f6843",
+        "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/_cover_pipeline/motiv-square.svg": "a0a403b0fa120605"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/images/cover-instagram.png",
+      "otisk": "057eabbe0b77c4a1",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/_cover_pipeline/cover.config.cjs": "be9de5aad43f6843",
+        "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/_cover_pipeline/motiv-instagram.svg": "0242b348ec47785e"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/images/cover-web.png",
+      "otisk": "c96d80d1ad50b0ae",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/_cover_pipeline/cover.config.cjs": "be9de5aad43f6843",
+        "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/_cover_pipeline/motiv-web.svg": "3641b6edb720a7a2"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/images/cover-story.png",
+      "otisk": "c654f1668d845b45",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/_cover_pipeline/cover.config.cjs": "be9de5aad43f6843",
+        "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/_cover_pipeline/motiv-story.svg": "c90b40089d7e5d75"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-27T09:54:32.495Z",
+  "clanek": "apps/web/app/clanek/_articles/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce/index.md",
+  "titulekClanku": "Šupinu pod talíř dává víc než polovina domácností",
+  "texty": {
+    "stitek": "Číslo dne • Vánoční zvyky",
+    "nadtitulek": "",
+    "titulek": "Šupinu pod talíř dává víc než polovina domácností",
+    "podtitulek": "Stromeček zdobí 98 %, olovo lije 8 %"
+  }
+}

@@ -335,6 +335,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace</loc>
+    <lastmod>2026-12-20T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/analyza-2026-12-22-bile-vanoce</loc>
+    <lastmod>2026-12-22T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.mahdalova-skop.cz/clanek/analyza-2026-12-27-zeny-ve-vede-granty</loc>
     <lastmod>2026-12-27T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -367,6 +379,12 @@
   <url>
     <loc>https://www.mahdalova-skop.cz/clanek/cislo-dne-2026-03-11-new-york-meni-panorama-a-zdrazuje-luxusni-bydleni</loc>
     <lastmod>2026-03-11T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/cislo-dne-2026-12-21-jak-cesi-slavi-vanoce</loc>
+    <lastmod>2026-12-21T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -667,6 +685,12 @@
   <url>
     <loc>https://www.mahdalova-skop.cz/clanek/kontext-2026-11-10-mlceni-za-kamerou-brand</loc>
     <lastmod>2026-11-10T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mahdalova-skop.cz/clanek/kontext-2026-12-23-co-se-v-cesku-zlepsilo</loc>
+    <lastmod>2026-12-23T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

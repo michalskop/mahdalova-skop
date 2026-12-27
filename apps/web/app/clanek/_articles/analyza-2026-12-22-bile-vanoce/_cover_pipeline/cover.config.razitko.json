@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/images/cover-homepage.png",
+      "otisk": "1bfda8c351b6192f",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "2df04f5a83b79e32",
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/motiv-homepage.svg": "081e5c3f6cac0426"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/images/cover-og.jpg",
+      "otisk": "bf087e4eb58a85ed",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "2df04f5a83b79e32",
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/motiv-og.svg": "919e7c2313c9cbc4"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/images/cover-square.png",
+      "otisk": "c2b91bb8bcc0ccdf",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "2df04f5a83b79e32",
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/motiv-square.svg": "27d57ec0c570c4d0"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/images/cover-instagram.png",
+      "otisk": "7d58f77d90f543cc",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "2df04f5a83b79e32",
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/motiv-instagram.svg": "f286c460444da72a"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/images/cover-web.png",
+      "otisk": "ff70d2c06373b4c0",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "2df04f5a83b79e32",
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/motiv-web.svg": "3ea3f5819136aedd"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/images/cover-story.png",
+      "otisk": "1bb819cd76c308d5",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "2df04f5a83b79e32",
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/motiv-story.svg": "816d8c0ff4af321b"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-27T09:55:42.441Z",
+  "clanek": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/index.md",
+  "titulekClanku": "Bílých Vánoc ubylo, Praha na ně čeká od roku 2010",
+  "texty": {
+    "stitek": "Analýza • Klima",
+    "nadtitulek": "",
+    "titulek": "Bílých Vánoc ubylo, Praha na ně čeká od roku 2010",
+    "podtitulek": "Sníh na Štědrý den na 336 stanicích"
+  }
+}

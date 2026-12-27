@@ -1,0 +1,302 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "Na {infarkt|#de1743} umírá skoro šestkrát méně lidí než v roce 1994",
+  "subtitle": "Zemřelí na akutní infarkt myokardu (diagnózy I21–I22) za rok"
+ },
+ "width": "container",
+ "height": 260,
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "data": {
+  "values": [
+   {
+    "rok": 1994,
+    "v": 14834.0,
+    "t": "14 834"
+   },
+   {
+    "rok": 1995,
+    "v": 13772.0,
+    "t": "13 772"
+   },
+   {
+    "rok": 1996,
+    "v": 12797.0,
+    "t": "12 797"
+   },
+   {
+    "rok": 1997,
+    "v": 10108.0,
+    "t": "10 108"
+   },
+   {
+    "rok": 1998,
+    "v": 11697.0,
+    "t": "11 697"
+   },
+   {
+    "rok": 1999,
+    "v": 11847.0,
+    "t": "11 847"
+   },
+   {
+    "rok": 2000,
+    "v": 11347.0,
+    "t": "11 347"
+   },
+   {
+    "rok": 2001,
+    "v": 10665.0,
+    "t": "10 665"
+   },
+   {
+    "rok": 2002,
+    "v": 9807.0,
+    "t": "9 807"
+   },
+   {
+    "rok": 2003,
+    "v": 9237.0,
+    "t": "9 237"
+   },
+   {
+    "rok": 2004,
+    "v": 8083.0,
+    "t": "8 083"
+   },
+   {
+    "rok": 2005,
+    "v": 7352.0,
+    "t": "7 352"
+   },
+   {
+    "rok": 2006,
+    "v": 6871.0,
+    "t": "6 871"
+   },
+   {
+    "rok": 2007,
+    "v": 6667.0,
+    "t": "6 667"
+   },
+   {
+    "rok": 2008,
+    "v": 6789.0,
+    "t": "6 789"
+   },
+   {
+    "rok": 2009,
+    "v": 6677.0,
+    "t": "6 677"
+   },
+   {
+    "rok": 2010,
+    "v": 6439.0,
+    "t": "6 439"
+   },
+   {
+    "rok": 2011,
+    "v": 6774.0,
+    "t": "6 774"
+   },
+   {
+    "rok": 2012,
+    "v": 6514.0,
+    "t": "6 514"
+   },
+   {
+    "rok": 2013,
+    "v": 6389.0,
+    "t": "6 389"
+   },
+   {
+    "rok": 2014,
+    "v": 5476.0,
+    "t": "5 476"
+   },
+   {
+    "rok": 2015,
+    "v": 4984.0,
+    "t": "4 984"
+   },
+   {
+    "rok": 2016,
+    "v": 4673.0,
+    "t": "4 673"
+   },
+   {
+    "rok": 2017,
+    "v": 4707.0,
+    "t": "4 707"
+   },
+   {
+    "rok": 2018,
+    "v": 3989.0,
+    "t": "3 989"
+   },
+   {
+    "rok": 2019,
+    "v": 3793.0,
+    "t": "3 793"
+   },
+   {
+    "rok": 2020,
+    "v": 3642.0,
+    "t": "3 642"
+   },
+   {
+    "rok": 2021,
+    "v": 3392.0,
+    "t": "3 392"
+   },
+   {
+    "rok": 2022,
+    "v": 2969.0,
+    "t": "2 969"
+   },
+   {
+    "rok": 2023,
+    "v": 2696.0,
+    "t": "2 696"
+   },
+   {
+    "rok": 2024,
+    "v": 2575.0,
+    "t": "2 575"
+   }
+  ]
+ },
+ "encoding": {
+  "x": {
+   "field": "rok",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     1994,
+     2024
+    ]
+   },
+   "axis": {
+    "title": null,
+    "format": "d",
+    "grid": false,
+    "ticks": false,
+    "domain": false,
+    "values": [
+     1994,
+     2000,
+     2010,
+     2024
+    ]
+   }
+  },
+  "y": {
+   "field": "v",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     0,
+     17000
+    ]
+   },
+   "axis": {
+    "title": null,
+    "gridColor": "#e8e3d2",
+    "ticks": false,
+    "domain": false,
+    "values": [
+     0,
+     5000,
+     10000,
+     15000
+    ],
+    "labelExpr": "replace(format(datum.value, ',.0f'), /[,  ]/g, ' ')"
+   }
+  }
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "line",
+    "strokeWidth": 3,
+    "color": "#de1743"
+   }
+  },
+  {
+   "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 40,
+    "opacity": 1,
+    "color": "#de1743"
+   },
+   "encoding": {
+    "tooltip": [
+     {
+      "field": "rok",
+      "title": "Rok"
+     },
+     {
+      "field": "t",
+      "title": "Zemřelí"
+     }
+    ]
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "rok": 1994,
+      "v": 14834.0,
+      "t": "14 834"
+     }
+    ]
+   },
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 0,
+    "dy": -14,
+    "fontWeight": 700,
+    "fontSize": 13,
+    "color": "#101432"
+   },
+   "encoding": {
+    "text": {
+     "field": "t"
+    }
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "rok": 2024,
+      "v": 2575.0,
+      "t": "2 575"
+     }
+    ]
+   },
+   "mark": {
+    "type": "text",
+    "align": "right",
+    "dx": 0,
+    "dy": 17,
+    "fontWeight": 700,
+    "fontSize": 13,
+    "color": "#101432"
+   },
+   "encoding": {
+    "text": {
+     "field": "t"
+    }
+   }
+  }
+ ],
+ "_source": "[ČSÚ, Česko od roku 1989 v číslech](https://csu.gov.cz/produkty/cesko-od-roku-1989-v-cislech-aktualizace-27-8-2026)"
+}

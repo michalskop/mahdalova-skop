@@ -1,0 +1,532 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "Na večeři {s kaprem|#06677d} pracujeme 69 minut, {s řízkem|#f76800} 45",
+  "subtitle": "Kolik minut práce za průměrnou čistou mzdu stojí suroviny na večeři s bramborovým salátem pro čtyři, listopadové ceny"
+ },
+ "width": "container",
+ "height": 300,
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "data": {
+  "values": [
+   {
+    "rok": 2009,
+    "vecere": "kapr",
+    "kc": 169.4,
+    "min": 97.349,
+    "t_kc": "169 Kč",
+    "t_min": "97 minut"
+   },
+   {
+    "rok": 2009,
+    "vecere": "vepřový řízek",
+    "kc": 140.9,
+    "min": 80.997,
+    "t_kc": "141 Kč",
+    "t_min": "81 minut"
+   },
+   {
+    "rok": 2010,
+    "vecere": "kapr",
+    "kc": 179.2,
+    "min": 101.032,
+    "t_kc": "179 Kč",
+    "t_min": "101 minut"
+   },
+   {
+    "rok": 2010,
+    "vecere": "vepřový řízek",
+    "kc": 144.3,
+    "min": 81.357,
+    "t_kc": "144 Kč",
+    "t_min": "81 minut"
+   },
+   {
+    "rok": 2011,
+    "vecere": "kapr",
+    "kc": 182.2,
+    "min": 101.043,
+    "t_kc": "182 Kč",
+    "t_min": "101 minut"
+   },
+   {
+    "rok": 2011,
+    "vecere": "vepřový řízek",
+    "kc": 139.1,
+    "min": 77.151,
+    "t_kc": "139 Kč",
+    "t_min": "77 minut"
+   },
+   {
+    "rok": 2012,
+    "vecere": "kapr",
+    "kc": 196.8,
+    "min": 106.177,
+    "t_kc": "197 Kč",
+    "t_min": "106 minut"
+   },
+   {
+    "rok": 2012,
+    "vecere": "vepřový řízek",
+    "kc": 164.0,
+    "min": 88.472,
+    "t_kc": "164 Kč",
+    "t_min": "88 minut"
+   },
+   {
+    "rok": 2013,
+    "vecere": "kapr",
+    "kc": 202.4,
+    "min": 109.31,
+    "t_kc": "202 Kč",
+    "t_min": "109 minut"
+   },
+   {
+    "rok": 2013,
+    "vecere": "vepřový řízek",
+    "kc": 171.0,
+    "min": 92.358,
+    "t_kc": "171 Kč",
+    "t_min": "92 minut"
+   },
+   {
+    "rok": 2014,
+    "vecere": "kapr",
+    "kc": 198.8,
+    "min": 104.658,
+    "t_kc": "199 Kč",
+    "t_min": "105 minut"
+   },
+   {
+    "rok": 2014,
+    "vecere": "vepřový řízek",
+    "kc": 162.0,
+    "min": 85.249,
+    "t_kc": "162 Kč",
+    "t_min": "85 minut"
+   },
+   {
+    "rok": 2015,
+    "vecere": "kapr",
+    "kc": 207.1,
+    "min": 106.001,
+    "t_kc": "207 Kč",
+    "t_min": "106 minut"
+   },
+   {
+    "rok": 2015,
+    "vecere": "vepřový řízek",
+    "kc": 164.3,
+    "min": 84.057,
+    "t_kc": "164 Kč",
+    "t_min": "84 minut"
+   },
+   {
+    "rok": 2016,
+    "vecere": "kapr",
+    "kc": 206.3,
+    "min": 101.561,
+    "t_kc": "206 Kč",
+    "t_min": "102 minut"
+   },
+   {
+    "rok": 2016,
+    "vecere": "vepřový řízek",
+    "kc": 165.0,
+    "min": 81.241,
+    "t_kc": "165 Kč",
+    "t_min": "81 minut"
+   },
+   {
+    "rok": 2017,
+    "vecere": "kapr",
+    "kc": 229.9,
+    "min": 106.673,
+    "t_kc": "230 Kč",
+    "t_min": "107 minut"
+   },
+   {
+    "rok": 2017,
+    "vecere": "vepřový řízek",
+    "kc": 184.5,
+    "min": 85.583,
+    "t_kc": "184 Kč",
+    "t_min": "86 minut"
+   },
+   {
+    "rok": 2018,
+    "vecere": "kapr",
+    "kc": 224.8,
+    "min": 97.116,
+    "t_kc": "225 Kč",
+    "t_min": "97 minut"
+   },
+   {
+    "rok": 2018,
+    "vecere": "vepřový řízek",
+    "kc": 177.3,
+    "min": 76.613,
+    "t_kc": "177 Kč",
+    "t_min": "77 minut"
+   },
+   {
+    "rok": 2019,
+    "vecere": "kapr",
+    "kc": 235.2,
+    "min": 94.75,
+    "t_kc": "235 Kč",
+    "t_min": "95 minut"
+   },
+   {
+    "rok": 2019,
+    "vecere": "vepřový řízek",
+    "kc": 188.7,
+    "min": 75.995,
+    "t_kc": "189 Kč",
+    "t_min": "76 minut"
+   },
+   {
+    "rok": 2020,
+    "vecere": "kapr",
+    "kc": 223.0,
+    "min": 86.214,
+    "t_kc": "223 Kč",
+    "t_min": "86 minut"
+   },
+   {
+    "rok": 2020,
+    "vecere": "vepřový řízek",
+    "kc": 169.6,
+    "min": 65.577,
+    "t_kc": "170 Kč",
+    "t_min": "66 minut"
+   },
+   {
+    "rok": 2021,
+    "vecere": "kapr",
+    "kc": 213.4,
+    "min": 72.681,
+    "t_kc": "213 Kč",
+    "t_min": "73 minut"
+   },
+   {
+    "rok": 2021,
+    "vecere": "vepřový řízek",
+    "kc": 167.3,
+    "min": 56.97,
+    "t_kc": "167 Kč",
+    "t_min": "57 minut"
+   },
+   {
+    "rok": 2022,
+    "vecere": "kapr",
+    "kc": 274.4,
+    "min": 89.193,
+    "t_kc": "274 Kč",
+    "t_min": "89 minut"
+   },
+   {
+    "rok": 2022,
+    "vecere": "vepřový řízek",
+    "kc": 203.2,
+    "min": 66.045,
+    "t_kc": "203 Kč",
+    "t_min": "66 minut"
+   },
+   {
+    "rok": 2023,
+    "vecere": "kapr",
+    "kc": 277.6,
+    "min": 84.549,
+    "t_kc": "278 Kč",
+    "t_min": "85 minut"
+   },
+   {
+    "rok": 2023,
+    "vecere": "vepřový řízek",
+    "kc": 199.5,
+    "min": 60.744,
+    "t_kc": "199 Kč",
+    "t_min": "61 minut"
+   },
+   {
+    "rok": 2024,
+    "vecere": "kapr",
+    "kc": 257.6,
+    "min": 74.537,
+    "t_kc": "258 Kč",
+    "t_min": "75 minut"
+   },
+   {
+    "rok": 2024,
+    "vecere": "vepřový řízek",
+    "kc": 195.5,
+    "min": 56.569,
+    "t_kc": "195 Kč",
+    "t_min": "57 minut"
+   },
+   {
+    "rok": 2025,
+    "vecere": "kapr",
+    "kc": 252.4,
+    "min": 68.79,
+    "t_kc": "252 Kč",
+    "t_min": "69 minut"
+   },
+   {
+    "rok": 2025,
+    "vecere": "vepřový řízek",
+    "kc": 195.8,
+    "min": 53.37,
+    "t_kc": "196 Kč",
+    "t_min": "53 minut"
+   },
+   {
+    "rok": 2026,
+    "vecere": "kapr",
+    "kc": 263.7,
+    "min": 69.48,
+    "t_kc": "264 Kč",
+    "t_min": "69 minut",
+    "nazev": "kapr",
+    "popisek": "69 minut, 264 Kč"
+   },
+   {
+    "rok": 2026,
+    "vecere": "vepřový řízek",
+    "kc": 172.5,
+    "min": 45.457,
+    "t_kc": "173 Kč",
+    "t_min": "45 minut",
+    "nazev": "vepřový řízek",
+    "popisek": "45 minut, 173 Kč"
+   }
+  ]
+ },
+ "encoding": {
+  "x": {
+   "field": "rok",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     2009,
+     2026
+    ]
+   },
+   "axis": {
+    "title": null,
+    "format": "d",
+    "grid": false,
+    "values": [
+     2009,
+     2013,
+     2017,
+     2021,
+     2026
+    ],
+    "ticks": false,
+    "domain": false
+   }
+  },
+  "y": {
+   "field": "min",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     0,
+     120
+    ]
+   },
+   "axis": {
+    "title": null,
+    "gridColor": "#e8e3d2",
+    "domain": false,
+    "ticks": false,
+    "values": [
+     0,
+     30,
+     60,
+     90,
+     120
+    ],
+    "labelExpr": "datum.value + ' min'"
+   }
+  },
+  "color": {
+   "field": "vecere",
+   "type": "nominal",
+   "legend": null,
+   "scale": {
+    "domain": [
+     "kapr",
+     "vepřový řízek"
+    ],
+    "range": [
+     "#06677d",
+     "#f76800"
+    ]
+   }
+  }
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "line",
+    "strokeWidth": 3
+   }
+  },
+  {
+   "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 45,
+    "opacity": 1
+   },
+   "encoding": {
+    "tooltip": [
+     {
+      "field": "vecere",
+      "title": "Večeře"
+     },
+     {
+      "field": "rok",
+      "title": "Listopad"
+     },
+     {
+      "field": "t_min",
+      "title": "Práce"
+     },
+     {
+      "field": "t_kc",
+      "title": "Suroviny"
+     }
+    ]
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "rok": 2009,
+      "vecere": "kapr",
+      "kc": 169.4,
+      "min": 97.349,
+      "t_kc": "169 Kč",
+      "t_min": "97 minut"
+     }
+    ]
+   },
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 0,
+    "dy": -14,
+    "fontWeight": 700,
+    "fontSize": 13
+   },
+   "encoding": {
+    "text": {
+     "field": "min",
+     "type": "quantitative",
+     "format": ".0f"
+    }
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "rok": 2009,
+      "vecere": "vepřový řízek",
+      "kc": 140.9,
+      "min": 80.997,
+      "t_kc": "141 Kč",
+      "t_min": "81 minut"
+     }
+    ]
+   },
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 5,
+    "dy": 17,
+    "fontWeight": 700,
+    "fontSize": 13
+   },
+   "encoding": {
+    "text": {
+     "field": "min",
+     "type": "quantitative",
+     "format": ".0f"
+    }
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "rok": 2026,
+      "vecere": "kapr",
+      "kc": 263.7,
+      "min": 69.48,
+      "t_kc": "264 Kč",
+      "t_min": "69 minut",
+      "nazev": "kapr",
+      "popisek": "69 minut, 264 Kč"
+     }
+    ]
+   },
+   "mark": {
+    "type": "text",
+    "align": "right",
+    "dx": 0,
+    "dy": -14,
+    "fontWeight": 700,
+    "fontSize": 13
+   },
+   "encoding": {
+    "text": {
+     "field": "min",
+     "type": "quantitative",
+     "format": ".0f"
+    }
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "rok": 2026,
+      "vecere": "vepřový řízek",
+      "kc": 172.5,
+      "min": 45.457,
+      "t_kc": "173 Kč",
+      "t_min": "45 minut",
+      "nazev": "vepřový řízek",
+      "popisek": "45 minut, 173 Kč"
+     }
+    ]
+   },
+   "mark": {
+    "type": "text",
+    "align": "right",
+    "dx": 0,
+    "dy": 17,
+    "fontWeight": 700,
+    "fontSize": 13
+   },
+   "encoding": {
+    "text": {
+     "field": "min",
+     "type": "quantitative",
+     "format": ".0f"
+    }
+   }
+  }
+ ],
+ "_source": "[ČSÚ, průměrné ceny](https://data.csu.gov.cz/opendata/sady/CEN0101N/distribuce/csv) a [mzdy](https://csu.gov.cz/produkty/cesko-od-roku-1989-v-cislech-aktualizace-27-8-2026); výpočet DataTimes"
+}

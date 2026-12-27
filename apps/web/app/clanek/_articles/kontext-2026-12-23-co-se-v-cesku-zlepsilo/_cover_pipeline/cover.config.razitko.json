@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/images/cover-homepage.png",
+      "otisk": "bba7a55024051b40",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "81f0f6177d01b850",
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/motiv-homepage.svg": "a154ccf65f51ea07"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/images/cover-og.jpg",
+      "otisk": "3375890069385ec9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "81f0f6177d01b850",
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/motiv-og.svg": "4eb9227a1d71e1b4"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/images/cover-square.png",
+      "otisk": "2e4ab34f0f596c74",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "81f0f6177d01b850",
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/motiv-square.svg": "37d59c96a183ae36"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/images/cover-instagram.png",
+      "otisk": "14189ca1fd64e46c",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "81f0f6177d01b850",
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/motiv-instagram.svg": "9c741dabbed7a653"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/images/cover-web.png",
+      "otisk": "b45b8ef1905151e8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "81f0f6177d01b850",
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/motiv-web.svg": "d3ae967ce247ec52"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/images/cover-story.png",
+      "otisk": "9da406515fd66fc9",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "81f0f6177d01b850",
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/motiv-story.svg": "aeae4412ef8e1115"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-27T09:56:11.930Z",
+  "clanek": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/index.md",
+  "titulekClanku": "Na infarkt umírá v Česku skoro šestkrát méně lidí než v roce 1994",
+  "texty": {
+    "stitek": "Kontext • Dobré zprávy",
+    "nadtitulek": "",
+    "titulek": "Na infarkt umírá skoro šestkrát méně lidí",
+    "podtitulek": "Co se v Česku od 90. let zlepšilo, i když to tak nevypadá"
+  }
+}

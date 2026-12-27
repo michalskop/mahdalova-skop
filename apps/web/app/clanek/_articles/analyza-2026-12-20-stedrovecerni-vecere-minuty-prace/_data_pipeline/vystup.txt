@@ -1,0 +1,79 @@
+kontrola čisté mzdy 2025: vzorec 38 294 ČSÚ 38 288
+čistá mzda 3. čtvrtletí 2026 39 610 Kč, za hodinu 227,7 ; 3. čtvrtletí 2025 37 579 za hodinu 216,1
+2009 {'kapr': ('169\xa0Kč', '97\xa0minut'), 'vepřový řízek': ('141\xa0Kč', '81\xa0minut'), 'rybí filé': ('159\xa0Kč', '91\xa0minut')}
+2010 {'kapr': ('179\xa0Kč', '101\xa0minut'), 'vepřový řízek': ('144\xa0Kč', '81\xa0minut'), 'rybí filé': ('170\xa0Kč', '96\xa0minut')}
+2011 {'kapr': ('182\xa0Kč', '101\xa0minut'), 'vepřový řízek': ('139\xa0Kč', '77\xa0minut'), 'rybí filé': ('177\xa0Kč', '98\xa0minut'), 'losos': ('347\xa0Kč', '192\xa0minut')}
+2012 {'kapr': ('197\xa0Kč', '106\xa0minut'), 'vepřový řízek': ('164\xa0Kč', '88\xa0minut'), 'rybí filé': ('196\xa0Kč', '106\xa0minut'), 'losos': ('345\xa0Kč', '186\xa0minut')}
+2013 {'kapr': ('202\xa0Kč', '109\xa0minut'), 'vepřový řízek': ('171\xa0Kč', '92\xa0minut'), 'rybí filé': ('207\xa0Kč', '112\xa0minut'), 'losos': ('393\xa0Kč', '213\xa0minut')}
+2014 {'kapr': ('199\xa0Kč', '105\xa0minut'), 'vepřový řízek': ('162\xa0Kč', '85\xa0minut'), 'rybí filé': ('200\xa0Kč', '105\xa0minut'), 'losos': ('402\xa0Kč', '211\xa0minut')}
+2015 {'kapr': ('207\xa0Kč', '106\xa0minut'), 'vepřový řízek': ('164\xa0Kč', '84\xa0minut'), 'rybí filé': ('226\xa0Kč', '116\xa0minut'), 'losos': ('408\xa0Kč', '209\xa0minut')}
+2016 {'kapr': ('206\xa0Kč', '102\xa0minut'), 'vepřový řízek': ('165\xa0Kč', '81\xa0minut'), 'rybí filé': ('228\xa0Kč', '112\xa0minut'), 'losos': ('443\xa0Kč', '218\xa0minut')}
+2017 {'kapr': ('230\xa0Kč', '107\xa0minut'), 'vepřový řízek': ('184\xa0Kč', '86\xa0minut'), 'rybí filé': ('246\xa0Kč', '114\xa0minut'), 'losos': ('477\xa0Kč', '222\xa0minut')}
+2018 {'kapr': ('225\xa0Kč', '97\xa0minut'), 'vepřový řízek': ('177\xa0Kč', '77\xa0minut'), 'rybí filé': ('240\xa0Kč', '103\xa0minut'), 'losos': ('436\xa0Kč', '188\xa0minut')}
+2019 {'kapr': ('235\xa0Kč', '95\xa0minut'), 'vepřový řízek': ('189\xa0Kč', '76\xa0minut'), 'rybí filé': ('265\xa0Kč', '107\xa0minut'), 'losos': ('439\xa0Kč', '177\xa0minut')}
+2020 {'kapr': ('223\xa0Kč', '86\xa0minut'), 'vepřový řízek': ('170\xa0Kč', '66\xa0minut'), 'rybí filé': ('248\xa0Kč', '96\xa0minut'), 'losos': ('422\xa0Kč', '163\xa0minut')}
+2021 {'kapr': ('213\xa0Kč', '73\xa0minut'), 'vepřový řízek': ('167\xa0Kč', '57\xa0minut'), 'rybí filé': ('243\xa0Kč', '83\xa0minut'), 'losos': ('356\xa0Kč', '121\xa0minut')}
+2022 {'kapr': ('274\xa0Kč', '89\xa0minut'), 'vepřový řízek': ('203\xa0Kč', '66\xa0minut'), 'rybí filé': ('300\xa0Kč', '97\xa0minut'), 'losos': ('410\xa0Kč', '133\xa0minut')}
+2023 {'kapr': ('278\xa0Kč', '85\xa0minut'), 'vepřový řízek': ('199\xa0Kč', '61\xa0minut'), 'rybí filé': ('279\xa0Kč', '85\xa0minut'), 'losos': ('399\xa0Kč', '122\xa0minut')}
+2024 {'kapr': ('258\xa0Kč', '75\xa0minut'), 'vepřový řízek': ('195\xa0Kč', '57\xa0minut'), 'rybí filé': ('264\xa0Kč', '76\xa0minut'), 'losos': ('462\xa0Kč', '134\xa0minut')}
+2025 {'kapr': ('252\xa0Kč', '69\xa0minut'), 'vepřový řízek': ('196\xa0Kč', '53\xa0minut'), 'rybí filé': ('283\xa0Kč', '77\xa0minut'), 'losos': ('412\xa0Kč', '112\xa0minut')}
+2026 {'kapr': ('264\xa0Kč', '69\xa0minut'), 'vepřový řízek': ('173\xa0Kč', '45\xa0minut'), 'rybí filé': ('292\xa0Kč', '77\xa0minut'), 'losos': ('375\xa0Kč', '99\xa0minut')}
+srovnatelně mzda 3. čtvrtletí: kapr 11/2025 252 Kč 70,1 min → 11/2026 263.7 Kč 69,5 min; na osobu 66
+srovnatelně mzda 3. čtvrtletí: vepřový řízek 11/2025 196 Kč 54,4 min → 11/2026 172.5 Kč 45,5 min; na osobu 43
+srovnatelně mzda 3. čtvrtletí: rybí filé 11/2025 283 Kč 78,6 min → 11/2026 292.2 Kč 77,0 min; na osobu 73
+srovnatelně mzda 3. čtvrtletí: losos 11/2025 412 Kč 114,4 min → 11/2026 375.2 Kč 98,9 min; na osobu 94
+příloha 11/2025 92,8 11/2026 94,1
+cena Konzumní brambory [1 kg] 13.1 → 19.85 51,5 %
+cena Vejce slepičí čerstvá [10 ks] 55.12 → 42.92 -22,1 %
+cena Mrkev [1 kg] 18.94 → 23.26 22,8 %
+cena Cibule suchá [1 kg] 17.86 → 21.64 21,2 %
+cena Olej rostlinný [1 l] 42.47 → 41.09 -3,2 %
+cena Pšeničná mouka hladká [1 kg] 13.68 → 13.09 -4,3 %
+cena Mléko polotučné pasterované [1 l] 25.27 → 22.0 -12,9 %
+cena Kapr chlazený [1 kg] 199.43 → 212.02 6,3 %
+cena Vepřová kýta bez kosti [1 kg] 128.71 → 98.04 -23,8 %
+cena Filé mražené [1 kg] 237.64 → 247.64 4,2 %
+cena Losos filet [1 kg] 399.04 → 351.42 -11,9 %
+min. mzda Tab. 13.11 (poslední řádky) [('2024 leden', 18900, 112.5, None, None, None, None, None, None, None, None), ('2025 leden', 20800, 124.4, None, None, None, None, None, None, None, None), ('2026 leden', 22400, 134.4, None, None, None, None, None, None, None, None), (None, None, None, None, None, None, None, None, None, None, None), (None, None, None, None, None, None, None, None, None, None, None), (None, None, None, None, None, None, None, None, None, None, None)]
+minimální mzda 2009 čistá 7 120 za hodinu 40,9 kapr 248 minut
+minimální mzda 2009 čistá 7 120 za hodinu 40,9 vepřový řízek 207 minut
+minimální mzda 2026 čistá 19 012 za hodinu 109,3 kapr 145 minut
+minimální mzda 2026 čistá 19 012 za hodinu 109,3 vepřový řízek 95 minut
+od 1989 1989 45 Kčs 187 minut filé/kg 25 čistá mzda 2504
+od 1989 1990 61 Kčs 247 minut filé/kg 30.77 čistá mzda 2586
+od 1989 1991 120 Kčs 423 minut filé/kg 89.2 čistá mzda 2952
+od 1989 1992 113 Kčs 331 minut filé/kg 80.48 čistá mzda 3563
+od 1989 1993 118 Kč 269 minut filé/kg 83.66 čistá mzda 4551
+od 1989 1994 127 Kč 248 minut filé/kg 82.17 čistá mzda 5351
+od 1989 1995 129 Kč 214 minut filé/kg 85.55 čistá mzda 6318
+od 1989 1996 134 Kč 186 minut filé/kg 88.84 čistá mzda 7520
+od 1989 1997 151 Kč 190 minut filé/kg 106.14 čistá mzda 8308
+od 1989 1998 163 Kč 187 minut filé/kg 124.35 čistá mzda 9090
+od 1989 1999 156 Kč 166 minut filé/kg 118.23 čistá mzda 9842
+od 1989 2000 159 Kč 162 minut filé/kg 118.99 čistá mzda 10260
+od 1989 2001 178 Kč 166 minut filé/kg 138.06 čistá mzda 11154
+od 1989 2002 164 Kč 143 minut filé/kg 126.85 čistá mzda 11956
+od 1989 2003 173 Kč 143 minut filé/kg 114.16 čistá mzda 12590
+od 1989 2004 157 Kč 123 minut filé/kg 111.75 čistá mzda 13315
+od 1989 2005 150 Kč 113 minut filé/kg 108.53 čistá mzda 13930
+od 1989 2006 159 Kč 110 minut filé/kg 103.62 čistá mzda 15161
+od 1989 2007 174 Kč 113 minut filé/kg 111.72 čistá mzda 16153
+od 1989 2008 164 Kč 99 minut filé/kg 118.75 čistá mzda 17264
+od 1989 2009 177 Kč 102 minut filé/kg 132.79 čistá mzda 18155
+od 1989 2010 190 Kč 107 minut filé/kg 135.81 čistá mzda 18513
+od 1989 2011 198 Kč 110 minut filé/kg 147.74 čistá mzda 18820
+od 1989 2012 216 Kč 117 minut filé/kg 160.39 čistá mzda 19342
+od 1989 2013 235 Kč 127 minut filé/kg 167.75 čistá mzda 19320
+od 1989 2014 229 Kč 121 minut filé/kg 174.17 čistá mzda 19825
+od 1989 2015 236 Kč 121 minut filé/kg 183.06 čistá mzda 20392
+od 1989 2016 252 Kč 124 minut filé/kg 193.78 čistá mzda 21200
+od 1989 2017 280 Kč 130 minut filé/kg 193.93 čistá mzda 22492
+od 1989 2018 273 Kč 118 minut filé/kg 194.56 čistá mzda 24154
+od 1989 2019 275 Kč 111 minut filé/kg 210.95 čistá mzda 25906
+od 1989 2020 263 Kč 102 minut filé/kg 221.48 čistá mzda 26991
+od 1989 2021 271 Kč 92 minut filé/kg 225.87 čistá mzda 30640
+od 1989 2022 324 Kč 105 minut filé/kg 241.58 čistá mzda 32109
+od 1989 2023 285 Kč 87 minut filé/kg 213.25 čistá mzda 34266
+od 1989 2024 289 Kč 84 minut filé/kg 189.55 čistá mzda 36063
+od 1989 2025 283 Kč 77 minut filé/kg 205.74 čistá mzda 38288
+1989 při 43 h týdně 201 minut

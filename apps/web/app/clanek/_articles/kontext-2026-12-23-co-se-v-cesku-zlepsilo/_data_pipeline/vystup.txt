@@ -1,0 +1,14 @@
+infarkt 1994 14 834 → 2024 2 575 změna -82,6 % podíl 5,76 minimum 2024 2 575
+doprava 1994 1 827 → 2024 526 změna -71,2 % podíl 3,47 minimum 2024 526
+kojenecká úmrtnost 1989 9,97 → 2025 2,51 změna -74,8 % podíl 3,97 minimum 2023 2,19
+potraty 1989 126 507 → 2023 24 940 změna -80,3 % podíl 5,07 minimum 2023 24 940
+úhrnná potratovost 1989 1,777 → 2023 0,393 změna -77,9 % podíl 4,52 minimum 2023 0,393
+živě narození 1989 128 356 → 2025 77 636 změna -39,5 % podíl 1,65 minimum 2025 77 636
+čištěné odpadní vody 1989 71,5 → 2023 97,7 změna 36,6 % podíl 0,73 minimum 1991 69,6
+nový zdroj 2024 97,7 → 2025 97,6 změna -0,1 % podíl 1,00 minimum 2025 97,6
+CHKO tis. ha 1990 1 034 → 2025 1 151 změna 11,3 % podíl 0,90 minimum 1995 1 027
+NP tis. ha 1989 39 → 2025 119 změna 205,2 % podíl 0,33 minimum 1990 38
+voda domácnosti mil. m3 1989 533 → 2023 325 změna -39,0 % podíl 1,64 minimum 2013 314
+sebevraždy 1994 1 872 → 2024 1 561 změna -16,6 % podíl 1,20 minimum 2019 1 191
+děti zemřelé do roku: 1989 1 280 2025 195 při úmrtnosti 1989 by v 2025 bylo 774
+potraty na 100 živě narozených 1989 99 2023 27

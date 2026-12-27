@@ -1,0 +1,454 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "V roce 1991 stál stejný nákup {423 minut práce|#de1743}, loni 77",
+  "subtitle": "Minuty práce za průměrnou čistou mzdu na nákup potravin, které ČSÚ sleduje od roku 1989: brambory, vejce, mražené filé, mléko, máslo a cukr; prosincové ceny"
+ },
+ "width": "container",
+ "height": 300,
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "data": {
+  "values": [
+   {
+    "rok": 1989,
+    "min": 186.539,
+    "t_min": "187 minut",
+    "t_kc": "45 Kčs",
+    "filé": 25
+   },
+   {
+    "rok": 1990,
+    "min": 246.909,
+    "t_min": "247 minut",
+    "t_kc": "61 Kčs",
+    "filé": 30.77
+   },
+   {
+    "rok": 1991,
+    "min": 423.315,
+    "t_min": "423 minut",
+    "t_kc": "120 Kčs",
+    "filé": 89.2
+   },
+   {
+    "rok": 1992,
+    "min": 330.752,
+    "t_min": "331 minut",
+    "t_kc": "113 Kčs",
+    "filé": 80.48
+   },
+   {
+    "rok": 1993,
+    "min": 269.487,
+    "t_min": "269 minut",
+    "t_kc": "118 Kč",
+    "filé": 83.66
+   },
+   {
+    "rok": 1994,
+    "min": 248.093,
+    "t_min": "248 minut",
+    "t_kc": "127 Kč",
+    "filé": 82.17
+   },
+   {
+    "rok": 1995,
+    "min": 213.605,
+    "t_min": "214 minut",
+    "t_kc": "129 Kč",
+    "filé": 85.55
+   },
+   {
+    "rok": 1996,
+    "min": 185.543,
+    "t_min": "186 minut",
+    "t_kc": "134 Kč",
+    "filé": 88.84
+   },
+   {
+    "rok": 1997,
+    "min": 190.152,
+    "t_min": "190 minut",
+    "t_kc": "151 Kč",
+    "filé": 106.14
+   },
+   {
+    "rok": 1998,
+    "min": 187.322,
+    "t_min": "187 minut",
+    "t_kc": "163 Kč",
+    "filé": 124.35
+   },
+   {
+    "rok": 1999,
+    "min": 165.882,
+    "t_min": "166 minut",
+    "t_kc": "156 Kč",
+    "filé": 118.23
+   },
+   {
+    "rok": 2000,
+    "min": 161.892,
+    "t_min": "162 minut",
+    "t_kc": "159 Kč",
+    "filé": 118.99
+   },
+   {
+    "rok": 2001,
+    "min": 166.384,
+    "t_min": "166 minut",
+    "t_kc": "178 Kč",
+    "filé": 138.06
+   },
+   {
+    "rok": 2002,
+    "min": 143.115,
+    "t_min": "143 minut",
+    "t_kc": "164 Kč",
+    "filé": 126.85
+   },
+   {
+    "rok": 2003,
+    "min": 143.052,
+    "t_min": "143 minut",
+    "t_kc": "173 Kč",
+    "filé": 114.16
+   },
+   {
+    "rok": 2004,
+    "min": 122.744,
+    "t_min": "123 minut",
+    "t_kc": "157 Kč",
+    "filé": 111.75
+   },
+   {
+    "rok": 2005,
+    "min": 112.737,
+    "t_min": "113 minut",
+    "t_kc": "150 Kč",
+    "filé": 108.53
+   },
+   {
+    "rok": 2006,
+    "min": 109.553,
+    "t_min": "110 minut",
+    "t_kc": "159 Kč",
+    "filé": 103.62
+   },
+   {
+    "rok": 2007,
+    "min": 112.596,
+    "t_min": "113 minut",
+    "t_kc": "174 Kč",
+    "filé": 111.72
+   },
+   {
+    "rok": 2008,
+    "min": 99.28,
+    "t_min": "99 minut",
+    "t_kc": "164 Kč",
+    "filé": 118.75
+   },
+   {
+    "rok": 2009,
+    "min": 101.954,
+    "t_min": "102 minut",
+    "t_kc": "177 Kč",
+    "filé": 132.79
+   },
+   {
+    "rok": 2010,
+    "min": 107.275,
+    "t_min": "107 minut",
+    "t_kc": "190 Kč",
+    "filé": 135.81
+   },
+   {
+    "rok": 2011,
+    "min": 109.846,
+    "t_min": "110 minut",
+    "t_kc": "198 Kč",
+    "filé": 147.74
+   },
+   {
+    "rok": 2012,
+    "min": 116.59,
+    "t_min": "117 minut",
+    "t_kc": "216 Kč",
+    "filé": 160.39
+   },
+   {
+    "rok": 2013,
+    "min": 127.102,
+    "t_min": "127 minut",
+    "t_kc": "235 Kč",
+    "filé": 167.75
+   },
+   {
+    "rok": 2014,
+    "min": 120.794,
+    "t_min": "121 minut",
+    "t_kc": "229 Kč",
+    "filé": 174.17
+   },
+   {
+    "rok": 2015,
+    "min": 120.765,
+    "t_min": "121 minut",
+    "t_kc": "236 Kč",
+    "filé": 183.06
+   },
+   {
+    "rok": 2016,
+    "min": 123.926,
+    "t_min": "124 minut",
+    "t_kc": "252 Kč",
+    "filé": 193.78
+   },
+   {
+    "rok": 2017,
+    "min": 129.717,
+    "t_min": "130 minut",
+    "t_kc": "280 Kč",
+    "filé": 193.93
+   },
+   {
+    "rok": 2018,
+    "min": 118.122,
+    "t_min": "118 minut",
+    "t_kc": "273 Kč",
+    "filé": 194.56
+   },
+   {
+    "rok": 2019,
+    "min": 110.748,
+    "t_min": "111 minut",
+    "t_kc": "275 Kč",
+    "filé": 210.95
+   },
+   {
+    "rok": 2020,
+    "min": 101.691,
+    "t_min": "102 minut",
+    "t_kc": "263 Kč",
+    "filé": 221.48
+   },
+   {
+    "rok": 2021,
+    "min": 92.463,
+    "t_min": "92 minut",
+    "t_kc": "271 Kč",
+    "filé": 225.87
+   },
+   {
+    "rok": 2022,
+    "min": 105.402,
+    "t_min": "105 minut",
+    "t_kc": "324 Kč",
+    "filé": 241.58
+   },
+   {
+    "rok": 2023,
+    "min": 86.917,
+    "t_min": "87 minut",
+    "t_kc": "285 Kč",
+    "filé": 213.25
+   },
+   {
+    "rok": 2024,
+    "min": 83.752,
+    "t_min": "84 minut",
+    "t_kc": "289 Kč",
+    "filé": 189.55
+   },
+   {
+    "rok": 2025,
+    "min": 77.156,
+    "t_min": "77 minut",
+    "t_kc": "283 Kč",
+    "filé": 205.74
+   }
+  ]
+ },
+ "encoding": {
+  "x": {
+   "field": "rok",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     1989,
+     2025
+    ]
+   },
+   "axis": {
+    "title": null,
+    "format": "d",
+    "grid": false,
+    "values": [
+     1989,
+     2000,
+     2010,
+     2025
+    ],
+    "ticks": false,
+    "domain": false
+   }
+  },
+  "y": {
+   "field": "min",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     0,
+     450
+    ]
+   },
+   "axis": {
+    "title": null,
+    "gridColor": "#e8e3d2",
+    "domain": false,
+    "ticks": false,
+    "values": [
+     0,
+     150,
+     300,
+     450
+    ],
+    "labelExpr": "datum.value + ' min'"
+   }
+  }
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "line",
+    "strokeWidth": 3,
+    "color": "#6267a3"
+   }
+  },
+  {
+   "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 40,
+    "opacity": 1,
+    "color": "#6267a3"
+   },
+   "encoding": {
+    "tooltip": [
+     {
+      "field": "rok",
+      "title": "Rok"
+     },
+     {
+      "field": "t_min",
+      "title": "Práce"
+     },
+     {
+      "field": "t_kc",
+      "title": "Nákup"
+     }
+    ]
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "rok": 1989,
+      "min": 186.539,
+      "t_min": "187 minut",
+      "t_kc": "45 Kčs",
+      "filé": 25
+     }
+    ]
+   },
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 5,
+    "dy": 17,
+    "fontWeight": 700,
+    "fontSize": 13,
+    "color": "#101432"
+   },
+   "encoding": {
+    "text": {
+     "field": "min",
+     "type": "quantitative",
+     "format": ".0f"
+    }
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "rok": 1991,
+      "min": 423.315,
+      "t_min": "423 minut",
+      "t_kc": "120 Kčs",
+      "filé": 89.2
+     },
+     {
+      "rok": 2009,
+      "min": 101.954,
+      "t_min": "102 minut",
+      "t_kc": "177 Kč",
+      "filé": 132.79
+     }
+    ]
+   },
+   "mark": {
+    "type": "text",
+    "align": "center",
+    "dx": 0,
+    "dy": -14,
+    "fontWeight": 700,
+    "fontSize": 13,
+    "color": "#101432"
+   },
+   "encoding": {
+    "text": {
+     "field": "min",
+     "type": "quantitative",
+     "format": ".0f"
+    }
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "rok": 2025,
+      "min": 77.156,
+      "t_min": "77 minut",
+      "t_kc": "283 Kč",
+      "filé": 205.74
+     }
+    ]
+   },
+   "mark": {
+    "type": "text",
+    "align": "right",
+    "dx": 0,
+    "dy": 17,
+    "fontWeight": 700,
+    "fontSize": 13,
+    "color": "#101432"
+   },
+   "encoding": {
+    "text": {
+     "field": "min",
+     "type": "quantitative",
+     "format": ".0f"
+    }
+   }
+  }
+ ],
+ "_source": "[ČSÚ, Česko od roku 1989 v číslech](https://csu.gov.cz/produkty/cesko-od-roku-1989-v-cislech-aktualizace-27-8-2026), Tab. 03.04 a 13.07; výpočet DataTimes"
+}

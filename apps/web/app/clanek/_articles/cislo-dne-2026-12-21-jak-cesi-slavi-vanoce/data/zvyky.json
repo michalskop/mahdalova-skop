@@ -1,0 +1,184 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "{Šupiny pod talíř|#de1743} dává víc než polovina domácností, olovo lije 8 %",
+  "subtitle": "Které vánoční zvyky domácnost udržuje, v % domácností, které slaví Vánoce"
+ },
+ "width": "container",
+ "height": {
+  "step": 30
+ },
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "data": {
+  "values": [
+   {
+    "k": "zdobení stromečku",
+    "v": 98,
+    "t": "98 %",
+    "z": "ne"
+   },
+   {
+    "k": "adventní věnec",
+    "v": 88,
+    "t": "88 %",
+    "z": "ne"
+   },
+   {
+    "k": "neodcházet od večeře",
+    "v": 82,
+    "t": "82 %",
+    "z": "ne"
+   },
+   {
+    "k": "rybí šupiny pod talířem",
+    "v": 56,
+    "t": "56 %",
+    "z": "ano"
+   },
+   {
+    "k": "zpívání koled",
+    "v": 56,
+    "t": "56 %",
+    "z": "ne"
+   },
+   {
+    "k": "rozkrajování jablek",
+    "v": 49,
+    "t": "49 %",
+    "z": "ne"
+   },
+   {
+    "k": "barborky",
+    "v": 42,
+    "t": "42 %",
+    "z": "ne"
+   },
+   {
+    "k": "stavění betlému",
+    "v": 39,
+    "t": "39 %",
+    "z": "ne"
+   },
+   {
+    "k": "půst celý Štědrý den",
+    "v": 27,
+    "t": "27 %",
+    "z": "ne"
+   },
+   {
+    "k": "lodičky z ořechů",
+    "v": 24,
+    "t": "24 %",
+    "z": "ne"
+   },
+   {
+    "k": "lití olova",
+    "v": 8,
+    "t": "8 %",
+    "z": "ne"
+   },
+   {
+    "k": "házení pantoflem",
+    "v": 6,
+    "t": "6 %",
+    "z": "ne"
+   }
+  ]
+ },
+ "encoding": {
+  "y": {
+   "field": "k",
+   "type": "nominal",
+   "sort": [
+    "zdobení stromečku",
+    "adventní věnec",
+    "neodcházet od večeře",
+    "rybí šupiny pod talířem",
+    "zpívání koled",
+    "rozkrajování jablek",
+    "barborky",
+    "stavění betlému",
+    "půst celý Štědrý den",
+    "lodičky z ořechů",
+    "lití olova",
+    "házení pantoflem"
+   ],
+   "axis": {
+    "title": null,
+    "domain": false,
+    "ticks": false,
+    "labelFontSize": 13,
+    "labelLimit": 200
+   }
+  },
+  "x": {
+   "field": "v",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     0,
+     122
+    ]
+   },
+   "axis": null
+  },
+  "tooltip": [
+   {
+    "field": "k",
+    "title": "Zvyk"
+   },
+   {
+    "field": "t",
+    "title": "Podíl"
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 3,
+    "height": {
+     "band": 0.7
+    }
+   },
+   "encoding": {
+    "color": {
+     "field": "z",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "ano",
+       "ne"
+      ],
+      "range": [
+       "#de1743",
+       "#6267a3"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 6,
+    "fontWeight": 700,
+    "fontSize": 12,
+    "color": "#101432"
+   },
+   "encoding": {
+    "text": {
+     "field": "t"
+    }
+   }
+  }
+ ],
+ "_source": "[CVVM, prosinec 2026](https://cvvm.soc.cas.cz/images/articles/files/6280/or211226.pdf)"
+}

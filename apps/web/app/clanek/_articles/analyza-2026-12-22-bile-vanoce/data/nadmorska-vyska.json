@@ -1,0 +1,190 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "V každé nadmořské výšce je sníh na Štědrý den {dnes|#f76800} vzácnější než {dřív|#06677d}",
+  "subtitle": "Podíl Štědrých dnů se sněhem, průměr stanic: 1961–1990 a 2011–2025"
+ },
+ "width": "container",
+ "height": {
+  "step": 46
+ },
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "data": {
+  "values": [
+   {
+    "pasmo": "do 300 m",
+    "n": 87,
+    "p1": 30.1,
+    "p2": 13.1,
+    "t1": "30 %",
+    "t2": "13 %",
+    "t30": "24 %"
+   },
+   {
+    "pasmo": "300–500 m",
+    "n": 149,
+    "p1": 40.8,
+    "p2": 14.0,
+    "t1": "41 %",
+    "t2": "14 %",
+    "t30": "31 %"
+   },
+   {
+    "pasmo": "500–700 m",
+    "n": 75,
+    "p1": 56.7,
+    "p2": 27.6,
+    "t1": "57 %",
+    "t2": "28 %",
+    "t30": "45 %"
+   },
+   {
+    "pasmo": "700–1 000 m",
+    "n": 22,
+    "p1": 78.4,
+    "p2": 49.7,
+    "t1": "78 %",
+    "t2": "50 %",
+    "t30": "65 %"
+   }
+  ]
+ },
+ "encoding": {
+  "y": {
+   "field": "pasmo",
+   "type": "nominal",
+   "sort": [
+    "700–1 000 m",
+    "500–700 m",
+    "300–500 m",
+    "do 300 m"
+   ],
+   "axis": {
+    "title": null,
+    "domain": false,
+    "ticks": false,
+    "labelFontSize": 13
+   }
+  },
+  "tooltip": [
+   {
+    "field": "pasmo",
+    "title": "Nadmořská výška"
+   },
+   {
+    "field": "t1",
+    "title": "1961–1990"
+   },
+   {
+    "field": "t30",
+    "title": "1996–2025"
+   },
+   {
+    "field": "t2",
+    "title": "2011–2025"
+   },
+   {
+    "field": "n",
+    "title": "Stanic"
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "rule",
+    "strokeWidth": 3,
+    "color": "#d8d4c4"
+   },
+   "encoding": {
+    "x": {
+     "field": "p2",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       0,
+       90
+      ]
+     },
+     "axis": null
+    },
+    "x2": {
+     "field": "p1"
+    }
+   }
+  },
+  {
+   "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 170,
+    "opacity": 1,
+    "color": "#06677d"
+   },
+   "encoding": {
+    "x": {
+     "field": "p1",
+     "type": "quantitative"
+    }
+   }
+  },
+  {
+   "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 170,
+    "opacity": 1,
+    "color": "#f76800"
+   },
+   "encoding": {
+    "x": {
+     "field": "p2",
+     "type": "quantitative"
+    }
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 12,
+    "fontWeight": 700,
+    "fontSize": 12,
+    "color": "#06677d"
+   },
+   "encoding": {
+    "x": {
+     "field": "p1",
+     "type": "quantitative"
+    },
+    "text": {
+     "field": "t1"
+    }
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "align": "right",
+    "dx": -12,
+    "fontWeight": 700,
+    "fontSize": 12,
+    "color": "#f76800"
+   },
+   "encoding": {
+    "x": {
+     "field": "p2",
+     "type": "quantitative"
+    },
+    "text": {
+     "field": "t2"
+    }
+   }
+  }
+ ],
+ "_source": "[ČHMÚ, denní výška sněhové pokrývky](https://opendata.chmi.cz/meteorology/climate/historical_csv/data/daily/snow/); výpočet DataTimes"
+}
