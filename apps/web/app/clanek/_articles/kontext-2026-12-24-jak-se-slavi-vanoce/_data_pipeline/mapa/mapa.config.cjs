@@ -86,7 +86,7 @@ const popisky = {
     { t: 'Los Reyes\nMagos', k: 'kralove', lon: -3.8, lat: 39.9, s: 26 },
     { t: 'Olentzero', k: 'kralove', lon: -2.4, lat: 43.0, s: 15 },
     { t: 'Tió de Nadal', k: 'kralove', lon: 1.5, lat: 41.75, s: 15 },
-    { t: 'Ded Moroz', k: 'novyrok', lon: 37.5, lat: 56.3, s: 26 },
+    { t: 'Děda Mráz', k: 'novyrok', lon: 37.5, lat: 56.3, s: 26 },
     { t: 'Deda Mraz', k: 'novyrok', lon: 20.8, lat: 44.0, s: 16 },
     { t: 'Agios Vasilis', k: 'novyrok', lon: 22.0, lat: 39.4, s: 20 },
   ],
@@ -180,6 +180,11 @@ module.exports = {
   rozdeleni: { DE: 2, CH: 3, IT: 3, FR: 3, PL: 2 },
   legendaSloupec: 238,
   legendaY: 362,
+  // legenda v jednom sloupci západně od Islandu a pod ním (Kateřina 26. 12. 2026)
+  legendaSirka: 196,
+  // ztlumení barevných map jako na coveru (průhlednost výplní na noční modři, např. 0.82) – zatím neschváleno, 1 = plné barvy
+  ztlumeni: 1,
+  legendaOdsazeniZapad: 140,
   meritkoPisma: 1.4,
   // ciferník v Atlantiku mezi Islandem a Irskem
   hodiny: { cx: 168, cy: 446, r: 122 },

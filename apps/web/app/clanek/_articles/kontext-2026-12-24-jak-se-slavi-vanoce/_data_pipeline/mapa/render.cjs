@@ -244,7 +244,11 @@ async function main() {
       parts.push(`<defs><radialGradient id="svitani" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffc89f" stop-opacity="0.55"/><stop offset="0.5" stop-color="#8f9dc9" stop-opacity="0.25"/><stop offset="1" stop-color="#101432" stop-opacity="0"/></radialGradient></defs>`);
       { const [sx, sy] = KOTVA([330, 700]); parts.push(`<ellipse cx="${sx.toFixed(1)}" cy="${sy.toFixed(1)}" rx="320" ry="420" fill="url(#svitani)"/>`); }
     }
+    // barevné (denní) mapy ztlumené jako na coveru: barvy z palety s mírnou průhledností na noční modři
+    const tlum = noc ? 1 : (CFG.ztlumeni ?? 1);
+    parts.push(`<g opacity="${tlum}">`);
     for (const { j, c } of vyplne) parts.push(`<path d="${j.d}" fill="${c}" stroke="${c}" stroke-width="0.8" stroke-linejoin="round"/>`);
+    parts.push('</g>');
 
     parts.splice(1, 0, `<defs>${[...vzory.values()].map((v) => noc
       ? `<pattern id="${v.id}" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect width="14" height="14" fill="${v.b}"/><circle cx="7" cy="7" r="3.6" fill="${v.a}"/></pattern>`
@@ -263,19 +267,20 @@ async function main() {
         parts.push(`<text x="${x.toFixed(1)}" y="${yy.toFixed(1)}" text-anchor="middle" font-family="IBM Plex Sans" font-weight="${p.w ?? 700}" font-size="${fs_}" font-style="${p.i ? 'italic' : 'normal'}" fill="${barva}" stroke="${noc ? B.halo : '#ffffff'}" stroke-width="${(fs_ * 0.26).toFixed(1)}" stroke-linejoin="round" paint-order="stroke">${r}</text>`);
       });
     }
-    // legenda (vlevo dole, do moře u Portugalska)
+    // legenda: jeden sloupec, menší a mírně průsvitná, v moři západně od Islandu a pod ním
     if (krok.legenda) {
-      // dva sloupce po třech, v moři mezi Islandem, Skotskem a Norskem
       const polozky = Object.values(kategorie);
-      const rad = 46, sl = CFG.legendaSloupec;
-      const [lx, ly] = (() => { const [x, y] = KOTVA([30, CFG.legendaY]); return [Math.max(30, Math.min(W - sl * 2 - 20, x)), Math.max(70, y)]; })();
-      const radku = Math.ceil(polozky.length / 2);
-      parts.push(`<rect x="${lx - 16}" y="${ly - 52}" width="${sl * 2 + 16}" height="${radku * rad + 66}" rx="12" fill="#ffffff" fill-opacity="0.94"/>`);
-      parts.push(`<text x="${lx}" y="${ly - 16}" font-family="IBM Plex Sans" font-weight="700" font-size="28" fill="#101432">${krok.legenda}</text>`);
+      const rad = 32, sirka = Math.max(CFG.legendaSirka, Math.round(krok.legenda.length * 12.4 + 30));
+      const isl = gp.bounds(geoFor.IS); // [[x0, y0], [x1, y1]] Islandu v pixelech
+      const lx = Math.max(24, Math.min(W - sirka - 24, isl[0][0] - CFG.legendaOdsazeniZapad));
+      const ly = Math.max(84, isl[1][1] + 52);
+      parts.push(`<rect x="${lx - 14}" y="${ly - 44}" width="${sirka}" height="${polozky.length * rad + 56}" rx="6" fill="#ffffff" fill-opacity="0.78"/>`);
+      parts.push(`<text x="${lx}" y="${ly - 14}" font-family="IBM Plex Sans" font-weight="700" font-size="22" fill="#101432">${krok.legenda}</text>`);
       polozky.forEach((k, i) => {
-        const x = lx + Math.floor(i / radku) * sl, y = ly + (i % radku) * rad;
-        parts.push(`<rect x="${x}" y="${y}" width="30" height="30" rx="6" fill="${k.barva}"/>`);
-        parts.push(`<text x="${x + 42}" y="${y + 23}" font-family="IBM Plex Sans" font-weight="500" font-size="25" fill="#101432">${k.kratce ?? k.nazev}</text>`);
+        const y = ly + i * rad;
+        parts.push(`<rect x="${lx}" y="${y}" width="22" height="22" rx="4" fill="${B.more}"/>`);
+        parts.push(`<rect x="${lx}" y="${y}" width="22" height="22" rx="4" fill="${k.barva}" opacity="${tlum}"/>`);
+        parts.push(`<text x="${lx + 32}" y="${y + 17}" font-family="IBM Plex Sans" font-weight="500" font-size="19" fill="#101432">${k.kratce ?? k.nazev}</text>`);
       });
     }
     // neviditelná vrstva zvýrazněných jednotek: po jejich vnějším obrysu prohlížeč rozmístí žárovičky
