@@ -30,8 +30,8 @@ steps:
       allowFullScreen: true
 
   - text: |
-      <p><strong>Hejtmanky</strong>? Pouze 2 z 14, tedy <strong>14 %</strong>.</p>
-      <p>V krajských <strong>radách</strong> je žen <strong>20 %</strong>.</p>
+      <p><strong>Hejtmanky</strong>? Pouze 2 ze 14, když mezi kraje počítáme i Prahu s primátorem. To je <strong>14 %</strong>.</p>
+      <p>V krajských <strong>radách</strong> včetně té pražské je žen <strong>20 %</strong>.</p>
       <p>Mezi <strong>zastupiteli</strong> tvoří ženy <strong>22 %</strong>.</p>
       <p>Na <strong>kandidátkách</strong> jich bylo už <strong>29 %</strong>.</p>
       <p>Celkem je žen v populaci lehce <strong>přes 50 %</strong>. Mezi <strong>voliči</strong> je to stejné.</p>

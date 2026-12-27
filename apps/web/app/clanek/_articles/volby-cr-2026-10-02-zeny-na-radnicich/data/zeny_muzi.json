@@ -1,0 +1,77 @@
+{
+ "panely": [
+  {
+   "tlacitko": "Obce a města",
+   "popis": "Po komunálních volbách 2022",
+   "skupiny": [
+    {
+     "nazev": "Všechny obce",
+     "radky": [
+      {
+       "nazev": "Na kandidátkách",
+       "zeny": 33.3
+      },
+      {
+       "nazev": "V zastupitelstvu",
+       "zeny": 29.0
+      },
+      {
+       "nazev": "V čele obce",
+       "zeny": 27.0,
+       "pozn": "stav v únoru 2023"
+      }
+     ],
+     "muzi_ze_100": 34,
+     "zeny_ze_100": 27
+    },
+    {
+     "nazev": "Statutární města a Praha",
+     "radky": [
+      {
+       "nazev": "Na kandidátkách",
+       "zeny": 34.4
+      },
+      {
+       "nazev": "V zastupitelstvu",
+       "zeny": 23.7
+      },
+      {
+       "nazev": "V čele města",
+       "zeny": 18.5,
+       "pozn": "5 primátorek, 22 primátorů"
+      }
+     ],
+     "muzi_ze_100": 11,
+     "zeny_ze_100": 7
+    }
+   ]
+  },
+  {
+   "tlacitko": "Pro srovnání: kraje",
+   "popis": "Po krajských volbách 2024, bez Prahy",
+   "skupiny": [
+    {
+     "nazev": "Kraje",
+     "radky": [
+      {
+       "nazev": "Na kandidátkách",
+       "zeny": 29.1
+      },
+      {
+       "nazev": "V zastupitelstvu",
+       "zeny": 21.2
+      },
+      {
+       "nazev": "V čele kraje",
+       "zeny": 15.4,
+       "pozn": "2 hejtmanky, 11 hejtmanů"
+      }
+     ],
+     "muzi_ze_100": 9,
+     "zeny_ze_100": 6
+    }
+   ]
+  }
+ ],
+ "_zdroj": "Obce a statutární města 2022: Fórum 50 % podle ČSÚ; starostky: Úřad vlády, Zpráva o rovnosti 2022 (MV k 13. 2. 2023); primátorky: ČTK, Český rozhlas; kraje: ČSÚ, kandidátky a úspěšnost vlastní výpočet (_data_pipeline/zeny_a_muzi.py)"
+}

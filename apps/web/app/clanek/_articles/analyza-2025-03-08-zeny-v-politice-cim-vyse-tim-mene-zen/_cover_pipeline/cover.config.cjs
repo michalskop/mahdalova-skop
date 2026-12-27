@@ -10,7 +10,7 @@ module.exports = {
   kicker: { cervene: 'Analýza', dal: 'Ženy v politice' },
   // titulek: coverTitulek ve frontmatteru článku
   format: { homepage: { t: 78 }, og: { t: 56 }, square: { t: 88 }, instagram: { t: 92 }, story: { t: 92 } },
-  pod: 'Podíl žen v krajské politice po volbách 2024',
+  pod: 'Podíl žen v krajské politice po volbách 2024,<br>včetně Prahy',
   logo: 'vlevo',
   ogScrim: false,
   barvy: { glowA: '#2f325c', glowB: '#101432', glowPosA: '0% 0%', sub: '#d2d8e9', stitek: '#de1743' },

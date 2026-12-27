@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/social/covery/cover-homepage.png",
-      "otisk": "3e031205358fd278",
+      "otisk": "ef7df1a6d8116475",
       "vstupy": {
-        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "b4d4b0ea20c1f77b"
+        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "de82704266914bcb"
       },
       "kontrola": {
         "chyby": [],
@@ -14,9 +14,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/social/covery/cover-og.jpg",
-      "otisk": "6376eb67ba4e7d18",
+      "otisk": "5106e9fc1d0ca8c5",
       "vstupy": {
-        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "b4d4b0ea20c1f77b"
+        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "de82704266914bcb"
       },
       "kontrola": {
         "chyby": [],
@@ -26,9 +26,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/social/covery/cover-square.png",
-      "otisk": "ceaa0d668120ed26",
+      "otisk": "bc8848e34dff490c",
       "vstupy": {
-        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "b4d4b0ea20c1f77b"
+        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "de82704266914bcb"
       },
       "kontrola": {
         "chyby": [],
@@ -38,9 +38,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/social/covery/cover-instagram.png",
-      "otisk": "d363e0baa264b2f7",
+      "otisk": "b86050b46b92f34e",
       "vstupy": {
-        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "b4d4b0ea20c1f77b"
+        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "de82704266914bcb"
       },
       "kontrola": {
         "chyby": [],
@@ -50,9 +50,9 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/social/covery/cover-web.png",
-      "otisk": "1bf752aaa3e7ecc2",
+      "otisk": "d627b453ea25af59",
       "vstupy": {
-        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "b4d4b0ea20c1f77b"
+        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "de82704266914bcb"
       },
       "kontrola": {
         "chyby": [],
@@ -62,9 +62,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/social/covery/cover-story.png",
-      "otisk": "b7f613d59d82916a",
+      "otisk": "4f0abfbad6771c77",
       "vstupy": {
-        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "b4d4b0ea20c1f77b"
+        "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs": "de82704266914bcb"
       },
       "kontrola": {
         "chyby": [],
@@ -74,7 +74,7 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-26T13:16:07.908Z",
+  "vyrenderovano": "2026-12-27T10:05:38.673Z",
   "clanek": "apps/web/app/clanek/_articles/volby-cr-2026-10-02-zeny-na-radnicich/index.md",
   "titulekClanku": "Ženy vedou jen čtvrtinu obcí",
   "texty": {
