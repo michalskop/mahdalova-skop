@@ -4,22 +4,25 @@
 
 const evropa = ['AL', 'AD', 'AT', 'BY', 'BE', 'BA', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FO', 'FI', 'FR', 'DE', 'GI', 'EL', 'GG', 'HU', 'IS', 'IE', 'IM', 'IT', 'JE', 'XK', 'LV', 'LI', 'LT', 'LU', 'MT', 'MD', 'MC', 'ME', 'NL', 'MK', 'NO', 'PL', 'PT', 'RO', 'RU', 'SM', 'RS', 'SK', 'SI', 'ES', 'SE', 'CH', 'UA', 'UK', 'VA', 'AX'];
 
-// Paleta jako na coveru (26. 12. 2026, Kateřina; 27. 12. prohozeno: Ježíšek zlatý, Vánoční muži červení): zlatá pro Ježíška, červená pro Vánoční muže, ostatní v oranžových, krémových a modrých tónech.
+// Paleta (27. 12. 2026, Kateřina – „vkusně, v našich barvách“ podle vzoru): Ježíšek zlatý (brandYellow.6), Vánoční muži
+// korálově červení (brandCoralRed.6), Mikuláš oranžový (brandOrange.4), skřítci ledoví (brandTeal.1), Tři králové
+// tyrkysoví (brandTeal.6), Nový rok modrý (brandRoyalBlue.4); na noční modři. Už ukázané kategorie = stejná barva
+// s průhledností (slabe), text = barva popisku na výplni.
 const kategorie = {
   kdo: {
-    jezisek: { nazev: 'Ježíšek a andílci', kratce: 'Ježíšek', barva: '#a47d03', svetla: '#ffcf02', text: '#53361e' },
-    dedvanoc: { nazev: 'Vánoční muži', kratce: 'Vánoční muž', barva: '#a81134', svetla: '#812840', text: '#8b0e2b' },
-    svetci: { nazev: 'Mikuláš a Lucie', kratce: 'Mikuláš, Lucie', barva: '#efb704', svetla: '#bd9103', text: '#53361e' },
-    sever: { nazev: 'Skřítci, trollové a kozel', kratce: 'Skřítci', barva: '#e8e8dc', svetla: '#bcbcb0', text: '#2f325c' },
-    kralove: { nazev: 'Tři králové', barva: '#cc5f00', svetla: '#ff934d', text: '#663200' },
-    novyrok: { nazev: 'Dárci na Nový rok', kratce: 'Nový rok', barva: '#6267a3', svetla: '#4c4f8e', text: '#101432' },
+    jezisek: { nazev: 'Ježíšek a andílci', kratce: 'Ježíšek', barva: '#ffcf02', text: '#101432' },
+    dedvanoc: { nazev: 'Vánoční muži', kratce: 'Vánoční muži', barva: '#e8412c', text: '#fdfbf7' },
+    svetci: { nazev: 'Mikuláš a Lucie', kratce: 'Mikuláš, Lucie', barva: '#ff934d', text: '#101432' },
+    sever: { nazev: 'Skřítci, trollové a kozel', kratce: 'Skřítci a trollové', barva: '#b8eff6', text: '#101432' },
+    kralove: { nazev: 'Tři králové', barva: '#0e839e', text: '#fdfbf7' },
+    novyrok: { nazev: 'Dárci na Nový rok', kratce: 'Nový rok', barva: '#697fe6', text: '#101432' },
   },
   kdy: {
-    d24: { nazev: 'Štědrý večer 24. 12.', kratce: 'Štědrý večer', barva: '#a47d03', svetla: '#ffcf02', text: '#53361e' },
-    d25: { nazev: 'V noci a ráno 25. 12.', kratce: 'Noc a ráno 25. 12.', barva: '#a81134', svetla: '#812840', text: '#8b0e2b' },
-    d6pros: { nazev: 'Mikuláš (6. 12.) či Lucie (13. 12.)', kratce: 'Mikuláš, Lucie', barva: '#efb704', svetla: '#bd9103', text: '#53361e' },
-    d1led: { nazev: 'Nový rok', barva: '#6267a3', svetla: '#4c4f8e', text: '#101432' },
-    d6led: { nazev: 'Tři králové 6. 1.', kratce: 'Tři králové', barva: '#cc5f00', svetla: '#ff934d', text: '#663200' },
+    d24: { nazev: 'Štědrý večer 24. 12.', kratce: 'Štědrý večer', barva: '#ffcf02', text: '#101432' },
+    d25: { nazev: 'V noci a ráno 25. 12.', kratce: 'Noc a ráno 25. 12.', barva: '#e8412c', text: '#fdfbf7' },
+    d6pros: { nazev: 'Mikuláš (6. 12.) či Lucie (13. 12.)', kratce: 'Mikuláš, Lucie', barva: '#ff934d', text: '#101432' },
+    d1led: { nazev: 'Nový rok', barva: '#697fe6', text: '#101432' },
+    d6led: { nazev: 'Tři králové 6. 1.', kratce: 'Tři králové', barva: '#0e839e', text: '#fdfbf7' },
   },
 };
 
@@ -132,7 +135,7 @@ const kroky = [
 ];
 // Vrstva „cas“: v kolikátém okamžiku hodin se země rozsvítí (1–6). „a/b“ = část rodin od okamžiku a
 // (šrafovaně), všichni od okamžiku b. Podklady: ../casy-nadilky.md
-kategorie.cas = { zap: { barva: '#de1743', svetla: '#ff8099', text: '#a81134' } };
+kategorie.cas = { zap: { barva: '#ffcf02', text: '#101432' } };
 prirazeni.cas = {
   SE: 1,
   FI: 2, DE: '2/3', AT: '2/3',
@@ -195,12 +198,12 @@ module.exports = {
   kroky,
   // noční verze pro hodiny Štědrého dne (brandNavy, brandYellow a barvy žároviček ze závazné palety)
   noc: {
-    more: '#101432', zem: '#2f325c', mimo: '#2f325c', hranice: '#4c4f8e',
-    sviti: '#bd9103', novy: '#ffdc33', zare: '#fff0b3', text: '#101432', halo: '#fff7d9',
+    more: '#101432', zem: '#2f325c', mimo: '#2f325c', hranice: '#101432',
+    sviti: '#efb704', novy: '#ffdc33', zare: null, text: '#101432', halo: null,
     cifernik: '#bcc4df', ruce: '#fff0b3', zarovky: ['#ffdc33', '#fff0b3', '#ff934d', '#ffcf02'],
   },
   // žárovičky na denních mapách (závazná paleta): červená, zlatá, ledová, oranžová, mátová, smetanová
-  zarovky: { rozestup: 17, barvy: ['#de1743', '#ffcf02', '#5fcce6', '#ff7f2a', '#12b886', '#fff0b3'] },
+  zarovky: { vypnuto: true, rozestup: 17, barvy: ['#de1743', '#ffcf02', '#5fcce6', '#ff7f2a', '#12b886', '#fff0b3'] },
   // slavnostní souhrnná mapa: plné barvy na noční obloze
   slavnostni: { more: '#101432', zem: '#2f325c', mimo: '#2f325c', hranice: '#101432', text: '#101432' },
   barvy: { more: '#fdfbf7', zem: '#e9e9dd', mimo: '#f3f1e9', hranice: '#ffffff', text: '#101432' },

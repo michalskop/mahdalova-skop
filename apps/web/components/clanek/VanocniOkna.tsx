@@ -167,7 +167,7 @@ export default function VanocniOkna() {
         .vo-kalendar .vo-text div { margin: 0 0 4px; } .vo-kalendar .vo-text div:last-child { margin: 0; } .vo-kalendar .vo-text strong { font-weight: 600; }
         .vo-okno:focus-visible { outline: 2px solid #ffcf02; outline-offset: 2px; }
         .vo-k-j, .vo-k-d, .vo-k-s, .vo-k-n, .vo-k-k, .vo-k-r { font-weight: 600; }
-        .vo-k-j { color: #a47d03; } .vo-k-d { color: #a81134; } .vo-k-s { color: #bd9103; } .vo-k-n { color: #4c4f8e; } .vo-k-k { color: #cc5f00; } .vo-k-r { color: #6267a3; }
+        .vo-k-j { color: #a47d03; } .vo-k-d { color: #c93020; } .vo-k-s { color: #cc5f00; } .vo-k-n { color: #4c4f8e; } .vo-k-k { color: #06677d; } .vo-k-r { color: #4a51ab; }
         .vo-kalendar .star { animation: vo-dych 6s ease-in-out infinite; }
         @keyframes vo-dych { 0%, 100% { opacity: 1 } 50% { opacity: .62 } }
         .vo-kalendar .swing { transform-box: view-box; transform-origin: 152px 198px; animation: vo-kyv 5s ease-in-out infinite; }

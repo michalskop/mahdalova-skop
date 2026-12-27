@@ -21,8 +21,8 @@ const L = (k) => JSON.parse(fs.readFileSync(path.join(CACHE, `${k}.geojson`), 'u
 
 const barvy = { more: '#101432', soused: '#2f325c', hraniceSoused: '#101432', prazdno: '#4c4f8e', hranice: '#ffffff', text: '#101432', titulek: '#ffffff', podtitulek: '#bcc4df' };
 const KDO = {
-  muz: { barva: '#a81134', text: '#8b0e2b', kdo: 'čeká Vánočního muže' },
-  jezisek: { barva: '#a47d03', text: '#53361e', kdo: 'čeká Ježíška' },
+  muz: { barva: '#e8412c', text: '#fdfbf7', kdo: 'čeká Vánočního muže' },
+  jezisek: { barva: '#ffcf02', text: '#fdfbf7', kdo: 'čeká Ježíška' },
 };
 const regiony = [
   { id: 'vychod', nazev: 'Východ', zeme: ['DE8', 'DE4', 'DE3', 'DED', 'DEE', 'DEG'], podil: 86.6, kdo: 'muz', zpozdeni: 0 },
@@ -67,8 +67,8 @@ async function main() {
     popisky.push(`<g fill="none" stroke="#101432" stroke-width="3" stroke-linejoin="round" opacity="0.55">${regionPaths[r.id].map((d) => `<path d="${d}"/>`).join('')}</g>`);
     const [cx, cy] = gp.centroid(fc);
     const k = KDO[r.kdo];
-    const halo = 'stroke="#ffffff" stroke-linejoin="round" paint-order="stroke"';
-    popisky.push(`<text x="${cx}" y="${cy - 30}" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="34" fill="${barvy.text}" ${halo} stroke-width="8">${r.nazev}</text>`);
+    const halo = 'stroke="#101432" stroke-linejoin="round" paint-order="stroke"'; // krémové písmo s nočním lemem (27. 12. 2026)
+    popisky.push(`<text x="${cx}" y="${cy - 30}" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="34" fill="#fdfbf7" ${halo} stroke-width="7">${r.nazev}</text>`);
     popisky.push(`<text x="${cx}" y="${cy + 52}" text-anchor="middle" font-family="IBM Plex Sans" font-weight="700" font-size="92" fill="${k.text}" ${halo} stroke-width="14">${cz(r.podil)} %</text>`);
     popisky.push(`<text x="${cx}" y="${cy + 100}" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="32" fill="${k.text}" ${halo} stroke-width="8">${k.kdo}</text>`);
   }

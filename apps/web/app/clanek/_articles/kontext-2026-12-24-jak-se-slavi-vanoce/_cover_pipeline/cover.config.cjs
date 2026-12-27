@@ -1,4 +1,4 @@
-// Sada coverů – motiv kreslí motiv.cjs (mapa Evropy: kdo nosí dárky, barvy jako scrolly mapa v článku),
+// Sada coverů – motiv kreslí motiv.cjs (noční Evropa, zlatý otazník končí v Česku; vzor Kateřina 27. 12. 2026),
 // pak node tools/cover-generator.cjs <tento soubor>. Titulek a podtitulek bere generátor z frontmatteru článku.
 const path = require('path');
 const soubor = (k) => path.join(__dirname, `motiv-${k}.svg`);
@@ -6,9 +6,9 @@ module.exports = {
   vystup: path.join(__dirname, '..', 'images'),
   logo: 'vlevo',
   kicker: { cervene: 'Kontext', dal: 'Vánoce v&nbsp;Evropě' },
-  // vínová a tlumená zlatohnědá záře (na coveru jen červená a zlatá), background.2 a brandNavy.1 texty, brand.6 štítek
-  barvy: { glowA: '#a81134', glowB: '#53361e', kick: '#f8f6f0', sub: '#d2d8e9', stitek: '#de1743' },
-  // web (cover-web.png = obrázek v kartách na webu): bez titulku, mapa přes celou plochu, andílek nad střední Evropou
+  // tichá noční modř (brandNavy.8/9), zlatý štítek (brandYellow.6), texty background.1 a brandNavy.1
+  barvy: { glowA: '#101432', glowB: '#101432', kick: '#ffcf02', sub: '#d2d8e9', stitek: '#de1743' },
+  // web (cover-web.png = obrázek v kartách na webu): bez titulku, otazník nad Evropou přes celou plochu
   web: { celaPlocha: true },
-  motiv: { typ: 'svg', opacityOg: 0.9, soubory: Object.fromEntries(['homepage', 'web', 'og', 'square', 'instagram', 'story'].map((k) => [k, soubor(k)])) },
+  motiv: { typ: 'svg', soubory: Object.fromEntries(['homepage', 'web', 'og', 'square', 'instagram', 'story'].map((k) => [k, soubor(k)])) },
 };

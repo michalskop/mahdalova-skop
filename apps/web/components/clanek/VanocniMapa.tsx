@@ -154,13 +154,13 @@ const CSS = `
         .vm-j { stroke: none; transition: filter .15s; }
         .vm-klik { cursor: pointer; }
         .vm-najeto { filter: brightness(1.18); }
-        .vm-tip { position: absolute; transform: translate(12px, -110%); pointer-events: none; background: #f8f6f0; color: #101432; border-left: 4px solid #a81134; padding: .35rem .6rem; border-radius: 3px; font-size: .85rem; white-space: nowrap; box-shadow: 0 4px 14px rgba(16,20,50,.35); display: flex; align-items: center; gap: .35rem; }
+        .vm-tip { position: absolute; transform: translate(12px, -110%); pointer-events: none; background: #f8f6f0; color: #101432; border-left: 4px solid #e8412c; padding: .35rem .6rem; border-radius: 3px; font-size: .85rem; white-space: nowrap; box-shadow: 0 4px 14px rgba(16,20,50,.35); display: flex; align-items: center; gap: .35rem; }
         .vm-tip small { color: #4c4f8e; margin-left: .3rem; }
         .vm-legenda { position: absolute; left: .8rem; bottom: .7rem; margin: 0; padding: .5rem .7rem; list-style: none; background: rgba(16,20,50,.82); border-radius: 4px; color: #f8f6f0; font-size: .78rem; display: grid; gap: .15rem; }
         .vm-legenda i { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: .4rem; vertical-align: -1px; }
         .vm-vyber { display: flex; gap: .5rem; align-items: center; margin-top: .6rem; font-size: .9rem; color: #4c4f8e; }
         .vm-vyber select { font: inherit; padding: .25rem .4rem; border: 1px solid #bcc4df; border-radius: 3px; color: #101432; background: #fff; }
-        .vm-karta { position: relative; margin-top: .8rem; background: #101432; color: #f8f6f0; border-top: 4px solid #a81134; border-radius: 6px; padding: 1.1rem 1.3rem 1.2rem; box-shadow: 0 10px 30px rgba(16,20,50,.25); }
+        .vm-karta { position: relative; margin-top: .8rem; background: #101432; color: #f8f6f0; border-top: 4px solid #ffcf02; border-radius: 6px; padding: 1.1rem 1.3rem 1.2rem; box-shadow: 0 10px 30px rgba(16,20,50,.25); }
         @media (min-width: 769px) {
           .vm-karta { position: absolute; z-index: 5; right: 1rem; width: 380px; max-height: calc(100% - 2rem); overflow: auto; }
           .vm { position: relative; }
@@ -172,7 +172,7 @@ const CSS = `
         .vm-karta dl { margin: 0 0 .7rem; display: grid; grid-template-columns: auto 1fr; gap: .25rem .8rem; font-size: .9rem; }
         .vm-karta dt { color: #efb704; font-weight: 600; }
         .vm-karta dd { margin: 0; }
-        .vm-pruzkum { background: rgba(168,17,52,.28); border-left: 3px solid #de1743; padding: .5rem .7rem; margin: 0 0 .8rem; font-size: .9rem; font-weight: 600; }
+        .vm-pruzkum { background: rgba(232,65,44,.22); border-left: 3px solid #e8412c; padding: .5rem .7rem; margin: 0 0 .8rem; font-size: .9rem; font-weight: 600; }
         .vm-pruzkum small { font-weight: 400; color: #d2d8e9; }
         .vm-karta a { color: #ffcf02; }
         .vm-recept h4 { margin: 0 0 .4rem; color: #efb704; font-size: 1rem; }
