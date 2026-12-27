@@ -1,17 +1,17 @@
 // Sada coverů – PW_PATH=<repo>/node_modules/playwright node tools/cover-generator.cjs <tento soubor>
 // Přepracováno 26. 10. 2026 podle tools/COVER-VIZUALNI-IDENTITA.md (dávka 1 volby 2026); dřív fotka radnice.
 // Motiv: čtyři řádky postav (tools/cover-tecky.cjs, piktogramy žena/muž), 1 postava = 5 % – oranžově ženy
-// (genderová barva brandOrange.6), ztlumeně muži. Čím vyšší funkce, tím méně oranžových postav. Data/cim_vys.json.
+// (genderová barva brandOrange.6), ztlumeně muži. Čím vyšší funkce, tím méně oranžových postav. Data/zeny_muzi.json.
 const path = require('path');
 const { vrstva, mrizka } = require(path.join(__dirname, '..', '..', '..', '..', '..', '..', '..', 'tools', 'cover-tecky.cjs'));
-const data = require(path.join(__dirname, '..', 'data', 'cim_vys.json')).data.values;
+const data = require(path.join(__dirname, '..', 'data', 'zeny_muzi.json'));
 
 const ORANZ = '#f76800'; // brandOrange.6 – ženy
 const RING = '#8f9dc9'; // brandNavy.4
 const KREM = '#f8f6f0';
 const NAVY = '#101432';
-const v = (zac) => Math.round(data.find((d) => d.k.startsWith(zac)).v);
-const SLOUPCE = [['kandidátky', v('Kandidátky')], ['zastupitelky', v('Zastupitelky obcí')], ['starostky', v('Starostky')], ['hejtmanky', v('Hejtmanky')]];
+const v = (panel, radek) => Math.round(data.panely[panel].skupiny[0].radky[radek].zeny); // panel 0 = obce, 1 = kraje; řádek 0 kandidátky, 1 zastupitelky, 2 v čele
+const SLOUPCE = [['kandidátky', v(0, 0)], ['zastupitelky', v(0, 1)], ['starostky', v(0, 2)], ['hejtmanky', v(1, 2)]];
 
 // řádky postav (Kateřina 26. 10.: piktogramy, gender rozlišený tvarem i barvou): 1 postava = 5 %, 20 postav na funkci,
 // oranžové ženy zleva, ztlumení muži. Plocha [x0, y0, šířka, postav v řádku] – OG vpravo od textu, 2 řádky po 10.

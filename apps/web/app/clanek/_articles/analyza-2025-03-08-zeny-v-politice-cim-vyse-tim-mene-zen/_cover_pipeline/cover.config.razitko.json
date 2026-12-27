@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/social/covery/cover-homepage.png",
-      "otisk": "b544f9fdf1242f33",
+      "otisk": "5189b9c5fcf50392",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/cover.config.cjs": "7ab959319cfd4f23",
+        "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/cover.config.cjs": "567674827e76f209",
         "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/motiv-homepage.svg": "adb934f6935fb924"
       },
       "kontrola": {
@@ -15,9 +15,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/social/covery/cover-og.jpg",
-      "otisk": "53b5ed249443e17d",
+      "otisk": "1225b19699d3a891",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/cover.config.cjs": "7ab959319cfd4f23",
+        "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/cover.config.cjs": "567674827e76f209",
         "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/motiv-og.svg": "13e0d9cfe82bc1d9"
       },
       "kontrola": {
@@ -28,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/social/covery/cover-square.png",
-      "otisk": "5020677cb2545e26",
+      "otisk": "44f2ef277576d455",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/cover.config.cjs": "7ab959319cfd4f23",
+        "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/cover.config.cjs": "567674827e76f209",
         "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/motiv-square.svg": "5aa05e3c43cf92b3"
       },
       "kontrola": {
@@ -41,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/social/covery/cover-instagram.png",
-      "otisk": "ceee559619ef1ef2",
+      "otisk": "e41eb791ae884727",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/cover.config.cjs": "7ab959319cfd4f23",
+        "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/cover.config.cjs": "567674827e76f209",
         "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/motiv-instagram.svg": "7899eb08770b55bd"
       },
       "kontrola": {
@@ -56,7 +56,7 @@
       "soubor": "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/social/covery/cover-web.png",
       "otisk": "c9fc83596fa8c85b",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/cover.config.cjs": "7ab959319cfd4f23",
+        "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/cover.config.cjs": "567674827e76f209",
         "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/motiv-homepage.svg": "adb934f6935fb924"
       },
       "kontrola": {
@@ -67,9 +67,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/social/covery/cover-story.png",
-      "otisk": "98b276011a5dde4c",
+      "otisk": "69332f450e026b0b",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/cover.config.cjs": "7ab959319cfd4f23",
+        "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/cover.config.cjs": "567674827e76f209",
         "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/motiv-story.svg": "77e83523d14839ef"
       },
       "kontrola": {
@@ -80,13 +80,13 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-26T13:10:45.839Z",
+  "vyrenderovano": "2026-12-27T10:06:05.239Z",
   "clanek": "apps/web/app/clanek/_articles/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen/index.md",
   "titulekClanku": "Čím výš v politice, tím méně žen",
   "texty": {
     "stitek": "Analýza • Ženy v politice",
     "nadtitulek": "",
     "titulek": "Čím výš v politice, tím méně žen",
-    "podtitulek": "Podíl žen v krajské politice po volbách 2024"
+    "podtitulek": "Podíl žen v krajské politice po volbách 2024, včetně Prahy"
   }
 }

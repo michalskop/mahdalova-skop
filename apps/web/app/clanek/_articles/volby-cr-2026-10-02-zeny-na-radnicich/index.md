@@ -5,12 +5,12 @@ date: "2026-10-02"
 time: "10:18"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Podíl žen na kandidátkách do obecních zastupitelstev roste od roku 1994 a letos dosáhl 35 %. Mezi zvolenými jich je ale pravidelně o čtyři až pět procentních bodů méně a mezi starosty ještě méně. Čím větší obec a čím vyšší funkce, tím méně žen."
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-web-v2.png"
-homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-web-v2.png"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-og-v2.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-square-v2.png"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-instagram-v2.png"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-story-v2.png"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-web-v3.png"
+homepageImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-web-v3.png"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-og-v3.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-square-v3.png"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-instagram-v3.png"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/10/volby-cr-2026-10-02-zeny-na-radnicich/cover-story-v3.png"
 filter: ["analýza"]
 tags: ["volby", "volby 2026", "komunální volby 2026", "ženy", "ženy v politice", "obce", "starostky", "data"]
 promoted: 1
@@ -28,13 +28,13 @@ Po volbách 2022 vedla obec, město nebo městskou část žena v 1 719 případ
 
 <RelatedArticles preset="sidebar" position="right" heading="🔻🔻🔻" slugs={["analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen", "volby-cr-2026-08-27-nejmene-kandidatu-do-obci-i-do-senatu"]} />
 
-Za průměrem se ale skrývá výrazný rozdíl podle velikosti obce. Podle dat k roku 2019, která jsme zpracovali pro [Fórum 50 %](https://padesatprocent.cz/cz/tz-starostky-vs.starostove-v-cr), vedly ženy 28 % obcí do tisíce obyvatel, ale necelých 8 % měst nad sto tisíc obyvatel. Ze statutárních měst měla po volbách 2022 primátorku jen čtyři: Brno, České Budějovice, Karlovy Vary a Třinec.
+Za průměrem se ale skrývá výrazný rozdíl podle velikosti obce. Podle dat k roku 2019, která jsme zpracovali pro [Fórum 50 %](https://padesatprocent.cz/cz/tz-starostky-vs.starostove-v-cr), vedly ženy 28 % obcí do tisíce obyvatel, ale necelých 8 % měst nad sto tisíc obyvatel. Ze statutárních měst mělo po volbách 2022 primátorku jen pět: Brno, České Budějovice, Hradec Králové, Karlovy Vary a Třinec. V Hradci Králové stanula žena v čele města [poprvé v historii](https://hradec.rozhlas.cz/hradec-kralove-ma-svoji-prvni-primatorku-v-historii-zastupitele-zvolili-take-8870328).
 
 Stejný vzorec platí i pro zastupitelstva. Ve statutárních městech a v Praze kandidovalo v roce 2022 34,4 % žen, zvoleno jich bylo 23,7 %. V žádném z těchto měst nebyl podíl zvolených žen vyšší než podíl kandidátek ([analýza výsledků voleb 2022, Fórum 50 %](https://aa.ecn.cz/img_upload/666f72756d35302d6669313030313139/analyza_komunal_2022_vysledky.pdf)). Podobně dopadla i [naše analýza vedení všech obcí pro Seznam Zprávy](https://www.seznamzpravy.cz/clanek/fakta-cim-vetsi-obec-tim-vic-se-u-moci-drzi-muzi-ukazuji-data-242774) na konci roku 2023: ženu ve vedení měla čtvrtina obcí, v předchozím volebním období pětina. Starostek a primátorek bylo ve městech 18, v radách měst tvořily ženy v průměru necelou čtvrtinu. Většinu v radě měly ženy jen v Berouně (57 %), šest měst mělo radu složenou jen z mužů: Svitavy, Kralupy nad Vltavou, Slaný, Klatovy, Rakovník a Brandýs nad Labem-Stará Boleslav.
 
-Velké město přitom znamená víc moci i víc peněz. Funkce primátora nebo radního ve velkém městě je placená práce na plný úvazek a bývá odrazovým můstkem do celostátní politiky. Právě tam, kde je v sázce nejvíc, je žen nejméně.
+Velké město přitom znamená víc moci i víc peněz. Funkce primátora nebo radního ve velkém městě je placená práce na plný úvazek a bývá odrazovým můstkem do celostátní politiky. Právě tam, kde je v sázce nejvíc, je žen nejméně. V roce 2022 bylo ve všech obcích zvoleno 34 ze sta kandidujících mužů, ale jen 27 ze sta kandidujících žen. Ve statutárních městech a v Praze uspělo 11 mužů a 7 žen ze sta.
 
-<VegaChart dataFile="data/cim_vys.json" />
+<HtmlEmbed file="zeny-muzi.html" title="Čím blíž k vedení, tím větší převaha mužů" subtitle="Podíl žen a mužů mezi kandidáty, zvolenými a v čele obcí, měst a krajů" source="ČSÚ, Fórum 50 %, Úřad vlády podle Ministerstva vnitra; kandidátky do krajů a úspěšnost kandidátů vlastní výpočet z [registrů ČSÚ](https://volby.gov.cz/opendata/opendata.htm). Hejtmanky po volbách 2024" />
 
 ## Proč se kandidátky do zastupitelstev dostávají méně
 
@@ -52,7 +52,7 @@ Jak křížky fungují a proč o posunu kandidáta rozhodují jen hlasy pro jedn
 
 ## Obce jsou na tom lépe než kraje a Senát
 
-Ve srovnání s dalšími patry české politiky jsou obce ještě na tom relativně dobře. V krajských zastupitelstvech zasedlo po volbách 2024 145 žen ze 685, tedy 21,2 % ([ČSÚ](https://csu.gov.cz/zeny-a-muzi-v-rozhodovacich-procesech)), a hejtmanky jsou dvě ze čtrnácti. Jak jsme ukázali v [analýze zastoupení žen v krajích](/clanek/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen), tři kraje neměly v radě žádnou ženu. V Senátu je dnes 17 žen z 81, tedy 21 % ([senátorské kluby, senat.cz](https://www.senat.cz/organy/index.php?par_1=K)).
+Ve srovnání s dalšími patry české politiky jsou obce ještě na tom relativně dobře. V krajských zastupitelstvech zasedlo po volbách 2024 145 žen ze 685, tedy 21,2 % ([ČSÚ](https://csu.gov.cz/zeny-a-muzi-v-rozhodovacich-procesech)), a hejtmanky byly po volbách dvě ze třinácti. Jana Mračková Vildumetzová v Karlovarském kraji ve funkci [skončila v listopadu 2025](https://www.ceskenoviny.cz/zpravy/mrackova-vildumetzova-konci-ve-funkci-hejtmanky-karlovarskeho-kraje/2742706). Jak jsme ukázali v [analýze zastoupení žen v krajích](/clanek/analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen), tři kraje neměly v radě žádnou ženu. V Senátu je dnes 17 žen z 81, tedy 21 % ([senátorské kluby, senat.cz](https://www.senat.cz/organy/index.php?par_1=K)).
 
 Výjimkou je Sněmovna. Po volbách 2025 v ní zasedlo 67 poslankyň, 33,5 %, nejvíc v historii ([Fórum 50 %](https://padesatprocent.cz/cz/statistiky/zastoupeni-zen-a-muzu-v-politice/poslanecka-snemovna/ps-2025)). Podíl zvolených žen byl poprvé vyšší než podíl kandidátek (31,3 %), hlavně díky preferenčním hlasům ([Heinrich-Böll-Stiftung](https://cz.boell.org/cs/2025/11/07/historicky-nejvice-zen-ve-snemovne-politickym-stranam-navzdory)). Ve sněmovních volbách se kroužkuje a preferenční hlasy tam mají větší váhu než v obcích, kde rozhoduje hlavně pořadí na listině.
 
@@ -63,7 +63,7 @@ V evropském srovnání jsou české obce pod průměrem. Ženy tvoří 29 % čl
 Letošní kandidátky mají nejvyšší podíl žen v historii. Pokud se rozdíl mezi kandidátkami a zvolenými udrží na čtyřech až pěti bodech, vzroste podíl zastupitelek zhruba na 30 až 31 %. To je ale jen extrapolace dosavadního vývoje, ne předpověď. Skutečný výsledek závisí na tom, na kterých místech kandidátek ženy letos stojí, a ten údaj zatím nikdo souhrnně nespočítal.
 
 ```infobox info
-Podíl žen mezi kandidáty a zvolenými v grafu pochází z dat ČSÚ, která zpracovalo Fórum 50 %. Naše [analýza kandidátních listin 2026](/clanek/volby-cr-2026-08-27-nejmene-kandidatu-do-obci-i-do-senatu) odhaduje pohlaví ze jména, a proto se v jednotlivých letech od těchto čísel liší o několik desetin procentního bodu. Pro rok 2026 se oba zdroje shodují na 35 %.
+Podíl žen mezi kandidáty a zvolenými v obcích pochází z dat ČSÚ, která zpracovalo Fórum 50 %. Naše [analýza kandidátních listin 2026](/clanek/volby-cr-2026-08-27-nejmene-kandidatu-do-obci-i-do-senatu) odhaduje pohlaví ze jména, a proto se v jednotlivých letech od těchto čísel liší o několik desetin procentního bodu. Pro rok 2026 se oba zdroje shodují na 35 %. Kolik ze sta kandidujících žen a mužů bylo zvoleno, jsme spočítali z registrů kandidátů ČSÚ pro [obecní volby 2022](https://volby.gov.cz/opendata/kv2022/kv2022_opendata.htm) a [krajské volby 2024](https://volby.gov.cz/opendata/kz2024/kz2024_opendata.htm), pohlaví jsme i tady odvodili ze jména.
 ```
 
 <RelatedArticles heading="🔻🔻🔻" slugs={["analyza-2025-03-08-zeny-v-politice-cim-vyse-tim-mene-zen", "volby-cr-2026-08-27-nejmene-kandidatu-do-obci-i-do-senatu", "volby-cr-2026-09-02-jak-volit-do-zastupitelstva-obce", "volby-cr-2026-08-31-co-rozhoduji-radnice"]} />
