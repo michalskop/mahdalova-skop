@@ -1,6 +1,6 @@
 // app/elections/page.tsx – election predictions and analyses (frontmatter filter "work")
 import { getArticles } from '@/components/common/getArticles';
-import { ArticlesSection } from '@/components/common/ArticlesSection';
+import RubrikaArt from '@/components/frontpage/art/RubrikaArt';
 import { Container } from '@mantine/core';
 // import SubscribeNewsletter from '@/components/common/SubscribeNewsletter';
 
@@ -20,11 +20,7 @@ export default async function ArticlesPage() {
       m="0 auto"
     >
       <>
-        <ArticlesSection 
-          sectionTitle="Elections"
-          articles={articles}
-          themeColor="brand"
-        />
+        <RubrikaArt title="Elections" articles={articles} color="brand.6" skipTag="election" />
         
         {/* <SubscribeNewsletter actionUrl='https://mahdalovaskop.ecomailapp.cz/public/subscribe/1/43c2cd496486bcc27217c3e790fb4088'/> */}
       </>

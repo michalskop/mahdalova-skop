@@ -1,12 +1,12 @@
-// app/page.tsx – Data Journalism Studio homepage, laid out like DataTimes.cz:
-// hero, then FeaturedHero bands (large lead card on the left, the next three
-// as compact cards on the right, "More" → section listing).
+// app/page.tsx – Data Journalism Studio homepage, same light layout as DataTimes.cz:
+// hero, the newest articles across all rubrics, then Elections and Context.
 
 import { Container } from '@mantine/core';
-import { getArticles, withLeadText } from '@/components/common/getArticles';
-import Testimonials from '@/components/common/Testimonials';
+import { getArticles, withLeadText, withReadingTime } from '@/components/common/getArticles';
 import HeroTitle from '@/components/frontpage/HeroTitle';
-import { FeaturedHero } from '@/components/frontpage/FeaturedHero';
+import SectionArt from '@/components/frontpage/art/SectionArt';
+import TestimonialsArt from '@/components/frontpage/art/TestimonialsArt';
+import TopVox, { TOP_CARDS } from '@/components/frontpage/top/TopVox';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -15,72 +15,28 @@ export const metadata: Metadata = {
   },
 };
 
-/** FeaturedHero shows one lead card and three compact ones. */
-const LATEST_CARDS = 4;
-
 export default async function HomePage() {
-  // getArticles sorts newest first (date + hidden `time`); explicit `promoted`
-  // would keep the 2024 evergreen pages on top, so it stays off.
-  // Same principle as DataTimes.cz: the top band shows the newest articles across
-  // both rubrics ("what is new"); while an article is there, the rubric bands
-  // below leave it out and fill up with older ones.
-  const articles_latest = await getArticles(LATEST_CARDS, ['work', 'blog']);
-  const onTop = new Set(articles_latest.map((a) => a.slug));
+  // The top block answers "what is new": the newest articles across both rubrics.
+  // While an article is among its picture cards, the rubric sections below leave
+  // it out and fill up with older ones. getArticles sorts newest first (date +
+  // hidden `time`); `promoted` stays off, it would keep the 2024 evergreens on top.
+  const newest = (await getArticles(TOP_CARDS + 14, ['work', 'blog'])).map(withReadingTime);
+  const onTop = new Set(newest.slice(0, TOP_CARDS).map((a) => a.slug));
   const belowTop = async (filter: string) =>
-    (await getArticles(1000, filter)).filter((a) => !onTop.has(a.slug)).slice(0, 8);
-  const articles_elections = await belowTop('work');
-  const articles_context = await belowTop('blog');
-
-  // The large card on the left gets follow-on text from the article body so
-  // the excerpt fills the card height (see FeaturedHero).
-  const withLead = <T extends Parameters<typeof withLeadText>[0]>(list: T[]) =>
-    list.map((a, i) => (i === 0 ? withLeadText(a) : a));
+    (await getArticles(1000, filter))
+      .filter((a) => !onTop.has(a.slug))
+      .slice(0, 6)
+      .map(withReadingTime);
+  const elections = await belowTop('work');
+  const context = await belowTop('blog');
 
   return (
-    <Container
-      size="lg"
-      bg="background.2"
-      maw="1200px"
-      w="100%"
-      p={0}
-      m="0 auto"
-    >
+    <Container size="lg" bg="background.2" maw="1200px" w="100%" p={0} m="0 auto">
       <HeroTitle />
-
-      {articles_latest.length > 0 ? (
-        <FeaturedHero
-          title="Latest"
-          articles={withLead(articles_latest)}
-          articleBasePath="/a"
-          themeColor="brandNavy.7"
-          locale="en-GB"
-          moreLink="/search"
-          moreLabel="More" />
-      ) : null}
-
-      {articles_elections.length > 0 ? (
-        <FeaturedHero
-          title="Elections"
-          articles={withLead(articles_elections)}
-          articleBasePath="/a"
-          themeColor="brand"
-          locale="en-GB"
-          moreLink="/elections"
-          moreLabel="More" />
-      ) : null}
-
-      {articles_context.length > 0 ? (
-        <FeaturedHero
-          title="Context"
-          articles={withLead(articles_context)}
-          articleBasePath="/a"
-          themeColor="#5e66d5"
-          locale="en-GB"
-          moreLink="/context"
-          moreLabel="More" />
-      ) : null}
-
-      <Testimonials />
+      <TopVox articles={newest.map((a, i) => (i === 0 ? withLeadText(a) : a))} />
+      <SectionArt title="Elections" href="/elections" color="brand.6" skipTag="election" articles={elections} stred />
+      <SectionArt title="Context" href="/context" color="brandOrange.6" articles={context} stred />
+      <TestimonialsArt />
     </Container>
   );
 }

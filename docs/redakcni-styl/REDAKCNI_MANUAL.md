@@ -367,7 +367,7 @@ Horní blok homepage odpovídá na otázku „Co je nového?“, rubriky pod ní
 - **Od sedmého místa** je článek mezi titulky v Dalších článcích a zároveň s obrázkem ve své rubrice. Tohle dvojí zobrazení je záměr.
 - Dva články se stejným hlavním štítkem vedle sebe se prohodí jen uvnitř šestice. Starší článek nikdy nevytlačí novější mezi titulky. Hlavní článek se nepřesouvá.
 - **Speciály, Profily a podcasty** se do horního bloku nemíchají, mají vlastní pásy.
-- **Data Journalism Studio** má stejný princip: nahoře pás *Latest* se čtyřmi nejnovějšími články z obou rubrik, pásy *Elections* a *Context* je neopakují.
+- **Data Journalism Studio** má stejný princip: i světlý vzhled: nahoře šest nejnovějších článků z obou rubrik, vedle nich *More articles*, sekce *Elections* a *Context* horní šestici neopakují.
 
 Hlídá to `apps/web/app/page.tsx` a `TOP_CARDS` v `apps/web/components/frontpage/voxpot/TopVox.tsx`. *(26. 12. 2026: vánoční článek z 24. 12. v rubrice Kontext byl nejnovější, ale na homepage až dole v pásu Kontext.)*
 
