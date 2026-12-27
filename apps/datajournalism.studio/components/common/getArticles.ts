@@ -2,6 +2,7 @@
 import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
+import { readingMinutes } from '@/lib/readingTime';
 import {
   getArticles as _getArticles,
   readPublishedAt,
@@ -63,7 +64,16 @@ export function withLeadText<T extends Article>(article: T): T & { leadText?: st
     len += text.length;
     if (len >= LEAD_TEXT_MAX_CHARS) break;
   }
-  return parts.length ? { ...article, leadText: parts.join(' ') } : article;
+  return parts.length ? { ...article, leadText: parts.join('\n\n') } : article;
+}
+
+/** Reading time for homepage and listing cards. */
+export function withReadingTime<T extends Article>(article: T): T {
+  if (article.readingTime) return article;
+  const file = path.join(ARTICLES_DIR, article.slug, 'index.md');
+  if (!fs.existsSync(file)) return article;
+  const { content } = matter(fs.readFileSync(file, 'utf8'));
+  return { ...article, readingTime: readingMinutes(content) };
 }
 
 /** Public URL prefix of article pages on datajournalism.studio. */

@@ -1,7 +1,8 @@
 // app/specials/page.tsx – thematic series (English counterpart of /specialy on DataTimes.cz)
-import { Container, Paper, Title, Text, SimpleGrid, Anchor } from '@mantine/core';
+import { Container, Paper, Text, SimpleGrid, Anchor } from '@mantine/core';
 import { getArticles } from '@/components/common/getArticles';
-import { ArticlesSection } from '@/components/common/ArticlesSection';
+import RubrikaArt from '@/components/frontpage/art/RubrikaArt';
+import art from '@/components/frontpage/art/art.module.css';
 
 export const metadata = { title: 'Specials' };
 
@@ -22,14 +23,16 @@ export default async function SpecialsPage() {
 
   return (
     <Container size="lg" bg="background.2" maw="1200px" w="100%" p={0} m="0 auto">
-      <ArticlesSection sectionTitle="Elections around the world" articles={world} themeColor="brand" />
-      <ArticlesSection sectionTitle="Czech elections 2026" articles={czech} themeColor="brandRoyalBlue.6" />
+      <RubrikaArt title="Elections around the world" articles={world} color="brand.6" skipTag="election" heading="h2" />
+      <RubrikaArt title="Czech elections 2026" articles={czech} color="brandRoyalBlue.5" skipTag="election" heading="h2" />
 
-      <Paper py={30} px="md" bg="brandRoyalBlue.9" radius={0}>
-        <Title order={2} c="brand" mb="md">More projects</Title>
+      <section className={art.section} style={{ ['--rubrika' as string]: 'var(--mantine-color-brandNavy-9)' }}>
+        <header className={`${art.head} ${art.headStred}`}>
+          <h2 className={`${art.heading} ${art.verzalky}`}><span>More projects</span></h2>
+        </header>
         <SimpleGrid cols={{ base: 1, sm: 2, md: 3 }} spacing="lg">
           {moreProjects.map((p) => (
-            <Paper key={p.href} p="md" radius="md" bg="background.1">
+            <Paper key={p.href} p="md" radius={4} bg="background.3">
               <Anchor href={p.href} target="_blank" rel="noopener noreferrer" fw={700} c="brandRoyalBlue.9">
                 {p.title} ↗
               </Anchor>
@@ -37,7 +40,7 @@ export default async function SpecialsPage() {
             </Paper>
           ))}
         </SimpleGrid>
-      </Paper>
+      </section>
     </Container>
   );
 }
