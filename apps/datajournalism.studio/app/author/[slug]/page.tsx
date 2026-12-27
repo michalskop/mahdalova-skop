@@ -1,6 +1,6 @@
 // app/author/[slug]/page.tsx
 import { getArticles } from '@/components/common/getArticles';
-import { ArticlesSection } from '@/components/common/ArticlesSection';
+import RubrikaArt from '@/components/frontpage/art/RubrikaArt';
 import { Container } from '@mantine/core';
 import AuthorProfileCard from '@/components/common/AuthorProfileCard';
 import { getAllAuthors } from '@/utils/authorServerUtils';
@@ -76,7 +76,7 @@ export default async function Page({ params }: PageProps) {
         <AuthorProfileCard name={originalAuthor} />
         {/* The person card above already carries the name, so the section
             heading is a neutral "Articles". */}
-        <ArticlesSection sectionTitle="Articles" articles={articles} themeColor="brandRoyalBlue.3" />
+        <RubrikaArt title="Articles" articles={articles} color="brandRoyalBlue.5" heading="h2" />
       </>
     </Container>
   );

@@ -1,6 +1,6 @@
 // app/tag/[slug]/page.tsx
 import { getArticles } from '@/components/common/getArticles';
-import { ArticlesSection } from '@/components/common/ArticlesSection';
+import RubrikaArt from '@/components/frontpage/art/RubrikaArt';
 import { Container } from '@mantine/core';
 import { normalizeTag } from '@/utils/tagUtils';
 import { notFound } from 'next/navigation';
@@ -58,12 +58,12 @@ export default async function Page({ params }: PageProps) {
       m="0 auto"
     >
       <>
-        {/* Elections get the same red band as on the homepage; other tags stay
-            blue. Heading with a capital first letter (as on DataTimes.cz). */}
-        <ArticlesSection
-          sectionTitle={originalTag.charAt(0).toUpperCase() + originalTag.slice(1)}
+        {/* Elections keep their red accent as on the homepage, other tags are blue. */}
+        <RubrikaArt
+          title={originalTag.charAt(0).toUpperCase() + originalTag.slice(1)}
           articles={articles}
-          themeColor={slug === 'elections' ? 'brand' : 'brandRoyalBlue.3'}
+          color={slug === 'elections' ? 'brand.6' : 'brandRoyalBlue.5'}
+          skipTag={originalTag}
         />
       </>
     </Container>
