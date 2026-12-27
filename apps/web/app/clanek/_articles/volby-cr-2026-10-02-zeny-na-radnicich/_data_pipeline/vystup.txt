@@ -1,0 +1,35 @@
+
+OBCE CELKEM 2022
+  kandidáti: celkem 195223, ženy 65978 (34.2 %), muži 127011 (65.8 %), neurčeno 2234
+  zvolení: celkem 61780, ženy 17908 (29.2 %), muži 43369 (70.8 %), neurčeno 503
+  zvolen z kandidujících: ženy 27.1 %, muži 34.1 %
+
+STATUTÁRNÍ MĚSTA A PRAHA 2022
+  kandidáti: celkem 11349, ženy 3864 (34.8 %), muži 7225 (65.2 %), neurčeno 260
+  zvolení: celkem 1076, ženy 253 (23.9 %), muži 805 (76.1 %), neurčeno 18
+  zvolen z kandidujících: ženy 6.5 %, muži 11.1 %
+
+  z toho bez Prahy 2022
+  kandidáti: celkem 10285, ženy 3500 (34.8 %), muži 6564 (65.2 %), neurčeno 221
+  zvolení: celkem 1011, ženy 234 (23.5 %), muži 760 (76.5 %), neurčeno 17
+  zvolen z kandidujících: ženy 6.7 %, muži 11.6 %
+
+OBCE CELKEM 2026
+  kandidáti: celkem 189908, ženy 66255 (35.3 %), muži 121292 (64.7 %), neurčeno 2361
+  zvolení: celkem 61677, ženy 18634 (30.4 %), muži 42584 (69.6 %), neurčeno 459
+  zvolen z kandidujících: ženy 28.1 %, muži 35.1 %
+
+STATUTÁRNÍ MĚSTA A PRAHA 2026
+  kandidáti: celkem 10555, ženy 3673 (35.7 %), muži 6614 (64.3 %), neurčeno 268
+  zvolení: celkem 1070, ženy 287 (27.1 %), muži 773 (72.9 %), neurčeno 10
+  zvolen z kandidujících: ženy 7.8 %, muži 11.7 %
+
+  z toho bez Prahy 2026
+  kandidáti: celkem 9496, ženy 3301 (35.6 %), muži 5965 (64.4 %), neurčeno 230
+  zvolení: celkem 1005, ženy 267 (26.8 %), muži 728 (73.2 %), neurčeno 10
+  zvolen z kandidujících: ženy 8.1 %, muži 12.2 %
+
+KRAJE 2024
+  kandidáti: celkem 8269, ženy 2364 (29.1 %), muži 5771 (70.9 %), neurčeno 134
+  zvolení: celkem 685, ženy 145 (21.3 %), muži 537 (78.7 %), neurčeno 3
+  zvolen z kandidujících: ženy 6.1 %, muži 9.3 %

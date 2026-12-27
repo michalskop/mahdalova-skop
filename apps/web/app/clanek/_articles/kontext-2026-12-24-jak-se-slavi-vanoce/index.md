@@ -1,14 +1,14 @@
 ---
-title: "Ježíšek naděluje ve střední Evropě"
+title: "Kam vlastně chodí Ježíšek?"
 date: "2026-12-24"
 author: "Kateřina Mahdalová"
 excerpt: "Ježíšek nosí dárky v Česku, na Slovensku, v Maďarsku, Rakousku a na katolickém jihu Německa. Zbytek Evropy čeká na vousaté dědy, svatého Mikuláše, islandské trollí chasníky, Tři krále nebo Dědu Mráze. A dárky rozbaluje v rozmezí více než měsíce, od 5. prosince do 6. ledna."
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-web-v4.png"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-og-v4.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-square-v4.png"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-instagram-v4.png"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-story-v4.png"
-coverTitulek: "Ježíšek naděluje<br>ve střední Evropě"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-web-v6.png"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-og-v6.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-square-v6.png"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-instagram-v6.png"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-story-v6.png"
+coverTitulek: "Kam vlastně<br>chodí <span style='color:#ffcf02'>Ježíšek?</span>"
 coverPodtitulek: "Kdo nosí dárky ve zbytku kontinentu a kdy"
 filter: ["kontext"]
 linkColor: '#a47d03'
@@ -55,6 +55,14 @@ V Česku se proti Santovi několikrát ozval odpor. V roce 2006 rozjeli reklamn�
 
 Česká nadílka po štědrovečerní večeři je v Evropě jen jednou z pěti možností. Rozhoduje hlavně to, kdo dárky nosí: svatý Mikuláš nadělí v prosinci, Tři králové v lednu, Děda Mráz na Nový rok. A ani ti, kdo slaví Štědrý večer, nerozbalují dárky ve stejnou chvíli.
 
+Svatý Mikuláš přitom chodí i tam, kde hlavní dárky nosí Ježíšek. V Česku přichází večer 5. prosince [s čertem a často i s andělem](https://www.ceskenoviny.cz/zpravy/deti-dnes-ceka-nadilka-navstivi-je-mikulas-s-certem-a-andelem/2604711). Hodné děti dostanou ovoce, sladkosti nebo drobné dárky, zlobivé brambory a uhlí. Polské děti najdou v noci na 6. prosince [sladkosti v botě, v ponožce nebo pod polštářem](https://www.national-geographic.pl/lifestyle/mikolajki-6-grudnia-skad-wziela-sie-ta-tradycja-i-dlaczego-glowne-prezenty-czekaja-do-wigilii/). Zlobivé dřív Mikuláš symbolicky plácl biskupskou berlou.
+
+V Německu se boty vykládají přede dveře a Mikuláše tam místo čerta doprovází [Knecht Ruprecht](https://www.planet-wissen.de/kultur/brauchtum/weihnachtsbraeuche/weihnachten-braeuche-feiertage-nikolaus-100.html), jedna z pekelných postav. V Rakousku a jižním Bavorsku chodí s Mikulášem [krampus s kravskými zvonci a březovou metlou](https://austria-forum.org/af/AustriaWiki/Krampus), který zlobivé děti straší. Dárky z koše ale rozdává Mikuláš. Krampusácké průvody kolem 5. prosince jsou strašidelná podívaná, nic se při nich nenaděluje.
+
+Obchody ale v mnoha zemích vydělávají dvakrát a Vánoce dohánějí starší svátky. V Nizozemsku podle [průzkumu finanční platformy Raisin z letošního listopadu](https://www.raisin.com/nl-nl/newsroom/nationale-sint-en-kerst-enquete-2026/) kupuje ze všech, kdo letos chystají dárky, 36 % jen na Vánoce, 13 % jen na Mikuláše a 51 % na obojí. Belgičané podle průzkumu Klarna a iVox z roku 2020 [utratí na Mikuláše v průměru 58 eur na dítě](https://www.lalibre.be/economie/conjoncture/2020/12/01/les-belges-depensent-en-moyenne-58-euros-par-enfant-pour-saint-nicolas-FUJF7YXAYZC6JAYHV2RKFME24A/). Ve Španělsku se ve 41,6 % domácností dávají dárky jen na Tři krále, v 17,6 % jen o Vánocích a ve 33,9 % na obojí, [ukazuje loňský průzkum sociologického ústavu CIS](https://www.cis.es/documents/d/guest/es3547seMT_a-pdf). V roce 2009 dávalo dárky jen na Tři krále [53,6 % domácností](https://lepetitjournal.com/madrid/comprendre-espagne/noel-espagne-pere-noel-rois-mages-traditions-462641). Na dárky od Tří králů letos Španělé plánují v průměru 192 eur na osobu, na vánoční 176 eur, [uvádí spotřebitelská organizace OCU](https://lepetitjournal.com/madrid/comprendre-espagne/noel-espagne-pere-noel-rois-mages-traditions-462641).
+
+Italské děti dostanou hlavní dárky o Vánocích a 6. ledna jim Befana naplní punčochu sladkostmi. Na Befanu v roce 2025 [věšelo punčochu 48 % domácností](https://www.agi.it/economia/news/2025-01-05/epifania-coldiretti-calza-evitare-junk-food-29421481/). Islandským dětem nechávají skřítci [třináct nocí před Vánoci drobnost v botě na okně](https://www.mentalfloss.com/culture/folklore-mythology/why-children-iceland-shoes-windows-christmas), zlobivým syrovou bramboru.
+
 <ScrollyTelling yamlFile="scrollytelling-kdy.yaml" layout="overlay" width="full" />
 
 ## Na stole kapr, treska, krocan i fermentovaný rejnok
@@ -68,6 +76,8 @@ Severněji a západněji vládne vepřové. Norové se přou, jestli patří na 
 Islanďané jedí den před Štědrým dnem, na svátek svatého Thorláka, [fermentovaného rejnoka](https://www.visiticeland.com/article/christmas-in-iceland). Na Štědrý večer pak nejčastěji přijde na stůl uzená vepřová pečeně, uzené jehněčí až na Boží hod. Portugalci si dávají k štědrovečerní večeři *consoada* [sušenou tresku *bacalhau* s brambory a zelím](https://www.visitportugal.com/pt-pt/content/consoada-e-missa-do-galo).
 
 V pravoslavných zemích předchází Vánocům půst. Bulhaři prostírají na Štědrý večer [lichý počet postních jídel](https://bnr.bg/en/post/102086767/a-gift-for-a-gift-ritual-breads-and-an-odd-number-of-dishes-on-christmas-eve), obvykle sedm nebo devět: fazole, závitky sarmi s rýží nebo bulgurem a vařenou pšenici. Srbové pečou na Boží hod 7. ledna [chléb *česnica*](https://folklife.si.edu/magazine/foodways-holidays-orthodox-christmas-serbian-cesnica). Kdo v něm najde minci, toho čeká šťastný rok. Podobně Řekové krájejí na Nový rok koláč *vasilopita*, pojmenovaný po svatém Basilovi, který jim nosí dárky.
+
+<VanocniMapa />
 
 <VanocniOkna />
 

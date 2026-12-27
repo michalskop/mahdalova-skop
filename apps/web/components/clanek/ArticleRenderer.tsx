@@ -39,6 +39,7 @@ import { BrazilGainsChart, BrazilRegionsChart } from '@/components/charts/Brazil
 import BrazilMunicipalMap from '@/components/charts/BrazilMunicipalMap';
 import { SerbiaNightTimeline, SerbiaVotesChart } from '@/components/charts/SerbiaElectionCharts'; // one-off: Srbsko 2026
 import VanocniOkna from '@/components/clanek/VanocniOkna'; // one-off: Vánoce 2026, adventní okénka dárkonošů
+import VanocniMapa from '@/components/clanek/VanocniMapa'; // one-off: Vánoce 2026, mapa s popupy jídel a receptů
 import ObceKandidatkyMap from '@/components/charts/ObceKandidatkyMap'; // mapa obcí s jedinou kandidátkou (KV 1994–2026)
 import ObceStranyMap from '@/components/charts/ObceStranyMap'; // mapa obcí: zastupitelé SPD, ANO, Motoristů 2022 → 2026
 import ObceVoliciMap from '@/components/charts/ObceVoliciMap'; // mapa obcí: kolik voličů zastupují zastupitelé strany (KV 2026)
@@ -511,6 +512,7 @@ export function ArticleRenderer({
     BrazilMunicipalMap,
     SerbiaNightTimeline,
     VanocniOkna,
+    VanocniMapa,
     SerbiaVotesChart,
     ObceKandidatkyMap,
     ObceStranyMap,

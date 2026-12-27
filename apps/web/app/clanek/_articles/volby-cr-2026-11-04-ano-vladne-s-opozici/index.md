@@ -40,7 +40,7 @@ V Hradci Králové je znovu primátorkou Pavlína Springerová (Hradecký demokr
 
 Ve Frýdku-Místku zvolilo 30 ze 43 přítomných znovu Petra Korče z vítězného hnutí Naše Město F-M. Koalici má s kandidátkou Společně pro Frýdek-Místek, kterou tvoří KDU-ČSL, ODS, TOP 09 a STAN, dohromady 27 ze 43 mandátů ([ČTK](https://www.ceskenoviny.cz/zpravy/primatorem-frydku-mistku-je-opet-petr-korc-z-vitezneho-hnuti-nase-mesto-f-m/2896513)).
 
-Mezi osmi dosud zvolenými primátory je jediná žena, Pavlína Springerová. Další dvě ženy mají koalice ohlášené v Karlových Varech a v Havířově, Andreu Pfeffer Ferklovou a Ivetu Kočí Palkovskou, obě z ANO. V Prostějově se koalice rozhoduje mezi dvěma ženami. V roce 2022 vzešly ze statutárních měst [čtyři primátorky](/clanek/volby-cr-2026-10-02-zeny-na-radnicich).
+Mezi osmi dosud zvolenými primátory je jediná žena, Pavlína Springerová. Další dvě ženy mají koalice ohlášené v Karlových Varech a v Havířově, Andreu Pfeffer Ferklovou a Ivetu Kočí Palkovskou, obě z ANO. V Prostějově se koalice rozhoduje mezi dvěma ženami. V roce 2022 vzešlo ze statutárních měst [pět primátorek](/clanek/volby-cr-2026-10-02-zeny-na-radnicich).
 
 ## V Karviné a v Mostě vládne ANO s místními vítězi, soudy tam změnily mandáty
 

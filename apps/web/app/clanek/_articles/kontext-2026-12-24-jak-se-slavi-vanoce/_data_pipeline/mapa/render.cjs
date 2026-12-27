@@ -37,6 +37,7 @@ const stahni = (url, file) => new Promise((ok, ko) => {
 // (2400 × 1400, Evropa vpravo, vlevo moře pod textovými kartami, soubory *-siroka.*).
 // Evropa vyplní plochu co nejvíc: okraje (východ Ukrajiny, západ Portugalska, Grónsko, Afrika) se smí oříznout.
 const SIROKA = process.env.SIROKA === '1';
+const SLABE = 1; // už ukázané kategorie zůstávají v plné barvě jako ve vzoru (27. 12. 2026); průhlednost na noční modři kalila barvy
 const H = CFG.velikost, W = SIROKA ? 2400 : 1120, PRIP = SIROKA ? '-siroka' : '';
 const BOX = SIROKA ? [640, 0, W, H] : [0, 0, W, H]; // kam se vejde rámec Evropy
 const RAMEC = SIROKA ? CFG.ramecSiroka : CFG.ramecMobil;
@@ -219,20 +220,22 @@ async function main() {
       if (k && String(k).includes('|')) {
         const [a, b] = k.split('|');
         const barva = (x) => (krok.silne.includes(x) || krok.silne.includes('*') ? kategorie[x].barva
-          : krok.slabe.includes(x) || krok.slabe.includes('*') ? kategorie[x].svetla : B.zem);
+          : krok.slabe.includes(x) || krok.slabe.includes('*') ? (SLABE < 1 ? `${kategorie[x].barva}@${SLABE}` : kategorie[x].barva) : B.zem);
         const ca = barva(a), cb = barva(b);
         return ca === cb ? ca : sraf(ca, cb);
       }
       if (!k || !kategorie[k]) return zem(j);
       if (krok.silne.includes(k) || krok.silne.includes('*')) return kategorie[k].barva;
-      if (krok.slabe.includes(k) || krok.slabe.includes('*')) return kategorie[k].svetla;
+      if (krok.slabe.includes(k) || krok.slabe.includes('*')) return SLABE < 1 ? `${kategorie[k].barva}@${SLABE}` : kategorie[k].barva;
       return zem(j);
     };
     const parts = [];
+    // barva „#hex@0.5“ = hex s průhledností (už ukázané kategorie), pod ní se kreslí pevnina
+    const bv = (c, co = 'fill') => { const [h, o] = String(c).split('@'); return `${co}="${h}"${o ? ` ${co}-opacity="${o}"` : ''}`; };
     parts.push(`<rect width="${W}" height="${H}" fill="${B.more}"/>`);
     // výplně – obrys ve stejné barvě schová švy mezi regiony téže země
     const vyplne = dJ.map((j) => ({ j, c: fill(j) }));
-    if (noc) {
+    if (noc && B.zare) {
       // záře pod zeměmi, které se rozsvítily právě teď (a slabší pod dříve rozsvícenými)
       const zare = (barva, sila, op) => vyplne.filter((v) => v.c === barva || (v.c.startsWith('url') && [...vzory.values()].some((z) => `url(#${z.id})` === v.c && z.a === barva)))
         .map((v) => `<path d="${v.j.d}" fill="${B.zare}" stroke="${B.zare}" stroke-width="${sila}" stroke-linejoin="round"/>`).join('');
@@ -242,15 +245,22 @@ async function main() {
     }
     if (krok.svitani) {
       parts.push(`<defs><radialGradient id="svitani" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffc89f" stop-opacity="0.55"/><stop offset="0.5" stop-color="#8f9dc9" stop-opacity="0.25"/><stop offset="1" stop-color="#101432" stop-opacity="0"/></radialGradient></defs>`);
-      parts.push(`<ellipse cx="${330 + DX}" cy="700" rx="320" ry="420" fill="url(#svitani)"/>`);
+      { const [sx, sy] = KOTVA([330, 700]); parts.push(`<ellipse cx="${sx.toFixed(1)}" cy="${sy.toFixed(1)}" rx="320" ry="420" fill="url(#svitani)"/>`); }
     }
-    for (const { j, c } of vyplne) parts.push(`<path d="${j.d}" fill="${c}" stroke="${c}" stroke-width="0.8" stroke-linejoin="round"/>`);
+    // barevné (denní) mapy ztlumené jako na coveru: barvy z palety s mírnou průhledností na noční modři
+    const tlum = noc ? 1 : (CFG.ztlumeni ?? 1);
+    parts.push(`<g opacity="${tlum}">`);
+    for (const { j, c } of vyplne) {
+      if (String(c).includes('@')) parts.push(`<path d="${j.d}" fill="${zem(j)}" stroke="${zem(j)}" stroke-width="0.8"/>`);
+      parts.push(`<path d="${j.d}" ${bv(c)} ${bv(c, 'stroke')} stroke-width="0.8" stroke-linejoin="round"/>`);
+    }
+    parts.push('</g>');
 
     parts.splice(1, 0, `<defs>${[...vzory.values()].map((v) => noc
       ? `<pattern id="${v.id}" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect width="14" height="14" fill="${v.b}"/><circle cx="7" cy="7" r="3.6" fill="${v.a}"/></pattern>`
-      : `<pattern id="${v.id}" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="18" height="18" fill="${v.b}"/><rect width="9" height="18" fill="${v.a}"/></pattern>`).join('')}</defs>`);
+      : `<pattern id="${v.id}" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="18" height="18" fill="${B.zem}"/><rect width="18" height="18" ${bv(v.b)}/><rect width="9" height="18" fill="${B.zem}"/><rect width="9" height="18" ${bv(v.a)}/></pattern>`).join('')}</defs>`);
     // hranice států
-    parts.push(`<g fill="none" stroke="${B.hranice}" stroke-width="1.6" stroke-linejoin="round">${dZeme.map((z) => `<path d="${z.d}"/>`).join('')}</g>`);
+    parts.push(`<g fill="none" stroke="${B.hranice}" stroke-width="1.4" stroke-linejoin="round">${dZeme.map((z) => `<path d="${z.d}"/>`).join('')}</g>`);
     // popisky
     const pop = (CFG.popisky[krok.vrstva] || []).filter((p) => krok.vrstva === 'cas' ? p.m === krok.moment : krok.popisky === '*' ? (krok.silne.includes(p.k) || krok.silne.includes('*')) && (!krok.skupiny || !p.g || krok.skupiny.includes(p.g)) : (krok.popisky || []).includes(p.t));
     for (const p of pop) {
@@ -258,24 +268,24 @@ async function main() {
       const fs_ = Math.round((p.s ?? CFG.pismo) * CFG.meritkoPisma);
       const radky = p.t.split('\n');
       const barva = noc ? B.text : kategorie[p.k]?.text ?? CFG.barvy.text;
+      const lem = '#101432'; // krémový popisek s tenkým nočním lemem čte se na všech výplních
       radky.forEach((r, i) => {
         const yy = y + (i - (radky.length - 1) / 2) * fs_ * 1.08 + fs_ * 0.35;
-        parts.push(`<text x="${x.toFixed(1)}" y="${yy.toFixed(1)}" text-anchor="middle" font-family="IBM Plex Sans" font-weight="${p.w ?? 700}" font-size="${fs_}" font-style="${p.i ? 'italic' : 'normal'}" fill="${barva}" stroke="${noc ? B.halo : '#ffffff'}" stroke-width="${(fs_ * 0.26).toFixed(1)}" stroke-linejoin="round" paint-order="stroke">${r}</text>`);
+        parts.push(`<text x="${x.toFixed(1)}" y="${yy.toFixed(1)}" text-anchor="middle" font-family="IBM Plex Sans" font-weight="${p.w ?? 600}" font-size="${fs_}" font-style="${p.i ? 'italic' : 'normal'}" fill="#fdfbf7" stroke="${lem}" stroke-width="${(fs_ * 0.18).toFixed(1)}" stroke-linejoin="round" paint-order="stroke">${r}</text>`);
       });
     }
-    // legenda (vlevo dole, do moře u Portugalska)
+    // legenda: jeden sloupec, menší a mírně průsvitná, v moři západně od Islandu a pod ním
     if (krok.legenda) {
-      // dva sloupce po třech, v moři mezi Islandem, Skotskem a Norskem
       const polozky = Object.values(kategorie);
-      const rad = 46, sl = CFG.legendaSloupec;
-      const [lx, ly] = (() => { const [x, y] = KOTVA([30, CFG.legendaY]); return [Math.max(30, Math.min(W - sl * 2 - 20, x)), Math.max(70, y)]; })();
-      const radku = Math.ceil(polozky.length / 2);
-      parts.push(`<rect x="${lx - 16}" y="${ly - 52}" width="${sl * 2 + 16}" height="${radku * rad + 66}" rx="12" fill="#ffffff" fill-opacity="0.94"/>`);
-      parts.push(`<text x="${lx}" y="${ly - 16}" font-family="IBM Plex Sans" font-weight="700" font-size="28" fill="#101432">${krok.legenda}</text>`);
+      const rad = 40, sirka = Math.max(CFG.legendaSirka, Math.round(krok.legenda.length * 12.4 + 30));
+      const isl = gp.bounds(geoFor.IS); // [[x0, y0], [x1, y1]] Islandu v pixelech
+      const lx = Math.max(24, Math.min(W - sirka - 24, isl[0][0] - CFG.legendaOdsazeniZapad));
+      const ly = Math.max(84, isl[1][1] + 52);
+      parts.push(`<text x="${lx}" y="${ly - 16}" font-family="IBM Plex Sans" font-weight="600" font-size="21" letter-spacing="3" fill="#ffcf02">${krok.legenda.toUpperCase()}</text>`);
       polozky.forEach((k, i) => {
-        const x = lx + Math.floor(i / radku) * sl, y = ly + (i % radku) * rad;
-        parts.push(`<rect x="${x}" y="${y}" width="30" height="30" rx="6" fill="${k.barva}"/>`);
-        parts.push(`<text x="${x + 42}" y="${y + 23}" font-family="IBM Plex Sans" font-weight="500" font-size="25" fill="#101432">${k.kratce ?? k.nazev}</text>`);
+        const y = ly + i * rad;
+        parts.push(`<rect x="${lx}" y="${y}" width="26" height="26" rx="4" fill="${k.barva}" opacity="${tlum}"/>`);
+        parts.push(`<text x="${lx + 38}" y="${y + 20}" font-family="IBM Plex Sans" font-weight="400" font-size="24" fill="#e9ecf4">${k.kratce ?? k.nazev}</text>`);
       });
     }
     // neviditelná vrstva zvýrazněných jednotek: po jejich vnějším obrysu prohlížeč rozmístí žárovičky
@@ -308,7 +318,7 @@ async function main() {
     await page.setContent(`<!doctype html><html><head><style>html,body{margin:0;padding:0}</style></head><body>${svg}</body></html>`);
     await page.evaluate(() => document.fonts.ready);
     const png = await page.screenshot({ path: path.join(OUT, `${krok.soubor}${PRIP}.png`), clip: { x: 0, y: 0, width: W, height: H } });
-    const zarovky = await page.evaluate(spocitejZarovky, { rozestup: CFG.zarovky.rozestup });
+    const zarovky = CFG.zarovky.vypnuto ? [] : await page.evaluate(spocitejZarovky, { rozestup: CFG.zarovky.rozestup });
     fs.writeFileSync(path.join(OUT, `${krok.soubor}${PRIP}.svg`), svgSeZarovkami(png, zarovky, krok.vrstva === 'cas' ? CFG.noc.zarovky : CFG.zarovky.barvy, krok.vrstva === 'cas'));
     if (krok.hodiny) fs.writeFileSync(path.join(OUT, `${krok.soubor}${PRIP}-hodiny.svg`), cifernik(krok.hodiny, true, pred));
     console.log(`${String(i + 1).padStart(2)} ${krok.soubor}.png + .svg (${zarovky.length} žároviček)`);
