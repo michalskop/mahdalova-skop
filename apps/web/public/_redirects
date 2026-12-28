@@ -120,3 +120,8 @@
 /clanek/volby-cr-2026-11-05-presuny-volicu-kraje /clanek/volby-cr-2025-11-15-presuny-volicu-kraje 301
 /clanek/volby-cr-2026-11-05-presuny-volicu-kraje/ /clanek/volby-cr-2025-11-15-presuny-volicu-kraje 301
 /clanek/_articles/volby-cr-2026-11-05-presuny-volicu-kraje/* /clanek/_articles/volby-cr-2025-11-15-presuny-volicu-kraje/:splat 301
+
+# Poslankyně ve Sněmovně: slug sjednocen s navazujícím článkem o odmlkách (Kateřina 28. 12. 2026); stará URL byla živá od 10. 12.
+/clanek/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne /clanek/analyza-2026-12-09-jak-snemovna-nasloucha-poslankynim 301
+/clanek/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/ /clanek/analyza-2026-12-09-jak-snemovna-nasloucha-poslankynim 301
+/clanek/_articles/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/* /clanek/_articles/analyza-2026-12-09-jak-snemovna-nasloucha-poslankynim/:splat 301
