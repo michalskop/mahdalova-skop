@@ -672,6 +672,10 @@ Dva snímky téhož místa přes sebe, čtenář posouvá svislou čáru zprava 
 - Starší snímek (`pred`) nesmí mít datum vypálené ve fotce, ukazuje ho jen štítek vlevo nahoře (Kateřina 20. 12. 2026). U novějšího vynechat `poDatum`, když je datum ve fotce vpravo nahoře.
 - Popisky: první odstavec vlevo, ostatní vpravo; na mobilu pod sebou.
 
+### GlobusScrolly (rolovací glóbus)
+
+`<GlobusScrolly dataFile="svet.json" />` – karty s textem jedou přes živě kreslený glóbus (`apps/web/components/charts/GlobusScrolly.tsx`). Otáčení a přiblížení je navázané na posun stránky, takže čtenář vidí, odkud kam se mapa přesouvá, a při rolování zpět se vrací. Glóbus jde chytit a pootočit, na mobilu vodorovným tahem; další rolování ho samo vrátí. Texty a země jsou v `scrollytelling.yaml` (`zeme`, `steps[].ted`), hranice v topojsonu ve složce článku. Vzor: `analyza-2026-12-28-trump-a-jeho-agrese`. Použít, když příběh putuje mezi zeměmi; pro sérii hotových obrázků zůstává `ScrollyTelling`.
+
 ### `RouteTimeline` – vlnovka (`apps/web`)
 The wavy alternative to `Timeline` and the base for its modernisation. Cards alternate left / right; a thin scroll-drawn line (`ScrollRoute`) winds freely between them through a donut-logo stop beside each card's title. Live on `/o-nas`, `/podporte-nas`, `/specialy/kviff` (historie) and in articles and profiles.
 

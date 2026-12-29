@@ -1,0 +1,300 @@
+title: "Dva roky Trumpova druhého mandátu: útoky, nátlak a mimořádné pravomoci"
+subtitle: "Výběr doložených událostí od ledna 2025 do 28. prosince 2026, u každé je odkaz na zdroj"
+lastUpdated: "Aktualizováno: 28. prosince 2026"
+collapsedYears: []
+facetGroups:
+  - key: topic
+    label: "Typ události"
+    values:
+      - key: valka
+        label: "Vojenské údery"
+        color: "brandDeepRed.4"
+      - key: natlak
+        label: "Hrozby a nátlak"
+        color: "brandOrange.5"
+      - key: doma
+        label: "Doma ve Spojených státech"
+        color: "brandRoyalBlue.4"
+      - key: kontrola
+        label: "Kongres, soudy, volby a OSN"
+        color: "brandTeal.4"
+events:
+  - year: 2025
+    month: 1
+    facets:
+      topic: doma
+    date: "20. ledna 2025"
+    title: "Slib míru a stav nouze"
+    summary: "V inauguračním projevu Trump slibuje, že bude „mírotvorcem“. Tentýž den vyhlásí stav nouze na hranici s Mexikem. Omilostní také téměř všechny odsouzené za útok na americký parlament z ledna 2021, čtrnácti dalším zkrátí tresty."
+    link: "https://millercenter.org/the-presidency/presidential-speeches/january-20-2025-inaugural-address"
+    linkText: "Inaugurační projev, Miller Center"
+  - year: 2025
+    month: 2
+    facets:
+      topic: valka
+    date: "1. února 2025"
+    title: "Nálety v Somálsku"
+    summary: "Dvanáct dní po nástupu do úřadu nařídí Trump první útok, cílem je Islámský stát. Se souhlasem somálské vlády pak Američané v zemi bombardují celé dva roky."
+    link: "https://www.yahoo.com/news/department-defense-statement-u-africa-175809653.html"
+    linkText: "Prohlášení ministerstva obrany"
+  - year: 2025
+    month: 3
+    facets:
+      topic: doma
+    date: "březen 2025"
+    title: "Válečný zákon proti Venezuelanům"
+    summary: "Prezident označí venezuelský gang Tren de Aragua za invazní sílu a použije zákon z roku 1798. Bez soudu pak pošle 252 Venezuelanů do vězení v Salvadoru. Asi polovina z nich nemá žádný trestní záznam. Human Rights Watch zjistí, že je tam dozorci systematicky mučili."
+    link: "https://www.hrw.org/news/2025/11/12/us/el-salvador-torture-of-venezuelan-deportees"
+    linkText: "Human Rights Watch"
+  - year: 2025
+    month: 3
+    facets:
+      topic: valka
+    date: "13. března 2025"
+    title: "Úder v Iráku"
+    summary: "Americké letectvo ve spolupráci s iráckou armádou zabije jednoho z velitelů Islámského státu."
+    link: "https://www.goodmorningamerica.com/news/story/centcom-forces-kill-isis-chief-global-operations-precision-119825288"
+    linkText: "ABC News"
+  - year: 2025
+    month: 3
+    facets:
+      topic: valka
+    date: "15. března 2025"
+    title: "Bombardování Jemenu"
+    summary: "Oficiálním důvodem jsou útoky povstalců, takzvaných Húsíů, na obchodní lodě. Interní zpráva Pentagonu, tedy ministerstva obrany, později připustí nejméně 153 zabitých civilistů. Nezávislý Yemen Data Project jich napočítá 238."
+    link: "https://theintercept.com/2026/08/11/war-department-civilian-casualties-boat-strikes-yemen/"
+    linkText: "The Intercept"
+  - year: 2025
+    month: 6
+    facets:
+      topic: valka
+    date: "21. června 2025"
+    title: "Nálety na íránská jaderná zařízení"
+    summary: "Trump je označí za „kompletně a naprosto zničená“. Podle předběžného odhadu vojenské rozvědky se ale íránský program jen zdrží o několik měsíců. V únoru začne kvůli němu Trump novou válku."
+    link: "https://www.jta.org/2025/06/25/israel/obliterated-or-merely-delayed-u-s-intelligence-casts-doubt-on-extent-of-damage-to-iranian-nuclear-program"
+    linkText: "JTA"
+  - year: 2025
+    month: 7
+    facets:
+      topic: doma
+    date: "rok 2025"
+    title: "Hlad po škrtech v zahraniční pomoci"
+    summary: "Ministr zahraničí Marco Rubio tvrdí, že kvůli škrtům „nikdo nezemřel“. Není to pravda. V keňském uprchlickém táboře Kakuma došly po výpadku amerických peněz příděly a 136 tisíc lidí nedostalo nic. V tamní nemocnici zemřelo během roku nejméně 54 dětí s komplikacemi podvýživy, mezi nimi sedmiměsíční Santina."
+    link: "https://www.propublica.org/article/kenya-trump-usaid-world-food-program-starvation-children-deaths"
+    linkText: "ProPublica"
+  - year: 2025
+    month: 9
+    facets:
+      topic: valka
+    date: "2. září 2025"
+    title: "První úder na loď v Karibiku"
+    summary: "Zemře 11 lidí, dva z nich až při dalším úderu, když přežili první a drželi se trosek. Do 23. prosince 2026 vzroste počet úderů na 79 a mrtvých nebo nezvěstných na 262. Vláda mluví o boji s pašeráky drog, nezávislí experti OSN o vraždách."
+    link: "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/"
+    linkText: "Přehled Just Security"
+  - year: 2025
+    month: 9
+    facets:
+      topic: doma
+    date: "30. září 2025"
+    title: "Města jako cvičiště armády"
+    summary: "Před generály mluví Trump o „válce zevnitř“ a navrhuje použít americká města jako „cvičiště“ pro vojáky."
+    link: "https://www.militarytimes.com/news/pentagon-congress/2025/09/30/trump-suggests-using-us-cities-as-training-grounds-for-military/"
+    linkText: "Military Times"
+  - year: 2025
+    month: 11
+    facets:
+      topic: kontrola
+    date: "24. listopadu 2025"
+    title: "Soud zruší obžaloby Trumpových kritiků"
+    summary: "Stíhaní byli bývalý šéf Federálního úřadu pro vyšetřování (FBI) James Comey a newyorská generální prokurátorka Letitia James. Soudkyně případy zastaví, protože žalobkyně nebyla jmenovaná podle zákona."
+    link: "https://www.nbcnews.com/politics/rcna244775"
+    linkText: "NBC News"
+  - year: 2025
+    month: 12
+    facets:
+      topic: valka
+    date: "19. prosince 2025"
+    title: "Odveta v Sýrii"
+    summary: "Islámský stát zabil u Palmýry dva americké vojáky a tlumočníka. Americká armáda v odvetě zasáhne přes 70 cílů."
+    link: "https://www.dvidshub.net/news/555097/centcom-launches-operation-hawkeye-strike-against-isis-syria"
+    linkText: "Americká armáda"
+  - year: 2025
+    month: 12
+    facets:
+      topic: kontrola
+    date: "23. prosince 2025"
+    title: "Nejvyšší soud zastaví vojáky v Chicagu"
+    summary: "Trump chce ve městě nasadit Národní gardu, tedy vojáky v záloze. Soud to předběžně odmítne, protože vláda neprokázala, že na to má oprávnění."
+    link: "https://www.cbsnews.com/news/trump-supreme-court-national-guard-chicago"
+    linkText: "CBS News"
+  - year: 2025
+    month: 12
+    facets:
+      topic: valka
+    date: "25. prosince 2025"
+    title: "Vánoční údery v Nigérii"
+    summary: "Trump tvrdí, že trestá teroristy, kteří zabíjejí křesťany. Nigerijská vláda na úderech spolupracuje, výklad o pronásledování křesťanů ale odmítá. Kdo při nich zemřel, se podle mluvčího nigerijského prezidenta neví."
+    link: "https://www.cbsnews.com/news/u-s-launches-strikes-on-isis-targets-in-nigeria-trump-says"
+    linkText: "CBS News"
+  - year: 2026
+    month: 1
+    facets:
+      topic: valka
+    date: "3. ledna 2026"
+    title: "Únos venezuelského prezidenta"
+    summary: "Americké síly bombardují hlavní město Caracas a odvezou Nicoláse Madura do vězení v New Yorku. Podle Venezuely zemře 83 lidí. Úřad OSN pro lidská práva konstatuje porušení mezinárodního práva. Trump oznámí, že zemi budou Spojené státy řídit."
+    link: "https://news.un.org/en/story/2026/01/1166707"
+    linkText: "OSN"
+  - year: 2026
+    month: 1
+    facets:
+      topic: doma
+    date: "7. ledna 2026"
+    title: "Agent zastřelí Renee Good"
+    summary: "Sedmatřicetiletá básnířka a matka tří dětí sedí v Minneapolis v autě, když po ní agent imigračního úřadu třikrát vystřelí. Vláda mluví o domácím terorismu. Human Rights Watch po rozboru videí o nezákonném zabití. Obžalovaný není nikdo."
+    link: "https://www.hrw.org/news/2026/06/18/us-federal-government-terrorized-minnesota-communities"
+    linkText: "Human Rights Watch"
+  - year: 2026
+    month: 1
+    facets:
+      topic: doma
+    date: "14. ledna 2026"
+    title: "FBI prohledá dům novinářky"
+    summary: "Vyšetřovatelé zabaví telefon, počítače i hodinky Hannah Natanson z deníku The Washington Post, prý kvůli úniku tajných informací. Soud v květnu potvrdí, že vláda její materiály sama prohledávat nesmí, a vládní postoj označí za neudržitelný. Obviněná není. Jestli už dostala všechno zpět, se nám zjistit nepodařilo."
+    link: "https://reporterscommittee.org/wp-content/uploads/2026/05/2026-05-04-Natanson-search-opinion-and-order.pdf"
+    linkText: "Rozhodnutí soudu"
+  - year: 2026
+    month: 1
+    facets:
+      topic: natlak
+    date: "19. ledna 2026"
+    title: "Dopis do Norska kvůli Nobelově ceně"
+    summary: "Vyjde najevo, že Trump napsal norskému premiérovi, že už „necítí povinnost myslet čistě na mír“, a znovu žádal kontrolu nad Grónskem, které patří k Dánsku. Použití síly proti ostrovu o dva dny později vyloučí."
+    link: "https://www.aljazeera.com/news/2026/1/19/trump-tells-norway-pm-not-bound-to-think-purely-of-peace-after-nobel-snub"
+    linkText: "Al Jazeera"
+  - year: 2026
+    month: 1
+    facets:
+      topic: doma
+    date: "24. ledna 2026"
+    title: "Agenti zastřelí Alexe Prettiho"
+    summary: "Zdravotní bratr z Minneapolis pomáhá ženě, kterou agent srazil na zem. Podle obžaloby klečí s telefonem a brýlemi v rukou a zbraň už mu vzali, když na něj začnou střílet. Jeden z agentů je od prosince obžalovaný z vraždy, soud ještě nerozhodl."
+    link: "https://www.fox9.com/news/alex-pretti-shooting-charges-jesus-ochoa"
+    linkText: "FOX 9 Minneapolis"
+  - year: 2026
+    month: 1
+    facets:
+      topic: natlak
+    date: "29. ledna 2026"
+    title: "Stav nouze kvůli Kubě"
+    summary: "Trump označí Kubu za „neobvyklou a mimořádnou hrozbu“ a pohrozí cly zemím, které jí dodají ropu. O dronech ve výnosu není ani slovo."
+    link: "https://www.whitehouse.gov/presidential-actions/2026/01/addressing-threats-to-the-united-states-by-the-government-of-cuba/"
+    linkText: "Výnos, Bílý dům"
+  - year: 2026
+    month: 1
+    facets:
+      topic: doma
+    date: "30. ledna 2026"
+    title: "Epsteinovy spisy až po termínu"
+    summary: "Ministerstvo spravedlnosti zveřejní přes tři miliony stran z vyšetřování finančníka Jeffreyho Epsteina, obviněného ze sexuálního zneužívání dívek. Zákonná lhůta vypršela 19. prosince. Že by chránilo Trumpa, ministerstvo odmítá."
+    link: "https://www.aljazeera.com/news/2026/1/30/us-department-of-justice-releases-three-million-new-epstein-documents"
+    linkText: "Al Jazeera"
+  - year: 2026
+    month: 2
+    facets:
+      topic: kontrola
+    date: "20. února 2026"
+    title: "Nejvyšší soud zruší cla"
+    summary: "Trump zdražil dovoz z většiny světa a opřel se o zákon pro stav nouze. Šest soudců z devíti rozhodne, že mu ten zákon cla zavádět nedovoluje."
+    link: "https://www.supremecourt.gov/opinions/25pdf/607us2r12_8nj9.pdf"
+    linkText: "Rozsudek Nejvyššího soudu USA"
+  - year: 2026
+    month: 2
+    facets:
+      topic: valka
+    date: "28. února 2026"
+    title: "Válka s Íránem"
+    summary: "Spojené státy a Izrael zaútočí na Írán den poté, co ománský prostředník označil dohodu za dosažitelnou. Trump mluví o bezprostřední hrozbě, lidé z jeho vlastní administrativy ji parlamentu nepotvrdí. První den zasáhnou americké střely školu v Minábu a zabijí přes sto dětí."
+    link: "https://www.aljazeera.com/news/2026/9/17/un-fact-finding-mission-says-us-committed-possible-war-crimes-in-iran"
+    linkText: "Al Jazeera o zprávě vyšetřovatelů OSN"
+  - year: 2026
+    month: 3
+    facets:
+      topic: valka
+    date: "6. března 2026"
+    title: "Bomby na farmu v Ekvádoru"
+    summary: "Spojené státy a Ekvádor oznámí společný útok na tábor pašeráků drog. Podle Human Rights Watch bomby shodila ekvádorská armáda a jeden z cílů byla zřejmě mléčná farma. Američané pomáhali s plánováním a poslali vrtulník."
+    link: "https://www.hrw.org/report/2026/07/21/a-dangerous-partnership/abuses-unanswered-questions-and-us-ecuador-security"
+    linkText: "Human Rights Watch"
+  - year: 2026
+    month: 4
+    facets:
+      topic: kontrola
+    date: "28. dubna 2026"
+    title: "Senát odmítne chránit Kubu před útokem"
+    summary: "Opozice chce, aby Trump nemohl na Kubu zaútočit bez souhlasu Kongresu, tedy amerického parlamentu. Republikáni návrh zastaví 51 hlasy proti 47 s tím, že žádné boje se nevedou."
+    link: "https://www.pbs.org/newshour/politics/senate-republicans-reject-attempt-to-end-trumps-blockade-of-cuba"
+    linkText: "AP přes PBS"
+  - year: 2026
+    month: 5
+    facets:
+      topic: kontrola
+    date: "1. května 2026"
+    title: "Trump tvrdí, že válka s Íránem skončila"
+    summary: "Prezident smí bez souhlasu Kongresu bojovat nejvýš šedesát dní. U války s Íránem lhůta právě vyprší. Trump o souhlas nepožádá a napíše, že boje „skončily“. V červenci nařídí nové bombardování Íránu."
+    link: "https://www.pbs.org/newshour/amp/politics/trump-says-deadline-for-congress-to-approve-iran-war-doesnt-apply-claiming-hostilities-have-terminated"
+    linkText: "AP přes PBS"
+  - year: 2026
+    month: 5
+    facets:
+      topic: natlak
+    date: "20. května 2026"
+    title: "Obžaloba Raúla Castra"
+    summary: "Ministerstvo spravedlnosti zveřejní obžalobu čtyřiadevadesátiletého bývalého vůdce Kuby za sestřelení dvou civilních letadel v roce 1996."
+    link: "https://www.justice.gov/opa/pr/united-states-unseals-superseding-indictment-charging-raul-castro-and-five-castro-regime-co"
+    linkText: "Ministerstvo spravedlnosti USA"
+  - year: 2026
+    month: 6
+    facets:
+      topic: doma
+    date: "30. června 2026"
+    title: "Přes miliardu dolarů z kryptoměn"
+    summary: "Trump v majetkovém přiznání uvede za rok 2025 přes 1,4 miliardy dolarů z rodinných kryptoměnových firem. O pravidlech tohoto odvětví rozhoduje jeho vláda."
+    link: "https://www.aljazeera.com/news/2026/6/30/donald-trump-reports-1-4bn-in-cryptocurrency-income-in-government-filing"
+    linkText: "Al Jazeera"
+  - year: 2026
+    month: 9
+    facets:
+      topic: kontrola
+    date: "17. září 2026"
+    title: "Vyšetřovatelé OSN mluví o válečném zločinu"
+    summary: "Mise má „rozumné důvody se domnívat“, že Spojené státy při úderech v Íránu spáchaly válečný zločin, mimo jiné v Minábu. Íránskou státní moc viní ze zločinů proti lidskosti."
+    link: "https://www.cbsnews.com/news/us-war-crimes-iran-possible-un/"
+    linkText: "CBS News"
+  - year: 2026
+    month: 11
+    facets:
+      topic: kontrola
+    date: "3. listopadu 2026"
+    title: "Republikáni přijdou o Kongres"
+    summary: "Demokraté vyhrají obě komory. Trump o několik dní později začne bez důkazů mluvit o volebním podvodu."
+    link: "https://www.aljazeera.com/news/2026/11/9/trump-reverses-stance-alleges-fraud-in-recent-us-midterm-elections"
+    linkText: "Al Jazeera"
+  - year: 2026
+    month: 12
+    facets:
+      topic: natlak
+    date: "15. prosince 2026"
+    title: "OSN varuje před krizí na Kubě"
+    summary: "Chybí 76 % základních léků a přes 2,3 milionu lidí zažívá výpadky vody delší než dva týdny. Vedle amerických sankcí jmenuje OSN i hurikán Melissa a dřívější propad ekonomiky."
+    link: "https://news.un.org/en/story/2026/12/1169010"
+    linkText: "OSN"
+  - year: 2026
+    month: 12
+    facets:
+      topic: valka
+    date: "28. prosince 2026"
+    title: "Bombardování Havany"
+    summary: "Trump vydá rozkaz v 1.25 ráno, o půl hodiny později dopadnou bomby na loděnici v přístavu. Kuba hlásí jednoho zraněného a přeruší diplomatické styky. Důkaz, že chtěla zaútočit, Trump neukázal. „Ještě jsme neskončili,“ říká."
+    link: "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+    linkText: "AP přes PBS"

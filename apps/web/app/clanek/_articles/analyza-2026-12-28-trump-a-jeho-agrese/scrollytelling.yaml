@@ -1,0 +1,113 @@
+# Rolovací glóbus „Kolik zemí Spojené státy napadly“ (<GlobusScrolly dataFile="svet.json" />, komponenta components/charts/GlobusScrolly.tsx).
+# Pořadí = datum prvního amerického úderu po 20. 1. 2025 (Sýrie 30. 1., Somálsko 1. 2., Irák 13. 3., Jemen 15. 3., Írán 22. 6., Nigérie 25. 12. 2025, Venezuela 3. 1., Kuba 28. 12. 2026).
+# svet.json = hranice Eurostat GISCO 2020, zjednodušené: viz _data_pipeline/mapa/README.md.
+alt: 'Glóbus bez zvýrazněných zemí'
+prehled: [-13, 17]
+
+zeme:
+  'SY': { nazev: 'Sýrie', obdobi: 'od ledna 2025', popisek: [38.3, 35.3], stred: [41, 28] }
+  'SO': { nazev: 'Somálsko', obdobi: 'od února 2025', popisek: [46.5, 5.2], stred: [43, 12] }
+  'IQ': { nazev: 'Irák', obdobi: 'od března 2025', popisek: [43.6, 32.6], stred: [44, 28] }
+  'YE': { nazev: 'Jemen', obdobi: 'březen až květen 2025', popisek: [47.6, 15.9], stred: [46, 20] }
+  'IR': { nazev: 'Írán', obdobi: 'od června 2025', popisek: [54.5, 32.6], stred: [50, 27] }
+  'NG': { nazev: 'Nigérie', obdobi: 'od prosince 2025', popisek: [8, 9.6], stred: [12, 11] }
+  'VE': { nazev: 'Venezuela', obdobi: 'leden 2026', popisek: [-65.5, 7.4], stred: [-69, 10] }
+  'EC': { nazev: 'Ekvádor', obdobi: 'březen 2026', popisek: [-78.3, -1.5], stred: [-74, 4], nepocitat: true }
+  'CU': { nazev: 'Kuba', obdobi: '28. prosince 2026', popisek: [-79, 21.9], stred: [-77, 18] }
+
+steps:
+  - ted: 'SY'
+    alt: 'Glóbus, zvýrazněná je Sýrie'
+    text: |
+      <span class="dt-step-kicker">Od ledna 2025</span><p class="dt-step-title">Sýrie</p>
+      <p><strong>Verze USA:</strong> Deset dní po Trumpově nástupu armáda oznámila, že zabila <a style="color:#de1743" href="https://www.stripes.com/theaters/middle_east/2025-01-31/centcom-strike-in-syria-16668184.html">člena skupiny napojené na al-Káidu</a>. V prosinci 2025 začala bombardovat Islámský stát. Byla to <a style="color:#de1743" href="https://www.dvidshub.net/news/555097/centcom-launches-operation-hawkeye-strike-against-isis-syria">odveta</a> za smrt dvou amerických vojáků a tlumočníka. Do února prý zabila nebo zajala <a style="color:#de1743" href="https://www.aljazeera.com/news/2026/2/14/us-army-launches-retaliatory-strikes-on-dozens-of-isil-targets-in-syria">přes padesát lidí</a>.</p>
+      <p><strong>Ověřeno:</strong> Nejméně <a style="color:#de1743" href="https://www.hurriyetdailynews.com/syria-reaffirms-anti-isil-fight-after-us-strikes-on-terror-targets-216997">pět zabitých</a> členů Islámského státu. Potvrdila je Syrská organizace pro lidská práva, která mrtvé počítá nezávisle na Američanech. Pro vyšší číslo jsme nezávislé potvrzení nenašli. V říjnu 2025 navíc vojáci při razii ve městě Dumajr místo teroristy zabili <a style="color:#de1743" href="https://airwars.org/?p=327291">tajného agenta syrské vlády</a>.</p>
+
+  - ted: 'SO'
+    alt: 'Glóbus, k Sýrii přibylo Somálsko'
+    text: |
+      <span class="dt-step-kicker">Od února 2025</span><p class="dt-step-title">Somálsko</p>
+      <p><strong>Verze USA:</strong> Armáda útočí na Islámský stát a na aš-Šabáb, islamisty, kteří v zemi vedou válku proti vládě. První úder nařídil Trump <a style="color:#de1743" href="https://www.yahoo.com/news/department-defense-statement-u-africa-175809653.html">1. února 2025</a>. Od té doby jich výzkumníci z New America napočítali <a style="color:#de1743" href="https://www.newamerica.org/insights/half-a-year-without-a-strike-on-isis-somalia/">přes dvě stě</a>. Somálská vláda o pomoc stojí a údery s Američany koordinuje.</p>
+      <p><strong>Ověřeno:</strong> V září 2025 armáda oznámila, že zabila obchodníka se zbraněmi. Byl to Omar Abdullahi, kmenový stařešina. Podle místní kriminálky <a style="color:#de1743" href="https://www.aljazeera.com/news/2026/10/20/us-air-strikes-surge-in-somalia-as-families-seek-answers">neměl záznam</a> a nikdo ho nevyšetřoval. Somálský ministr obrany řekl v parlamentu, že ho mohli vyslechnout, místo aby ho zabili.</p>
+
+  - ted: 'SO'
+    alt: 'Glóbus se Somálskem'
+    text: |
+      <span class="dt-step-kicker">Somálsko</span><p class="dt-step-title">Osm dětí v Džamáme</p>
+      <p>Mrtvých civilistů je víc. V listopadu 2025 zemřelo ve městě Džamáme podle deníku <a style="color:#de1743" href="https://www.theguardian.com/global-development/2026/jun/16/somalia-us-trump-war-alshabaab-islamists-drone-airstrikes-civilian-deaths-children">The Guardian</a> při amerických úderech nejméně dvanáct civilistů, z toho osm dětí. Guardian vycházel z fotografií, videí, rentgenových snímků a svědectví.</p>
+      <p>Americká armáda přiznala, že ten den v okolí útočila. Mrtvé civilisty <a style="color:#de1743" href="https://www.aljazeera.com/news/2026/10/20/us-air-strikes-surge-in-somalia-as-families-seek-answers">odmítá</a>. Část zdrojů viní i <a style="color:#de1743" href="https://airwars.org/?p=371167">somálské vojáky</a>, které Američané cvičili.</p>
+
+  - ted: 'IQ'
+    alt: 'Glóbus, přibyl Irák'
+    text: |
+      <span class="dt-step-kicker">Od března 2025</span><p class="dt-step-title">Irák</p>
+      <p><strong>Verze USA:</strong> V březnu 2025 zabila armáda <a style="color:#de1743" href="https://www.goodmorningamerica.com/news/story/centcom-forces-kill-isis-chief-global-operations-precision-119825288">jednoho z velitelů Islámského státu</a>. Letos útočí na ozbrojené milice, které podporuje Írán.</p>
+      <p><strong>Ověřeno:</strong> Velitelovu smrt <a style="color:#de1743" href="https://www.aljazeera.com/news/2025/3/14/iraq-says-dangerous-isil-leader-abu-khadija-killed">potvrdila i irácká vláda</a>, jejíž vojáci se na akci podíleli. Milice jsou ale oficiálně součástí iráckých sil. Letos v březnu zasáhly bomby vojenskou kliniku na základně Habbáníja a zemřelo <a style="color:#de1743" href="https://www.aljazeera.com/news/2026/3/25/a-heinous-crime-air-strikes-kill-seven-fighters-in-iraqs-anbar">sedm lidí</a>. Irák to nazval ohavným zločinem a předvolal si amerického diplomata. V červenci zabil společný úder Američanů a Saúdské Arábie <a style="color:#de1743" href="https://al-monitor.com/originals/2026/07/us-saudi-strikes-iraq-kill-20-including-iranians">nejméně dvacet</a> členů milic. Trump tvrdil, že o něm Bagdád věděl. Irácká vláda útok odsoudila jako agresi.</p>
+
+  - ted: 'YE'
+    alt: 'Glóbus, přibyl Jemen'
+    text: |
+      <span class="dt-step-kicker">Březen až květen 2025</span><p class="dt-step-title">Jemen</p>
+      <p><strong>Verze USA:</strong> Armáda útočila na Húsíe, povstalce, kteří ovládají velkou část Jemenu a <a style="color:#de1743" href="https://www.presidency.ucsb.edu/documents/statement-united-states-airstrikes-against-the-houthi-rebel-group-yemen">ostřelovali lodě</a> v Rudém moři.</p>
+      <p><strong>Ověřeno:</strong> Zemřelo i nejméně 153 civilistů. Napočítalo je samo americké ministerstvo obrany ve zprávě, kterou poslalo Kongresu a nezveřejnilo. Víme o ní díky serveru <a style="color:#de1743" href="https://theintercept.com/2026/08/11/war-department-civilian-casualties-boat-strikes-yemen/">The Intercept</a>, kterému její obsah popsali dva státní úředníci. Mluvili anonymně, protože o zprávě nesmějí hovořit. Nezávislý projekt Yemen Data Project napočítal mrtvých civilistů nejméně 238.</p>
+
+  - ted: 'YE'
+    alt: 'Glóbus s Jemenem'
+    text: |
+      <span class="dt-step-kicker">Jemen</span><p class="dt-step-title">Přístav, přes který jde jídlo a pomoc</p>
+      <p>V dubnu 2025 bomby zničily část přístavu Rás Ísá. Zabily 84 civilistů, 49 z nich v přístavu pracovalo. Podle organizace <a style="color:#de1743" href="https://www.hrw.org/news/2025/06/04/yemen-us-strikes-on-port-an-apparent-war-crime">Human Rights Watch</a> jde o zjevný válečný zločin.</p>
+      <p><strong>Proč?</strong> Válečné právo dovoluje útočit jen na vojenské cíle. Američané řekli, že chtějí Húsíe připravit o peníze z paliva. Takhle by se ale dal bombardovat skoro každý podnik v zemi. Že by v přístavu byly zbraně, nikdo nedoložil. A i kdyby tam byly, škoda na civilistech by byla nepřiměřená. Rás Ísá je jeden ze tří přístavů, kterými do Jemenu proudí 70 procent obchodního dovozu a 80 procent humanitární pomoci.</p>
+
+  - ted: 'IR'
+    alt: 'Glóbus, přibyl Írán'
+    text: |
+      <span class="dt-step-kicker">Od června 2025</span><p class="dt-step-title">Írán</p>
+      <p><strong>Verze USA:</strong> Armáda útočila na <a style="color:#de1743" href="https://www.govinfo.gov/content/pkg/CDOC-119hdoc64/html/CDOC-119hdoc64.htm">jaderná zařízení</a>, od února 2026 i na vojsko a vedení státu. Odvracela prý bezprostřední hrozbu.</p>
+      <p><strong>Ověřeno:</strong> Žádná bezprostřední hrozba se nepotvrdila. Americké střely zasáhly školu v Minábu a zabily <a style="color:#de1743" href="https://www.nbcnewyork.com/news/national-international/reconstruct-us-strike-killed-iran-school-children/6520384/">123 dětí</a>. Jen do začátku dubna zemřelo podle íránské organizace HRANA <a style="color:#de1743" href="https://niacouncil.org/wp-content/uploads/2026/07/Civiliancasualties_Niacreport.pdf">1 701 civilistů</a>.</p>
+
+  - ted: 'NG'
+    alt: 'Glóbus, přibyla Nigérie'
+    text: |
+      <span class="dt-step-kicker">Od prosince 2025</span><p class="dt-step-title">Nigérie</p>
+      <p><strong>Verze USA:</strong> O Vánocích 2025 armáda oznámila, že na severozápadě země zabila <a style="color:#de1743" href="https://www.africom.mil/pressrelease/36158/us-africa-command-conducts-strike-against-isis-in-nigeria">teroristy z Islámského státu</a>. Trump to popsal jako trest za vraždění křesťanů.</p>
+      <p><strong>Ověřeno:</strong> Mluvčí nigerijského prezidenta řekl, že <a style="color:#de1743" href="https://www.africanews.com/2026/01/26/us-nigeria-diverge-in-details-over-strikes-on-militants/">se neví</a>, kdo zemřel. Novináři z nigerijské redakce HumAngle mluvili s místními, prošli satelitní snímky a <a style="color:#de1743" href="https://prismreports.org/2026/01/14/there-is-no-isis-here-nigerians-in-sokoto-state-question-u-s-airstrikes/">nenašli známku</a>, že by údery zasáhly jediného teroristu. Nevybuchlá munice naopak dopadla skoro tisíc kilometrů daleko, do města Offa. Zničila hotel a zranila tři zaměstnance.</p>
+
+  - ted: 'NG'
+    alt: 'Glóbus s Nigérií'
+    text: |
+      <span class="dt-step-kicker">Nigérie</span><p class="dt-step-title">Souhlas pod pohrůžkou</p>
+      <p>V květnu 2026 armáda útočila znovu a hlásila přes 175 mrtvých teroristů. Podle vesničanů zahynulo i <a style="color:#de1743" href="https://www.dropsitenews.com/p/united-states-nigeria-iswap-borno-strikes-civilian-casualties">27 civilistů</a>. Jejich seznam sestavil starosta vsi, nezávisle ověřený není.</p>
+      <p>Nigerijská vláda s údery souhlasila a dodala k nim informace. Nejdřív jí ale Trump pohrozil, že do země vtrhne <a style="color:#de1743" href="https://www.pbs.org/newshour/world/trump-threatens-nigeria-with-potential-military-action-over-claims-of-christian-persecution">„se zbraněmi v ruce“</a>. Nigerijští právníci proto <a style="color:#de1743" href="https://journal.cfcomlaw.com/?p=1050">pochybují</a>, že souhlasila svobodně.</p>
+
+  - ted: 'VE'
+    alt: 'Glóbus, přibyla Venezuela'
+    text: |
+      <span class="dt-step-kicker">Leden 2026</span><p class="dt-step-title">Venezuela</p>
+      <p><strong>Verze USA:</strong> Armáda zasahovala, aby <a style="color:#de1743" href="https://www.govinfo.gov/content/pkg/CDOC-119hdoc124/html/CDOC-119hdoc124.htm">zatkla prezidenta Madura</a>. Střílela na lidi z jeho ochranky a na vojenské cíle.</p>
+      <p><strong>Ověřeno:</strong> Zasáhla i <a style="color:#de1743" href="https://www.bellingcat.com/news/2026/01/07/inside-the-strike-the-us-munition-that-hit-a-residential-building-in-venezuela/">bytový dům</a> ve městě Catia La Mar. Redakce Bellingcat to doložila podle zbytků americké střely. Zemřela tam <a style="color:#de1743" href="https://airwars.org/civilian-casualties/usven260103c-january-3-2026/">Rosa González</a>, bylo jí skoro osmdesát. Místní novináři dohledali <a style="color:#de1743" href="https://www.elespectador.com/mundo/venezuela/periodistas-identifican-77-muertos-tras-ataques-de-ee-uu-en-venezuela/">77 mrtvých</a>, většinou vojáky.</p>
+
+  - ted: 'EC'
+    alt: 'Glóbus, šrafovaně Ekvádor'
+    text: |
+      <span class="dt-step-kicker">Březen 2026</span><p class="dt-step-title">Ekvádor</p>
+      <p><strong>Verze USA:</strong> Letos v březnu americká armáda s ekvádorskou <a style="color:#de1743" href="https://www.govinfo.gov/content/pkg/CDOC-119hdoc141/html/CDOC-119hdoc141.htm">„naplánovala a provedla“</a> úder na tábor pašeráků drog, napsal Trump Kongresu.</p>
+      <p><strong>Ověřeno:</strong> Jeden ze zasažených cílů byl podle všeho mléčná farma. Zjistili to novináři a vyšetřovatelé <a style="color:#de1743" href="https://www.hrw.org/report/2026/07/21/a-dangerous-partnership/abuses-unanswered-questions-and-us-ecuador-security">Human Rights Watch</a>, kteří na místo přijeli. Ekvádorští vojáci tam podle nich vypálili tři usedlosti, mučili čtyři kolumbijské dělníky a na dvě z těch míst svrhli bomby.</p>
+
+  - ted: 'EC'
+    alt: 'Glóbus s Ekvádorem'
+    text: |
+      <span class="dt-step-kicker">Ekvádor</span><p class="dt-step-title">Kdo vlastně bombardoval?</p>
+      <p>Podle zdrojů deníku <a style="color:#de1743" href="https://gvwire.com/2026/03/25/the-us-said-it-helped-bomb-a-drug-camp-it-was-a-dairy-farm/">The New York Times</a> Američané farmu sami nebombardovali. Radili s plánováním a poslali na pomoc vrtulník. Ekvádor trvá na tom, že šlo o tábor pašeráků. Američtí senátoři chtěli od Pentagonu vysvětlení do 11. prosince, veřejnou odpověď <a style="color:#de1743" href="https://www.lasillavacia.com/en-vivo/congreso-de-ee-uu-pide-cuentas-por-torturas-a-colombianos-en-ecuador/">nedostali</a>.</p>
+      <p>Mezi osmi zeměmi proto Ekvádor není. Bomby podle dostupných zjištění svrhla ekvádorská armáda na vlastním území a Američané jí pomáhali se souhlasem tamní vlády. Jak velký podíl na útoku měli, se přesně neví. Kdyby se ukázalo, že sami bombardovali, byla by to devátá země.</p>
+
+  - ted: 'CU'
+    alt: 'Glóbus, přibyla Kuba'
+    text: |
+      <span class="dt-step-kicker">Prosinec 2026</span><p class="dt-step-title">Kuba</p>
+      <p><strong>Verze USA:</strong> Armáda zničila <a style="color:#de1743" href="https://whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland">sklady dronů</a> v havanské loděnici. Kuba jimi prý ohrožovala Spojené státy.</p>
+      <p><strong>Ověřeno:</strong> Důkaz Trump <a style="color:#de1743" href="https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions">neukázal</a>. Není jasné ani to, jestli jeho fotografie zbraní pocházejí z Kuby. Kuba útočné zbraně popírá. Bývalý analytik CIA Fulton Armstrong <a style="color:#de1743" href="https://www.dropsitenews.com/p/trump-rubio-cuba-strikes-havana-drones">neviděl důkaz</a>, že by útočné drony měla. Další <a style="color:#de1743" href="https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us">odborníci</a> soudí, že nějaké drony mít může, ale s krátkým doletem.</p>
+
+  - alt: 'Glóbus se všemi osmi zeměmi: Sýrie, Somálsko, Irák, Jemen, Írán, Nigérie, Venezuela a Kuba'
+    text: |
+      <span class="dt-step-kicker">Leden 2025 až prosinec 2026</span><p class="dt-step-title">Osm zemí za necelé dva roky</p>
+      <p>Ve všech Trump tvrdil, že zasahuje teroristy, zločince nebo hrozbu pro Ameriku. V pěti z nich přitom podle místních, novinářů nebo lidskoprávních organizací zemřeli i civilisté: v Somálsku, Jemenu, Íránu, Nigérii a Venezuele.</p>

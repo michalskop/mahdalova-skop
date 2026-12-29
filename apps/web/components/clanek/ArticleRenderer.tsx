@@ -17,6 +17,7 @@ import DpbpPromo from './DpbpPromo'; // inline pointer into the DPBP special (do
 import { TestComponent } from '@/components/mdx/TestComponent';
 import { FlourishEmbed } from '@/components/mdx/FlourishEmbed';
 import ScrollyTelling from '@/components/common/ScrollyTelling';
+import GlobusScrolly from '@/components/charts/GlobusScrolly';
 import Timeline from '@/components/common/Timeline';
 import RouteTimelineFromYaml from '@/components/common/RouteTimeline/RouteTimelineFromYaml';
 import { PartyFace } from '@/components/politics/PartyFace';
@@ -421,6 +422,11 @@ export function ArticleRenderer({
         />
       );
     },
+
+    // Rolovací glóbus, který se mezi zeměmi plynule otáčí a jde chytit: <GlobusScrolly dataFile="svet.json" /> (texty ve scrollytelling.yaml)
+    GlobusScrolly: ({ dataFile }) => (
+      scrollyContent ? <GlobusScrolly content={scrollyContent as any} dataFile={dataFile} slug={slug} /> : <div className="text-red-500">Scrollytelling content not found</div>
+    ),
 
     Timeline: ({ yamlFile }) => {
       const timelineData = (mdxSource.scope as any)?.timelineData as Record<string, any> | undefined;
