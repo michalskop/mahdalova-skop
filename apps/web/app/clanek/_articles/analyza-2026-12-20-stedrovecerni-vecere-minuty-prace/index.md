@@ -1,15 +1,15 @@
 ---
-title: "Na kapra se salátem pracujeme 69 minut, před deseti lety to bylo 102"
+title: "Štědrovečerní večeře: kapr zdražil, ale můžeme si ho dovolit snáz než dřív"
 date: "2026-12-20"
 author: "Kateřina Mahdalová"
 excerpt: "Suroviny na kapra s bramborovým salátem pro čtyři stály letos v listopadu 264 korun. Průměrná čistá mzda na ně vydělá za 69 minut, před deseti lety to trvalo 102 minut. Řízek vyjde na 45 minut práce, losos na 99. Kdo bere minimální mzdu, pracuje na kapra dvě hodiny a 25 minut. Spočítali jsme to z cen a mezd ČSÚ."
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/cover-web.png"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/cover-square.png"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/cover-instagram.png"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/cover-story.png"
-coverTitulek: "Na kapra se salátem<br>pracujeme 69&nbsp;minut"
-coverPodtitulek: "Před deseti lety to bylo 102&nbsp;minut"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/cover-web-v2.png"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/cover-square-v2.png"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/cover-instagram-v2.png"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/cover-story-v2.png"
+coverTitulek: "Kapr zdražil, ale<br>můžeme si ho dovolit<br>snáz než dřív"
+coverPodtitulek: "Na kapra se salátem pracujeme<br>69&nbsp;minut, v&nbsp;roce 2016 to bylo 102"
 filter: ["analýza", "ekonomika"]
 tags: ["Vánoce", "ceny potravin", "mzdy", "kapr", "inflace", "ČSÚ"]
 linkColor: '#a47d03'

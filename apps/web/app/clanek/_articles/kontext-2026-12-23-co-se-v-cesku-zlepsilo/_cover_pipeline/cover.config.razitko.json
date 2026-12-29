@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/images/cover-homepage.png",
-      "otisk": "bba7a55024051b40",
+      "otisk": "c68cbfa4b1d20be4",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "81f0f6177d01b850",
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "60e2ac68c6654220",
         "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/motiv-homepage.svg": "a154ccf65f51ea07"
       },
       "kontrola": {
@@ -15,9 +15,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/images/cover-og.jpg",
-      "otisk": "3375890069385ec9",
+      "otisk": "7c43df1bd14bdecf",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "81f0f6177d01b850",
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "60e2ac68c6654220",
         "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/motiv-og.svg": "4eb9227a1d71e1b4"
       },
       "kontrola": {
@@ -28,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/images/cover-square.png",
-      "otisk": "2e4ab34f0f596c74",
+      "otisk": "bc8f8569139c3504",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "81f0f6177d01b850",
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "60e2ac68c6654220",
         "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/motiv-square.svg": "37d59c96a183ae36"
       },
       "kontrola": {
@@ -41,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/images/cover-instagram.png",
-      "otisk": "14189ca1fd64e46c",
+      "otisk": "1a1b6a988e7e3b11",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "81f0f6177d01b850",
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "60e2ac68c6654220",
         "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/motiv-instagram.svg": "9c741dabbed7a653"
       },
       "kontrola": {
@@ -56,7 +56,7 @@
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/images/cover-web.png",
       "otisk": "b45b8ef1905151e8",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "81f0f6177d01b850",
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "60e2ac68c6654220",
         "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/motiv-web.svg": "d3ae967ce247ec52"
       },
       "kontrola": {
@@ -67,9 +67,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/images/cover-story.png",
-      "otisk": "9da406515fd66fc9",
+      "otisk": "61f1ed6b9822203e",
       "vstupy": {
-        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "81f0f6177d01b850",
+        "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs": "60e2ac68c6654220",
         "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/motiv-story.svg": "aeae4412ef8e1115"
       },
       "kontrola": {
@@ -80,13 +80,13 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-27T09:56:11.930Z",
+  "vyrenderovano": "2026-12-29T11:55:54.460Z",
   "clanek": "apps/web/app/clanek/_articles/kontext-2026-12-23-co-se-v-cesku-zlepsilo/index.md",
-  "titulekClanku": "Na infarkt umírá v Česku skoro šestkrát méně lidí než v roce 1994",
+  "titulekClanku": "Dobré zprávy, kterých jsme si skoro nevšimli",
   "texty": {
-    "stitek": "Kontext • Dobré zprávy",
+    "stitek": "Kontext • Česko",
     "nadtitulek": "",
-    "titulek": "Na infarkt umírá skoro šestkrát méně lidí",
-    "podtitulek": "Co se v Česku od 90. let zlepšilo, i když to tak nevypadá"
+    "titulek": "Dobré zprávy, kterých jsme si skoro nevšimli",
+    "podtitulek": "Na infarkt umírá skoro šestkrát méně lidí než v roce 1994"
   }
 }

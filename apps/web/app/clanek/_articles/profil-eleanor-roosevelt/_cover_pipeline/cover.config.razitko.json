@@ -82,13 +82,13 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-23T14:23:54.471Z",
+  "vyrenderovano": "2026-12-29T11:48:38.727Z",
   "clanek": "apps/web/app/clanek/_articles/profil-eleanor-roosevelt/index.md",
-  "titulekClanku": "V manželově kufru našla milostné dopisy. Po jeho smrti prosadila Všeobecnou deklaraci lidských práv",
+  "titulekClanku": "Z první dámy Ameriky se stala první dámou světa",
   "texty": {
     "stitek": "Profil • USA",
     "nadtitulek": "",
     "titulek": "Eleanor Roosevelt",
-    "podtitulek": "V manželově kufru našla milostné dopisy. Po jeho smrti prosadila Všeobecnou deklaraci lidských práv"
+    "podtitulek": "Z první dámy Ameriky se stala první dámou světa"
   }
 }

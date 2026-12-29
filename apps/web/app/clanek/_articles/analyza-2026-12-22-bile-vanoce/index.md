@@ -1,15 +1,15 @@
 ---
-title: "Bílých Vánoc ubylo, Praha na ně čeká od roku 2010"
+title: "Byly za našeho dětství opravdu bílé Vánoce?"
 date: "2026-12-22"
 author: "Kateřina Mahdalová"
-excerpt: "V letech 1961 až 1990 ležel na Štědrý den sníh v průměru na 45 procentech českých meteorologických stanic, od roku 2011 na 20 procentech. V Praze naposledy v roce 2010. Prošli jsme měření ČHMÚ ze 336 stanic za 65 let. Ubylo ho v nížinách i na horách, úbytek ale není rovnoměrný: v 70. letech bývalo na Vánoce sněhu málo, kolem roku 2000 hodně."
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-22-bile-vanoce/cover-web.png"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-22-bile-vanoce/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-22-bile-vanoce/cover-square.png"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-22-bile-vanoce/cover-instagram.png"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-22-bile-vanoce/cover-story.png"
-coverTitulek: "Bílých Vánoc ubylo,<br>Praha na ně čeká<br>od roku 2010"
-coverPodtitulek: "Sníh na Štědrý den na 336&nbsp;stanicích"
+excerpt: "Záleží na tom, kdy jste vyrůstali. V 60. letech ležel na Štědrý den sníh v průměru na 72 procentech českých meteorologických stanic, v 70. letech na 25 procentech a v 90. letech skoro na polovině. Od roku 2011 je to 20 procent a Praha na bílé Vánoce čeká od roku 2010. Prošli jsme měření ČHMÚ ze 336 stanic za 65 let."
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-22-bile-vanoce/cover-web-v2.png"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-22-bile-vanoce/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-22-bile-vanoce/cover-square-v2.png"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-22-bile-vanoce/cover-instagram-v2.png"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-22-bile-vanoce/cover-story-v2.png"
+coverTitulek: "Byly za našeho<br>dětství opravdu<br>bílé Vánoce?"
+coverPodtitulek: "V&nbsp;60.&nbsp;letech většinou ano,<br>v&nbsp;70.&nbsp;letech spíš ne"
 filter: ["analýza", "klima"]
 tags: ["klimatická změna", "sníh", "Vánoce", "počasí", "ČHMÚ", "Praha"]
 ---

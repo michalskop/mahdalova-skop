@@ -1,4 +1,4 @@
-// Sada coverů – motiv kreslí motiv.cjs (noční Evropa, zlatý otazník končí v Česku; vzor Kateřina 27. 12. 2026),
+// Sada coverů – motiv kreslí motiv.cjs (noční Evropa v přechodu karmínová → modrá, zlatý otazník končí v Česku; Kateřina 27.–29. 12. 2026),
 // pak node tools/cover-generator.cjs <tento soubor>. Titulek a podtitulek bere generátor z frontmatteru článku.
 const path = require('path');
 const soubor = (k) => path.join(__dirname, `motiv-${k}.svg`);
@@ -10,5 +10,7 @@ module.exports = {
   barvy: { glowA: '#101432', glowB: '#101432', kick: '#ffcf02', sub: '#d2d8e9', stitek: '#de1743' },
   // web (cover-web.png = obrázek v kartách na webu): bez titulku, otazník nad Evropou přes celou plochu
   web: { celaPlocha: true },
+  // OG bez ztmavujícího pruhu pod textem: text leží na tmavém moři a karmínová pevnina má zůstat sytá (29. 12. 2026)
+  ogScrim: false,
   motiv: { typ: 'svg', soubory: Object.fromEntries(['homepage', 'web', 'og', 'square', 'instagram', 'story'].map((k) => [k, soubor(k)])) },
 };

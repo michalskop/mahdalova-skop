@@ -1,14 +1,14 @@
 ---
-title: "Kam vlastně chodí Ježíšek?"
+title: "Kam vlastně chodí Ježíšek"
 date: "2026-12-24"
 author: "Kateřina Mahdalová"
 excerpt: "Ježíšek nosí dárky v Česku, na Slovensku, v Maďarsku, Rakousku a na katolickém jihu Německa. Zbytek Evropy čeká na vousaté dědy, svatého Mikuláše, islandské trollí chasníky, Tři krále nebo Dědu Mráze. A dárky rozbaluje v rozmezí více než měsíce, od 5. prosince do 6. ledna."
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-web-v6.png"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-og-v6.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-square-v6.png"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-instagram-v6.png"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-story-v6.png"
-coverTitulek: "Kam vlastně<br>chodí <span style='color:#ffcf02'>Ježíšek?</span>"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-web-v8.png"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-og-v8.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-square-v8.png"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-instagram-v8.png"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-24-jak-se-slavi-vanoce/cover-story-v8.png"
+coverTitulek: "Kam vlastně<br>chodí <span style='color:#ffcf02'>Ježíšek</span>"
 coverPodtitulek: "Kdo nosí dárky ve zbytku kontinentu a kdy"
 filter: ["kontext"]
 linkColor: '#a47d03'

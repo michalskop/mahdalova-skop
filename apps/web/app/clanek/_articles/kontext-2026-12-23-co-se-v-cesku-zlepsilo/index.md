@@ -1,15 +1,15 @@
 ---
-title: "Na infarkt umírá v Česku skoro šestkrát méně lidí než v roce 1994"
+title: "Dobré zprávy, kterých jsme si skoro nevšimli"
 date: "2026-12-23"
 author: "Kateřina Mahdalová"
 excerpt: "V roce 1994 zemřelo v Česku na infarkt 14 834 lidí, v roce 2024 to bylo 2 575. Kojenecká úmrtnost klesla od roku 1989 na čtvrtinu, potratů je pětkrát méně a čistí se skoro všechna odpadní voda. Prošli jsme data ČSÚ a vybrali změny k lepšímu, o kterých se málo mluví. I to, co se nezlepšilo."
-coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-23-co-se-v-cesku-zlepsilo/cover-web.png"
-ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-23-co-se-v-cesku-zlepsilo/cover-og.jpg"
-squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-23-co-se-v-cesku-zlepsilo/cover-square.png"
-instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-23-co-se-v-cesku-zlepsilo/cover-instagram.png"
-storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-23-co-se-v-cesku-zlepsilo/cover-story.png"
-coverTitulek: "Na infarkt umírá<br>skoro šestkrát<br>méně lidí"
-coverPodtitulek: "Co se v&nbsp;Česku od 90.&nbsp;let zlepšilo,<br>i&nbsp;když to tak nevypadá"
+coverImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-23-co-se-v-cesku-zlepsilo/cover-web-v2.png"
+ogImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-23-co-se-v-cesku-zlepsilo/cover-og-v2.jpg"
+squareImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-23-co-se-v-cesku-zlepsilo/cover-square-v2.png"
+instagramImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-23-co-se-v-cesku-zlepsilo/cover-instagram-v2.png"
+storyImage: "https://media.datatimes.org/datatimes-cz/articles/2026/12/kontext-2026-12-23-co-se-v-cesku-zlepsilo/cover-story-v2.png"
+coverTitulek: "Dobré zprávy,<br>kterých jsme si<br>skoro nevšimli"
+coverPodtitulek: "Na infarkt umírá skoro šestkrát<br>méně lidí než v&nbsp;roce 1994"
 filter: ["kontext"]
 tags: ["Česko", "zdraví", "dobré zprávy", "kojenecká úmrtnost", "životní prostředí", "ČSÚ"]
 ---

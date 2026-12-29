@@ -2,7 +2,7 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/images/cover-homepage.png",
-      "otisk": "fc0b583399a1e13d",
+      "otisk": "c05117208325aaf2",
       "vstupy": {
         "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/cover.config.cjs": "9cfa39e0fe584e6c",
         "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/motiv-homepage.svg": "8724c60cfa516096"
@@ -15,10 +15,10 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/images/cover-og.jpg",
-      "otisk": "49d0a6d07151df2b",
+      "otisk": "fedd304acea36e99",
       "vstupy": {
         "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/cover.config.cjs": "9cfa39e0fe584e6c",
-        "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/motiv-og.svg": "50ae7d146ceabe83"
+        "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/motiv-og.svg": "7046f557db2ae652"
       },
       "kontrola": {
         "chyby": [],
@@ -28,10 +28,10 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/images/cover-square.png",
-      "otisk": "eb86f909d9ed71bf",
+      "otisk": "5a5eba87c4332f90",
       "vstupy": {
         "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/cover.config.cjs": "9cfa39e0fe584e6c",
-        "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/motiv-square.svg": "804eb3adb7f90688"
+        "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/motiv-square.svg": "e43300794be80be9"
       },
       "kontrola": {
         "chyby": [],
@@ -41,10 +41,10 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/images/cover-instagram.png",
-      "otisk": "5ff28cdf1dbba7cc",
+      "otisk": "7c5039ebf580ad84",
       "vstupy": {
         "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/cover.config.cjs": "9cfa39e0fe584e6c",
-        "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/motiv-instagram.svg": "56cb3abf4b2ae68b"
+        "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/motiv-instagram.svg": "d8b4879463c8b96c"
       },
       "kontrola": {
         "chyby": [],
@@ -54,7 +54,7 @@
     },
     "web": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/images/cover-web.png",
-      "otisk": "6f4415ff4ff1c113",
+      "otisk": "6444f61a24643fc3",
       "vstupy": {
         "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/cover.config.cjs": "9cfa39e0fe584e6c",
         "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/motiv-web.svg": "b87d5797c8f1b22c"
@@ -67,7 +67,7 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/images/cover-story.png",
-      "otisk": "fa4e66f07664d2a5",
+      "otisk": "22897d9f3e422fa0",
       "vstupy": {
         "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/cover.config.cjs": "9cfa39e0fe584e6c",
         "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/motiv-story.svg": "c7db071190bc25c4"
@@ -80,13 +80,13 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-27T09:58:25.295Z",
+  "vyrenderovano": "2026-12-29T11:49:45.318Z",
   "clanek": "apps/web/app/clanek/_articles/analyza-2026-12-20-stedrovecerni-vecere-minuty-prace/index.md",
-  "titulekClanku": "Na kapra se salátem pracujeme 69 minut, před deseti lety to bylo 102",
+  "titulekClanku": "Štědrovečerní večeře: kapr zdražil, ale můžeme si ho dovolit snáz než dřív",
   "texty": {
     "stitek": "Analýza • Štědrý večer",
     "nadtitulek": "",
-    "titulek": "Na kapra se salátem pracujeme 69 minut",
-    "podtitulek": "Před deseti lety to bylo 102 minut"
+    "titulek": "Kapr zdražil, ale můžeme si ho dovolit snáz než dřív",
+    "podtitulek": "Na kapra se salátem pracujeme 69 minut, v roce 2016 to bylo 102"
   }
 }

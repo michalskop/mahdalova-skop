@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/images/cover-homepage.png",
-      "otisk": "1bfda8c351b6192f",
+      "otisk": "79d8d76ea303bbe0",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "2df04f5a83b79e32",
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "1e94eb8b0975f064",
         "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/motiv-homepage.svg": "081e5c3f6cac0426"
       },
       "kontrola": {
@@ -15,9 +15,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/images/cover-og.jpg",
-      "otisk": "bf087e4eb58a85ed",
+      "otisk": "3b2425d439c2ee94",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "2df04f5a83b79e32",
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "1e94eb8b0975f064",
         "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/motiv-og.svg": "919e7c2313c9cbc4"
       },
       "kontrola": {
@@ -28,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/images/cover-square.png",
-      "otisk": "c2b91bb8bcc0ccdf",
+      "otisk": "7af87a3e6ba58948",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "2df04f5a83b79e32",
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "1e94eb8b0975f064",
         "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/motiv-square.svg": "27d57ec0c570c4d0"
       },
       "kontrola": {
@@ -41,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/images/cover-instagram.png",
-      "otisk": "7d58f77d90f543cc",
+      "otisk": "96b45044bd6ee1ba",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "2df04f5a83b79e32",
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "1e94eb8b0975f064",
         "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/motiv-instagram.svg": "f286c460444da72a"
       },
       "kontrola": {
@@ -56,7 +56,7 @@
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/images/cover-web.png",
       "otisk": "ff70d2c06373b4c0",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "2df04f5a83b79e32",
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "1e94eb8b0975f064",
         "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/motiv-web.svg": "3ea3f5819136aedd"
       },
       "kontrola": {
@@ -67,9 +67,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/images/cover-story.png",
-      "otisk": "1bb819cd76c308d5",
+      "otisk": "6eb6089e9e6642ce",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "2df04f5a83b79e32",
+        "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs": "1e94eb8b0975f064",
         "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/motiv-story.svg": "816d8c0ff4af321b"
       },
       "kontrola": {
@@ -80,13 +80,13 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-27T09:55:42.441Z",
+  "vyrenderovano": "2026-12-29T11:49:46.653Z",
   "clanek": "apps/web/app/clanek/_articles/analyza-2026-12-22-bile-vanoce/index.md",
-  "titulekClanku": "Bílých Vánoc ubylo, Praha na ně čeká od roku 2010",
+  "titulekClanku": "Byly za našeho dětství opravdu bílé Vánoce?",
   "texty": {
     "stitek": "Analýza • Klima",
     "nadtitulek": "",
-    "titulek": "Bílých Vánoc ubylo, Praha na ně čeká od roku 2010",
-    "podtitulek": "Sníh na Štědrý den na 336 stanicích"
+    "titulek": "Byly za našeho dětství opravdu bílé Vánoce?",
+    "podtitulek": "V 60. letech většinou ano, v 70. letech spíš ne"
   }
 }
