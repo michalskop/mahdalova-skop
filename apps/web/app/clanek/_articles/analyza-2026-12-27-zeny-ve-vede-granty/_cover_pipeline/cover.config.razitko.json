@@ -2,9 +2,9 @@
   "formaty": {
     "homepage": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/images/cover-homepage.png",
-      "otisk": "0d4bb788173c6d42",
+      "otisk": "ee0f38ff9347f405",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "42340f6a691bd491",
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "f47f850553f2e254",
         "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/motiv-homepage.svg": "053c667c7dc254d2"
       },
       "kontrola": {
@@ -15,9 +15,9 @@
     },
     "og": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/images/cover-og.jpg",
-      "otisk": "6420fcfc8d3e3ddc",
+      "otisk": "64519b08b88fa5f4",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "42340f6a691bd491",
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "f47f850553f2e254",
         "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/motiv-og.svg": "1c8a70b30d522fdd"
       },
       "kontrola": {
@@ -28,9 +28,9 @@
     },
     "square": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/images/cover-square.png",
-      "otisk": "513767a936f132e7",
+      "otisk": "9354bb842bcc3f88",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "42340f6a691bd491",
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "f47f850553f2e254",
         "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/motiv-square.svg": "c4ae20d220599f8e"
       },
       "kontrola": {
@@ -41,9 +41,9 @@
     },
     "instagram": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/images/cover-instagram.png",
-      "otisk": "a3dbeffa3ebcd37c",
+      "otisk": "3e0ebecdd6335f5b",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "42340f6a691bd491",
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "f47f850553f2e254",
         "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/motiv-instagram.svg": "3aa3a7f2c5e49606"
       },
       "kontrola": {
@@ -56,7 +56,7 @@
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/images/cover-web.png",
       "otisk": "6c587c681e4af552",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "42340f6a691bd491",
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "f47f850553f2e254",
         "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/motiv-web.svg": "10fb48eeee33ec80"
       },
       "kontrola": {
@@ -67,9 +67,9 @@
     },
     "story": {
       "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/images/cover-story.png",
-      "otisk": "7d3767e32f4e9042",
+      "otisk": "9f5260be6dba1b75",
       "vstupy": {
-        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "42340f6a691bd491",
+        "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs": "f47f850553f2e254",
         "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/motiv-story.svg": "4c9e248da61cc15e"
       },
       "kontrola": {
@@ -80,13 +80,13 @@
     }
   },
   "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/_cover_pipeline/cover.config.cjs",
-  "vyrenderovano": "2026-12-26T01:46:49.385Z",
+  "vyrenderovano": "2026-12-29T11:49:46.004Z",
   "clanek": "apps/web/app/clanek/_articles/analyza-2026-12-27-zeny-ve-vede-granty/index.md",
-  "titulekClanku": "Ženy z vědy mizí dřív, než se stihnou přihlásit o grant",
+  "titulekClanku": "Kam se ztrácejí vědkyně?",
   "texty": {
     "stitek": "Analýza • Ženy ve vědě",
     "nadtitulek": "",
-    "titulek": "Ženy z vědy mizí dřív, než se stihnou přihlásit o grant",
+    "titulek": "Kam se ztrácejí vědkyně?",
     "podtitulek": "Všech 16 nových elitních grantů EXPRO povedou muži"
   }
 }

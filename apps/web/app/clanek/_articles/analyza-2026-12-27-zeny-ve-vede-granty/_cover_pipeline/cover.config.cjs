@@ -17,6 +17,6 @@ module.exports = {
   rozlozeni: {
     og: [{ prvky: ['kicker', 'titulek', 'pod', 'legenda'], x: 70, y: 48 }, { prvky: ['logo'], x: 70, y: 584, dole: true }],
   },
-  format: { og: { t: 44 }, homepage: { t: 66 }, square: { t: 60 }, instagram: { t: 74 }, story: { t: 80 } },
+  format: { og: { t: 60 }, homepage: { t: 84 }, square: { t: 78 }, instagram: { t: 90 }, story: { t: 94 } },
   motiv: { typ: 'svg', opacityOg: 1, soubory: Object.fromEntries(['web', 'homepage', 'og', 'square', 'instagram', 'story'].map((k) => [k, soubor(k)])) },
 };

@@ -1,7 +1,7 @@
 ---
-title: "V manželově kufru našla milostné dopisy. Po jeho smrti prosadila Všeobecnou deklaraci lidských práv"
+title: "Z první dámy Ameriky se stala první dámou světa"
 coverTitulek: "Eleanor Roosevelt"
-coverPodtitulek: "V manželově kufru našla milostné dopisy. Po jeho smrti prosadila Všeobecnou deklaraci lidských práv"
+coverPodtitulek: "Z první dámy Ameriky se stala první dámou světa"
 date: "2026-12-10"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Jako první dáma zvala na tiskové konference jen novinářky, kvůli zpěvačce Marian Anderson vystoupila z vlivného spolku a přimlouvala se za odsouzenou Miladu Horákovou. Internaci japonských Američanů ale veřejně nezpochybnila. Profil Eleanor Roosevelt, která před 78 lety v Paříži dovedla OSN k Všeobecné deklaraci lidských práv."
@@ -54,7 +54,7 @@ V dubnu 1943 navštívila tábor Gila River v Arizoně. Pak v Los Angeles Times 
 
 ## Deklarace
 
-Po válce ji prezident Harry Truman jmenoval [delegátkou v OSN](https://www.whitehousehistory.org/bios/eleanor-roosevelt). Komise pro lidská práva měla 18 členů z různých kultur a náboženství a Eleanor Roosevelt ji vedla. Ve vzpomínkách líčila, jak se Čang s Malikem přeli o Konfucia a Tomáše Akvinského. Text sepsali za [necelé dva roky](https://www.un.org/en/about-us/udhr/history-of-the-declaration).
+Po válce ji prezident Harry Truman jmenoval [delegátkou v OSN](https://www.whitehousehistory.org/bios/eleanor-roosevelt). Podle jejího životopisce Josepha Lashe pro něj navždy zůstala [„první dámou světa“](https://erpapers.columbian.gwu.edu/node/932). Komise pro lidská práva měla 18 členů z různých kultur a náboženství a Eleanor Roosevelt ji vedla. Ve vzpomínkách líčila, jak se Čang s Malikem přeli o Konfucia a Tomáše Akvinského. Text sepsali za [necelé dva roky](https://www.un.org/en/about-us/udhr/history-of-the-declaration).
 
 Nebyla v komisi jedinou ženou, která text změnila. Indické delegátce Hanse Mehta OSN připisuje, že prosadila, že první článek nemluví o tom, že se svobodní a rovní rodí „všichni muži“, ale [„všichni lidé“](https://www.un.org/en/about-us/udhr/history-of-the-declaration).
 

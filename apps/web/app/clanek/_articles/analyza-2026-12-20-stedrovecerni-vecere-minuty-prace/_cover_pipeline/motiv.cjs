@@ -5,7 +5,7 @@ const fs = require('fs'), path = require('path');
 const DRIV = 102, LETOS = 69;
 const ZLATA = '#ffcf02', TLUM = '#1a9fbd', TALIR = '#f8f6f0', RYBA = '#06677d', TMAVA = '#044d5e';
 // [width, height, centre x, centre y, radius of the outer ring]
-const F = { homepage: [1500, 1200, 1110, 825, 315], web: [1500, 1200, 750, 540, 490], og: [1200, 630, 905, 315, 262], square: [1080, 1080, 690, 700, 300], instagram: [1080, 1350, 640, 885, 355], story: [1080, 1920, 600, 1165, 340] };
+const F = { homepage: [1500, 1200, 1110, 825, 315], web: [1500, 1200, 750, 540, 490], og: [1200, 630, 938, 315, 242], square: [1080, 1080, 755, 755, 262], instagram: [1080, 1350, 690, 905, 310], story: [1080, 1920, 600, 1165, 340] };
 const f = (v) => v.toFixed(1);
 for (const [k, [W, H, cx, cy, R]] of Object.entries(F)) {
   let s = '';

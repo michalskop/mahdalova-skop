@@ -1,7 +1,7 @@
 ---
-title: "Z šikanovaného kluka se stal miláček britských rodin. Když se ozvaly ženy, které ho obviňují, chtěl psaní zakázat soudem"
+title: "Příběh, který chtěl coby celebrita ututlat"
 coverTitulek: "David Walliams"
-coverPodtitulek: "Z šikanovaného kluka se stal miláček britských rodin. Když se ozvaly ženy, které ho obviňují, chtěl psaní zakázat soudem"
+coverPodtitulek: "Příběh, který chtěl coby celebrita ututlat"
 date: "2026-12-19"
 author: "Kateřina Mahdalová & Michal Škop"
 excerpt: "Přeplaval kanál La Manche, napsal Babičku drsňačku a rodiče mu věřili. Ženy teď popisují, jak podle nich slávu používal: telefonát patnáctileté dívce, pozvánky do šatny a domů. Profil Davida Walliamse, který všechna obvinění odmítá a kterého policie z ničeho neobvinila."
