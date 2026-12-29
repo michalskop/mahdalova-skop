@@ -1,7 +1,8 @@
 // Motiv coveru „Kam vlastně chodí Ježíšek“ (otazník jen jako kresba) (27. 12. 2026, podle vzoru od Kateřiny): tichá noční mapa Evropy,
 // zlatý otazník se stáčí nad Skandinávií a končí nad Českem, které je tečkou otazníku – září oranžově s bílou hvězdou.
 // 29. 12. 2026: hvězdičky kolem otazníku pohádkovější (třpytky s úhlopříčnými paprsky a září, prach teček kolem oblouku).
-// Barvy jen ze závazné palety (ThemeProvider.tsx): brandNavy, brandYellow, brandOrange, background.
+// Barvy jen ze závazné palety (ThemeProvider.tsx): brand (karmínová), brandNavy, brandYellow, brandOrange, background.
+// 29. 12. 2026: pevnina v přechodu karmínová (západ) → tmavě modrá (východ), vybrala Kateřina.
 // Spuštění: node motiv.cjs → motiv-<format>.svg; pak node tools/cover-generator.cjs cover.config.cjs
 const fs = require('fs');
 const path = require('path');
@@ -94,7 +95,14 @@ function otaznik(cx, cy, q) {
     const parts = [];
     parts.push(`<defs><radialGradient id="trpyt"><stop offset="0" stop-color="${KREM}" stop-opacity="0.45"/><stop offset="1" stop-color="${KREM}" stop-opacity="0"/></radialGradient><radialGradient id="zare"><stop offset="0" stop-color="${ZLATA}" stop-opacity="0.55"/><stop offset="0.45" stop-color="${ZLATA}" stop-opacity="0.2"/><stop offset="1" stop-color="${ZLATA}" stop-opacity="0"/></radialGradient></defs>`);
     parts.push(hvezdy(F.w, F.h, Math.round((F.w * F.h) / 9000)));
-    parts.push(`<g fill="${ZEM}" stroke="${NAVY}" stroke-width="${(1.6 * m).toFixed(2)}" stroke-linejoin="round">${zeme.filter((z) => z.id !== 'CZ').map((z) => `<path d="${z.d}"/>`).join('')}</g>`);
+    // přechod je svázaný se zeměpisnou délkou (16° z. d. sytá karmínová → 29° v. d. modrá), aby byla červená stejně sytá ve všech formátech
+    const gx1 = proj([-16, 47])[0], gx2 = proj([29, 48.5])[0];
+    // pevnina: přechod od syté karmínové na západě (brand.7 #c5143c) k tiché modré na východě (brandNavy.8);
+    // u horního okraje se červená ztrácí do modré, aby štítek a kicker (červený „KONTEXT“) zůstaly čitelné
+    parts.push(`<defs><linearGradient id="pevnina" gradientUnits="userSpaceOnUse" x1="${gx1.toFixed(1)}" y1="0" x2="${gx2.toFixed(1)}" y2="0"><stop offset="0" stop-color="#c5143c"/><stop offset="0.3" stop-color="#c5143c"/><stop offset="1" stop-color="${ZEM}"/></linearGradient><linearGradient id="horni" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="${F.h}"><stop offset="0" stop-color="${ZEM}" stop-opacity="1"/><stop offset="0.1" stop-color="${ZEM}" stop-opacity="0.9"/><stop offset="0.26" stop-color="${ZEM}" stop-opacity="0"/></linearGradient></defs>`);
+    const zemeD = zeme.filter((z) => z.id !== 'CZ').map((z) => `<path d="${z.d}"/>`).join('');
+    parts.push(`<g fill="url(#pevnina)" stroke="${NAVY}" stroke-width="${(1.6 * m).toFixed(2)}" stroke-linejoin="round">${zemeD}</g>`);
+    parts.push(`<g fill="url(#horni)" stroke="${NAVY}" stroke-width="${(1.6 * m).toFixed(2)}" stroke-linejoin="round">${zemeD}</g>`);
     parts.push(`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(190 * m).toFixed(1)}" fill="url(#zare)"/>`);
     parts.push(`<path d="${zeme.find((z) => z.id === 'CZ').d}" fill="${CESKO}" stroke="${KREM}" stroke-width="${(2 * m).toFixed(2)}" stroke-linejoin="round"/>`);
     parts.push(trpyt(cx, cy, 42 * m, KREM));
