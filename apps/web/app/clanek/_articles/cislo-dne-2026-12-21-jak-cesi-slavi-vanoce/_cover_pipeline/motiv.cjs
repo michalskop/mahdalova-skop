@@ -1,18 +1,16 @@
-// Cover key visual: 100 fish scales = 100 Czech households celebrating Christmas, the 56 golden ones put a scale
-// under the plate (CVVM, December 2026; ../_data_pipeline/vystup.txt). node motiv.cjs → motiv-<format>.svg
+// Cover key visual: carols by age (CVVM, December 2026, Table 2; ../_data_pipeline/vystup.txt). Two fields of 100 notes
+// = 100 households each: gold 66 of 100 people aged 20-29, teal 47 of 100 aged 65+. node motiv.cjs -> motiv-<format>.svg
 const fs = require('fs'), path = require('path');
-const ANO = 56;
-// [width, height, box [x0, y0, x1, y1], columns]
-const F = { homepage: [1500, 1200, [790, 620, 1440, 1140], 10], web: [1500, 1200, [190, 70, 1310, 1140], 10], og: [1200, 630, [690, 90, 1150, 560], 10], square: [1080, 1080, [480, 450, 1030, 1000], 10], instagram: [1080, 1350, [250, 610, 1010, 1190], 10], story: [1080, 1920, [130, 870, 950, 1450], 10] };
+const SKUPINY = [[66, '#ffcf02'], [47, '#1a9fbd']], TLUM = '#6267a3', SL = 10;
+// [width, height, box [x0, y0, x1, y1], fields side by side?]
+const F = { homepage: [1500, 1200, [700, 640, 1440, 1100], true], web: [1500, 1200, [110, 300, 1390, 1000], true], og: [1200, 630, [560, 150, 1150, 540], true], square: [1080, 1080, [430, 610, 1030, 990], true], instagram: [1080, 1350, [110, 690, 970, 1180], true], story: [1080, 1920, [130, 950, 950, 1450], true] };
 const f = (v) => v.toFixed(1);
-for (const [k, [W, H, [x0, y0, x1, y1], sl]] of Object.entries(F)) {
-  const radku = 100 / sl, w = Math.min((x1 - x0) / (sl + 0.5), (y1 - y0) / (radku * 0.8 + 0.5)), dy = w * 0.8, r = w * 0.52;
-  const ox = x0 + (x1 - x0 - (sl + 0.5) * w) / 2, oy = y0 + (y1 - y0 - (radku * dy + 0.5 * w)) / 2;
-  let s = `<defs><linearGradient id="z" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a47d03"/><stop offset="1" stop-color="#ffcf02"/></linearGradient><linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f325c"/><stop offset="1" stop-color="#4c4f8e"/></linearGradient></defs>`;
-  for (let j = radku - 1; j >= 0; j--) for (let i = 0; i < sl; i++) { // lower rows first, upper scales overlap them
-    const x = ox + (i + 0.5 + (j % 2) * 0.5) * w, y = oy + j * dy, zl = (radku - 1 - j) * sl + i < ANO;
-    s += `<path d="M${f(x - r)} ${f(y)}V${f(y + r * 0.75)}A${f(r)} ${f(r)} 0 0 0 ${f(x + r)} ${f(y + r * 0.75)}V${f(y)}Z" fill="url(#${zl ? 'z' : 't'})" stroke="#101432" stroke-width="${f(w * 0.045)}"/>` +
-      `<path d="M${f(x)} ${f(y + r * 0.75)}V${f(y + r * 1.35)}M${f(x - r * 0.4)} ${f(y + r * 0.75)}L${f(x - r * 0.5)} ${f(y + r * 1.2)}M${f(x + r * 0.4)} ${f(y + r * 0.75)}L${f(x + r * 0.5)} ${f(y + r * 1.2)}" stroke="#101432" stroke-opacity="${zl ? 0.3 : 0.45}" stroke-width="${f(w * 0.03)}" stroke-linecap="round"/>`;
-  }
+// note in a unit box: head, stem, flag
+const NOTA = (x, y, a, b, plna) => `<g transform="translate(${f(x)} ${f(y)}) scale(${f(a)})" opacity="${plna ? 1 : 0.5}"><ellipse cx=".36" cy=".76" rx=".21" ry=".155" transform="rotate(-20 .36 .76)" fill="${plna ? b : 'none'}" stroke="${plna ? b : TLUM}" stroke-width=".05"/><path d="M.555 .72V.12C.6 .3 .82 .32 .78 .56" fill="none" stroke="${plna ? b : TLUM}" stroke-width=".07" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+for (const [k, [W, H, [x0, y0, x1, y1]]] of Object.entries(F)) {
+  const mezera = (x1 - x0) * 0.08, a = Math.min((x1 - x0 - mezera) / 2 / SL, (y1 - y0) / SL);
+  const ox = x0 + (x1 - x0 - mezera - 2 * SL * a) / 2, oy = y0 + (y1 - y0 - SL * a) / 2;
+  let s = '';
+  SKUPINY.forEach(([n, b], g) => { for (let i = 0; i < 100; i++) s += NOTA(ox + g * (SL * a + mezera) + (i % SL) * a, oy + (SL - 1 - Math.floor(i / SL)) * a, a, b, i < n); });
   fs.writeFileSync(path.join(__dirname, `motiv-${k}.svg`), `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${s}</svg>`);
 }

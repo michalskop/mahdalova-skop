@@ -1,0 +1,282 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "{Santa|#de1743} má šanci u dvacátníků, {Ježíšek|#a47d03} vede ve všech generacích",
+  "subtitle": "Kdo dárkonosiči spíše důvěřuje, v % podle věku dotázaného (roky)"
+ },
+ "width": "container",
+ "height": 340,
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "data": {
+  "values": [
+   {
+    "vek": "20–29",
+    "rada": "Ježíšek",
+    "v": 77,
+    "t": "77 %",
+    "dy": "n"
+   },
+   {
+    "vek": "30–39",
+    "rada": "Ježíšek",
+    "v": 85,
+    "t": "85 %",
+    "dy": "n"
+   },
+   {
+    "vek": "40–54",
+    "rada": "Ježíšek",
+    "v": 89,
+    "t": "89 %",
+    "dy": "n"
+   },
+   {
+    "vek": "55–64",
+    "rada": "Ježíšek",
+    "v": 85,
+    "t": "85 %",
+    "dy": "n"
+   },
+   {
+    "vek": "65+",
+    "rada": "Ježíšek",
+    "v": 80,
+    "t": "80 %",
+    "dy": "n"
+   },
+   {
+    "vek": "20–29",
+    "rada": "čert",
+    "v": 43,
+    "t": "43 %",
+    "dy": "n"
+   },
+   {
+    "vek": "30–39",
+    "rada": "čert",
+    "v": 64,
+    "t": "64 %",
+    "dy": "n"
+   },
+   {
+    "vek": "40–54",
+    "rada": "čert",
+    "v": 66,
+    "t": "66 %",
+    "dy": "n"
+   },
+   {
+    "vek": "55–64",
+    "rada": "čert",
+    "v": 67,
+    "t": "67 %",
+    "dy": "n"
+   },
+   {
+    "vek": "65+",
+    "rada": "čert",
+    "v": 55,
+    "t": "55 %",
+    "dy": "n"
+   },
+   {
+    "vek": "20–29",
+    "rada": "Santa Klaus",
+    "v": 39,
+    "t": "39 %",
+    "dy": "d"
+   },
+   {
+    "vek": "30–39",
+    "rada": "Santa Klaus",
+    "v": 30,
+    "t": "30 %",
+    "dy": "n"
+   },
+   {
+    "vek": "40–54",
+    "rada": "Santa Klaus",
+    "v": 20,
+    "t": "20 %",
+    "dy": "d"
+   },
+   {
+    "vek": "55–64",
+    "rada": "Santa Klaus",
+    "v": 14,
+    "t": "14 %",
+    "dy": "d"
+   },
+   {
+    "vek": "65+",
+    "rada": "Santa Klaus",
+    "v": 8,
+    "t": "8 %",
+    "dy": "d"
+   },
+   {
+    "vek": "20–29",
+    "rada": "Děda Mráz",
+    "v": 27,
+    "t": "27 %",
+    "dy": "d"
+   },
+   {
+    "vek": "30–39",
+    "rada": "Děda Mráz",
+    "v": 22,
+    "t": "22 %",
+    "dy": "d"
+   },
+   {
+    "vek": "40–54",
+    "rada": "Děda Mráz",
+    "v": 21,
+    "t": "21 %",
+    "dy": "n"
+   },
+   {
+    "vek": "55–64",
+    "rada": "Děda Mráz",
+    "v": 19,
+    "t": "19 %",
+    "dy": "n"
+   },
+   {
+    "vek": "65+",
+    "rada": "Děda Mráz",
+    "v": 13,
+    "t": "13 %",
+    "dy": "n"
+   }
+  ]
+ },
+ "_source": "[CVVM, prosinec 2026](https://cvvm.soc.cas.cz/images/articles/files/6280/or211226.pdf)",
+ "_toggle_legend": true,
+ "encoding": {
+  "x": {
+   "field": "vek",
+   "type": "ordinal",
+   "sort": [
+    "20–29",
+    "30–39",
+    "40–54",
+    "55–64",
+    "65+"
+   ],
+   "scale": {
+    "type": "point",
+    "padding": 0.35
+   },
+   "axis": {
+    "title": null,
+    "domain": false,
+    "ticks": false,
+    "labelAngle": 0,
+    "labelFontSize": 13,
+    "labelPadding": 8
+   }
+  },
+  "y": {
+   "field": "v",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     0,
+     97
+    ],
+    "nice": false
+   },
+   "axis": null
+  },
+  "color": {
+   "field": "rada",
+   "type": "nominal",
+   "legend": null,
+   "scale": {
+    "domain": [
+     "Ježíšek",
+     "čert",
+     "Santa Klaus",
+     "Děda Mráz"
+    ],
+    "range": [
+     "#a47d03",
+     "#101432",
+     "#de1743",
+     "#0e839e"
+    ]
+   }
+  },
+  "tooltip": [
+   {
+    "field": "rada",
+    "title": "Řada"
+   },
+   {
+    "field": "vek",
+    "title": "Věk"
+   },
+   {
+    "field": "t",
+    "title": "Podíl"
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "line",
+    "strokeWidth": 3
+   }
+  },
+  {
+   "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 75,
+    "opacity": 1
+   }
+  },
+  {
+   "transform": [
+    {
+     "filter": "datum.dy == 'n'"
+    }
+   ],
+   "mark": {
+    "type": "text",
+    "dy": -14,
+    "fontWeight": 700,
+    "fontSize": 12
+   },
+   "encoding": {
+    "text": {
+     "field": "t"
+    }
+   }
+  },
+  {
+   "transform": [
+    {
+     "filter": "datum.dy == 'd'"
+    }
+   ],
+   "mark": {
+    "type": "text",
+    "dy": 15,
+    "fontWeight": 700,
+    "fontSize": 12
+   },
+   "encoding": {
+    "text": {
+     "field": "t"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "{S dětmi|#f76800} se doma víc zpívá, krájí jablka i lije olovo",
+  "subtitle": "Které zvyky domácnost udržuje, v % domácností, které slaví Vánoce"
+ },
+ "width": "container",
+ "height": {
+  "step": 24
+ },
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "data": {
+  "values": [
+   {
+    "k": "zpívání koled",
+    "rada": "s dětmi do 18 let",
+    "v": 65,
+    "t": "65 %"
+   },
+   {
+    "k": "zpívání koled",
+    "rada": "bez dětí",
+    "v": 50,
+    "t": "50 %"
+   },
+   {
+    "k": "rozkrajování jablek",
+    "rada": "s dětmi do 18 let",
+    "v": 55,
+    "t": "55 %"
+   },
+   {
+    "k": "rozkrajování jablek",
+    "rada": "bez dětí",
+    "v": 46,
+    "t": "46 %"
+   },
+   {
+    "k": "lodičky z ořechů",
+    "rada": "s dětmi do 18 let",
+    "v": 29,
+    "t": "29 %"
+   },
+   {
+    "k": "lodičky z ořechů",
+    "rada": "bez dětí",
+    "v": 21,
+    "t": "21 %"
+   },
+   {
+    "k": "lití olova",
+    "rada": "s dětmi do 18 let",
+    "v": 12,
+    "t": "12 %"
+   },
+   {
+    "k": "lití olova",
+    "rada": "bez dětí",
+    "v": 6,
+    "t": "6 %"
+   }
+  ]
+ },
+ "_source": "[CVVM, prosinec 2026](https://cvvm.soc.cas.cz/images/articles/files/6280/or211226.pdf)",
+ "_toggle_legend": true,
+ "encoding": {
+  "y": {
+   "field": "k",
+   "type": "nominal",
+   "sort": [
+    "zpívání koled",
+    "rozkrajování jablek",
+    "lodičky z ořechů",
+    "lití olova"
+   ],
+   "axis": {
+    "title": null,
+    "domain": false,
+    "ticks": false,
+    "labelFontSize": 13,
+    "labelLimit": 200,
+    "labelPadding": 8
+   }
+  },
+  "yOffset": {
+   "field": "rada",
+   "sort": [
+    "s dětmi do 18 let",
+    "bez dětí"
+   ]
+  },
+  "x": {
+   "field": "v",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     0,
+     78
+    ],
+    "nice": false
+   },
+   "axis": null
+  },
+  "color": {
+   "field": "rada",
+   "type": "nominal",
+   "legend": null,
+   "scale": {
+    "domain": [
+     "s dětmi do 18 let",
+     "bez dětí"
+    ],
+    "range": [
+     "#f76800",
+     "#bcbcb0"
+    ]
+   }
+  },
+  "tooltip": [
+   {
+    "field": "k",
+    "title": "Zvyk"
+   },
+   {
+    "field": "rada",
+    "title": "Domácnost"
+   },
+   {
+    "field": "t",
+    "title": "Podíl"
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 3,
+    "height": {
+     "band": 0.88
+    }
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 6,
+    "fontWeight": 700,
+    "fontSize": 12
+   },
+   "encoding": {
+    "text": {
+     "field": "t"
+    },
+    "color": {
+     "value": "#101432"
+    }
+   }
+  }
+ ]
+}
