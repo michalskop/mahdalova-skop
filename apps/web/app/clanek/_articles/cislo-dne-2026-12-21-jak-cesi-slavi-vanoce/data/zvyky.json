@@ -1,7 +1,7 @@
 {
  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
  "title": {
-  "text": "{Šupiny pod talíř|#de1743} dává víc než polovina domácností, olovo lije 8 %",
+  "text": "{Koledy|#f76800} zní ve víc než polovině domácností, {barborky|#06677d} má ve váze 42 %",
   "subtitle": "Které vánoční zvyky domácnost udržuje, v % domácností, které slaví Vánoce"
  },
  "width": "container",
@@ -37,13 +37,13 @@
     "k": "rybí šupiny pod talířem",
     "v": 56,
     "t": "56 %",
-    "z": "ano"
+    "z": "ne"
    },
    {
     "k": "zpívání koled",
     "v": 56,
     "t": "56 %",
-    "z": "ne"
+    "z": "ano"
    },
    {
     "k": "rozkrajování jablek",
@@ -55,7 +55,7 @@
     "k": "barborky",
     "v": 42,
     "t": "42 %",
-    "z": "ne"
+    "z": "barb"
    },
    {
     "k": "stavění betlému",
@@ -89,6 +89,7 @@
    }
   ]
  },
+ "_source": "[CVVM, prosinec 2026](https://cvvm.soc.cas.cz/images/articles/files/6280/or211226.pdf)",
  "encoding": {
   "y": {
    "field": "k",
@@ -112,7 +113,8 @@
     "domain": false,
     "ticks": false,
     "labelFontSize": 13,
-    "labelLimit": 200
+    "labelLimit": 200,
+    "labelPadding": 8
    }
   },
   "x": {
@@ -154,11 +156,13 @@
      "scale": {
       "domain": [
        "ano",
+       "barb",
        "ne"
       ],
       "range": [
-       "#de1743",
-       "#6267a3"
+       "#f76800",
+       "#06677d",
+       "#bcbcb0"
       ]
      }
     }
@@ -179,6 +183,5 @@
     }
    }
   }
- ],
- "_source": "[CVVM, prosinec 2026](https://cvvm.soc.cas.cz/images/articles/files/6280/or211226.pdf)"
+ ]
 }

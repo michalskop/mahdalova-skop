@@ -1,0 +1,245 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "{Koledy|#f76800} s věkem ubývají, {barborek|#06677d} přibývá",
+  "subtitle": "Kdo zvyk doma udržuje, v % podle věku dotázaného (roky)"
+ },
+ "width": "container",
+ "height": 300,
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "data": {
+  "values": [
+   {
+    "vek": "20–29",
+    "rada": "koledy",
+    "v": 66,
+    "t": "66 %",
+    "dy": "n"
+   },
+   {
+    "vek": "30–39",
+    "rada": "koledy",
+    "v": 66,
+    "t": "66 %",
+    "dy": "n"
+   },
+   {
+    "vek": "40–54",
+    "rada": "koledy",
+    "v": 56,
+    "t": "56 %",
+    "dy": "n"
+   },
+   {
+    "vek": "55–64",
+    "rada": "koledy",
+    "v": 55,
+    "t": "55 %",
+    "dy": "d"
+   },
+   {
+    "vek": "65+",
+    "rada": "koledy",
+    "v": 47,
+    "t": "47 %",
+    "dy": "d"
+   },
+   {
+    "vek": "20–29",
+    "rada": "barborky",
+    "v": 16,
+    "t": "16 %",
+    "dy": "d"
+   },
+   {
+    "vek": "30–39",
+    "rada": "barborky",
+    "v": 27,
+    "t": "27 %",
+    "dy": "d"
+   },
+   {
+    "vek": "40–54",
+    "rada": "barborky",
+    "v": 43,
+    "t": "43 %",
+    "dy": "d"
+   },
+   {
+    "vek": "55–64",
+    "rada": "barborky",
+    "v": 57,
+    "t": "57 %",
+    "dy": "n"
+   },
+   {
+    "vek": "65+",
+    "rada": "barborky",
+    "v": 55,
+    "t": "55 %",
+    "dy": "n"
+   },
+   {
+    "vek": "20–29",
+    "rada": "celodenní půst",
+    "v": 20,
+    "t": "20 %",
+    "dy": "n"
+   },
+   {
+    "vek": "30–39",
+    "rada": "celodenní půst",
+    "v": 14,
+    "t": "14 %",
+    "dy": "d"
+   },
+   {
+    "vek": "40–54",
+    "rada": "celodenní půst",
+    "v": 25,
+    "t": "25 %",
+    "dy": "d"
+   },
+   {
+    "vek": "55–64",
+    "rada": "celodenní půst",
+    "v": 32,
+    "t": "32 %",
+    "dy": "n"
+   },
+   {
+    "vek": "65+",
+    "rada": "celodenní půst",
+    "v": 36,
+    "t": "36 %",
+    "dy": "d"
+   }
+  ]
+ },
+ "_source": "[CVVM, prosinec 2026](https://cvvm.soc.cas.cz/images/articles/files/6280/or211226.pdf)",
+ "_toggle_legend": true,
+ "encoding": {
+  "x": {
+   "field": "vek",
+   "type": "ordinal",
+   "sort": [
+    "20–29",
+    "30–39",
+    "40–54",
+    "55–64",
+    "65+"
+   ],
+   "scale": {
+    "type": "point",
+    "padding": 0.35
+   },
+   "axis": {
+    "title": null,
+    "domain": false,
+    "ticks": false,
+    "labelAngle": 0,
+    "labelFontSize": 13,
+    "labelPadding": 8
+   }
+  },
+  "y": {
+   "field": "v",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     5,
+     75
+    ],
+    "nice": false
+   },
+   "axis": null
+  },
+  "color": {
+   "field": "rada",
+   "type": "nominal",
+   "legend": null,
+   "scale": {
+    "domain": [
+     "koledy",
+     "barborky",
+     "celodenní půst"
+    ],
+    "range": [
+     "#f76800",
+     "#06677d",
+     "#6267a3"
+    ]
+   }
+  },
+  "tooltip": [
+   {
+    "field": "rada",
+    "title": "Řada"
+   },
+   {
+    "field": "vek",
+    "title": "Věk"
+   },
+   {
+    "field": "t",
+    "title": "Podíl"
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "line",
+    "strokeWidth": 3
+   }
+  },
+  {
+   "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 75,
+    "opacity": 1
+   }
+  },
+  {
+   "transform": [
+    {
+     "filter": "datum.dy == 'n'"
+    }
+   ],
+   "mark": {
+    "type": "text",
+    "dy": -14,
+    "fontWeight": 700,
+    "fontSize": 12
+   },
+   "encoding": {
+    "text": {
+     "field": "t"
+    }
+   }
+  },
+  {
+   "transform": [
+    {
+     "filter": "datum.dy == 'd'"
+    }
+   ],
+   "mark": {
+    "type": "text",
+    "dy": 15,
+    "fontWeight": 700,
+    "fontSize": 12
+   },
+   "encoding": {
+    "text": {
+     "field": "t"
+    }
+   }
+  }
+ ]
+}

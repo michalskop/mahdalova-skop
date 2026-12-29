@@ -1,0 +1,404 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "{Barborek|#06677d} za deset let ubylo, u stolu do konce večeře vydrží víc domácností",
+  "subtitle": "Podíl všech domácností, které zvyk udržují, v %. Šedě rok 2016, barevně 2026"
+ },
+ "width": "container",
+ "height": {
+  "step": 32
+ },
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "data": {
+  "values": [
+   {
+    "k": "neodcházet od večeře",
+    "a": 65,
+    "b": 80,
+    "ta": "65 %",
+    "tb": "80 %",
+    "zmena": "+15 p. b.",
+    "smer": "přibylo nebo stejně"
+   },
+   {
+    "k": "adventní věnec",
+    "a": 79,
+    "b": 85,
+    "ta": "79 %",
+    "tb": "85 %",
+    "zmena": "+6 p. b.",
+    "smer": "přibylo nebo stejně"
+   },
+   {
+    "k": "rybí šupiny pod talířem",
+    "a": 48,
+    "b": 54,
+    "ta": "48 %",
+    "tb": "54 %",
+    "zmena": "+6 p. b.",
+    "smer": "přibylo nebo stejně"
+   },
+   {
+    "k": "půst celý Štědrý den",
+    "a": 20,
+    "b": 26,
+    "ta": "20 %",
+    "tb": "26 %",
+    "zmena": "+6 p. b.",
+    "smer": "přibylo nebo stejně"
+   },
+   {
+    "k": "zpívání koled",
+    "a": 49,
+    "b": 54,
+    "ta": "49 %",
+    "tb": "54 %",
+    "zmena": "+5 p. b.",
+    "smer": "přibylo nebo stejně"
+   },
+   {
+    "k": "lodičky z ořechů",
+    "a": 20,
+    "b": 23,
+    "ta": "20 %",
+    "tb": "23 %",
+    "zmena": "+3 p. b.",
+    "smer": "přibylo nebo stejně"
+   },
+   {
+    "k": "zdobení stromečku",
+    "a": 94,
+    "b": 95,
+    "ta": "94 %",
+    "tb": "95 %",
+    "zmena": "+1 p. b.",
+    "smer": "přibylo nebo stejně"
+   },
+   {
+    "k": "lití olova",
+    "a": 7,
+    "b": 8,
+    "ta": "7 %",
+    "tb": "8 %",
+    "zmena": "+1 p. b.",
+    "smer": "přibylo nebo stejně"
+   },
+   {
+    "k": "stavění betlému",
+    "a": 38,
+    "b": 38,
+    "ta": "38 %",
+    "tb": "38 %",
+    "zmena": "+0 p. b.",
+    "smer": "přibylo nebo stejně"
+   },
+   {
+    "k": "házení pantoflem",
+    "a": 6,
+    "b": 6,
+    "ta": "6 %",
+    "tb": "6 %",
+    "zmena": "+0 p. b.",
+    "smer": "přibylo nebo stejně"
+   },
+   {
+    "k": "rozkrajování jablek",
+    "a": 52,
+    "b": 48,
+    "ta": "52 %",
+    "tb": "48 %",
+    "zmena": "−4 p. b.",
+    "smer": "ubylo"
+   },
+   {
+    "k": "barborky",
+    "a": 49,
+    "b": 41,
+    "ta": "49 %",
+    "tb": "41 %",
+    "zmena": "−8 p. b.",
+    "smer": "ubylo"
+   }
+  ]
+ },
+ "_source": "CVVM, [2016](https://cvvm.soc.cas.cz/media/com_form2content/documents/c2/a2137/f9/or161221b.pdf) a [2026](https://cvvm.soc.cas.cz/images/articles/files/6280/or211226.pdf); výpočet DataTimes",
+ "encoding": {
+  "y": {
+   "field": "k",
+   "type": "nominal",
+   "sort": [
+    "neodcházet od večeře",
+    "adventní věnec",
+    "rybí šupiny pod talířem",
+    "půst celý Štědrý den",
+    "zpívání koled",
+    "lodičky z ořechů",
+    "zdobení stromečku",
+    "lití olova",
+    "stavění betlému",
+    "házení pantoflem",
+    "rozkrajování jablek",
+    "barborky"
+   ],
+   "axis": {
+    "title": null,
+    "domain": false,
+    "ticks": false,
+    "labelFontSize": 13,
+    "labelLimit": 200,
+    "labelPadding": 8
+   }
+  },
+  "tooltip": [
+   {
+    "field": "k",
+    "title": "Zvyk"
+   },
+   {
+    "field": "ta",
+    "title": "Rok 2016"
+   },
+   {
+    "field": "tb",
+    "title": "Rok 2026"
+   },
+   {
+    "field": "zmena",
+    "title": "Změna"
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "rule",
+    "strokeWidth": 4,
+    "opacity": 0.35
+   },
+   "encoding": {
+    "x": {
+     "field": "a",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       -20,
+       120
+      ],
+      "nice": false
+     },
+     "axis": null
+    },
+    "x2": {
+     "field": "b"
+    },
+    "color": {
+     "field": "smer",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "ubylo",
+       "přibylo nebo stejně"
+      ],
+      "range": [
+       "#06677d",
+       "#f76800"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 130,
+    "color": "#bcbcb0",
+    "opacity": 1
+   },
+   "encoding": {
+    "x": {
+     "field": "a",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       -20,
+       120
+      ],
+      "nice": false
+     },
+     "axis": null
+    }
+   }
+  },
+  {
+   "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 90,
+    "opacity": 1
+   },
+   "encoding": {
+    "x": {
+     "field": "b",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       -20,
+       120
+      ],
+      "nice": false
+     },
+     "axis": null
+    },
+    "color": {
+     "field": "smer",
+     "type": "nominal",
+     "legend": null,
+     "scale": {
+      "domain": [
+       "ubylo",
+       "přibylo nebo stejně"
+      ],
+      "range": [
+       "#06677d",
+       "#f76800"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "transform": [
+    {
+     "filter": "datum.b >= datum.a"
+    }
+   ],
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 10,
+    "fontSize": 12,
+    "fontWeight": 700,
+    "color": "#101432"
+   },
+   "encoding": {
+    "x": {
+     "field": "b",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       -20,
+       120
+      ],
+      "nice": false
+     },
+     "axis": null
+    },
+    "text": {
+     "field": "tb"
+    }
+   }
+  },
+  {
+   "transform": [
+    {
+     "filter": "datum.b >= datum.a"
+    }
+   ],
+   "mark": {
+    "type": "text",
+    "align": "right",
+    "dx": -10,
+    "fontSize": 12,
+    "fontWeight": 400,
+    "color": "#101432"
+   },
+   "encoding": {
+    "x": {
+     "field": "a",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       -20,
+       120
+      ],
+      "nice": false
+     },
+     "axis": null
+    },
+    "text": {
+     "field": "ta"
+    }
+   }
+  },
+  {
+   "transform": [
+    {
+     "filter": "datum.b < datum.a"
+    }
+   ],
+   "mark": {
+    "type": "text",
+    "align": "right",
+    "dx": -10,
+    "fontSize": 12,
+    "fontWeight": 700,
+    "color": "#101432"
+   },
+   "encoding": {
+    "x": {
+     "field": "b",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       -20,
+       120
+      ],
+      "nice": false
+     },
+     "axis": null
+    },
+    "text": {
+     "field": "tb"
+    }
+   }
+  },
+  {
+   "transform": [
+    {
+     "filter": "datum.b < datum.a"
+    }
+   ],
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 10,
+    "fontSize": 12,
+    "fontWeight": 400,
+    "color": "#101432"
+   },
+   "encoding": {
+    "x": {
+     "field": "a",
+     "type": "quantitative",
+     "scale": {
+      "domain": [
+       -20,
+       120
+      ],
+      "nice": false
+     },
+     "axis": null
+    },
+    "text": {
+     "field": "ta"
+    }
+   }
+  }
+ ]
+}

@@ -1,20 +1,62 @@
-zdobení stromečku: 98 %
-adventní věnec: 88 %
-neodcházet od večeře: 82 %
-rybí šupiny pod talířem: 56 %
-zpívání koled: 56 %
-rozkrajování jablek: 49 %
-barborky: 42 %
-stavění betlému: 39 %
-půst celý Štědrý den: 27 %
-lodičky z ořechů: 24 %
-lití olova: 8 %
-házení pantoflem: 6 %
-Santa, důvěra 20–29 let: 39 %
-Santa, důvěra 30–39 let: 30 %
-Santa, důvěra 40–54 let: 20 %
-Santa, důvěra 55–64 let: 14 %
-Santa, důvěra 65 a více let: 8 %
+Zvyky 2026 (domácnosti, které slaví Vánoce):
+  zdobení stromečku: 98 %
+  adventní věnec: 88 %
+  neodcházet od večeře: 82 %
+  rybí šupiny pod talířem: 56 %
+  zpívání koled: 56 %
+  rozkrajování jablek: 49 %
+  barborky: 42 %
+  stavění betlému: 39 %
+  půst celý Štědrý den: 27 %
+  lodičky z ořechů: 24 %
+  lití olova: 8 %
+  házení pantoflem: 6 %
+Tabulka 2 (Barborky, Betlém, Půst, Koledy, Večeře):
+  všichni: 42, 39, 27, 56, 82
+  muži: 40, 41, 29, 51, 80
+  ženy: 44, 36, 25, 60, 84
+  20–29 let: 16, 36, 20, 66, 76
+  30–39 let: 27, 33, 14, 66, 80
+  40–54 let: 43, 37, 25, 56, 89
+  55–64 let: 57, 45, 32, 55, 82
+  65 a více let: 55, 46, 36, 47, 79
+  ZŠ a vyučení: 47, 35, 31, 52, 88
+  s maturitou: 38, 40, 26, 51, 83
+  vysokoškoláci: 36, 43, 21, 70, 69
+  římští katolíci: 51, 62, 51, 68, 85
+  bez vyznání: 39, 32, 19, 52, 82
+  bez dětí: 43, 39, 28, 50, 81
+  s dětmi do 18: 39, 37, 25, 65, 84
+Všechny domácnosti, 2013 / 2016 / 2026 (2026 × 0,97):
+  neodcházet od večeře: 66 / 65 / 80 (+15)
+  adventní věnec: 77 / 79 / 85 (+6)
+  rybí šupiny pod talířem: 44 / 48 / 54 (+6)
+  půst celý Štědrý den: 23 / 20 / 26 (+6)
+  zpívání koled: 46 / 49 / 54 (+5)
+  lodičky z ořechů: 19 / 20 / 23 (+3)
+  zdobení stromečku: 94 / 94 / 95 (+1)
+  lití olova: 7 / 7 / 8 (+1)
+  stavění betlému: 38 / 38 / 38 (+0)
+  házení pantoflem: 6 / 6 / 6 (+0)
+  rozkrajování jablek: 49 / 52 / 48 (-4)
+  barborky: 47 / 49 / 41 (-8)
+S dětmi / bez dětí:
+  zpívání koled: 65 / 50
+  rozkrajování jablek: 55 / 46
+  lodičky z ořechů: 29 / 21
+  lití olova: 12 / 6
+Důvěra (spíše ano / spíše ne / zbytek):
+  Ježíšek: 84 / 6 / 10
+  Mikuláš: 82 / 7 / 11
+  anděl: 79 / 9 / 12
+  čert: 59 / 28 / 13
+  Santa Klaus: 21 / 56 / 23
+  Děda Mráz: 21 / 56 / 23
+  Ježíšek podle věku: (77, 85, 89, 85, 80)
+  čert podle věku: (43, 64, 66, 67, 55)
+  Santa Klaus podle věku: (39, 30, 20, 14, 8)
+  Děda Mráz podle věku: (27, 22, 21, 19, 13)
 průměrný počet zvyků (součet podílů): 5,75
 výběrová chyba 95 % při 56 % a n = 963: ±3,1 p. b.
 výběrová chyba 95 % při 8 % a n = 963: ±1,7 p. b.
+barborky 2016 → 2026: −8 p. b., výběrová chyba rozdílu 95 %: ±4.3 p. b. (bez vlivu změny metody)

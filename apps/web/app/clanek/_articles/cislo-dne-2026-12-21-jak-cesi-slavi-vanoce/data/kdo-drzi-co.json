@@ -1,0 +1,741 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "Koledy patří k rodinám s dětmi a vysokoškolákům, betlém a půst ke katolíkům",
+  "subtitle": "Podíl domácností v %. Oranžově o 5 a více bodů méně než všichni, tyrkysově o 5 a více bodů víc. Večeře = nikdo od ní neodchází"
+ },
+ "width": "container",
+ "height": {
+  "step": 27
+ },
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "data": {
+  "values": [
+   {
+    "kdo": "všichni",
+    "zvyk": "Barborky",
+    "v": 42,
+    "t": "42 %",
+    "r": 0,
+    "rt": "–"
+   },
+   {
+    "kdo": "všichni",
+    "zvyk": "Betlém",
+    "v": 39,
+    "t": "39 %",
+    "r": 0,
+    "rt": "–"
+   },
+   {
+    "kdo": "všichni",
+    "zvyk": "Půst",
+    "v": 27,
+    "t": "27 %",
+    "r": 0,
+    "rt": "–"
+   },
+   {
+    "kdo": "všichni",
+    "zvyk": "Koledy",
+    "v": 56,
+    "t": "56 %",
+    "r": 0,
+    "rt": "–"
+   },
+   {
+    "kdo": "všichni",
+    "zvyk": "Večeře",
+    "v": 82,
+    "t": "82 %",
+    "r": 0,
+    "rt": "–"
+   },
+   {
+    "kdo": "muži",
+    "zvyk": "Barborky",
+    "v": 40,
+    "t": "40 %",
+    "r": -2,
+    "rt": "−2 p. b."
+   },
+   {
+    "kdo": "muži",
+    "zvyk": "Betlém",
+    "v": 41,
+    "t": "41 %",
+    "r": 2,
+    "rt": "+2 p. b."
+   },
+   {
+    "kdo": "muži",
+    "zvyk": "Půst",
+    "v": 29,
+    "t": "29 %",
+    "r": 2,
+    "rt": "+2 p. b."
+   },
+   {
+    "kdo": "muži",
+    "zvyk": "Koledy",
+    "v": 51,
+    "t": "51 %",
+    "r": -5,
+    "rt": "−5 p. b."
+   },
+   {
+    "kdo": "muži",
+    "zvyk": "Večeře",
+    "v": 80,
+    "t": "80 %",
+    "r": -2,
+    "rt": "−2 p. b."
+   },
+   {
+    "kdo": "ženy",
+    "zvyk": "Barborky",
+    "v": 44,
+    "t": "44 %",
+    "r": 2,
+    "rt": "+2 p. b."
+   },
+   {
+    "kdo": "ženy",
+    "zvyk": "Betlém",
+    "v": 36,
+    "t": "36 %",
+    "r": -3,
+    "rt": "−3 p. b."
+   },
+   {
+    "kdo": "ženy",
+    "zvyk": "Půst",
+    "v": 25,
+    "t": "25 %",
+    "r": -2,
+    "rt": "−2 p. b."
+   },
+   {
+    "kdo": "ženy",
+    "zvyk": "Koledy",
+    "v": 60,
+    "t": "60 %",
+    "r": 4,
+    "rt": "+4 p. b."
+   },
+   {
+    "kdo": "ženy",
+    "zvyk": "Večeře",
+    "v": 84,
+    "t": "84 %",
+    "r": 2,
+    "rt": "+2 p. b."
+   },
+   {
+    "kdo": "20–29 let",
+    "zvyk": "Barborky",
+    "v": 16,
+    "t": "16 %",
+    "r": -26,
+    "rt": "−26 p. b."
+   },
+   {
+    "kdo": "20–29 let",
+    "zvyk": "Betlém",
+    "v": 36,
+    "t": "36 %",
+    "r": -3,
+    "rt": "−3 p. b."
+   },
+   {
+    "kdo": "20–29 let",
+    "zvyk": "Půst",
+    "v": 20,
+    "t": "20 %",
+    "r": -7,
+    "rt": "−7 p. b."
+   },
+   {
+    "kdo": "20–29 let",
+    "zvyk": "Koledy",
+    "v": 66,
+    "t": "66 %",
+    "r": 10,
+    "rt": "+10 p. b."
+   },
+   {
+    "kdo": "20–29 let",
+    "zvyk": "Večeře",
+    "v": 76,
+    "t": "76 %",
+    "r": -6,
+    "rt": "−6 p. b."
+   },
+   {
+    "kdo": "30–39 let",
+    "zvyk": "Barborky",
+    "v": 27,
+    "t": "27 %",
+    "r": -15,
+    "rt": "−15 p. b."
+   },
+   {
+    "kdo": "30–39 let",
+    "zvyk": "Betlém",
+    "v": 33,
+    "t": "33 %",
+    "r": -6,
+    "rt": "−6 p. b."
+   },
+   {
+    "kdo": "30–39 let",
+    "zvyk": "Půst",
+    "v": 14,
+    "t": "14 %",
+    "r": -13,
+    "rt": "−13 p. b."
+   },
+   {
+    "kdo": "30–39 let",
+    "zvyk": "Koledy",
+    "v": 66,
+    "t": "66 %",
+    "r": 10,
+    "rt": "+10 p. b."
+   },
+   {
+    "kdo": "30–39 let",
+    "zvyk": "Večeře",
+    "v": 80,
+    "t": "80 %",
+    "r": -2,
+    "rt": "−2 p. b."
+   },
+   {
+    "kdo": "40–54 let",
+    "zvyk": "Barborky",
+    "v": 43,
+    "t": "43 %",
+    "r": 1,
+    "rt": "+1 p. b."
+   },
+   {
+    "kdo": "40–54 let",
+    "zvyk": "Betlém",
+    "v": 37,
+    "t": "37 %",
+    "r": -2,
+    "rt": "−2 p. b."
+   },
+   {
+    "kdo": "40–54 let",
+    "zvyk": "Půst",
+    "v": 25,
+    "t": "25 %",
+    "r": -2,
+    "rt": "−2 p. b."
+   },
+   {
+    "kdo": "40–54 let",
+    "zvyk": "Koledy",
+    "v": 56,
+    "t": "56 %",
+    "r": 0,
+    "rt": "+0 p. b."
+   },
+   {
+    "kdo": "40–54 let",
+    "zvyk": "Večeře",
+    "v": 89,
+    "t": "89 %",
+    "r": 7,
+    "rt": "+7 p. b."
+   },
+   {
+    "kdo": "55–64 let",
+    "zvyk": "Barborky",
+    "v": 57,
+    "t": "57 %",
+    "r": 15,
+    "rt": "+15 p. b."
+   },
+   {
+    "kdo": "55–64 let",
+    "zvyk": "Betlém",
+    "v": 45,
+    "t": "45 %",
+    "r": 6,
+    "rt": "+6 p. b."
+   },
+   {
+    "kdo": "55–64 let",
+    "zvyk": "Půst",
+    "v": 32,
+    "t": "32 %",
+    "r": 5,
+    "rt": "+5 p. b."
+   },
+   {
+    "kdo": "55–64 let",
+    "zvyk": "Koledy",
+    "v": 55,
+    "t": "55 %",
+    "r": -1,
+    "rt": "−1 p. b."
+   },
+   {
+    "kdo": "55–64 let",
+    "zvyk": "Večeře",
+    "v": 82,
+    "t": "82 %",
+    "r": 0,
+    "rt": "+0 p. b."
+   },
+   {
+    "kdo": "65 a více let",
+    "zvyk": "Barborky",
+    "v": 55,
+    "t": "55 %",
+    "r": 13,
+    "rt": "+13 p. b."
+   },
+   {
+    "kdo": "65 a více let",
+    "zvyk": "Betlém",
+    "v": 46,
+    "t": "46 %",
+    "r": 7,
+    "rt": "+7 p. b."
+   },
+   {
+    "kdo": "65 a více let",
+    "zvyk": "Půst",
+    "v": 36,
+    "t": "36 %",
+    "r": 9,
+    "rt": "+9 p. b."
+   },
+   {
+    "kdo": "65 a více let",
+    "zvyk": "Koledy",
+    "v": 47,
+    "t": "47 %",
+    "r": -9,
+    "rt": "−9 p. b."
+   },
+   {
+    "kdo": "65 a více let",
+    "zvyk": "Večeře",
+    "v": 79,
+    "t": "79 %",
+    "r": -3,
+    "rt": "−3 p. b."
+   },
+   {
+    "kdo": "ZŠ a vyučení",
+    "zvyk": "Barborky",
+    "v": 47,
+    "t": "47 %",
+    "r": 5,
+    "rt": "+5 p. b."
+   },
+   {
+    "kdo": "ZŠ a vyučení",
+    "zvyk": "Betlém",
+    "v": 35,
+    "t": "35 %",
+    "r": -4,
+    "rt": "−4 p. b."
+   },
+   {
+    "kdo": "ZŠ a vyučení",
+    "zvyk": "Půst",
+    "v": 31,
+    "t": "31 %",
+    "r": 4,
+    "rt": "+4 p. b."
+   },
+   {
+    "kdo": "ZŠ a vyučení",
+    "zvyk": "Koledy",
+    "v": 52,
+    "t": "52 %",
+    "r": -4,
+    "rt": "−4 p. b."
+   },
+   {
+    "kdo": "ZŠ a vyučení",
+    "zvyk": "Večeře",
+    "v": 88,
+    "t": "88 %",
+    "r": 6,
+    "rt": "+6 p. b."
+   },
+   {
+    "kdo": "s maturitou",
+    "zvyk": "Barborky",
+    "v": 38,
+    "t": "38 %",
+    "r": -4,
+    "rt": "−4 p. b."
+   },
+   {
+    "kdo": "s maturitou",
+    "zvyk": "Betlém",
+    "v": 40,
+    "t": "40 %",
+    "r": 1,
+    "rt": "+1 p. b."
+   },
+   {
+    "kdo": "s maturitou",
+    "zvyk": "Půst",
+    "v": 26,
+    "t": "26 %",
+    "r": -1,
+    "rt": "−1 p. b."
+   },
+   {
+    "kdo": "s maturitou",
+    "zvyk": "Koledy",
+    "v": 51,
+    "t": "51 %",
+    "r": -5,
+    "rt": "−5 p. b."
+   },
+   {
+    "kdo": "s maturitou",
+    "zvyk": "Večeře",
+    "v": 83,
+    "t": "83 %",
+    "r": 1,
+    "rt": "+1 p. b."
+   },
+   {
+    "kdo": "vysokoškoláci",
+    "zvyk": "Barborky",
+    "v": 36,
+    "t": "36 %",
+    "r": -6,
+    "rt": "−6 p. b."
+   },
+   {
+    "kdo": "vysokoškoláci",
+    "zvyk": "Betlém",
+    "v": 43,
+    "t": "43 %",
+    "r": 4,
+    "rt": "+4 p. b."
+   },
+   {
+    "kdo": "vysokoškoláci",
+    "zvyk": "Půst",
+    "v": 21,
+    "t": "21 %",
+    "r": -6,
+    "rt": "−6 p. b."
+   },
+   {
+    "kdo": "vysokoškoláci",
+    "zvyk": "Koledy",
+    "v": 70,
+    "t": "70 %",
+    "r": 14,
+    "rt": "+14 p. b."
+   },
+   {
+    "kdo": "vysokoškoláci",
+    "zvyk": "Večeře",
+    "v": 69,
+    "t": "69 %",
+    "r": -13,
+    "rt": "−13 p. b."
+   },
+   {
+    "kdo": "římští katolíci",
+    "zvyk": "Barborky",
+    "v": 51,
+    "t": "51 %",
+    "r": 9,
+    "rt": "+9 p. b."
+   },
+   {
+    "kdo": "římští katolíci",
+    "zvyk": "Betlém",
+    "v": 62,
+    "t": "62 %",
+    "r": 23,
+    "rt": "+23 p. b."
+   },
+   {
+    "kdo": "římští katolíci",
+    "zvyk": "Půst",
+    "v": 51,
+    "t": "51 %",
+    "r": 24,
+    "rt": "+24 p. b."
+   },
+   {
+    "kdo": "římští katolíci",
+    "zvyk": "Koledy",
+    "v": 68,
+    "t": "68 %",
+    "r": 12,
+    "rt": "+12 p. b."
+   },
+   {
+    "kdo": "římští katolíci",
+    "zvyk": "Večeře",
+    "v": 85,
+    "t": "85 %",
+    "r": 3,
+    "rt": "+3 p. b."
+   },
+   {
+    "kdo": "bez vyznání",
+    "zvyk": "Barborky",
+    "v": 39,
+    "t": "39 %",
+    "r": -3,
+    "rt": "−3 p. b."
+   },
+   {
+    "kdo": "bez vyznání",
+    "zvyk": "Betlém",
+    "v": 32,
+    "t": "32 %",
+    "r": -7,
+    "rt": "−7 p. b."
+   },
+   {
+    "kdo": "bez vyznání",
+    "zvyk": "Půst",
+    "v": 19,
+    "t": "19 %",
+    "r": -8,
+    "rt": "−8 p. b."
+   },
+   {
+    "kdo": "bez vyznání",
+    "zvyk": "Koledy",
+    "v": 52,
+    "t": "52 %",
+    "r": -4,
+    "rt": "−4 p. b."
+   },
+   {
+    "kdo": "bez vyznání",
+    "zvyk": "Večeře",
+    "v": 82,
+    "t": "82 %",
+    "r": 0,
+    "rt": "+0 p. b."
+   },
+   {
+    "kdo": "bez dětí",
+    "zvyk": "Barborky",
+    "v": 43,
+    "t": "43 %",
+    "r": 1,
+    "rt": "+1 p. b."
+   },
+   {
+    "kdo": "bez dětí",
+    "zvyk": "Betlém",
+    "v": 39,
+    "t": "39 %",
+    "r": 0,
+    "rt": "+0 p. b."
+   },
+   {
+    "kdo": "bez dětí",
+    "zvyk": "Půst",
+    "v": 28,
+    "t": "28 %",
+    "r": 1,
+    "rt": "+1 p. b."
+   },
+   {
+    "kdo": "bez dětí",
+    "zvyk": "Koledy",
+    "v": 50,
+    "t": "50 %",
+    "r": -6,
+    "rt": "−6 p. b."
+   },
+   {
+    "kdo": "bez dětí",
+    "zvyk": "Večeře",
+    "v": 81,
+    "t": "81 %",
+    "r": -1,
+    "rt": "−1 p. b."
+   },
+   {
+    "kdo": "s dětmi do 18",
+    "zvyk": "Barborky",
+    "v": 39,
+    "t": "39 %",
+    "r": -3,
+    "rt": "−3 p. b."
+   },
+   {
+    "kdo": "s dětmi do 18",
+    "zvyk": "Betlém",
+    "v": 37,
+    "t": "37 %",
+    "r": -2,
+    "rt": "−2 p. b."
+   },
+   {
+    "kdo": "s dětmi do 18",
+    "zvyk": "Půst",
+    "v": 25,
+    "t": "25 %",
+    "r": -2,
+    "rt": "−2 p. b."
+   },
+   {
+    "kdo": "s dětmi do 18",
+    "zvyk": "Koledy",
+    "v": 65,
+    "t": "65 %",
+    "r": 9,
+    "rt": "+9 p. b."
+   },
+   {
+    "kdo": "s dětmi do 18",
+    "zvyk": "Večeře",
+    "v": 84,
+    "t": "84 %",
+    "r": 2,
+    "rt": "+2 p. b."
+   }
+  ]
+ },
+ "_source": "[CVVM, prosinec 2026](https://cvvm.soc.cas.cz/images/articles/files/6280/or211226.pdf)",
+ "encoding": {
+  "x": {
+   "field": "zvyk",
+   "type": "nominal",
+   "sort": [
+    "Barborky",
+    "Betlém",
+    "Půst",
+    "Koledy",
+    "Večeře"
+   ],
+   "axis": {
+    "orient": "top",
+    "title": null,
+    "domain": false,
+    "ticks": false,
+    "labelAngle": 0,
+    "labelFontSize": 11,
+    "labelPadding": 6,
+    "labelLimit": 90
+   }
+  },
+  "y": {
+   "field": "kdo",
+   "type": "nominal",
+   "sort": [
+    "všichni",
+    "muži",
+    "ženy",
+    "20–29 let",
+    "30–39 let",
+    "40–54 let",
+    "55–64 let",
+    "65 a více let",
+    "ZŠ a vyučení",
+    "s maturitou",
+    "vysokoškoláci",
+    "římští katolíci",
+    "bez vyznání",
+    "bez dětí",
+    "s dětmi do 18"
+   ],
+   "axis": {
+    "title": null,
+    "domain": false,
+    "ticks": false,
+    "labelFontSize": 13,
+    "labelLimit": 120,
+    "labelPadding": 8
+   }
+  },
+  "tooltip": [
+   {
+    "field": "kdo",
+    "title": "Skupina"
+   },
+   {
+    "field": "zvyk",
+    "title": "Zvyk"
+   },
+   {
+    "field": "t",
+    "title": "Podíl"
+   },
+   {
+    "field": "rt",
+    "title": "Rozdíl proti všem"
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "rect",
+    "cornerRadius": 3,
+    "width": {
+     "band": 0.96
+    },
+    "height": {
+     "band": 0.92
+    }
+   },
+   "encoding": {
+    "color": {
+     "field": "r",
+     "type": "quantitative",
+     "legend": null,
+     "scale": {
+      "type": "threshold",
+      "domain": [
+       -14.5,
+       -4.5,
+       4.5,
+       14.5
+      ],
+      "range": [
+       "#ff934d",
+       "#ffe0c7",
+       "#eeeae2",
+       "#b8eff6",
+       "#33b9d9"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "mark": {
+    "type": "text",
+    "fontSize": 12,
+    "fontWeight": 700,
+    "color": "#101432"
+   },
+   "encoding": {
+    "text": {
+     "field": "v"
+    }
+   }
+  }
+ ]
+}
