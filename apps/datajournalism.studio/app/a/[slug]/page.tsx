@@ -2,6 +2,8 @@
 import { Metadata } from 'next'
 import { getArticleBySlug } from '@/lib/articles';
 import { ArticleRenderer } from '@/components/a/ArticleRenderer';
+import ArticleHeroArt from '@/components/a/ArticleHeroArt';
+import { readingMinutes } from '@/lib/readingTime';
 import { TagList } from '@/components/common/TagList';
 import { FollowBar } from '@/components/common/FollowBar';
 import { notFound } from 'next/navigation';
@@ -121,7 +123,11 @@ export default async function ArticlePage({ params }: PageProps) {
           articleUrl={articleUrl}
           tags={article.tags}
         />
-        <ArticleRenderer {...article} slug={params.slug} shareUrl={articleUrl} />
+        <ArticleHeroArt title={article.title} filter={article.filter ?? undefined} tags={article.tags} />
+        <ArticleRenderer {...article} slug={params.slug} shareUrl={articleUrl}
+          hideTitle
+          readingMinutes={readingMinutes(article.content)}
+          leadBig />
         <Box my="lg">
           <TagList tags={article.tags} />
         </Box>

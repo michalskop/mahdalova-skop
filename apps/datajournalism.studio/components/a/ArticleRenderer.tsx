@@ -53,6 +53,9 @@ interface ArticleProps {
   textColor?: string;       // Optional text color
   withContainer?: boolean;  // Optional flag to control Container wrapper
   withSupportBanner?: boolean; // Full-width donate strip below the article (default true)
+  hideTitle?: boolean; // H1 is already in ArticleHeroArt above; title is still used for sharing
+  readingMinutes?: number; // reading time shown in the byline
+  leadBig?: boolean; // first paragraph set larger
 }
 
 export function ArticleRenderer({ 
@@ -68,7 +71,10 @@ export function ArticleRenderer({
   backgroundColor,
   textColor,
   withContainer = true,  // Default to true for backward compatibility
-  withSupportBanner = true
+  withSupportBanner = true,
+  hideTitle = false,
+  readingMinutes,
+  leadBig = false
 }: ArticleProps) {
   const theme = useMantineTheme();
 
@@ -242,7 +248,7 @@ export function ArticleRenderer({
     ),
     
     p: ({ children }) => (
-      <Text component="div" mb="md" size="lg" fz={ARTICLE_BODY_FONT_SIZE} c={textColor}>
+      <Text component="div" className="md-p" mb="md" size="lg" fz={ARTICLE_BODY_FONT_SIZE} c={textColor}>
         {children}
       </Text>
     ),
@@ -388,7 +394,7 @@ export function ArticleRenderer({
       shadow="0"
       p="md"
       pt="xl"
-      className='markdown-content'
+      className={leadBig ? 'markdown-content article-lead-big' : 'markdown-content'}
       c="brandNavy.9"
       styles={{
         root: {
@@ -397,7 +403,7 @@ export function ArticleRenderer({
       }}
     >
       <Stack gap="md">
-        {title && (
+        {title && !hideTitle && (
           <Title
             order={1}
             size="h1"
@@ -423,6 +429,7 @@ export function ArticleRenderer({
             date={date}
             shareUrl={shareUrl ?? ''}
             shareTitle={title ?? ''}
+            readingMinutes={readingMinutes}
           />
         ) : date ? (
           <>

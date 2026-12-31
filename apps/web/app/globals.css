@@ -284,6 +284,10 @@
   line-height: 1.5;
   margin-bottom: 1.75rem;
 }
+/* links in the lead keep the size of the text around them */
+.article-lead-big .article-content > :nth-child(1 of .md-p) a {
+  font-size: inherit !important;
+}
 @media (max-width: 768px) {
   .article-lead-big .article-content > :nth-child(1 of .md-p) {
     font-size: 1.2rem !important;
