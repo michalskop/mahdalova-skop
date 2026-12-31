@@ -1,0 +1,77 @@
+# Rolovací glóbus „Kde se letos slavení Vánoc zkomplikovalo“ (<GlobusScrolly dataFile="svet.json" />).
+# Pořadí: úřední zákaz → tlak úřadů → útoky, strach, okupace → Nigérie (šrafovaně, vazba na Vánoce nedoložená). Zdroje: _data_pipeline/resers.md
+# svet.json = hranice Eurostat GISCO 2020 z článku analyza-2026-12-28-trump-a-jeho-agrese, Tchaj-wan oddělen od Číny (_data_pipeline/oddel-tchajwan.cjs)
+alt: 'Glóbus bez zvýrazněných zemí'
+prehled: [66, 20]
+
+zeme:
+  'MV': { nazev: 'Maledivy', obdobi: '21. prosince', popisek: [73.3, 3.8], stred: [76, 10] }
+  'CN': { nazev: 'Čína', obdobi: '20. až 24. prosince', popisek: [104, 35.5], stred: [104, 30] }
+  'IR': { nazev: 'Írán', obdobi: 'prosinec 2026', popisek: [54.5, 32.6], stred: [54, 27] }
+  'IN': { nazev: 'Indie', obdobi: '24. a 25. prosince', popisek: [79, 22.5], stred: [80, 20] }
+  'JO': { nazev: 'Jordánsko', obdobi: 'od listopadu', popisek: [36.6, 31.2], stred: [39, 28] }
+  'SY': { nazev: 'Sýrie', obdobi: '24. prosince', popisek: [38.3, 35.3], stred: [41, 30] }
+  'PS': { nazev: 'Betlém', obdobi: '24. prosince', popisek: [35.2, 31.9], stred: [37, 28] }
+  'NG': { nazev: 'Nigérie', obdobi: 'prosinec 2026', popisek: [8, 9.6], stred: [12, 11], nepocitat: true }
+
+steps:
+  - ted: 'MV'
+    alt: 'Glóbus, zvýrazněno: Maledivy'
+    text: |
+      <span class="dt-step-kicker">Maledivy</span><p class="dt-step-title">Zákaz na pět dní</p>
+      <p><strong>Kdo zasáhl:</strong> Ministerstvo islámských záležitostí, po něm rady nejméně tří ostrovů.</p>
+      <p><strong>Co se stalo:</strong> Zákaz stromků, kostýmů Santy, hudebních show a večírků platil <a style="color:#de1743" href="https://www.eurasiareview.com/28122026-ban-on-christmas-festivities-stirs-fears-of-extremism-in-the-maldives-analysis/">i v hotelových resortech</a>. Prezidentská kancelář a ministerstvo turismu pak ujistily, že resorty <a style="color:#de1743" href="https://particle.news/story/maldives-admits-christmas-ban-circular-lacked-approval-and-reassures-resorts">slavit mohou</a>. Pro obydlené ostrovy to jasné není.</p>
+
+  - ted: 'CN'
+    alt: 'Glóbus, zvýrazněno: Čína'
+    text: |
+      <span class="dt-step-kicker">Čína</span><p class="dt-step-title">Stromky pryč, bez vysvětlení</p>
+      <p><strong>Kdo zasáhl:</strong> Obchodní centra, na některých místech podle svědků místní úředníci.</p>
+      <p><strong>Co se stalo:</strong> Výzdoba mizela z nákupních center ve velkých městech. Kanton, Si-an a další města omezily <a style="color:#de1743" href="https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870340">oslavy konce roku</a>. Podle odborníků se úřady bojí velkých shromáždění, příští rok zasedá sjezd komunistické strany. U kostelů v Pekingu hlídala <a style="color:#de1743" href="https://en.sedaily.com/world/2026/12/25/china-removes-christmas-trees-deploys-police-outside">policie</a>.</p>
+
+  - ted: 'IR'
+    alt: 'Glóbus, zvýrazněno: Írán'
+    text: |
+      <span class="dt-step-kicker">Írán</span><p class="dt-step-title">Kavárny bez stromků</p>
+      <p><strong>Kdo zasáhl:</strong> Úřad, který dohlíží na veřejné podniky.</p>
+      <p><strong>Co se stalo:</strong> Kavárnám a restauracím nařídil, aby <a style="color:#de1743" href="https://theamargi.com/posts/christmas-in-tehran">nevystavovaly stromky ani světýlka</a>. Píše to exilový server, text nařízení zveřejněný není. V arménských čtvrtích Teheránu výzdoba zůstala.</p>
+
+  - ted: 'IN'
+    alt: 'Glóbus, zvýrazněno: Indie'
+    text: |
+      <span class="dt-step-kicker">Indie</span><p class="dt-step-title">Muži s tyčemi v modlitebně</p>
+      <p><strong>Kdo zasáhl:</strong> Dav, úřady oslavy nezakázaly.</p>
+      <p><strong>Co se stalo:</strong> Do domácí modlitebny ve městě Dainhat na východě Indie vtrhli na Boží hod <a style="color:#de1743" href="https://www.catholicworldreport.com/2026/12/26/mobs-attack-christians-celebrating-christmas-in-indias-west-bengal/">maskovaní muži s železnými tyčemi</a>. Modlilo se tam asi 25 lidí, farář skončil v nemocnici. Policie podle něj stížnost formálně nepřijala. Křesťanské skupiny hlásí z toho dne ve státě Západní Bengálsko tři útoky.</p>
+
+  - ted: 'JO'
+    alt: 'Glóbus, zvýrazněno: Jordánsko'
+    text: |
+      <span class="dt-step-kicker">Jordánsko</span><p class="dt-step-title">Slavnosti zrušily samy církve</p>
+      <p><strong>Kdo zasáhl:</strong> Rada církevních představitelů.</p>
+      <p><strong>Co se stalo:</strong> V říjnu ozbrojenci přepadli pohřeb v kostele svatého Jiří v Hammúdu na jihu země a <a style="color:#de1743" href="https://www.ewtnnews.com/world/middle-east/three-sentenced-to-death-for-jordanian-church-attack-churches-cancel-christmas-celebrations">zabili devět lidí</a>. Církve proto zrušily veřejné oslavy a nechaly jen mše a modlitby. Tři útočníky odsoudil soud k trestu smrti, verdikt ještě není konečný.</p>
+
+  - ted: 'SY'
+    alt: 'Glóbus, zvýrazněno: Sýrie'
+    text: |
+      <span class="dt-step-kicker">Sýrie</span><p class="dt-step-title">Damašek bez stromu</p>
+      <p><strong>Kdo zasáhl:</strong> Nikdo oslavy nezakázal, lidé mají strach a málo peněz.</p>
+      <p><strong>Co se stalo:</strong> Velké veřejné slavnosti v Damašku chyběly a Mariamitská katedrála <a style="color:#de1743" href="https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall">strom nerozsvítila</a>. V červnu 2025 tam sebevražedný útočník zabil v kostele svatého Eliáše přes dvacet lidí. V Aleppu bylo o svátcích živěji.</p>
+
+  - ted: 'PS'
+    alt: 'Glóbus, zvýrazněno: Betlém'
+    text: |
+      <span class="dt-step-kicker">Betlém</span><p class="dt-step-title">Do Betléma přes kontrolní stanoviště</p>
+      <p><strong>Kdo zasáhl:</strong> Izraelská armáda, která Západní břeh okupuje.</p>
+      <p><strong>Co se stalo:</strong> Betlém na Štědrý den slavil, řadu lidí ale zastavila <a style="color:#de1743" href="https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations">izraelská kontrolní stanoviště</a>. Luteránského faráře Munthera Isaaca z Ramalláhu vojáci poslali zpátky. V první polovině roku 2023 přijelo do betlémských hotelů 221 tisíc hostů, letos za stejnou dobu asi 12 tisíc.</p>
+
+  - ted: 'NG'
+    alt: 'Glóbus, zvýrazněno: Nigérie'
+    text: |
+      <span class="dt-step-kicker">Nigérie</span><p class="dt-step-title">Vraždy bez doložené vazby na svátky</p>
+      <p><strong>Kdo zasáhl:</strong> Ozbrojenci, které policie neoznačila.</p>
+      <p><strong>Co se stalo:</strong> Ve státech Plateau a Benue zemřely v prosinci <a style="color:#de1743" href="https://www.amnesty.org/en/latest/news/2026/12/nigeria-plateau-killings/">desítky lidí</a>. Že by útoky mířily na oslavy Vánoc, doložené není, proto je země na mapě šrafovaná. Podrobnosti najdete níž v textu.</p>
+
+  - alt: 'Glóbus se všemi zmíněnými zeměmi'
+    text: |
+      <span class="dt-step-kicker">Celkem</span><p class="dt-step-title">Úřady, dav, strach</p>
+      <p>Na Maledivách a v Íránu vydaly pokyn proti vánoční výzdobě úřady. V Číně se k němu nikdo nepřihlásil. V Indii přišel dav a v Jordánsku a Sýrii utlumil svátky strach a smutek po útocích na kostely.</p>
