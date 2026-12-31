@@ -23,6 +23,7 @@ zem = stat != ''; b, P, stat = b[zem], P[zem], stat[zem]
 o = np.full(len(b), np.nan); tz = np.array([''] * len(b), dtype=object)
 for f in json.load(open(sys.argv[1], encoding='utf8'))['features']:
     G = shape(f['geometry']); shapely.prepare(G); m = shapely.contains_xy(G, b[:, 0], b[:, 1]); o[m] = posun(f['properties']['tzid']); tz[m] = f['properties']['tzid']
+o[stat == 'CN'] = 8  # celá Čína má úředně pekingský čas; zdroj „now“ slučuje Ürümči s jinou zónou +6, výjimka podle názvu proto nestačí
 print(len(b), 'teček, bez pásma', np.isnan(o).sum()); ok = ~np.isnan(o); b, o, stat = b[ok], o[ok], stat[ok]
 od = o*60 - b[:, 0]*4; od = (od + 720) % 1440 - 720
 S = sorted(set(stat)); O = sorted(set(o), reverse=True)
