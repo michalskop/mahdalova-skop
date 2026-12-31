@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/images/cover-homepage.png",
+      "otisk": "458dd22d0f649f76",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/_cover_pipeline/cover.config.cjs": "847042784e430da2",
+        "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/_cover_pipeline/motiv.cjs": "8e7e6077b7983740"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/images/cover-og.jpg",
+      "otisk": "0afb81eeed5c9844",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/_cover_pipeline/cover.config.cjs": "847042784e430da2",
+        "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/_cover_pipeline/motiv.cjs": "8e7e6077b7983740"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/images/cover-square.png",
+      "otisk": "8675a9903f7ba7d6",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/_cover_pipeline/cover.config.cjs": "847042784e430da2",
+        "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/_cover_pipeline/motiv.cjs": "8e7e6077b7983740"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/images/cover-instagram.png",
+      "otisk": "728e71e912194b56",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/_cover_pipeline/cover.config.cjs": "847042784e430da2",
+        "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/_cover_pipeline/motiv.cjs": "8e7e6077b7983740"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/images/cover-web.png",
+      "otisk": "dd355248b3f73a08",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/_cover_pipeline/cover.config.cjs": "847042784e430da2",
+        "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/_cover_pipeline/motiv.cjs": "8e7e6077b7983740"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/images/cover-story.png",
+      "otisk": "2cb02aab506bdca8",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/_cover_pipeline/cover.config.cjs": "847042784e430da2",
+        "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/_cover_pipeline/motiv.cjs": "8e7e6077b7983740"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-31T12:50:44.204Z",
+  "clanek": "apps/web/app/clanek/_articles/analyza-2027-01-02-co-zmuze-kongres/index.md",
+  "titulekClanku": "Demokraté chtějí zastavit Trumpovy války. K přehlasování veta jim ale chybí hlasy",
+  "texty": {
+    "stitek": "Analýza • Nový Kongres",
+    "nadtitulek": "",
+    "titulek": "Demokraté chtějí zastavit Trumpovy války. K přehlasování veta jim ale chybí hlasy",
+    "podtitulek": "V Senátu potřebují ještě 11 hlasů"
+  }
+}
