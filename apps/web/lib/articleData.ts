@@ -197,12 +197,14 @@ export async function loadArticleData(content: string, frontmatter: Record<strin
 }
 
 /** Pořadí poolu pro RelatedArticles: nejvíc společných tagů první, jinak původní pořadí (stabilní řazení). */
-export function rankRelatedPool<T extends { slug: string; tags?: string[] }>(pool: T[], slug: string, tags: string[] = []): T[] {
+export function rankRelatedPool<T extends { slug: string; date?: string; tags?: string[] }>(pool: T[], slug: string, tags: string[] = []): T[] {
   const ownTags = new Set<string>(tags.map((t) => t.toLowerCase()));
   const shared = (a: T) => (a.tags || []).filter((t) => ownTags.has(t.toLowerCase())).length;
+  // equal relatedness: the newer article first
+  const published = (a: T) => new Date(a.date ?? 0).getTime() || 0;
   return pool
     .filter((a) => a.slug !== slug)
     .map((a, i) => ({ a, i, s: shared(a) }))
-    .sort((x, y) => y.s - x.s || x.i - y.i)
+    .sort((x, y) => y.s - x.s || published(y.a) - published(x.a) || x.i - y.i)
     .map((x) => x.a);
 }
