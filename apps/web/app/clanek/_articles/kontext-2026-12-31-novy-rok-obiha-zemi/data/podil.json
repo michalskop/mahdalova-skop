@@ -1,0 +1,648 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "Polovina lidstva vstupuje do roku 2027 {před osmou večer|#f76800} našeho času",
+  "subtitle": "Podíl lidí, kteří už mají nový rok, podle středoevropského času, v %"
+ },
+ "width": "container",
+ "height": 330,
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "_source": "IANA 2026f, Světová banka 2025, GeoNames, vlastní výpočet",
+ "encoding": {
+  "x": {
+   "field": "h",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     11,
+     36
+    ],
+    "nice": false
+   },
+   "axis": {
+    "title": null,
+    "grid": false,
+    "domain": false,
+    "ticks": false,
+    "values": [
+     12,
+     18,
+     24,
+     30,
+     36
+    ],
+    "labelExpr": "datum.value == 12 ? '12.00' : datum.value == 18 ? '18.00' : datum.value == 24 ? 'půlnoc' : datum.value == 30 ? '6.00' : '12.00'"
+   }
+  },
+  "y": {
+   "field": "p",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     0,
+     108
+    ]
+   },
+   "axis": null
+  }
+ },
+ "layer": [
+  {
+   "data": {
+    "values": [
+     {
+      "h": 11,
+      "p": 0,
+      "cas": "11.00",
+      "t": "několik tisíc lidí",
+      "kolik": "několik tisíc"
+     },
+     {
+      "h": 12.0,
+      "p": 0.07,
+      "cas": "12.00",
+      "t": "0,1 %",
+      "kolik": "5,6 milionu"
+     },
+     {
+      "h": 13.0,
+      "p": 0.09,
+      "cas": "13.00",
+      "t": "0,1 %",
+      "kolik": "1,5 milionu"
+     },
+     {
+      "h": 14.0,
+      "p": 0.32,
+      "cas": "14.00",
+      "t": "0,3 %",
+      "kolik": "19 milionů"
+     },
+     {
+      "h": 14.5,
+      "p": 0.35,
+      "cas": "14.30",
+      "t": "0,3 %",
+      "kolik": "1,9 milionu"
+     },
+     {
+      "h": 15.0,
+      "p": 0.59,
+      "cas": "15.00",
+      "t": "0,6 %",
+      "kolik": "20 milionů"
+     },
+     {
+      "h": 15.5,
+      "p": 0.59,
+      "cas": "15.30",
+      "t": "0,6 %",
+      "kolik": "0,2 milionu"
+     },
+     {
+      "h": 16.0,
+      "p": 3.19,
+      "cas": "16.00",
+      "t": "3,2 %",
+      "kolik": "213 milionů"
+     },
+     {
+      "h": 17.0,
+      "p": 23.25,
+      "cas": "17.00",
+      "t": "23 %",
+      "kolik": "1649 milionů"
+     },
+     {
+      "h": 18.0,
+      "p": 28.7,
+      "cas": "18.00",
+      "t": "29 %",
+      "kolik": "448 milionů"
+     },
+     {
+      "h": 18.5,
+      "p": 29.37,
+      "cas": "18.30",
+      "t": "29 %",
+      "kolik": "55 milionů"
+     },
+     {
+      "h": 19.0,
+      "p": 31.63,
+      "cas": "19.00",
+      "t": "32 %",
+      "kolik": "186 milionů"
+     },
+     {
+      "h": 19.25,
+      "p": 31.99,
+      "cas": "19.15",
+      "t": "32 %",
+      "kolik": "30 milionů"
+     },
+     {
+      "h": 19.5,
+      "p": 50.07,
+      "cas": "19.30",
+      "t": "50 %",
+      "kolik": "1486 milionů"
+     },
+     {
+      "h": 20.0,
+      "p": 54.38,
+      "cas": "20.00",
+      "t": "54 %",
+      "kolik": "354 milionů"
+     },
+     {
+      "h": 20.5,
+      "p": 54.91,
+      "cas": "20.30",
+      "t": "55 %",
+      "kolik": "44 milionů"
+     },
+     {
+      "h": 21.0,
+      "p": 55.46,
+      "cas": "21.00",
+      "t": "55 %",
+      "kolik": "45 milionů"
+     },
+     {
+      "h": 21.5,
+      "p": 56.58,
+      "cas": "21.30",
+      "t": "57 %",
+      "kolik": "92 milionů"
+     },
+     {
+      "h": 22.0,
+      "p": 65.47,
+      "cas": "22.00",
+      "t": "65 %",
+      "kolik": "730 milionů"
+     },
+     {
+      "h": 23.0,
+      "p": 72.16,
+      "cas": "23.00",
+      "t": "72 %",
+      "kolik": "550 milionů"
+     },
+     {
+      "h": 24.0,
+      "p": 83.4,
+      "cas": "0.00",
+      "t": "83 %",
+      "kolik": "923 milionů"
+     },
+     {
+      "h": 25.0,
+      "p": 87.21,
+      "cas": "1.00",
+      "t": "87 %",
+      "kolik": "313 milionů"
+     },
+     {
+      "h": 26.0,
+      "p": 87.21,
+      "cas": "2.00",
+      "t": "87 %",
+      "kolik": "0,6 milionu"
+     },
+     {
+      "h": 27.0,
+      "p": 87.22,
+      "cas": "3.00",
+      "t": "87 %",
+      "kolik": "0,1 milionu"
+     },
+     {
+      "h": 28.0,
+      "p": 90.57,
+      "cas": "4.00",
+      "t": "91 %",
+      "kolik": "276 milionů"
+     },
+     {
+      "h": 28.5,
+      "p": 90.57,
+      "cas": "4.30",
+      "t": "91 %",
+      "kolik": "0,3 milionu"
+     },
+     {
+      "h": 29.0,
+      "p": 91.61,
+      "cas": "5.00",
+      "t": "92 %",
+      "kolik": "85 milionů"
+     },
+     {
+      "h": 30.0,
+      "p": 95.37,
+      "cas": "6.00",
+      "t": "95 %",
+      "kolik": "309 milionů"
+     },
+     {
+      "h": 31.0,
+      "p": 98.49,
+      "cas": "7.00",
+      "t": "98 %",
+      "kolik": "257 milionů"
+     },
+     {
+      "h": 32.0,
+      "p": 99.0,
+      "cas": "8.00",
+      "t": "99 %",
+      "kolik": "42 milionů"
+     },
+     {
+      "h": 33.0,
+      "p": 99.96,
+      "cas": "9.00",
+      "t": "100,0 %",
+      "kolik": "79 milionů"
+     },
+     {
+      "h": 34.0,
+      "p": 99.97,
+      "cas": "10.00",
+      "t": "100,0 %",
+      "kolik": "0,7 milionu"
+     },
+     {
+      "h": 35.0,
+      "p": 100.0,
+      "cas": "11.00",
+      "t": "100,0 %",
+      "kolik": "2,4 milionu"
+     },
+     {
+      "h": 36.0,
+      "p": 100.0,
+      "cas": "12.00",
+      "t": "100,0 %",
+      "kolik": "0,0 milionu"
+     }
+    ]
+   },
+   "mark": {
+    "type": "area",
+    "interpolate": "step-after",
+    "color": "#ffcf02",
+    "opacity": 1,
+    "line": {
+     "color": "#f76800",
+     "strokeWidth": 2
+    }
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "h": 11,
+      "p": 0,
+      "cas": "11.00",
+      "t": "několik tisíc lidí",
+      "kolik": "několik tisíc"
+     },
+     {
+      "h": 12.0,
+      "p": 0.07,
+      "cas": "12.00",
+      "t": "0,1 %",
+      "kolik": "5,6 milionu"
+     },
+     {
+      "h": 13.0,
+      "p": 0.09,
+      "cas": "13.00",
+      "t": "0,1 %",
+      "kolik": "1,5 milionu"
+     },
+     {
+      "h": 14.0,
+      "p": 0.32,
+      "cas": "14.00",
+      "t": "0,3 %",
+      "kolik": "19 milionů"
+     },
+     {
+      "h": 14.5,
+      "p": 0.35,
+      "cas": "14.30",
+      "t": "0,3 %",
+      "kolik": "1,9 milionu"
+     },
+     {
+      "h": 15.0,
+      "p": 0.59,
+      "cas": "15.00",
+      "t": "0,6 %",
+      "kolik": "20 milionů"
+     },
+     {
+      "h": 15.5,
+      "p": 0.59,
+      "cas": "15.30",
+      "t": "0,6 %",
+      "kolik": "0,2 milionu"
+     },
+     {
+      "h": 16.0,
+      "p": 3.19,
+      "cas": "16.00",
+      "t": "3,2 %",
+      "kolik": "213 milionů"
+     },
+     {
+      "h": 17.0,
+      "p": 23.25,
+      "cas": "17.00",
+      "t": "23 %",
+      "kolik": "1649 milionů"
+     },
+     {
+      "h": 18.0,
+      "p": 28.7,
+      "cas": "18.00",
+      "t": "29 %",
+      "kolik": "448 milionů"
+     },
+     {
+      "h": 18.5,
+      "p": 29.37,
+      "cas": "18.30",
+      "t": "29 %",
+      "kolik": "55 milionů"
+     },
+     {
+      "h": 19.0,
+      "p": 31.63,
+      "cas": "19.00",
+      "t": "32 %",
+      "kolik": "186 milionů"
+     },
+     {
+      "h": 19.25,
+      "p": 31.99,
+      "cas": "19.15",
+      "t": "32 %",
+      "kolik": "30 milionů"
+     },
+     {
+      "h": 19.5,
+      "p": 50.07,
+      "cas": "19.30",
+      "t": "50 %",
+      "kolik": "1486 milionů"
+     },
+     {
+      "h": 20.0,
+      "p": 54.38,
+      "cas": "20.00",
+      "t": "54 %",
+      "kolik": "354 milionů"
+     },
+     {
+      "h": 20.5,
+      "p": 54.91,
+      "cas": "20.30",
+      "t": "55 %",
+      "kolik": "44 milionů"
+     },
+     {
+      "h": 21.0,
+      "p": 55.46,
+      "cas": "21.00",
+      "t": "55 %",
+      "kolik": "45 milionů"
+     },
+     {
+      "h": 21.5,
+      "p": 56.58,
+      "cas": "21.30",
+      "t": "57 %",
+      "kolik": "92 milionů"
+     },
+     {
+      "h": 22.0,
+      "p": 65.47,
+      "cas": "22.00",
+      "t": "65 %",
+      "kolik": "730 milionů"
+     },
+     {
+      "h": 23.0,
+      "p": 72.16,
+      "cas": "23.00",
+      "t": "72 %",
+      "kolik": "550 milionů"
+     },
+     {
+      "h": 24.0,
+      "p": 83.4,
+      "cas": "0.00",
+      "t": "83 %",
+      "kolik": "923 milionů"
+     },
+     {
+      "h": 25.0,
+      "p": 87.21,
+      "cas": "1.00",
+      "t": "87 %",
+      "kolik": "313 milionů"
+     },
+     {
+      "h": 26.0,
+      "p": 87.21,
+      "cas": "2.00",
+      "t": "87 %",
+      "kolik": "0,6 milionu"
+     },
+     {
+      "h": 27.0,
+      "p": 87.22,
+      "cas": "3.00",
+      "t": "87 %",
+      "kolik": "0,1 milionu"
+     },
+     {
+      "h": 28.0,
+      "p": 90.57,
+      "cas": "4.00",
+      "t": "91 %",
+      "kolik": "276 milionů"
+     },
+     {
+      "h": 28.5,
+      "p": 90.57,
+      "cas": "4.30",
+      "t": "91 %",
+      "kolik": "0,3 milionu"
+     },
+     {
+      "h": 29.0,
+      "p": 91.61,
+      "cas": "5.00",
+      "t": "92 %",
+      "kolik": "85 milionů"
+     },
+     {
+      "h": 30.0,
+      "p": 95.37,
+      "cas": "6.00",
+      "t": "95 %",
+      "kolik": "309 milionů"
+     },
+     {
+      "h": 31.0,
+      "p": 98.49,
+      "cas": "7.00",
+      "t": "98 %",
+      "kolik": "257 milionů"
+     },
+     {
+      "h": 32.0,
+      "p": 99.0,
+      "cas": "8.00",
+      "t": "99 %",
+      "kolik": "42 milionů"
+     },
+     {
+      "h": 33.0,
+      "p": 99.96,
+      "cas": "9.00",
+      "t": "100,0 %",
+      "kolik": "79 milionů"
+     },
+     {
+      "h": 34.0,
+      "p": 99.97,
+      "cas": "10.00",
+      "t": "100,0 %",
+      "kolik": "0,7 milionu"
+     },
+     {
+      "h": 35.0,
+      "p": 100.0,
+      "cas": "11.00",
+      "t": "100,0 %",
+      "kolik": "2,4 milionu"
+     },
+     {
+      "h": 36.0,
+      "p": 100.0,
+      "cas": "12.00",
+      "t": "100,0 %",
+      "kolik": "0,0 milionu"
+     }
+    ]
+   },
+   "mark": {
+    "type": "point",
+    "size": 260,
+    "opacity": 0,
+    "filled": true
+   },
+   "encoding": {
+    "tooltip": [
+     {
+      "field": "cas",
+      "title": "Čas v Česku"
+     },
+     {
+      "field": "kolik",
+      "title": "Nový rok právě začal pro"
+     },
+     {
+      "field": "t",
+      "title": "Celkem už slaví"
+     }
+    ]
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "h": 17,
+      "p": 23.25,
+      "l": "Čína 23 %"
+     },
+     {
+      "h": 19.5,
+      "p": 50.07,
+      "l": "Indie 50 %"
+     },
+     {
+      "h": 24,
+      "p": 83.4,
+      "l": "Česko 83 %"
+     },
+     {
+      "h": 30,
+      "p": 95.37,
+      "l": "New York 95 %"
+     }
+    ]
+   },
+   "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 70,
+    "color": "#101432",
+    "opacity": 1
+   }
+  },
+  {
+   "data": {
+    "values": [
+     {
+      "h": 17,
+      "p": 23.25,
+      "l": "Čína 23 %"
+     },
+     {
+      "h": 19.5,
+      "p": 50.07,
+      "l": "Indie 50 %"
+     },
+     {
+      "h": 24,
+      "p": 83.4,
+      "l": "Česko 83 %"
+     },
+     {
+      "h": 30,
+      "p": 95.37,
+      "l": "New York 95 %"
+     }
+    ]
+   },
+   "mark": {
+    "type": "text",
+    "align": "right",
+    "dx": -9,
+    "dy": -9,
+    "fontSize": 14,
+    "fontWeight": "bold",
+    "color": "#333333"
+   },
+   "encoding": {
+    "text": {
+     "field": "l"
+    }
+   }
+  }
+ ]
+}

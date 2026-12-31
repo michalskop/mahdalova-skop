@@ -672,6 +672,10 @@ Dva snímky téhož místa přes sebe, čtenář posouvá svislou čáru zprava 
 - Starší snímek (`pred`) nesmí mít datum vypálené ve fotce, ukazuje ho jen štítek vlevo nahoře (Kateřina 20. 12. 2026). U novějšího vynechat `poDatum`, když je datum ve fotce vpravo nahoře.
 - Popisky: první odstavec vlevo, ostatní vpravo; na mobilu pod sebou.
 
+### PulnocGlobus (nový rok po planetě)
+
+`<PulnocGlobus />` – tečkovaný glóbus (`apps/web/components/charts/PulnocGlobus.tsx`), který se rozsvěcuje podle úředního času a čárkovaným poledníkem ukazuje sluneční půlnoc. Od první do poslední půlnoci běží živě, jinak začíná českou půlnocí. Přes tečky vedou hranice států ze `svet.json` (stejné jako u GlobusScrolly; bez nich se v glóbu nedalo vyznat, Kateřina 31. 12. 2026), tlačítky + a − jde přiblížit. Nahoře v panelu jsou vysvětlené pojmy úřední a sluneční půlnoc. Pozor: ve vloženém `<style>` nepoužívat selektor `>`, server ho zapíše jako `&gt;` a styl při načtení neplatí. Data `tecky.json`, `lide.json` a `svet.json` leží přímo ve složce článku (podsložku `data/` web veřejně nekopíruje). Vzor: `kontext-2026-12-31-novy-rok-obiha-zemi`; pro další rok přepočítat pásma z aktuální databáze IANA a změnit datum v komponentě.
+
 ### GlobusScrolly (rolovací glóbus)
 
 `<GlobusScrolly dataFile="svet.json" />` – karty s textem jedou přes živě kreslený glóbus (`apps/web/components/charts/GlobusScrolly.tsx`). Otáčení a přiblížení je navázané na posun stránky, takže čtenář vidí, odkud kam se mapa přesouvá, a při rolování zpět se vrací. Glóbus jde chytit a pootočit, na mobilu vodorovným tahem; další rolování ho samo vrátí. Texty a země jsou v `scrollytelling.yaml` (`zeme`, `steps[].ted`), hranice v topojsonu ve složce článku. Vzor: `analyza-2026-12-28-trump-a-jeho-agrese`. Použít, když příběh putuje mezi zeměmi; pro sérii hotových obrázků zůstává `ScrollyTelling`.
