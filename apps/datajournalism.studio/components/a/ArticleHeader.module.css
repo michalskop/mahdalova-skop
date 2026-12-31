@@ -107,6 +107,10 @@
   margin-top: 2px;
 }
 
+.readTime {
+  white-space: nowrap;
+}
+
 .share {
   display: flex;
   gap: 7px;
