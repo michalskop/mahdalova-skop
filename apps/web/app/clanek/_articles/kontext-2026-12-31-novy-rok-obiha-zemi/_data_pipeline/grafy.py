@@ -27,10 +27,10 @@ W = [('Kashgar','CN','Kašgar'),('Ürümqi','CN','Urumči'),('Santiago','CL','Sa
 v = []
 for a, c, n in W:
     _, lon, tz = M[(a, c)]; d = round(60*(posun(tz)-lon/15)); h = (24*60 + d) % 1440
-    v.append(dict(m=n, d=d, t=('+' if d > 0 else '−')+f"{abs(d)}", s='dřív' if d > 0 else 'později', co=f"{abs(d)} {'minuty' if abs(d) in (2,3,4) else 'minut'} {'před' if d > 0 else 'po'} sluneční půlnoc{'í' if d > 0 else 'i'}"))
+    v.append(dict(m=n, d=d, t=('+' if d > 0 else '−')+f"{abs(d)}", s='dřív' if d > 0 else 'později', co=f"{abs(d)} {'minuty' if abs(d) in (2,3,4) else 'minut'} {'před astronomickou půlnocí' if d > 0 else 'po astronomické půlnoci'}"))
 print(v)
 o = [x['m'] for x in v]
-json.dump({"$schema": S, "title": {"text": "V Kašgaru bouchne šampaňské {skoro tři hodiny před|#f76800} sluneční půlnocí", "subtitle": "O kolik minut přijde úřední půlnoc dřív (+) nebo později (−) než podle Slunce, 31. prosince 2026"},
+json.dump({"$schema": S, "title": {"text": "V Kašgaru bouchne šampaňské {skoro tři hodiny před|#f76800} astronomickou půlnocí", "subtitle": "O kolik minut přijde úřední půlnoc dřív (+) nebo později (−) než astronomická, 31. prosince 2026"},
  "width": "container", "height": {"step": 32}, "config": V, "_source": "IANA 2026f, GeoNames, vlastní výpočet", "data": {"values": v},
  "encoding": {"y": {"field": "m", "type": "nominal", "sort": o, "axis": {"title": None, "domain": False, "ticks": False, "labelLimit": 180, "labelPadding": 8, "labelFontSize": 14}}, "x": {"field": "d", "type": "quantitative", "scale": {"domain": [-95, 225]}, "axis": None}, "tooltip": [{"field": "m", "title": "Město"}, {"field": "co", "title": "Úřední půlnoc"}]},
  "layer": [{"mark": {"type": "bar", "height": 20}, "encoding": {"color": {"field": "s", "type": "nominal", "scale": {"domain": ["dřív", "později"], "range": ["#f76800", "#06677d"]}, "legend": None}}},

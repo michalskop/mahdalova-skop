@@ -50,7 +50,7 @@ export const MISTA: Misto[] = [
 ].map(([nazev, lon, lat, o]) => ({ nazev, lon, lat, o }) as Misto);
 export const ZASTAVKY: Misto[] = [
   { nazev: 'Kiritimati', lon: -157.4, lat: 1.9, o: 14, pribeh: 'První půlnoc na světě patří korálovému atolu, kde žije sedm tisíc lidí. Leží jižně od Havaje a má na hodinách totéž co ona, jen o celý den napřed.' },
-  { nazev: 'Kašgar', lon: 75.99, lat: 39.47, o: 8, pribeh: 'Celá Čína má pekingský čas. Na jejím západním konci proto úřední půlnoc přijde skoro tři hodiny před sluneční.' },
+  { nazev: 'Kašgar', lon: 75.99, lat: 39.47, o: 8, pribeh: 'Celá Čína má pekingský čas. Na jejím západním konci proto úřední půlnoc přijde skoro tři hodiny před astronomickou.' },
   { nazev: 'Káthmándú', lon: 85.3, lat: 27.7, o: 5.75, pribeh: 'Nepál je proti Indii o čtvrt hodiny napřed. Řídí se poledníkem, který prochází u hory Gaurišankar.' },
   { nazev: 'Praha', lon: 14.42, lat: 50.09, o: 1, pribeh: 'Česko má štěstí. Středoevropský čas odpovídá 15. poledníku, a ten prochází Jindřichovým Hradcem. Pražské hodinky se od středního slunečního času liší o dvě minuty.' },
   { nazev: 'Vigo', lon: -8.72, lat: 42.23, o: 1, pribeh: 'Španělské Vigo leží na západ od Londýna, ale připíjí si ve stejnou chvíli jako Praha. Podle Slunce je to o 95 minut dřív, než by mělo.' },

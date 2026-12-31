@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * Glóbus s příchodem nového roku: tečky pevniny se rozsvěcují podle úředního času, poledník sluneční půlnoci
+ * Glóbus s příchodem nového roku: tečky pevniny se rozsvěcují podle úředního času, poledník astronomické půlnoci
  * ukazuje, kde úřady předbíhají Slunce. Během Silvestra běží živě, jinak se ovládá posuvníkem a přehráním.
  * Data: tecky.json, lide.json a svet.json (hranice států, stejné jako u GlobusScrolly) ve složce článku (`_data_pipeline/tecky.py`, `lide.py`).
  * Použití v článku: <PulnocGlobus />
@@ -36,7 +36,7 @@ function odchylka(min: number) {
   const m = Math.round(Math.abs(min));
   if (m < 5) return 'hodinky tu jdou skoro přesně podle Slunce';
   const s = m >= 60 ? `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ''}` : `${m} min`;
-  return min > 0 ? `úřední půlnoc přijde ${s} před sluneční` : `úřední půlnoc přijde ${s} po sluneční`;
+  return min > 0 ? `úřední půlnoc přijde ${s} před astronomickou` : `úřední půlnoc přijde ${s} po astronomické`;
 }
 
 export default function PulnocGlobus({ slug }: { slug: string }) {
@@ -190,7 +190,7 @@ export default function PulnocGlobus({ slug }: { slug: string }) {
         const vybrany = tip?.b.stat ? svet.staty.get(tip.b.stat) : null;
         if (vybrany) { ctx.beginPath(); G(vybrany); ctx.strokeStyle = B.text; ctx.lineWidth = 3; ctx.stroke(); }
       }
-      // poledník, na kterém je právě skutečná (sluneční) půlnoc
+      // poledník, na kterém je právě astronomická půlnoc
       const lonS = (24 - t) * 15;
       ctx.beginPath(); let pero = false;
       for (let f = -88; f <= 88; f += 2) { const q = P(vektor(lonS, f)); if (q[2] > 0) { if (pero) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); pero = true; } else pero = false; }
@@ -335,7 +335,7 @@ export default function PulnocGlobus({ slug }: { slug: string }) {
         </div>
         <div className="dt-pul-pojem">
           <svg viewBox="0 0 64 64" aria-hidden><circle cx="11" cy="32" r="8" fill={B.slavi} /><circle cx="44" cy="32" r="14" fill={B.ceka} /><path d="M44 18a14 14 0 0 1 0 28z" fill={B.zem} /><circle cx="44" cy="32" r="14" fill="none" stroke={B.hranice} strokeWidth="1.5" /><circle cx="58" cy="32" r="4.5" fill={B.text} /></svg>
-          <p><b>Sluneční půlnoc</b>{T('Slunce je přesně na opačné straně Země. Tahle půlnoc putuje plynule od východu na západ: v Praze přijde dvě minuty po úřední, v Madridu až 75 minut po ní.')}</p>
+          <p><b>Astronomická půlnoc</b>{T('Slunce je přesně na opačné straně Země. Tahle půlnoc putuje plynule od východu na západ: v Praze přijde dvě minuty po úřední, v Madridu až 75 minut po ní.')}</p>
         </div>
       </div>
       <div className="dt-pul-hlava">
@@ -363,7 +363,7 @@ export default function PulnocGlobus({ slug }: { slug: string }) {
             {dalsi && <span className="dt-pul-maly"><br />{T(`Další v ${hodiny(25 - dalsi.o)}: ${dalsi.kratce || dalsi.kdo}.`)}</span>}
           </p>
           <ul className="dt-pul-leg">
-            <li><i className="c" /><span>{T('tady je sluneční půlnoc')}</span></li>
+            <li><i className="c" /><span>{T('tady je astronomická půlnoc')}</span></li>
             <li><i style={{ background: B.slavi }} /><span>{T('nový rok podle hodinek i podle Slunce')}</span></li>
             <li><i style={{ background: B.napred }} /><span>{T('hodinky už slaví, Slunce ještě ne')}</span></li>
             <li><i style={{ background: B.pozadu }} /><span>{T('Slunce už slaví, hodinky ještě ne')}</span></li>

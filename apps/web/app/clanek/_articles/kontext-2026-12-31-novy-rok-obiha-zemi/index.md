@@ -42,15 +42,15 @@ Neslaví samozřejmě všichni. V Číně je větším svátkem lunární nový 
 
 Španělsko leží pod Británií a většina jeho území je dokonce západně od Londýna. Přesto má stejný čas jako Česko nebo Polsko. Hodiny si posunulo [v březnu 1940](https://www.timeanddate.com/time/change/spain/madrid?year=1940) za diktátora Franciska Franka a zpátky už je nevrátilo. Často se píše, že to bylo gesto vůči Hitlerovi. Astronom Pere Planesas, který dřív pracoval ve španělské národní observatoři, to [označuje za mýtus](https://www.euronews.com/2026/03/29/the-hoax-of-the-nazi-time-zone-in-spain-it-robs-us-of-sleep-but-aligns-us-with-europe): Španělsko se podle něj přidalo k zemím, které posunuly hodiny dřív než Německo.
 
-Ve Vigu na španělském západě tak lidé o silvestrovské půlnoci jedí tradičních dvanáct kuliček vína a do sluneční půlnoci chybí ještě 95 minut. Stačí přejít hranici do Portugalska a hodiny ukazují o hodinu míň.
+Ve Vigu na španělském západě tak lidé o silvestrovské půlnoci jedí tradičních dvanáct kuliček vína a do astronomické půlnoci, tedy té podle Slunce, chybí ještě 95 minut. Stačí přejít hranici do Portugalska a hodiny ukazují o hodinu míň.
 
-Ještě dál to dotáhla Čína. Je skoro tak široká jako Spojené státy, ale celá se řídí časem v Pekingu. V Kašgaru na jejím západním konci [vrcholí Slunce až po třetí odpoledne](https://www.timeanddate.com/time/china/one-time-zone.html) a úřední půlnoc přijde o 176 minut dřív než sluneční. Řada místních proto používá i neoficiální čas, který je o dvě hodiny pozadu. A kdo by přešel hranici z Číny do Afghánistánu, vrátil by se o tři a půl hodiny.
+Ještě dál to dotáhla Čína. Je skoro tak široká jako Spojené státy, ale celá se řídí časem v Pekingu. V Kašgaru na jejím západním konci [vrcholí Slunce až po třetí odpoledne](https://www.timeanddate.com/time/china/one-time-zone.html) a úřední půlnoc přijde o 176 minut dřív než astronomická. Řada místních proto používá i neoficiální čas, který je o dvě hodiny pozadu. A kdo by přešel hranici z Číny do Afghánistánu, vrátil by se o tři a půl hodiny.
 
 <VegaChart dataFile="data/slunce.json" />
 
-Hodiny jdou mnohem častěji napřed než pozadu. Ve městech nad 15 tisíc obyvatel žije 29 procent lidí tam, kde úřední půlnoc předběhne sluneční o víc než půl hodiny. Opačně to má asi jedno procento. Přispívá k tomu i letní čas, který v prosinci platí třeba v Chile nebo na jihovýchodě Austrálie.
+Hodiny jdou mnohem častěji napřed než pozadu. Ve městech nad 15 tisíc obyvatel žije 29 procent lidí tam, kde úřední půlnoc předběhne astronomickou o víc než půl hodiny. Opačně to má asi jedno procento. Přispívá k tomu i letní čas, který v prosinci platí třeba v Chile nebo na jihovýchodě Austrálie.
 
-Česko má na hodiny štěstí. Středoevropský čas odpovídá 15. poledníku a ten [prochází Jindřichovým Hradcem](https://cs.wikipedia.org/wiki/Jindřichův_Hradec). V Praze se úřední půlnoc od sluneční liší o dvě minuty, v Ostravě o třináct. Můžeme si tedy připíjet s dobrým svědomím.
+Česko má na hodiny štěstí. Středoevropský čas odpovídá 15. poledníku a ten [prochází Jindřichovým Hradcem](https://cs.wikipedia.org/wiki/Jindřichův_Hradec). V Praze se úřední půlnoc od astronomické liší o dvě minuty, v Ostravě o třináct. Můžeme si tedy připíjet s dobrým svědomím.
 
 ## Samoa kvůli obchodu přišla o jeden pátek
 
@@ -62,7 +62,7 @@ Podobně podivné je to v Beringově úžině. Ruský Velký Diomédův ostrov a
 
 ## Pořadí se mění: Vancouver nově slaví dřív než Seattle
 
-Časová pásma nejsou hotová věc. Jen v roce 2026 si hodiny předělaly dvě země a čtyři části Kanady:
+Časová pásma nejsou hotová věc. Jen v roce 2026 změnily nastavení hodin dvě země a čtyři části Kanady:
 
 - **Britská Kolumbie** [přestala střídat čas](https://news.gov.bc.ca/releases/2026AG0013-000209) a nechala si natrvalo letní. Vancouver tak vstupuje do roku 2027 o hodinu dřív než americký Seattle, se kterým dosud slavil společně.
 - **Alberta** ([nová pravidla](https://www.alberta.ca/albertas-new-time-system-abt)), **Manitoba** ([nová pravidla](https://gov.mb.ca/timechange)) a [Severozápadní teritoria](https://www.iana.org/time-zones/releases/2026d) udělaly totéž.
@@ -78,7 +78,7 @@ Podobně podivné je to v Beringově úžině. Ruský Velký Diomédův ostrov a
 
 Počty obyvatel států jsou ze [Světové banky](https://data.worldbank.org/indicator/SP.POP.TOTL) za rok 2025. Země s více pásmy, třeba Rusko nebo USA, jsme rozdělili podle toho, kolik lidí v kterém pásmu žije ve městech nad 15 tisíc obyvatel ([GeoNames](https://www.geonames.org/)). Podíly u nich jsou proto odhad.
 
-Sluneční půlnoc počítáme ze zeměpisné délky místa: jeden stupeň znamená čtyři minuty. Jde o střední sluneční čas. Skutečné Slunce se od něj koncem prosince liší asi o tři minuty všude stejně. U Číny počítáme s oficiálním pekingským časem, i když na západě země část lidí používá místní.
+Astronomickou půlnoc počítáme ze zeměpisné délky místa: jeden stupeň znamená čtyři minuty. Jde o střední sluneční čas. Skutečné Slunce se od něj koncem prosince liší asi o tři minuty všude stejně. U Číny počítáme s oficiálním pekingským časem, i když na západě země část lidí používá místní.
 ```
 
 <RelatedArticles heading="🔻🔻🔻" slugs={["kontext-2026-12-24-jak-se-slavi-vanoce","cislo-dne-2026-12-21-jak-cesi-slavi-vanoce","analyza-2026-12-22-bile-vanoce","kontext-2026-12-23-co-se-v-cesku-zlepsilo","analyza-2026-12-20-stedrovecerni-vecere-minuty-prace"]} />
