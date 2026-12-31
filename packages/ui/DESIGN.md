@@ -338,12 +338,16 @@ with a `coverBg` colour band (`contain`) instead of a crop that would cut text
 out of the cover. This holds for both the top image (`cards`) and the horizontal
 side thumbnail (`sidebar`).
 
-**Badge = rubric pill on the cover.** The format/rubric badge (ANALÝZA/KONTEXT…)
-sits in the **top-right corner of the cover image** (`.relatedBadgeOverlay`),
-exactly like the homepage — this also saves a line of vertical space in the card
-body. It is sans-serif (`.relatedBadge`, see *Oval tag/badge font*). **No author
-line** in these boxes — the date is enough (authors clutter a recommendation
-list). Author names still render in the `list` preset only.
+**Tag chip under the cover, nothing on it** (Kateřina 2026-12-31, replaces the
+oval rubric pill on the cover). Between the cover and the title there is one row:
+the main tag as an outlined chip (links to its tag page) and the date – the same
+chip as on the homepage cards (`CardArt`). Czech cards take the first tag,
+English ones the first tag other than "elections". **No author line** in these
+boxes; author names render in the `list` preset only.
+
+**Order: newest first**, in the bottom block and in the side box, on every site.
+Shared tags (or the `slugs` list) only decide which articles are picked; the
+order in `slugs` does not matter.
 
 ---
 

@@ -239,10 +239,12 @@ export async function getArticleBySlug(directorySlug: string) {
   // Z čela poolu bere RelatedArticles automatický výběr i doplnění dolního boxu na násobek tří.
   const ownTags = new Set<string>((data.tags || []).map((t: string) => t.toLowerCase()));
   const shared = (a: { tags?: string[] }) => (a.tags || []).filter((t) => ownTags.has(t.toLowerCase())).length;
+  // Equal relatedness: the newer article first.
+  const published = (a: { date?: string }) => new Date(a.date ?? 0).getTime() || 0;
   const filteredPool = relatedArticlesPool
     .filter(a => a.slug !== directorySlug)
     .map((a, i) => ({ a, i, s: shared(a) }))
-    .sort((x, y) => y.s - x.s || x.i - y.i)
+    .sort((x, y) => y.s - x.s || published(y.a) - published(x.a) || x.i - y.i)
     .map(x => x.a);
 
   const mdxSource = await serialize(content, {

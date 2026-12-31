@@ -81,25 +81,42 @@
   z-index: 2;
 }
 
-/* Rubric badge (the oval "ANALÝZA"/"KONTEXT" pill) always uses the sans-serif
-   headings font, never the serif body font – matches the homepage ArticleCard
-   badge. This is a site-wide rule: the oval tag is always sans. See
-   packages/ui/DESIGN.md → "Oval tag/badge font". */
-.relatedBadge {
+/* Tag chip + date between the cover and the title – same look as the homepage
+   cards (.chip / .metaLine in apps/web/components/frontpage/art/art.module.css). */
+.relatedMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: rem(6px) rem(10px);
+  margin-bottom: rem(2px);
   font-family: var(--mantine-font-family-headings);
 }
-
-/* The rubric badge sits in the top-right corner of the cover thumbnail (like the
-   homepage), which also saves a whole line of vertical space in the card body.
-   The image container is position: relative; the badge is above the image and
-   below the card's stretched link, and never intercepts clicks. */
-.relatedBadgeOverlay {
-  position: absolute;
-  /* Sits tight in the top-right corner of the cover, hugging the top edge. */
-  top: rem(4px);
-  right: rem(12px);
-  z-index: 3;
-  pointer-events: none;
+.relatedChip {
+  font-size: rem(12.5px);
+  font-weight: 500;
+  line-height: 1;
+  padding: rem(4px) rem(8px);
+  border: 1px solid var(--mantine-color-brandNavy-9);
+  border-radius: rem(4px);
+}
+/* !important: article link colours (.article-links … a) are more specific */
+.relatedChip,
+.relatedChip:is(:hover, :active, :visited) {
+  color: var(--mantine-color-brandNavy-9) !important;
+  text-decoration: none !important;
+}
+/* English tags are written in lower case in the frontmatter */
+.relatedChipCapitalize {
+  text-transform: capitalize;
+}
+/* above the stretched card link, so the chip opens its tag page */
+.relatedChipLink {
+  position: relative;
+  z-index: 2;
+}
+.relatedDate {
+  font-size: rem(13px);
+  color: #5a564d;
 }
 
 /* Nejužší displeje: v bočních kartách (obrázek vlevo/vpravo) by text vedle
