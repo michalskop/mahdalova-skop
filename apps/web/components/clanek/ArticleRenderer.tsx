@@ -18,6 +18,7 @@ import { TestComponent } from '@/components/mdx/TestComponent';
 import { FlourishEmbed } from '@/components/mdx/FlourishEmbed';
 import ScrollyTelling from '@/components/common/ScrollyTelling';
 import GlobusScrolly from '@/components/charts/GlobusScrolly';
+import PulnocGlobus from '@/components/charts/PulnocGlobus';
 import Timeline from '@/components/common/Timeline';
 import RouteTimelineFromYaml from '@/components/common/RouteTimeline/RouteTimelineFromYaml';
 import { PartyFace } from '@/components/politics/PartyFace';
@@ -427,6 +428,9 @@ export function ArticleRenderer({
     GlobusScrolly: ({ dataFile }) => (
       scrollyContent ? <GlobusScrolly content={scrollyContent as any} dataFile={dataFile} slug={slug} /> : <div className="text-red-500">Scrollytelling content not found</div>
     ),
+
+    // Glóbus s příchodem nového roku podle časových pásem, na Silvestra živě: <PulnocGlobus />
+    PulnocGlobus: () => <PulnocGlobus slug={slug} />,
 
     Timeline: ({ yamlFile }) => {
       const timelineData = (mdxSource.scope as any)?.timelineData as Record<string, any> | undefined;

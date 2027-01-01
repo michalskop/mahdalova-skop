@@ -1,0 +1,211 @@
+{
+ "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+ "title": {
+  "text": "V Kašgaru bouchne šampaňské {skoro tři hodiny před|#f76800} astronomickou půlnocí",
+  "subtitle": "O kolik minut přijde úřední půlnoc dřív (+) nebo později (−) než astronomická, 31. prosince 2026"
+ },
+ "width": "container",
+ "height": {
+  "step": 32
+ },
+ "config": {
+  "view": {
+   "stroke": null
+  }
+ },
+ "_source": "IANA 2026f, GeoNames, vlastní výpočet",
+ "data": {
+  "values": [
+   {
+    "m": "Kašgar",
+    "d": 176,
+    "t": "+176",
+    "s": "dřív",
+    "co": "176 minut před astronomickou půlnocí"
+   },
+   {
+    "m": "Urumči",
+    "d": 130,
+    "t": "+130",
+    "s": "dřív",
+    "co": "130 minut před astronomickou půlnocí"
+   },
+   {
+    "m": "Santiago",
+    "d": 103,
+    "t": "+103",
+    "s": "dřív",
+    "co": "103 minut před astronomickou půlnocí"
+   },
+   {
+    "m": "Vigo",
+    "d": 95,
+    "t": "+95",
+    "s": "dřív",
+    "co": "95 minut před astronomickou půlnocí"
+   },
+   {
+    "m": "Reykjavík",
+    "d": 88,
+    "t": "+88",
+    "s": "dřív",
+    "co": "88 minut před astronomickou půlnocí"
+   },
+   {
+    "m": "Madrid",
+    "d": 75,
+    "t": "+75",
+    "s": "dřív",
+    "co": "75 minut před astronomickou půlnocí"
+   },
+   {
+    "m": "Paříž",
+    "d": 51,
+    "t": "+51",
+    "s": "dřív",
+    "co": "51 minut před astronomickou půlnocí"
+   },
+   {
+    "m": "Peking",
+    "d": 14,
+    "t": "+14",
+    "s": "dřív",
+    "co": "14 minut před astronomickou půlnocí"
+   },
+   {
+    "m": "Praha",
+    "d": 2,
+    "t": "+2",
+    "s": "dřív",
+    "co": "2 minuty před astronomickou půlnocí"
+   },
+   {
+    "m": "Varšava",
+    "d": -24,
+    "t": "−24",
+    "s": "později",
+    "co": "24 minut po astronomické půlnoci"
+   },
+   {
+    "m": "Recife",
+    "d": -40,
+    "t": "−40",
+    "s": "později",
+    "co": "40 minut po astronomické půlnoci"
+   }
+  ]
+ },
+ "encoding": {
+  "y": {
+   "field": "m",
+   "type": "nominal",
+   "sort": [
+    "Kašgar",
+    "Urumči",
+    "Santiago",
+    "Vigo",
+    "Reykjavík",
+    "Madrid",
+    "Paříž",
+    "Peking",
+    "Praha",
+    "Varšava",
+    "Recife"
+   ],
+   "axis": {
+    "title": null,
+    "domain": false,
+    "ticks": false,
+    "labelLimit": 180,
+    "labelPadding": 8,
+    "labelFontSize": 14
+   }
+  },
+  "x": {
+   "field": "d",
+   "type": "quantitative",
+   "scale": {
+    "domain": [
+     -95,
+     225
+    ]
+   },
+   "axis": null
+  },
+  "tooltip": [
+   {
+    "field": "m",
+    "title": "Město"
+   },
+   {
+    "field": "co",
+    "title": "Úřední půlnoc"
+   }
+  ]
+ },
+ "layer": [
+  {
+   "mark": {
+    "type": "bar",
+    "height": 20
+   },
+   "encoding": {
+    "color": {
+     "field": "s",
+     "type": "nominal",
+     "scale": {
+      "domain": [
+       "dřív",
+       "později"
+      ],
+      "range": [
+       "#f76800",
+       "#06677d"
+      ]
+     },
+     "legend": null
+    }
+   }
+  },
+  {
+   "transform": [
+    {
+     "filter": "datum.d > 0"
+    }
+   ],
+   "mark": {
+    "type": "text",
+    "align": "left",
+    "dx": 6,
+    "fontSize": 14,
+    "fontWeight": "bold",
+    "color": "#333333"
+   },
+   "encoding": {
+    "text": {
+     "field": "t"
+    }
+   }
+  },
+  {
+   "transform": [
+    {
+     "filter": "datum.d <= 0"
+    }
+   ],
+   "mark": {
+    "type": "text",
+    "align": "right",
+    "dx": -6,
+    "fontSize": 14,
+    "fontWeight": "bold",
+    "color": "#333333"
+   },
+   "encoding": {
+    "text": {
+     "field": "t"
+    }
+   }
+  }
+ ]
+}

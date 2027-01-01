@@ -1,0 +1,92 @@
+{
+  "formaty": {
+    "homepage": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/images/cover-homepage.png",
+      "otisk": "7a701904f77f0f96",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/_cover_pipeline/cover.config.cjs": "7239b70c85bdd2be",
+        "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/_cover_pipeline/motiv-homepage.svg": "e2e75ce5f332e448"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "og": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/images/cover-og.jpg",
+      "otisk": "3f2e1522d39cf0cd",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/_cover_pipeline/cover.config.cjs": "7239b70c85bdd2be",
+        "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/_cover_pipeline/motiv-og.svg": "0b1731586fbeb52e"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "square": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/images/cover-square.png",
+      "otisk": "573c2d1821a8becd",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/_cover_pipeline/cover.config.cjs": "7239b70c85bdd2be",
+        "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/_cover_pipeline/motiv-square.svg": "fe4854001801024b"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "instagram": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/images/cover-instagram.png",
+      "otisk": "c8bccd8d6b5c3573",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/_cover_pipeline/cover.config.cjs": "7239b70c85bdd2be",
+        "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/_cover_pipeline/motiv-instagram.svg": "94a0dff524cd269f"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "web": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/images/cover-web.png",
+      "otisk": "640f9146e55df521",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/_cover_pipeline/cover.config.cjs": "7239b70c85bdd2be",
+        "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/_cover_pipeline/motiv-web.svg": "f9ab99bccd12d345"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    },
+    "story": {
+      "soubor": "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/images/cover-story.png",
+      "otisk": "8efd4578e7ec7090",
+      "vstupy": {
+        "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/_cover_pipeline/cover.config.cjs": "7239b70c85bdd2be",
+        "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/_cover_pipeline/motiv-story.svg": "aeb17f5598df4fc3"
+      },
+      "kontrola": {
+        "chyby": [],
+        "upozorneni": [],
+        "upravy": []
+      }
+    }
+  },
+  "konfigurace": "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/_cover_pipeline/cover.config.cjs",
+  "vyrenderovano": "2026-12-31T13:29:12.858Z",
+  "clanek": "apps/web/app/clanek/_articles/analyza-2026-12-23-kde-nejde-slavit-vanoce/index.md",
+  "titulekClanku": "Maledivy zakázaly Santu. V Číně přes noc mizely stromky",
+  "texty": {
+    "stitek": "Analýza • Vánoce ve světě",
+    "nadtitulek": "",
+    "titulek": "Maledivy zakázaly Santu. V Číně přes noc mizely stromky",
+    "podtitulek": "Kde letos úřady zasáhly proti Vánocům"
+  }
+}
