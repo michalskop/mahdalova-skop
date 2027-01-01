@@ -33,7 +33,9 @@ Na tom se nic nezmění, ani když poslankyni porovnáme s poslanci, kteří mlu
 
 Rozdíl se ukazuje jinde. Do projevů poslankyň zapsaly stenografky o 41 % častěji hluk v sále, tedy situaci, kdy se poslanci baví mezi sebou a řečnici neposlouchají. A předsedající jim o pětinu častěji musel uprostřed projevu zjednávat klid, aby mohly pokračovat. Při srovnání v rámci téhož dne jsou oba rozdíly ještě větší: hluk o 60 % častěji, zásahy předsedajícího o 56 %.
 
-![Piktogramy: poslanec a poslankyně u řečnického pultu, pod nimi sál. Při projevu poslankyně je v sále 12 bublin s nápisem bla bla, při projevu poslance 8. Během projevů žen je hluk v sále o polovinu častěji než u mužů, přesně 1,41krát u srovnatelných projevů z let 2017–2026.](https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-postaveni-poslankyn-ve-snemovne/grafika-hluk-v-sale-v2.png)
+![Kresba: vlevo řeční u pultu poslanec, vpravo poslankyně. Lidé v sále si při obou projevech šeptají, u poslankyně je nad nimi víc bublin než u poslance.](https://media.datatimes.org/datatimes-cz/articles/2026/12/analyza-2026-12-09-jak-snemovna-nasloucha-poslankynim/cover-web-ilustrace-v3.webp)
+
+**Během projevů žen je hluk v sále o polovinu častěji než u mužů.** _Stenografky ho zapsaly 1,41krát častěji, srovnatelné projevy z let 2017–2026. Kresba je ilustrační, počet bublin poměru přesně neodpovídá. Data: stenozáznamy Poslanecké sněmovny, výpočet DataTimes.cz._
 
 Smích v sále zazněl při projevech žen o polovinu méně často než při projevech mužů. Stenozáznam neříká, jestli se sál smál s řečníkem, nebo jemu. Smích bývá reakcí na vtip, a pokud muži u pultu víc vtipkují, sál se pochopitelně víc směje.
 
