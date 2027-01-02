@@ -2,7 +2,7 @@
 title: 'Demokraté chtějí zastavit Trumpovy války. K přehlasování veta jim ale chybí hlasy'
 date: '2027-01-02'
 author: 'Kateřina Mahdalová'
-excerpt: 'Pro omezení Trumpových válek hlasovalo za dva roky ve Sněmovně deset republikánů. V novém Kongresu z nich zůstává jediný. Prošli jsme všech 33 hlasování a zjistili, co americký parlament může udělat po útoku na Kubu.'
+excerpt: 'Pro omezení Trumpových válek hlasovalo za dva roky ve Sněmovně deset republikánů. V novém Kongresu z nich zůstává jediný. Prošli jsme všech 33 hlasování a zjistili, co americký parlament může udělat po útocích na Kubu a Írán.'
 coverImage: 'https://media.datatimes.org/datatimes-cz/articles/2027/01/analyza-2027-01-02-co-zmuze-kongres/cover-homepage.png'
 homepageImage: 'https://media.datatimes.org/datatimes-cz/articles/2027/01/analyza-2027-01-02-co-zmuze-kongres/cover-web.png'
 ogImage: 'https://media.datatimes.org/datatimes-cz/articles/2027/01/analyza-2027-01-02-co-zmuze-kongres/cover-og.jpg'
@@ -20,9 +20,9 @@ promoted: 1
 
 O válce má podle americké ústavy rozhodovat právě Kongres. Prezident Donald Trump přesto nechal 28. prosince bombardovat Kubu bez jeho souhlasu. V [dopise zákonodárcům](https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175) se den nato odvolal na své pravomoci vrchního velitele.
 
-Další útok přitom může přijít brzy. Trump ve středu se svými ministry a generály probíral [nové údery na Írán](https://thenationaldesk.com/news/americas-news-now/trump-weighs-striking-iran-again-as-showdown-over-war-powers-nears), rozhodnutí zatím nepadlo.
+Další útok přišel po čtyřech dnech. V pátek 1. ledna začaly Spojené státy společně s Izraelem [znovu bombardovat Írán](https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran). Trump tvrdí, že Írán rychle vyvíjí chemické zbraně, důkaz ale nepředložil. Íránské ministerstvo zdravotnictví do soboty napočítalo [nejméně 97 mrtvých](https://www.yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128250.html).
 
-Většině Američanů takový postup vadí. Trump si měl nejdřív vyžádat souhlas Kongresu, řeklo [61 procent dotázaných](https://yougov.com/en-us/daily-results/20261228-f83b5-4) v průzkumu agentury YouGov v den útoku. Opačný názor mělo 20 procent.
+Většině Američanů takový postup vadí. Trump si měl nejdřív vyžádat souhlas Kongresu, řeklo [61 procent dotázaných](https://yougov.com/en-us/daily-results/20261228-f83b5-4) v průzkumu agentury YouGov v den útoku na Kubu. Opačný názor mělo 20 procent.
 
 ## Kongres už jednou řekl dost a válka trvala dál
 
@@ -32,13 +32,13 @@ Trump ji označil za bezvýznamnou a [údery pokračovaly](https://time.com/arti
 
 <RelatedArticles preset="sidebar" position="right" heading="🔻🔻🔻" slugs={["analyza-2026-12-28-trump-a-jeho-agrese", "volby-usa-2026-11-04-proc-vyhrali-demokrate"]} />
 
-Nesporně závazné je usnesení, které projde stejnou cestou jako zákon, tedy přes prezidentův stůl. Demokraté ho teď chystají ke Kubě. Sněmovna o něm má hlasovat [v úterý 5. ledna](https://rollcall.com/2026/12/28/cuba-strike-adds-to-crowded-agenda-for-new-congress/) a v Senátu mu nehrozí obstrukce, protože u hlasování o stažení vojsk [stačí prostá většina](https://www.law.cornell.edu/uscode/text/50/1546a).
+Nesporně závazné je usnesení, které projde stejnou cestou jako zákon, tedy přes prezidentův stůl. Demokraté ho teď chystají ke Kubě, Sněmovna o něm má hlasovat [v úterý 5. ledna](https://rollcall.com/2026/12/28/cuba-strike-adds-to-crowded-agenda-for-new-congress/). Po pátečních úderech slíbil Hakeem Jeffries, který má být v neděli zvolen předsedou Sněmovny, že příští týden předloží i [závazný předpis k ukončení války s Íránem](https://thedefensepost.com/2027/01/02/democrats-plan-house-vote-to-end-iran-war-as-they-take-over-congress/). V Senátu takovému usnesení nehrozí obstrukce, protože u hlasování o stažení vojsk [stačí prostá většina](https://www.law.cornell.edu/uscode/text/50/1546a).
 
-Prezident ale může usnesení vetovat, tedy odmítnout podepsat. „Ano, čekáme, že ho bude vetovat,“ [řekl](https://www.commondreams.org/news/cuba-war-powers-resolution) demokrat Gregory Meeks, budoucí předseda zahraničního výboru Sněmovny. Veto pak přehlasují jen dvě třetiny hlasujících v obou komorách. Odpůrci války proto demokraty vyzývají, ať znovu schválí usnesení bez podpisu a s Trumpem se [o jeho platnost soudí](https://www.commondreams.org/news/cuba-war-powers-resolution).
+Prezident ale může usnesení vetovat, tedy odmítnout podepsat. „Ano, čekáme, že ho bude vetovat,“ [řekl](https://www.commondreams.org/news/cuba-war-powers-resolution) o usnesení ke Kubě demokrat Gregory Meeks, budoucí předseda zahraničního výboru Sněmovny. Veto pak přehlasují jen dvě třetiny hlasujících v obou komorách. Odpůrci války proto demokraty vyzývají, ať znovu schválí usnesení bez podpisu a s Trumpem se [o jeho platnost soudí](https://www.commondreams.org/news/cuba-war-powers-resolution).
 
 ## Demokratům chybí 11 hlasů v Senátu a 31 ve Sněmovně
 
-V Senátu mají demokraté se dvěma nezávislými spojenci [56 křesel ze sta](https://www.opb.org/article/2026/12/17/democrats-name-us-senate-committee-chairs-for-next-congress/). K přehlasování veta jich při plné účasti potřebují 67. Ve Sněmovně začínají s 259 poslanci, protože jedno z 260 získaných křesel je prázdné. Potřebují jich 290.
+V Senátu mají demokraté se dvěma nezávislými spojenci [56 křesel ze sta](https://www.opb.org/article/2026/12/17/democrats-name-us-senate-committee-chairs-for-next-congress/). K přehlasování veta jich při plné účasti potřebují 67. Ve Sněmovně vyhráli 260 křesel, o jedno ale hned přijdou, protože Kelly Morrison z Minnesoty [přechází do Senátu](https://www.fox9.com/news/amy-klobuchar-names-rep-kelly-morrison-minnesotas-us-senate-seat). Zbývajícím 259 poslancům bude do potřebných 290 hlasů chybět 31.
 
 <SupportBanner float="left" />
 
@@ -46,7 +46,7 @@ Chybějící hlasy by museli dodat republikáni. Prošli jsme proto [úřední z
 
 Ve Sněmovně hlasovalo pro omezení aspoň jednou deset republikánů. Nejvytrvalejší byl Thomas Massie z Kentucky, který zvedl ruku ve všech dvanácti případech. V nové Sněmovně [už nebude](https://en.wikipedia.org/wiki/120th_United_States_Congress), stejně jako dalších osm. Zůstává jediný, Warren Davidson z Ohia.
 
-V Senátu bylo takových republikánů sedm a zůstávají čtyři: Rand Paul, Lisa Murkowski, Josh Hawley a Todd Young. Poslední dva přitom podpořili omezení jednou, loni v lednu kvůli Venezuele. Také demokraté mají v Senátu odpůrce, John Fetterman hlasoval proti omezení války s Íránem i zásahu na Kubě.
+V Senátu bylo takových republikánů sedm a zůstávají čtyři: Rand Paul, Lisa Murkowski, Josh Hawley a Todd Young. Poslední dva přitom podpořili omezení jednou, loni v lednu kvůli Venezuele. Také demokraté mají v Senátu odpůrce, John Fetterman hlasoval proti omezení války s Íránem i zásahu na Kubě a nové údery na Írán [podpořil](https://thedefensepost.com/2027/01/02/democrats-plan-house-vote-to-end-iran-war-as-they-take-over-congress/).
 
 Demokratů tedy v Kongresu přibude, ale republikánů ochotných postavit se Trumpovi ubude. Noví republikáni se samozřejmě mohou rozhodnout jinak. Zatím to ale neměli kde ukázat.
 
@@ -54,7 +54,7 @@ Demokratů tedy v Kongresu přibude, ale republikánů ochotných postavit se Tr
 
 Zákon z roku 1973 prezidentovi ukládá, aby boje bez souhlasu Kongresu ukončil [do šedesáti dnů](https://www.law.cornell.edu/uscode/text/50/1544) od chvíle, kdy je ohlásil. U Kuby vyprší lhůta 27. února. Na bezpečné stažení vojáků si může přidat dalších třicet dní.
 
-U Íránu to nepomohlo. Trump loni 1. května, když se lhůta blížila ke konci, Kongresu napsal, že [boje skončily](https://www.cbsnews.com/news/trump-iran-war-powers-act-hostilities-terminated/). Ministr obrany Pete Hegseth tvrdil, že příměří hodiny zastavilo. Údery ale [pokračovaly i potom](https://time.com/article/2026/12/28/can-democrats-stop-trump-from-launching-unauthorized-military-strikes-/).
+U Íránu to nepomohlo. Trump loni 1. května, když se lhůta blížila ke konci, Kongresu napsal, že [boje skončily](https://www.cbsnews.com/news/trump-iran-war-powers-act-hostilities-terminated/). Ministr obrany Pete Hegseth tvrdil, že příměří hodiny zastavilo. Údery ale [pokračovaly i potom](https://time.com/article/2026/12/28/can-democrats-stop-trump-from-launching-unauthorized-military-strikes-/) a v pátek se opakovaly.
 
 Podobnou kličku použil v roce 2011 i demokrat Barack Obama. Operace v Libyi podle jeho vlády nebyla takovým bojem, [na jaký zákon míří](https://www.govinfo.gov/content/pkg/CHRG-112shrg68241/html/CHRG-112shrg68241.htm).
 
