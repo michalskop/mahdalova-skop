@@ -19,6 +19,8 @@ V polovině prosince se americká reportérka zeptala, proč Spojeným státům 
 
 Trump útok zdůvodnil kubánskými drony a raketami. O dolech ani o zabaveném majetku [ten den nemluvil](https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/). Jenže jeho lidé předtím měsíce tajně jednali o tom, komu má kubánské hospodářství patřit.
 
+Kuba po útoku přerušila se Spojenými státy [poslední diplomatické vztahy](https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence) a vyhostila americké diplomaty. Na Silvestra ale její náměstek ministra zahraničí připustil, že vážný dialog je možný. Americká armáda mezitím podle The Wall Street Journal [chystá techniku na případný druhý úder](https://www.foxnews.com/live-news/trump-cuba-war-us-january-1), Trump o něm zatím nerozhodl.
+
 Bombardovaly Spojené státy Kubu kvůli penězům? Důkaz pro to nemáme a nenašli ho ani [ověřovatelé ze serveru Snopes](https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/). Doložit se ale dá, co Američané po Kubě chtěli, kdo o tamní majetek stojí a jak podobný příběh dopadl ve Venezuele.
 
 ## Kuba měla pustit podniky, které šedesát let drží stát
@@ -61,9 +63,17 @@ Akcie Sherrittu den po bombardování [zdražily o 75 procent](https://www.bnnbl
 
 Další zájemci čekají přes šedesát let. Americký úřad pro nároky vůči cizím státům uznal [5 913 případů](https://www.justice.gov/fcsc/claims-against-cuba), kdy Kuba připravila Američany o domy, pozemky nebo továrny. Dohromady přišli o 1,9 miliardy dolarů a úroky tu částku od té doby znásobily.
 
-I důl Moa kdysi patřil Američanům a nárok na něj dnes drží banka Citigroup. Kdo chce důl v klidu provozovat, musí se s ní dohodnout. Washburne řekl agentuře Bloomberg, že je [ochotný její nárok odkoupit](https://static1.squarespace.com/static/563a4585e4b00d0211e8dd7e/t/6b11da3ff558984c872184e3/1796332095395/Articles2026.pdf).
+I důl Moa kdysi patřil Američanům a nárok na něj dnes drží banka Citigroup. Kdo chce důl v klidu provozovat, musí se s ní dohodnout. Washburne řekl agentuře Bloomberg, že je [ochotný její nárok odkoupit](https://static1.squarespace.com/static/563a4585e4b00d0211e8dd7e/t/6b11da3ff558984c872184e3/1796332095395/Articles2026.pdf). Sherritt v prosinci oznámil, že jednání o vyrovnání [pokročila](https://sherritt.com/sherritt-completes-interim-financing-with-ad-hoc-group-of-sherritt-noteholders-and-provides-updates-on-operations-and-financial-position/).
 
 Přístavů se týká loňský květnový rozsudek amerického Nejvyššího soudu. Firma Havana Docks měla před revolucí právo provozovat havanské přístaviště. Soud jí dal za pravdu ve sporu s provozovateli výletních lodí, kteří ho využívali. Trumpova vláda [ji podpořila](https://static1.squarespace.com/static/563a4585e4b00d0211e8dd7e/t/6b11da3ff558984c872184e3/1796332095395/Articles2026.pdf).
+
+## Hotely si obhlíželi lidé z firmy, které radí Trumpovi synové
+
+Kubánské hotely loni zkoumala firma Dominari Holdings, která sídlí v newyorské Trump Tower. V jejím poradním sboru jsou Trumpovi synové Donald mladší a Eric. Na Kubu podle stanice CBS vyslala [několik manažerů](https://www.cbsnews.com/news/cuba-cobalt-golf-hotel-ventures/), aby hledali obchodní příležitosti.
+
+Jako první o cestě psal v září britský deník The Guardian, který se opřel o nejmenované zdroje. Manažeři se podle něj setkali s vnukem bývalého prezidenta Raúla Castra a oba Trumpovi synové [dohromady vlastní 13,4 procenta firmy](https://en.cibercuba.com/noticias/2026-09-17-u1-e208933-s27061-nid340558-guardian-empresarios-vinculados-trump-habrian). Firma na dotazy deníku [nereagovala](https://www.rawstory.com/trump-hotel-cuba/).
+
+Kubánský ministr zahraničního obchodu Óscar Pérez-Oliva Fraga schůzky popřel. O žádné firmě přímo spojené s Trumpem, která by Kubu oslovila, [prý neví](https://www.cubaheadlines.com/articles/341488). Uzavřený obchod nikdo nedoložil.
 
 ## Ve Venezuele už dohoda leží na stole
 
@@ -94,7 +104,7 @@ Tentýž článek The Wall Street Journal ale popisuje i jinou úvahu. Někteř�
 ```infobox
 ## Jak jsme to zjišťovali
 
-Vycházeli jsme z dokumentů Bílého domu, oznámení firmy Sherritt, záznamů amerických úřadů a ze zpráv amerických médií. U každého obchodu jsme oddělili, co je podepsané, co je návrh a co tvrdí nejmenované zdroje. Tajná jednání s Kubou známe jen z novin, žádný dokument o nich vláda nezveřejnila. Stav obchodů platí k 31. prosinci 2026.
+Vycházeli jsme z dokumentů Bílého domu, oznámení firmy Sherritt, záznamů amerických úřadů a ze zpráv amerických médií. U každého obchodu jsme oddělili, co je podepsané, co je návrh a co tvrdí nejmenované zdroje. Tajná jednání s Kubou známe jen z novin, žádný dokument o nich vláda nezveřejnila. Původní článek The Guardian jsme neměli k dispozici, citujeme ho podle jiných médií. Stav platí k 2. lednu 2027.
 
 Bílý dům ani zmíněné firmy jsme neoslovili. Uvádíme, co k věci řekly veřejně nebo jiným médiím.
 ```
