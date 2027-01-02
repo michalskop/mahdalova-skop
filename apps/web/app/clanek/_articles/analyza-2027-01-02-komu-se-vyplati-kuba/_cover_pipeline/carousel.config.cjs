@@ -1,19 +1,16 @@
 // Instagram carousel (tools/COVER-VIZUALNI-IDENTITA.md → kapitola 8). Všechna čísla a tvrzení stojí v článku.
-const path = require('path');
+const path = require('path'), fs = require('fs');
 // bez pro a rozlozeni: jinak by se do slidů propsal titulek a rozvržení coveru
 const cover = { ...require('./cover.config.cjs'), pro: undefined, rozlozeni: undefined };
-const { ostrov, cenovka, poloha, BARVY } = require('./motiv.cjs');
-const { svg, T } = require('../../../../../../../tools/carousel-grafy.cjs');
-const TEXT = '#f8f6f0', POPIS = '#d2d8e9', TEAL = '#33b9d9', NAVY5 = '#6267a3';
+const { ostrov, cenovka, BARVY } = require('./motiv.cjs');
+const { svg } = require('../../../../../../../tools/carousel-grafy.cjs');
+const TEXT = '#f8f6f0', POPIS = '#d2d8e9';
 const E = [35, 760, 1010];
 
-// důl Moa (20,66° s. š., 74,94° z. d.)
-const [mx, my] = poloha([35, 560, 1010]).P(-74.94, 20.62);
-const dul = svg(ostrov([35, 560, 1010], NAVY5) + `<circle cx="${mx}" cy="${my}" r="24" fill="${BARVY.cena}" stroke="#101432" stroke-width="6"/>`
-  + T(mx + 10, my - 48, 'důl Moa', `font-size="40" font-weight="700" fill="${BARVY.cena}" text-anchor="middle"`)
-  + `<rect x="70" y="1030" width="465" height="90" fill="${BARVY.kuba}"/><rect x="545" y="1030" width="465" height="90" fill="${TEAL}"/>`
-  + T(302, 1088, 'kubánský stát 50 %', `font-size="36" font-weight="700" fill="${TEXT}" text-anchor="middle"`) + T(777, 1088, 'Sherritt 50 %', `font-size="36" font-weight="700" fill="#101432" text-anchor="middle"`)
-  + T(777, 1170, 'o 55 % firmy stojí Trumpův dárce', `font-size="28" font-weight="500" fill="${TEXT}" text-anchor="middle"`));
+// Dvojice „mapa poodjede a odkryje popisku“ (vybrala Kateřina 2. 1. 2027): nejdřív spustit panorama.cjs,
+// které vykreslí oba slidy z jednoho obrazu; tady se jen vloží přes celou plochu (bez titulku a loga).
+const panorama = (n) => ({ titulek: '&nbsp;', html: `<img alt="" style="position:fixed;left:0;top:0;width:1080px;height:1350px;z-index:99" src="data:image/png;base64,${
+  fs.readFileSync(path.join(__dirname, '..', 'social', 'carousel-panorama', `0${n}.png`)).toString('base64')}">` });
 
 const osa = [['1. května', 'Trump rozšířil sankce na zahraniční firmy na Kubě'], ['květen', 'Firma Trumpova dárce se nezávazně dohodla na vstupu do Sherrittu'], ['10. prosince', 'Sherritt: konečná smlouva stále není'], ['28. prosince', 'Americké bomby dopadly na Havanu'], ['29. prosince', 'Akcie Sherrittu zdražily o 75 %']];
 
@@ -30,7 +27,7 @@ module.exports = {
         <div class="bod" style="font-size:44px"><b>●</b><div>Ropnou firmu CUPET by nejraději viděla v rukou amerických investorů.</div></div>
         <div class="bod" style="font-size:44px"><b>●</b><div>V krajní verzi plánu by se dražily i přístavy a statky.</div></div>
         <p class="male" style="color:${POPIS}">Deníky vycházejí z nejmenovaných zdrojů.</p>`, zdroj: 'Zdroj: The Wall Street Journal, Miami Herald, USA Today' },
-    { titulek: 'O&nbsp;firmu s&nbsp;polovinou dolu<br>stojí Trumpův dárce', velikost: 58, pod: 'Moa dává nikl a&nbsp;kobalt, kov do baterií a&nbsp;leteckých motorů.', svg: dul, zdroj: 'Zdroj: Sherritt, CBS News' },
+    panorama(1), panorama(2),
     { titulek: 'Sankce, nabídka, bomby', obsahOd: 420,
       html: osa.map(([d, t]) => `<div style="display:flex;gap:30px;margin-bottom:38px;font-size:34px;line-height:1.3"><div style="flex:none;width:235px;font-weight:700;color:${BARVY.cena}">${d}</div><div>${t}</div></div>`).join('')
         + `<p class="male" style="color:${POPIS}">Důkaz, že jedno vedlo k druhému, jsme nenašli.</p>`, zdroj: 'Rok 2026. Zdroj: Sherritt, Bílý dům, BNN Bloomberg' },
